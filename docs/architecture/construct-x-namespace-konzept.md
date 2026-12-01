@@ -2,7 +2,7 @@
 
 # Construct-X Namespace and IRI Concept
 
-Document date: 2026-08-18
+Document date: 2026-11-26
 
 This document defines the binding namespace, IRI, and versioning concept for the Construct-X ontology network. It also addresses readers without in-depth Semantic Web knowledge and explicitly distinguishes ontologies, SHACL graphs, reference vocabularies, and persistent reference objects.
 
@@ -28,10 +28,10 @@ This document defines the binding namespace, IRI, and versioning concept for the
 
 ## 1. Decision Summary
 
-The provisional canonical authority is:
+The project namespace for new publications is:
 
 ```text
-https://www.construct-x.org
+https://w3id.org/constructx/
 ```
 
 Construct-X uses dereferenceable HTTPS IRIs and does not define its own URNs. URNs may be used only when required by an integrated external system.
@@ -40,37 +40,37 @@ The central patterns are:
 
 ```text
 Ontology:
-https://www.construct-x.org/ontology/{module}
+https://w3id.org/constructx/{module}
 
 Ontology version:
-https://www.construct-x.org/ontology/{module}/{semver}
+https://w3id.org/constructx/{module}/{semver}
 
 Ontology term:
-https://www.construct-x.org/ontology/{module}#{localName}
+https://w3id.org/constructx/{module}#{localName}
 
 SHACL graph:
-https://www.construct-x.org/shapes/{module}/{shape-set}
+https://w3id.org/constructx/shapes/{module}/{shape-set}
 
 SHACL version:
-https://www.construct-x.org/shapes/{module}/{shape-set}/{semver}
+https://w3id.org/constructx/shapes/{module}/{shape-set}/{semver}
 
 SHACL shape:
-https://www.construct-x.org/shapes/{module}/{shape-set}#{localName}
+https://w3id.org/constructx/shapes/{module}/{shape-set}#{localName}
 
 Stable reference vocabulary:
-https://www.construct-x.org/vocab/{vocabulary}
+https://w3id.org/constructx/vocab/{vocabulary}
 
 Specific vocabulary version:
-https://www.construct-x.org/vocab/{vocabulary}/{semver}
+https://w3id.org/constructx/vocab/{vocabulary}/{semver}
 
 Stable vocabulary term:
-https://www.construct-x.org/vocab/{vocabulary}#{localName}
+https://w3id.org/constructx/vocab/{vocabulary}#{localName}
 
 Reference object at its current revision:
-https://www.construct-x.org/id/{type}/{guid}
+https://w3id.org/constructx/id/{type}/{guid}
 
 Exact revision of a reference object:
-https://www.construct-x.org/id/{type}/{guid}/revision/{revision}
+https://w3id.org/constructx/id/{type}/{guid}/revision/{revision}
 ```
 
 Ontologies and reference vocabularies are published as complete graphs and versioned using SemVer. Their term IRIs remain independent of versions. Reference objects under `/id/`, by contrast, have an individual lifecycle. A revision retains its GUID and increments the revision number. A new conceptual version receives a new GUID and references the version it replaces.
@@ -79,23 +79,23 @@ Example of a reference vocabulary:
 
 ```text
 Stable vocabulary:
-https://www.construct-x.org/vocab/wall-type
+https://w3id.org/constructx/vocab/wall-type
 
 Vocabulary version:
-https://www.construct-x.org/vocab/wall-type/1.2.0
+https://w3id.org/constructx/vocab/wall-type/1.2.0
 
 Stable vocabulary term:
-https://www.construct-x.org/vocab/wall-type#ExternalWall
+https://w3id.org/constructx/vocab/wall-type#ExternalWall
 ```
 
 Example of a reference object:
 
 ```text
 Current revision of a property version:
-https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000
+https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000
 
 Exact revision:
-https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
+https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
 ```
 
 The IRI without a revision segment may point to the current revision of the conceptual version identified by the GUID. Normative, audit-related, or reproducible references must always use the specific revision IRI.
@@ -104,9 +104,9 @@ The IRI without a revision segment may point to the current revision of the conc
 
 ## 2. Authority and Guiding Principle
 
-Before the first stable public release, it must be verified that `https://www.construct-x.org` can serve as the permanent canonical authority.
+The project base is `https://w3id.org/constructx/`. The active Address ontology and its Core shapes use this base. Registration is pending. Examples for other modules describe their intended identifiers. Consult each module or dataset manifest for its current identifiers.
 
-Public IRIs should remain stable in terms of their domain meaning. Repository categories such as `core`, `domain`, and `alignments` must not be part of public ontology IRIs. The module under `modules/core/address` is therefore publicly identified as `https://www.construct-x.org/ontology/address`, not as `/ontology/core/address`.
+Public IRIs should remain stable in terms of their domain meaning. Repository categories such as `core`, `domain`, and `alignments` must not be part of public ontology IRIs. The Address module in `modules/core/address` uses the proposed public path `/constructx/address`. Reserve the first path segments `shapes`, `vocab`, `id`, `alignment`, `catalog` and `docs` for the resource families below. Each module name must be unique across the network.
 
 <a id="3-orientierung-an-etablierten-vorbildern"></a>
 
@@ -120,14 +120,14 @@ QUDT separates stable term IRIs from versioned graph publications. Construct-X a
 
 | Area | Stable IRI | Versioned IRI | Example |
 | --- | --- | --- | --- |
-| Ontology graph | yes | yes | `https://www.construct-x.org/ontology/vso/0.1.0` |
-| SHACL graph | yes | yes | `https://www.construct-x.org/shapes/address/core/0.3.0` |
-| Reference vocabulary | yes | yes | `https://www.construct-x.org/vocab/wall-type/1.0.0` |
-| Term | yes | no | `https://www.construct-x.org/vocab/wall-type#ExternalWall` |
+| Ontology graph | yes | yes | `https://w3id.org/constructx/vso/0.1.0` |
+| SHACL graph | yes | yes | `https://w3id.org/constructx/shapes/address/core/0.3.0` |
+| Reference vocabulary | yes | yes | `https://w3id.org/constructx/vocab/wall-type/1.0.0` |
+| Term | yes | no | `https://w3id.org/constructx/vocab/wall-type#ExternalWall` |
 
 Construct-X also applies QUDT's principle of stable term IRIs to reference vocabularies. A new publication of a vocabulary graph therefore does not create new IRIs for terms that continue to exist unchanged.
 
-Example: If a new wall type is added to the `wall-type` vocabulary in version `1.1.0`, the existing term `https://www.construct-x.org/vocab/wall-type#ExternalWall` remains unchanged.
+Example: If a new wall type is added to the `wall-type` vocabulary in version `1.1.0`, the existing term `https://w3id.org/constructx/vocab/wall-type#ExternalWall` remains unchanged.
 
 <a id="4-oeffentliche-namensraeume-und-ressourcenarten"></a>
 
@@ -137,30 +137,32 @@ Example: If a new wall type is added to the `wall-type` vocabulary in version `1
 
 ### 4.1 Public Namespaces
 
+Patterns in this table are relative to the project base. Use a trailing slash for the project root and a hash for a term in a graph.
+
 | Artifact or resource | Pattern | Example |
 | --- | --- | --- |
-| Ontology series | `/ontology/{module}` | `https://www.construct-x.org/ontology/vso` |
-| Term namespace | `/ontology/{module}#` | `https://www.construct-x.org/ontology/vso#AssignedProperty` |
-| Specific ontology version | `/ontology/{module}/{semver}` | `https://www.construct-x.org/ontology/vso/0.1.0` |
-| SHACL graph | `/shapes/{module}/{shape-set}` | `https://www.construct-x.org/shapes/address/core` |
-| Shape namespace | `/shapes/{module}/{shape-set}#` | `https://www.construct-x.org/shapes/address/core#AddressShape` |
-| Specific SHACL version | `/shapes/{module}/{shape-set}/{semver}` | `https://www.construct-x.org/shapes/address/core/0.3.0` |
-| Reference vocabulary | `/vocab/{vocabulary}` | `https://www.construct-x.org/vocab/wall-type` |
-| Specific vocabulary version | `/vocab/{vocabulary}/{semver}` | `https://www.construct-x.org/vocab/wall-type/1.2.0` |
-| Reference vocabulary term | `/vocab/{vocabulary}#{localName}` | `https://www.construct-x.org/vocab/wall-type#ExternalWall` |
-| Reference object at its current revision | `/id/{type}/{guid}` | `https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000` |
-| Exact revision of a reference object | `/id/{type}/{guid}/revision/{revision}` | `https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2` |
-| Alignment | `/alignment/{alignment}` | `https://www.construct-x.org/alignment/address-vcard` |
-| Network catalog | `/catalog` | `https://www.construct-x.org/catalog` |
-| Documentation | `/docs/{module}` | `https://www.construct-x.org/docs/vso` |
+| Ontology series | `/{module}` | `https://w3id.org/constructx/vso` |
+| Term namespace | `/{module}#` | `https://w3id.org/constructx/vso#AssignedProperty` |
+| Specific ontology version | `/{module}/{semver}` | `https://w3id.org/constructx/vso/0.1.0` |
+| SHACL graph | `/shapes/{module}/{shape-set}` | `https://w3id.org/constructx/shapes/address/core` |
+| Shape namespace | `/shapes/{module}/{shape-set}#` | `https://w3id.org/constructx/shapes/address/core#AddressShape` |
+| Specific SHACL version | `/shapes/{module}/{shape-set}/{semver}` | `https://w3id.org/constructx/shapes/address/core/0.3.0` |
+| Reference vocabulary | `/vocab/{vocabulary}` | `https://w3id.org/constructx/vocab/wall-type` |
+| Specific vocabulary version | `/vocab/{vocabulary}/{semver}` | `https://w3id.org/constructx/vocab/wall-type/1.2.0` |
+| Reference vocabulary term | `/vocab/{vocabulary}#{localName}` | `https://w3id.org/constructx/vocab/wall-type#ExternalWall` |
+| Reference object at its current revision | `/id/{type}/{guid}` | `https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000` |
+| Exact revision of a reference object | `/id/{type}/{guid}/revision/{revision}` | `https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2` |
+| Alignment | `/alignment/{alignment}` | `https://w3id.org/constructx/alignment/address-vcard` |
+| Network catalog | `/catalog` | `https://w3id.org/constructx/catalog` |
+| Documentation | `/docs/{module}` | `https://w3id.org/constructx/docs/vso` |
 
-The base IRI of a reference object, for example `https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000`, represents the conceptual version of the reference object and may point to its current revision. The exact revision IRI, for example `.../revision/2`, permanently identifies an immutable state. Audits, references in standards, tests, and reproducible data processing must use the exact revision IRI.
+The base IRI of a reference object, for example `https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000`, represents the conceptual version of the reference object and may point to its current revision. The exact revision IRI, for example `.../revision/2`, permanently identifies an immutable state. Audits, references in standards, tests, and reproducible data processing must use the exact revision IRI.
 
 <a id="42-ressourcenarten"></a>
 
 ### 4.2 Resource Types
 
-- `/ontology/` contains T-Box terms such as classes, ObjectProperties, DataProperties, and formal axioms.
+- Each module has a graph at `{module}`. Its hash namespace identifies classes and properties, for example `address#Address`.
 - `/vocab/` contains controlled A-Box reference data such as selection values, status values, or classification terms.
 - `/id/` contains independently managed reference objects with a stable identity and their own lifecycle.
 
@@ -176,13 +178,13 @@ Examples:
 
 ```text
 Wall class:
-https://www.construct-x.org/ontology/wall#Wall
+https://w3id.org/constructx/wall#Wall
 
 Selection value "External wall":
-https://www.construct-x.org/vocab/wall-type#ExternalWall
+https://w3id.org/constructx/vocab/wall-type#ExternalWall
 
 ISOProps property definition:
-https://www.construct-x.org/id/property/{guid}
+https://w3id.org/constructx/id/property/{guid}
 
 Specific wall belonging to a data holder:
 https://data.example.com/building/123/wall/456
@@ -194,10 +196,10 @@ Wall-height revision example: If only an English label is added to a `WallHeight
 
 ```text
 Revision 1:
-https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/1
+https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/1
 
 Revision 2:
-https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
+https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
 ```
 
 Both states remain accessible. Revision `1` documents the originally published state, and revision `2` documents the state with the added English label.
@@ -206,10 +208,10 @@ Example of a new conceptual version:
 
 ```text
 Previous version:
-https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
+https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
 
 New conceptual version:
-https://www.construct-x.org/id/property/a471c218-1234-5678-9012-abcdefabcdef/revision/1
+https://w3id.org/constructx/id/property/a471c218-1234-5678-9012-abcdefabcdef/revision/1
 ```
 
 The new version references the old version using `dcterms:replaces`:
@@ -217,9 +219,9 @@ The new version references the old version using `dcterms:replaces`:
 ```turtle
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
-<https://www.construct-x.org/id/property/a471c218-1234-5678-9012-abcdefabcdef/revision/1>
+<https://w3id.org/constructx/id/property/a471c218-1234-5678-9012-abcdefabcdef/revision/1>
     dcterms:replaces
-        <https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2> .
+        <https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2> .
 ```
 
 <a id="5-praefix--und-benennungskonventionen"></a>
@@ -237,11 +239,11 @@ The module abbreviation must be short, unique, stable, and entirely lowercase. T
 Examples:
 
 ```turtle
-@prefix conx-vso:  <https://www.construct-x.org/ontology/vso#> .
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
-@prefix conx-org:  <https://www.construct-x.org/ontology/organization#> .
-@prefix conx-doc:  <https://www.construct-x.org/ontology/document#> .
-@prefix conx-unit: <https://www.construct-x.org/ontology/units#> .
+@prefix conx-vso:  <https://w3id.org/constructx/vso#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
+@prefix conx-org:  <https://w3id.org/constructx/organization#> .
+@prefix conx-doc:  <https://w3id.org/constructx/document#> .
+@prefix conx-unit: <https://w3id.org/constructx/units#> .
 ```
 
 Prefixes of imported or referenced ontologies, such as `owl`, `rdf`, `rdfs`, `sh`, `opm`, `qudt`, `schema`, `vcard`, `org`, `locn`, `skos`, and `isoprops`, remain unchanged.
@@ -292,22 +294,22 @@ do not contain a version number.
 Example:
 
 ```text
-Stable shape graph: https://www.construct-x.org/shapes/address/core
-Specific version:   https://www.construct-x.org/shapes/address/core/0.3.0
-Stable shape:       https://www.construct-x.org/shapes/address/core#AddressShape
+Stable shape graph: https://w3id.org/constructx/shapes/address/core
+Specific version:   https://w3id.org/constructx/shapes/address/core/0.3.0
+Stable shape:       https://w3id.org/constructx/shapes/address/core#AddressShape
 ```
 
 Example:
 
 ```text
 Stable ontology IRI:
-https://www.construct-x.org/ontology/address
+https://w3id.org/constructx/address
 
 Specific version:
-https://www.construct-x.org/ontology/address/0.3.0
+https://w3id.org/constructx/address/0.3.0
 
 Stable term:
-https://www.construct-x.org/ontology/address#PostalAddress
+https://w3id.org/constructx/address#Address
 ```
 
 <a id="62-referenzvokabulare"></a>
@@ -333,13 +335,13 @@ Example:
 
 ```text
 Stable vocabulary IRI:
-https://www.construct-x.org/vocab/wall-type
+https://w3id.org/constructx/vocab/wall-type
 
 Specific version:
-https://www.construct-x.org/vocab/wall-type/1.2.0
+https://w3id.org/constructx/vocab/wall-type/1.2.0
 
 Stable term:
-https://www.construct-x.org/vocab/wall-type#ExternalWall
+https://w3id.org/constructx/vocab/wall-type#ExternalWall
 ```
 
 | Vocabulary change | Version change |
@@ -348,7 +350,7 @@ https://www.construct-x.org/vocab/wall-type#ExternalWall
 | Added a new wall type | `1.0.0` -> `1.1.0` |
 | Incompatible change to the term hierarchy | `1.0.0` -> `2.0.0` |
 
-A new vocabulary version does not automatically create new IRIs for all terms. If the domain meaning of `ExternalWall` remains unchanged, `https://www.construct-x.org/vocab/wall-type#ExternalWall` also remains unchanged.
+A new vocabulary version does not automatically create new IRIs for all terms. If the domain meaning of `ExternalWall` remains unchanged, `https://w3id.org/constructx/vocab/wall-type#ExternalWall` also remains unchanged.
 
 <a id="63-referenzobjekte"></a>
 
@@ -371,7 +373,7 @@ Rules:
 
 The SemVer version of a published graph and the revision of a reference object described within it are independent pieces of information.
 
-Example: A property dictionary may be published as the graph `https://www.construct-x.org/vocab/property-dictionary/1.3.0`. An individual property reference object within it may still have the revision IRI `https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2`. Graph version `1.3.0` and object revision `2` describe different things.
+Example: A property dictionary may be published as the graph `https://w3id.org/constructx/vocab/property-dictionary/1.3.0`. An individual property reference object within it may still have the revision IRI `https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2`. Graph version `1.3.0` and object revision `2` describe different things.
 
 <a id="7-repository-struktur-und-oeffentliche-iris"></a>
 
@@ -386,13 +388,13 @@ Repository:
 modules/core/address
 
 Public ontology:
-https://www.construct-x.org/ontology/address
+https://w3id.org/constructx/address
 
 Repository:
 modules/core/participation
 
 Public ontology:
-https://www.construct-x.org/ontology/participation
+https://w3id.org/constructx/participation
 ```
 
 <a id="8-dereferenzierung-und-auslieferung"></a>
@@ -406,33 +408,53 @@ Construct-X IRIs should be dereferenceable. Depending on the requested format, R
 ### 8.1 Ontologies
 
 ```text
-GET https://www.construct-x.org/ontology/vso
+GET https://w3id.org/constructx/address
 ```
 
-This IRI may point to or return the current recommended ontology version.
+The Address ontology IRI has two representations. A browser receives the HTML
+reference, where `#Address` identifies the class definition. An explicit
+`Accept: text/turtle` request receives the Turtle ontology. The Core shape
+graph has its own IRI and serves Turtle.
+
+| Request under `https://w3id.org/constructx/` | File relative to the repository root |
+| --- | --- |
+| `{module}` (browser) | `modules/core/{module}/docs/{module}.html` |
+| `{module}` (Turtle) | `modules/core/{module}/ontology/ontology.ttl` |
+| `shapes/{module}/core` | `modules/core/{module}/shapes/core.ttl` |
+
+GitHub Pages will use the public repository's `main` branch and root directory.
+The root README provides the project overview. The existing `gh-pages` pilot
+serves as the public preview until the switch. The initial w3id registration
+covers all Core modules following the table above. For example, publishing
+Contact makes its Turtle ontology available at `modules/core/contact/ontology/ontology.ttl`.
+The original Turtle filenames are recorded in each `module.yaml`. Run
+`uv run python -m scripts.prepare_w3id_redirects` to copy those sources to the
+public filenames, then publish the HTML and Turtle files together.
+Announce a module once its public representations use its new identifiers.
+The [submission draft](../../publication/w3id/PULL_REQUEST.md) describes the checks.
 
 <a id="82-ontologieversionen"></a>
 
 ### 8.2 Ontology Versions
 
 ```text
-GET https://www.construct-x.org/ontology/vso/0.1.0
+GET https://w3id.org/constructx/address/0.3.0
 ```
 
-This IRI permanently returns the immutable state of version `0.1.0`.
+Once published, this IRI must return the immutable state of the specified Address edition.
 
 <a id="83-referenzvokabulare"></a>
 
 ### 8.3 Reference Vocabularies
 
 ```text
-GET https://www.construct-x.org/vocab/wall-type
+GET https://w3id.org/constructx/vocab/wall-type
 ```
 
 This IRI may return the current recommended vocabulary publication.
 
 ```text
-GET https://www.construct-x.org/vocab/wall-type/1.2.0
+GET https://w3id.org/constructx/vocab/wall-type/1.2.0
 ```
 
 This IRI permanently returns the immutable state of vocabulary version `1.2.0`.
@@ -442,20 +464,20 @@ This IRI permanently returns the immutable state of vocabulary version `1.2.0`.
 ### 8.4 Persistent ID Resources
 
 ```text
-GET https://www.construct-x.org/id/property/{guid}
+GET https://w3id.org/constructx/id/property/{guid}
 ```
 
 This IRI represents the conceptual version of the reference object and may point to its current revision.
 
 ```text
-GET https://www.construct-x.org/id/property/{guid}/revision/2
+GET https://w3id.org/constructx/id/property/{guid}/revision/2
 ```
 
 This IRI permanently returns the immutable state of revision `2`.
 
 Since the description returned by the base IRI may change with a new revision, it is insufficient for reproducible validation or normative references. These must always use the revision-specific IRI.
 
-Example: A validation rule that needs to establish which property definition was used on 2026-08-18 references `https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2` rather than just the base IRI without a revision segment.
+Example: A validation rule that needs to establish which property definition was used on 2026-08-18 references `https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2` rather than just the base IRI without a revision segment.
 
 <a id="9-katalog-nach-qudt-vorbild"></a>
 
@@ -490,11 +512,11 @@ Example catalog entry:
 ```yaml
 id: wall-type
 kind: vocabulary
-stable_iri: https://www.construct-x.org/vocab/wall-type
-version_iri: https://www.construct-x.org/vocab/wall-type/1.2.0
+stable_iri: https://w3id.org/constructx/vocab/wall-type
+version_iri: https://w3id.org/constructx/vocab/wall-type/1.2.0
 version: 1.2.0
-namespace: https://www.construct-x.org/vocab/wall-type#
-previous_version_iri: https://www.construct-x.org/vocab/wall-type/1.1.0
+namespace: https://w3id.org/constructx/vocab/wall-type#
+previous_version_iri: https://w3id.org/constructx/vocab/wall-type/1.1.0
 status: released
 published: 2026-08-18
 ```
@@ -515,9 +537,9 @@ Example registry entry:
 type: property
 guid: 550e8400-e29b-41d4-a716-446655440000
 current_revision: 2
-current_revision_iri: https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
+current_revision_iri: https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
 replaces: null
-replaced_by: https://www.construct-x.org/id/property/a471c218-1234-5678-9012-abcdefabcdef/revision/1
+replaced_by: https://w3id.org/constructx/id/property/a471c218-1234-5678-9012-abcdefabcdef/revision/1
 status: released
 published: 2026-08-18
 modified: 2026-08-18
@@ -527,22 +549,29 @@ modified: 2026-08-18
 
 ## 10. Examples from Current Modules
 
+These examples apply the target naming rules to the repository layout. Address uses them in the active module. The VSO and Participation examples illustrate how a later migration would look.
+
 ### 10.1 VSO
 
 ```text
-Ontology IRI:  https://www.construct-x.org/ontology/vso
-Namespace:     https://www.construct-x.org/ontology/vso#
-Version IRI:   https://www.construct-x.org/ontology/vso/0.1.0
+Ontology IRI:  https://w3id.org/constructx/vso
+Namespace:     https://w3id.org/constructx/vso#
+Version IRI:   https://w3id.org/constructx/vso/0.1.0
 Prefix:        conx-vso
 Repository:    modules/core/vso/ontology/conx-vso.ttl
 ```
 
 ### 10.2 Address
 
+The [Address module](../../modules/core/address/docs/00_index.md#address-identifiers-and-publication)
+uses the identifiers below for its ontology, shapes, examples and documentation.
+It retains the pilot's draft version `0.3.0`. Public version redirects require
+immutable snapshots of the ontology and shape graph.
+
 ```text
-Ontology IRI:  https://www.construct-x.org/ontology/address
-Namespace:     https://www.construct-x.org/ontology/address#
-Version IRI:   https://www.construct-x.org/ontology/address/0.3.0
+Ontology IRI:  https://w3id.org/constructx/address
+Namespace:     https://w3id.org/constructx/address#
+Version IRI:   https://w3id.org/constructx/address/0.3.0
 Prefix:        conx-addr
 Repository:    modules/core/address/ontology/conx-addr.ttl
 ```
@@ -550,9 +579,9 @@ Repository:    modules/core/address/ontology/conx-addr.ttl
 ### 10.3 Participation
 
 ```text
-Ontology IRI:  https://www.construct-x.org/ontology/participation
-Namespace:     https://www.construct-x.org/ontology/participation#
-Version IRI:   https://www.construct-x.org/ontology/participation/0.3.0
+Ontology IRI:  https://w3id.org/constructx/participation
+Namespace:     https://w3id.org/constructx/participation#
+Version IRI:   https://w3id.org/constructx/participation/0.3.0
 Prefix:        conx-part
 Repository:    modules/core/participation/ontology/conx-part.ttl
 ```
@@ -583,27 +612,27 @@ Simple example of an error:
 
 ```text
 Incorrect:
-https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000
+https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000
 ```
 
 This IRI may identify the current revision. However, it is insufficient for a normative or reproducible reference because the returned description may change with a new revision.
 
 ```text
 Correct:
-https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
+https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
 ```
 
 Another example of an error:
 
 ```text
 Incorrect:
-https://www.construct-x.org/vocab/wall-type/1.2.0#ExternalWall
+https://w3id.org/constructx/vocab/wall-type/1.2.0#ExternalWall
 ```
 
 The term contains a version number in its path. The correct form uses the stable term namespace:
 
 ```text
-https://www.construct-x.org/vocab/wall-type#ExternalWall
+https://w3id.org/constructx/vocab/wall-type#ExternalWall
 ```
 
 <a id="12-festgestellte-abweichungen-und-anpassungen"></a>
@@ -624,30 +653,30 @@ Technical adjustments:
 - Retained the `conx-vso` prefix because it follows the convention.
 - Domain classes, properties, and axioms were not renamed.
 
-Open decision:
+### Publication status
 
-- Before the first stable release, it must be confirmed that `https://www.construct-x.org` will serve as the permanent canonical authority.
+- The project has selected `https://w3id.org/constructx/`. The current Pages pilot covers Address. Switching Pages to the reviewed main-branch files and registering the namespace are separate steps. Existing publisher and reference vocabulary IRIs are used as recorded by their owners.
 
 <a id="13-verbindliche-empfehlung"></a>
 
 ## 13. Binding Recommendation
 
 ```text
-Ontologies:          https://www.construct-x.org/ontology/{module}
-Ontology versions:   https://www.construct-x.org/ontology/{module}/{semver}
-Ontology terms:      https://www.construct-x.org/ontology/{module}#{localName}
+Ontologies:          https://w3id.org/constructx/{module}
+Ontology versions:   https://w3id.org/constructx/{module}/{semver}
+Ontology terms:      https://w3id.org/constructx/{module}#{localName}
 
-Vocabularies:        https://www.construct-x.org/vocab/{vocabulary}
-Vocabulary versions: https://www.construct-x.org/vocab/{vocabulary}/{semver}
-Vocabulary terms:    https://www.construct-x.org/vocab/{vocabulary}#{localName}
+Vocabularies:        https://w3id.org/constructx/vocab/{vocabulary}
+Vocabulary versions: https://w3id.org/constructx/vocab/{vocabulary}/{semver}
+Vocabulary terms:    https://w3id.org/constructx/vocab/{vocabulary}#{localName}
 
-Reference objects:   https://www.construct-x.org/id/{type}/{guid}
-Exact revisions:     https://www.construct-x.org/id/{type}/{guid}/revision/{revision}
+Reference objects:   https://w3id.org/constructx/id/{type}/{guid}
+Exact revisions:     https://w3id.org/constructx/id/{type}/{guid}/revision/{revision}
 
-SHACL:               https://www.construct-x.org/shapes/{module}/{shape-set}
-Alignments:          https://www.construct-x.org/alignment/{alignment}
-Catalog:             https://www.construct-x.org/catalog
-Documentation:       https://www.construct-x.org/docs/{module}
+SHACL:               https://w3id.org/constructx/shapes/{module}/{shape-set}
+Alignments:          https://w3id.org/constructx/alignment/{alignment}
+Catalog:             https://w3id.org/constructx/catalog
+Documentation:       https://w3id.org/constructx/docs/{module}
 ```
 
 Ontologies and reference vocabularies follow the same graph-based publication model. Reference objects follow an individual lifecycle model based on GUIDs and revisions.

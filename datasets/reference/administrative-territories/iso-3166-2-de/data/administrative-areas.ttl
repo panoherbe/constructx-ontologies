@@ -2,7 +2,7 @@
 
 PREFIX adms: <http://www.w3.org/ns/adms#>
 PREFIX areas: <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#>
-PREFIX conx-addr: <https://www.construct-x.org/ontology/address#>
+PREFIX conx-addr: <https://w3id.org/constructx/address#>
 PREFIX countries: <https://www.construct-x.org/vocab/country#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX id-scheme: <https://www.construct-x.org/vocab/identifier-scheme#>

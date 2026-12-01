@@ -22,8 +22,8 @@ source:
 dependencies:
   - id: address
     version: 0.3.0
-    ontology_iri: https://www.construct-x.org/ontology/address
-    version_iri: https://www.construct-x.org/ontology/address/0.3.0
+    ontology_iri: https://w3id.org/constructx/address
+    version_iri: https://w3id.org/constructx/address/0.3.0
   - id: identifier-scheme
     version: 0.2.0
     vocabulary_iri: https://www.construct-x.org/vocab/identifier-scheme

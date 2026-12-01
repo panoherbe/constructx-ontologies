@@ -522,7 +522,7 @@ The following prefixes apply to all examples in this document:
 @prefix conx-agent: <https://www.construct-x.org/ontology/agent#> .
 @prefix conx-person: <https://www.construct-x.org/ontology/person#> .
 @prefix conx-org: <https://www.construct-x.org/ontology/organization#> .
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
 @prefix roles: <https://www.construct-x.org/vocab/address-role#> .
 @prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .

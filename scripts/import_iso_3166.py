@@ -22,7 +22,7 @@ RELEASE_DATE = "2026-08-18"
 
 EUVOC = Namespace("http://publications.europa.eu/ontology/euvoc#")
 ADMS = Namespace("http://www.w3.org/ns/adms#")
-ADDR = Namespace("https://www.construct-x.org/ontology/address#")
+ADDR = Namespace("https://w3id.org/constructx/address#")
 COUNTRIES = Namespace("https://www.construct-x.org/vocab/country#")
 AREAS = Namespace("https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#")
 ID_SCHEME = Namespace("https://www.construct-x.org/vocab/identifier-scheme#")

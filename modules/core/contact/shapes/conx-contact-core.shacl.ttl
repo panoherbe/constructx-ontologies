@@ -1,7 +1,7 @@
 # baseURI: https://www.construct-x.org/shapes/contact/core
 # prefix: conx-contact-sh
 
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
 @prefix conx-contact-sh: <https://www.construct-x.org/shapes/contact/core#> .
 @prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .

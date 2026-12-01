@@ -12,7 +12,7 @@ This document translates the results of the source analysis and subsequent domai
 The namespace is:
 
 ```text
-https://www.construct-x.org/ontology/address#
+https://w3id.org/constructx/address#
 ```
 
 The examples use the prefix `conx-addr:` for this namespace.
@@ -159,7 +159,7 @@ The following Turtle snippets illustrate the model. An executable example instan
 ### Delivery Address of a Company (with Delivery Instructions)
 
 ```turtle
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-di: <https://www.construct-x.org/ontology/delivery-instructions#> .
 @prefix ex: <https://example.org/id/> .
 @prefix roles: <https://www.construct-x.org/vocab/address-role#> .
@@ -196,7 +196,7 @@ An application may generate a formatted postal address from this structured info
 ### The Same Address in Multiple Roles (with Delivery Instructions)
 
 ```turtle
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-di: <https://www.construct-x.org/ontology/delivery-instructions#> .
 @prefix ex: <https://example.org/id/> .
 @prefix roles: <https://www.construct-x.org/vocab/address-role#> .

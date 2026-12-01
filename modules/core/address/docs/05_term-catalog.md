@@ -12,7 +12,7 @@ This glossary provides a concise introduction to the concepts defined in the T-B
 ## 2. Namespace
 
 ```
-https://www.construct-x.org/ontology/address#
+https://w3id.org/constructx/address#
 ```
 
 The prefix used is `conx-addr`.

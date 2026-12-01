@@ -76,6 +76,13 @@ The generator reads the Turtle file and HTML target registered in
 `module.yaml`. `artifacts.html_documentation` must point to a location below the
 module's `docs/` folder.
 
+For a Core module migrated to w3id, generate its HTML at `docs/{module}.html`.
+Before publishing to Pages, run `uv run python -m scripts.prepare_w3id_redirects`
+from the repository root. This copies the ontology and, when declared, its Core
+shapes from their manifest paths to `ontology/ontology.ttl` and `shapes/core.ttl`
+in each migrated module. Run the same command with `--check` to detect missing or
+stale copies. Publish the copies together with the HTML and the module sources.
+
 Examples:
 
 ```text

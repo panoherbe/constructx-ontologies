@@ -249,7 +249,7 @@ def test_invalid_fixture_catalog_covers_every_approved_error_code() -> None:
     assert covered_ids == EXPECTED_ERROR_IDS
 
 def test_legal_address_requires_an_address_even_when_geolocation_exists() -> None:
-    addr = Namespace("https://www.construct-x.org/ontology/address#")
+    addr = Namespace("https://w3id.org/constructx/address#")
     graph = load_data_with_references(VALID_DIR / "complete-legal-entity.ttl")
     assignment, = graph.subjects(addr.hasAssignedAddress, None)
     graph.remove((assignment, addr.hasAssignedAddress, None))

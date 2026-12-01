@@ -15,7 +15,7 @@ INDEX_DOCUMENTATION = MODULE_DIR / ARTIFACTS["documentation"]
 ONTOLOGY_FILE = MODULE_DIR / "ontology/conx-addr.ttl"
 ROLES_FILE = ROOT / "datasets/reference/vocabularies/address-roles/address-roles.ttl"
 
-CONX_ADDR = Namespace("https://www.construct-x.org/ontology/address#")
+CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
 
 
 def local_name(term: URIRef, namespace: Namespace) -> str:

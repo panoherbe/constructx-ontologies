@@ -12,8 +12,8 @@ SHAPES_FILE = MODULE_DIR / "shapes/conx-addr-core.shacl.ttl"
 VALID_FILE = MODULE_DIR / "tests/valid/complete-address.ttl"
 INVALID_DIR = MODULE_DIR / "tests/invalid"
 
-CONX_ADDR = Namespace("https://www.construct-x.org/ontology/address#")
-CONX_ADDR_SH = Namespace("https://www.construct-x.org/shapes/address/core#")
+CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
+CONX_ADDR_SH = Namespace("https://w3id.org/constructx/shapes/address/core#")
 SH = Namespace("http://www.w3.org/ns/shacl#")
 
 OWL_CARDINALITIES = {

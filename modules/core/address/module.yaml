@@ -4,9 +4,9 @@ type: core
 status: draft
 version: 0.3.0
 
-ontology_iri: https://www.construct-x.org/ontology/address
-version_iri: https://www.construct-x.org/ontology/address/0.3.0
-namespace: https://www.construct-x.org/ontology/address#
+ontology_iri: https://w3id.org/constructx/address
+version_iri: https://w3id.org/constructx/address/0.3.0
+namespace: https://w3id.org/constructx/address#
 preferred_namespace_prefix: conx-addr
 created: 2026-08-13
 license: https://creativecommons.org/licenses/by/4.0/
@@ -14,9 +14,9 @@ publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-9
 
 shape_sets:
   core:
-    graph_iri: https://www.construct-x.org/shapes/address/core
-    version_iri: https://www.construct-x.org/shapes/address/core/0.3.0
-    namespace: https://www.construct-x.org/shapes/address/core#
+    graph_iri: https://w3id.org/constructx/shapes/address/core
+    version_iri: https://w3id.org/constructx/shapes/address/core/0.3.0
+    namespace: https://w3id.org/constructx/shapes/address/core#
     version: 0.3.0
     artifact: shapes/conx-addr-core.shacl.ttl
 

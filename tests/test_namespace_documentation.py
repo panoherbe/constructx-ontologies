@@ -11,12 +11,14 @@ def test_namespace_concept_documents_public_iri_patterns() -> None:
     # Placeholder names and surrounding prose may be translated or reworded.
     normalized = re.sub(r"\{[^{}\s]+\}", "{}", text)
     for pattern in (
-        "https://www.construct-x.org/vocab/{}/{}",
-        "https://www.construct-x.org/vocab/{}#{}",
-        "https://www.construct-x.org/id/{}/{}",
-        "https://www.construct-x.org/id/{}/{}/revision/{}",
-        "https://www.construct-x.org/shapes/{}/{}",
-        "https://www.construct-x.org/shapes/{}/{}/{}",
-        "https://www.construct-x.org/shapes/{}/{}#{}",
+        "https://w3id.org/constructx/{}/{}",
+        "https://w3id.org/constructx/{}#{}",
+        "https://w3id.org/constructx/vocab/{}/{}",
+        "https://w3id.org/constructx/vocab/{}#{}",
+        "https://w3id.org/constructx/id/{}/{}",
+        "https://w3id.org/constructx/id/{}/{}/revision/{}",
+        "https://w3id.org/constructx/shapes/{}/{}",
+        "https://w3id.org/constructx/shapes/{}/{}/{}",
+        "https://w3id.org/constructx/shapes/{}/{}#{}",
     ):
         assert pattern in normalized, pattern

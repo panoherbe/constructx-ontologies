@@ -11,7 +11,7 @@ The Core Shapes check whether a location assignment is technically complete and 
 
 ## 2. Shape Set
 
-The executable graph is located at `shapes/conx-addr-core.shacl.ttl` and has the stable IRI `https://www.construct-x.org/shapes/address/core`.
+The executable graph is located at `shapes/conx-addr-core.shacl.ttl` and has the stable IRI `https://w3id.org/constructx/shapes/address/core`.
 
 ## 3. Core Requirements
 

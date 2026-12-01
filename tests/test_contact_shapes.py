@@ -153,7 +153,7 @@ def test_invalid_contact_fixtures_report_expected_contracts(
         assert requirement_id in report
 
 def test_postal_contact_requires_an_address_even_when_geolocation_exists() -> None:
-    addr = Namespace("https://www.construct-x.org/ontology/address#")
+    addr = Namespace("https://w3id.org/constructx/address#")
     graph = load_data_with_references(VALID_DIR / "business-delivery-contact.ttl")
     assignment, = graph.subjects(addr.hasAssignedAddress, None)
     graph.remove((assignment, addr.hasAssignedAddress, None))

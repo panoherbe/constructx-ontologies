@@ -299,7 +299,7 @@ Such statements require a time, legal basis, issuer, assessed subject, and possi
 
 ```turtle
 @prefix conx-org: <https://www.construct-x.org/ontology/organization#> .
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
 @prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .

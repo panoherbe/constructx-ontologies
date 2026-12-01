@@ -44,9 +44,9 @@ dependencies:
       - conx-person:Person
   - id: address
     relation: referenced-not-imported
-    ontology_iri: https://www.construct-x.org/ontology/address
-    version_iri: https://www.construct-x.org/ontology/address/0.3.0
-    namespace: https://www.construct-x.org/ontology/address#
+    ontology_iri: https://w3id.org/constructx/address
+    version_iri: https://w3id.org/constructx/address/0.3.0
+    namespace: https://w3id.org/constructx/address#
     used_terms:
       - conx-addr:Address
       - conx-addr:hasAssignedAddress

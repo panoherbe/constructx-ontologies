@@ -6,8 +6,8 @@ from rdflib.collection import Collection
 
 ROOT = Path(__file__).resolve().parents[1]
 ONTOLOGY_FILE = ROOT / "modules/core/address/ontology/conx-addr.ttl"
-ONTOLOGY_IRI = URIRef("https://www.construct-x.org/ontology/address")
-CONX_ADDR = Namespace("https://www.construct-x.org/ontology/address#")
+ONTOLOGY_IRI = URIRef("https://w3id.org/constructx/address")
+CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
 
 EXPECTED_CLASSES = {
     CONX_ADDR.Address,

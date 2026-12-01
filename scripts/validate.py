@@ -56,15 +56,16 @@ REQUIRED_PROFILE_FIELDS = {
 }
 REQUIRED_PROFILE_ARTIFACT_FIELDS = {"shapes", "documentation", "examples"}
 FUTURE_ONTOLOGY_STATUSES = {"draft", "candidate", "released"}
+W3ID_BASE = "https://w3id.org/constructx"
 SEMVER_RE = re.compile(r"^\d+\.\d+\.\d+$")
 ONTOLOGY_IRI_RE = re.compile(
-    r"^https://www\.construct-x\.org/ontology/[a-z][a-z0-9-]*$"
+    r"^https://(?:www\.construct-x\.org/ontology|w3id\.org/constructx)/[a-z][a-z0-9-]*$"
 )
 ALIGNMENT_IRI_RE = re.compile(
     r"^https://www\.construct-x\.org/alignment/[a-z][a-z0-9-]*$"
 )
 SHAPE_GRAPH_IRI_RE = re.compile(
-    r"^https://www\.construct-x\.org/shapes/[a-z][a-z0-9-]*/[a-z][a-z0-9-]*$"
+    r"^https://(?:www\.construct-x\.org|w3id\.org/constructx)/shapes/[a-z][a-z0-9-]*/[a-z][a-z0-9-]*$"
 )
 VOCABULARY_IRI_RE = re.compile(
     r"^https://www\.construct-x\.org/vocab/[a-z0-9-]+(?:/[a-z0-9-]+)*$"
@@ -209,6 +210,8 @@ def validate_module_yaml(path: Path, root: Path) -> ValidationResult:
     iri_pattern = ALIGNMENT_IRI_RE if metadata.get("type") == "alignment" else ONTOLOGY_IRI_RE
     if not isinstance(ontology_iri, str) or not iri_pattern.fullmatch(ontology_iri):
         result.errors.append(f"{label}: invalid ontology_iri: {ontology_iri}")
+    elif ontology_iri.startswith(f"{W3ID_BASE}/") and ontology_iri != f"{W3ID_BASE}/{metadata['id']}":
+        result.errors.append(f"{label}: ontology_iri must end with the module id")
     elif version_iri != f"{ontology_iri}/{version}":
         result.errors.append(
             f"{label}: version_iri must be {ontology_iri}/{version}"
@@ -273,9 +276,10 @@ def validate_module_yaml(path: Path, root: Path) -> ValidationResult:
                 f"{shape_label}.graph_iri must follow /shapes/{{module}}/{{shape-set}}"
             )
             continue
-        expected_shape_graph_iri = (
-            f"https://www.construct-x.org/shapes/{metadata['id']}/{shape_set_name}"
-        )
+        base = "https://www.construct-x.org"
+        if isinstance(ontology_iri, str) and ontology_iri.startswith(f"{W3ID_BASE}/"):
+            base = W3ID_BASE
+        expected_shape_graph_iri = f"{base}/shapes/{metadata['id']}/{shape_set_name}"
         if shape_graph_iri != expected_shape_graph_iri:
             result.errors.append(
                 f"{shape_label}.graph_iri must be {expected_shape_graph_iri}"

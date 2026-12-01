@@ -1,7 +1,7 @@
 # baseURI: https://www.construct-x.org/ontology/contact
 # prefix: conx-contact
 
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .

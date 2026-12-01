@@ -1,7 +1,7 @@
 # Generated from ISO identifiers published in the EU country authority table.
 
 PREFIX adms: <http://www.w3.org/ns/adms#>
-PREFIX conx-addr: <https://www.construct-x.org/ontology/address#>
+PREFIX conx-addr: <https://w3id.org/constructx/address#>
 PREFIX countries: <https://www.construct-x.org/vocab/country#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX id-scheme: <https://www.construct-x.org/vocab/identifier-scheme#>

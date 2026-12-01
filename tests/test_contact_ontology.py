@@ -10,7 +10,7 @@ MODULE_ROOT = ROOT / "modules/core/contact"
 ONTOLOGY_FILE = MODULE_ROOT / "ontology/conx-contact.ttl"
 ONTOLOGY_IRI = URIRef("https://www.construct-x.org/ontology/contact")
 CONX_CONTACT = Namespace("https://www.construct-x.org/ontology/contact#")
-CONX_ADDR = Namespace("https://www.construct-x.org/ontology/address#")
+CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
 SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
 
 EXPECTED_CLASSES = {

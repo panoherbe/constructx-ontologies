@@ -2,7 +2,7 @@
 
 **Status:** Confirmed through domain review and implemented  
 **Version:** 0.3.0  
-**As of:** 26 November 2026  
+**As of:** 1 December 2026\
 **Scope:** `core/address`
 
 ## 1. Overview
@@ -45,3 +45,34 @@ The example `../examples/rub-address.ttl` shows a complete address. Positive and
 - [Administrative Territories](11_administrative-territories.md)
 
 Recipient instructions are defined by the optional Delivery Instructions (not included in the Core distribution) module, not by Address Core.
+
+<a id="local-w3id-pilot"></a>
+
+### Address identifiers and publication
+
+The active module uses `https://w3id.org/constructx/address#`. For example,
+`conx-addr:Address` identifies the same class in a contact's postal address and
+in the [Bochum address example](../examples/rub-address.ttl). The namespace
+also applies to the classes used by the country and administrative-area datasets.
+
+| Resource | File |
+| --- | --- |
+| Address class definition | [HTML documentation](address.html#Address) |
+| `https://w3id.org/constructx/address` | [Published Turtle filename](../ontology/ontology.ttl) · [Ontology source](../ontology/conx-addr.ttl) |
+| `https://w3id.org/constructx/shapes/address/core` | [Published Turtle filename](../shapes/core.ttl) · [SHACL source](../shapes/conx-addr-core.shacl.ttl) |
+| Assignment with an address and two roles | [Valid example](../tests/valid/complete-address.ttl) |
+| Assignments missing a role or both location values | [Invalid example](../tests/invalid/assignment-missing-required-values.ttl) |
+
+The module and shape graphs retain draft version `0.3.0` from the pilot.
+To refresh this page's HTML class reference, configure
+[OntoLens](../../../../docs/development/documentation-generation.md) and run
+`uv run python -m scripts.prepare_address_pilot` from the repository root.
+It writes `docs/address.html` inside the Address module and refreshes the
+byte-identical publication copies `ontology/ontology.ttl` and `shapes/core.ttl`.
+
+To check the active graph identifiers, the examples and the HTML download,
+run `uv run pytest -q tests/test_address_w3id_pilot.py` from the repository root.
+
+GitHub Pages can serve the files above directly from the repository root.
+The [w3id submission draft](../../../../publication/w3id/PULL_REQUEST.md)
+records the intended redirects and the public checks required after review.

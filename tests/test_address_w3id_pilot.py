@@ -1,0 +1,98 @@
+from pathlib import Path
+
+import yaml
+from bs4 import BeautifulSoup
+from pyshacl import validate
+from rdflib import Graph, Literal, Namespace, URIRef
+from rdflib.namespace import DCTERMS, OWL, RDF, SH
+
+from scripts.prepare_w3id_redirects import prepare_publication
+
+
+MODULE = Path(__file__).resolve().parents[1] / "modules/core/address"
+ADDRESS = Namespace("https://w3id.org/constructx/address#")
+SHAPES = Namespace("https://w3id.org/constructx/shapes/address/core#")
+
+
+def test_active_address_identifiers_and_validation() -> None:
+    manifest = MODULE / "module.yaml"
+    metadata = yaml.safe_load(manifest.read_text(encoding="utf-8"))
+    ontology = Graph().parse(MODULE / metadata["artifacts"]["ontology"])
+    core = metadata["shape_sets"]["core"]
+    shapes = Graph().parse(MODULE / core["artifact"])
+
+    assert metadata["namespace"] == str(ADDRESS)
+    assert core["namespace"] == str(SHAPES)
+    for graph, iri, version in (
+        (ontology, metadata["ontology_iri"], metadata["version"]),
+        (shapes, core["graph_iri"], core["version"]),
+    ):
+        assert (URIRef(iri), OWL.versionIRI, URIRef(f"{iri}/{version}")) in graph
+        assert (URIRef(iri), OWL.versionInfo, Literal(version)) in graph
+        assert (URIRef(iri), DCTERMS.publisher, URIRef(metadata["publisher"])) in graph
+
+    assert (ADDRESS.Address, RDF.type, OWL.Class) in ontology
+    assert (SHAPES.AddressShape, SH.targetClass, ADDRESS.Address) in shapes
+    for fixture in sorted((MODULE / "tests").glob("*/*.ttl")):
+        data = Graph().parse(fixture)
+        conforms, report, message = validate(data, shacl_graph=shapes, ont_graph=ontology)
+        assert conforms == (fixture.parent.name == "valid"), message
+        if not conforms:
+            assert any(str(path).startswith(str(ADDRESS)) for path in report.objects(None, SH.resultPath))
+
+
+def test_public_files_and_html_download_match_the_active_manifest() -> None:
+    artifacts = yaml.safe_load((MODULE / "module.yaml").read_text(encoding="utf-8"))["artifacts"]
+    assert (MODULE / "ontology/ontology.ttl").read_bytes() == (MODULE / artifacts["ontology"]).read_bytes()
+    assert (MODULE / "shapes/core.ttl").read_bytes() == (MODULE / artifacts["core_shapes"]).read_bytes()
+    page = MODULE / artifacts["html_documentation"]
+    html = BeautifulSoup(page.read_bytes(), "html.parser")
+    assert html.find(id="Address") is not None
+    ontology = MODULE / artifacts["ontology"]
+    download = html.find("a", href=f"downloads/{ontology.name}")
+    assert download is not None
+    assert (page.parent / download["href"]).read_bytes() == ontology.read_bytes()
+
+
+def test_new_module_publishes_from_its_own_manifest_and_detects_stale_copies(tmp_path: Path) -> None:
+    module = tmp_path / "modules/core/site-access"
+    for folder in ("docs", "ontology", "shapes"):
+        (module / folder).mkdir(parents=True)
+    source = module / "ontology/conx-sa.ttl"
+    shapes = module / "shapes/conx-sa-extra.shacl.ttl"
+    source.write_bytes(b"# Ontology\n")
+    shapes.write_bytes(b"# Shapes\r\n")
+    (module / "docs/site-access.html").write_text("<html></html>", encoding="utf-8")
+    manifest = module / "module.yaml"
+    metadata = {
+        "id": "site-access",
+        "ontology_iri": "https://www.construct-x.org/ontology/site-access",
+        "artifacts": {
+            "html_documentation": "docs/site-access.html",
+            "ontology": "ontology/conx-sa.ttl",
+            "core_shapes": "shapes/conx-sa-extra.shacl.ttl",
+        },
+        "shape_sets": {"core": {
+            "graph_iri": "https://w3id.org/constructx/shapes/site-access/core",
+            "artifact": "shapes/conx-sa-extra.shacl.ttl",
+        }},
+    }
+    manifest.write_text(yaml.safe_dump(metadata), encoding="utf-8")
+    ontology_target, shapes_target = module / "ontology/ontology.ttl", module / "shapes/core.ttl"
+    assert prepare_publication([manifest]) == []
+    assert not ontology_target.exists() and not shapes_target.exists()
+
+    metadata["ontology_iri"] = "https://w3id.org/constructx/site-access"
+    manifest.write_text(yaml.safe_dump(metadata), encoding="utf-8")
+    assert set(prepare_publication([manifest], check=True)) == {ontology_target, shapes_target}
+    assert not ontology_target.exists() and not shapes_target.exists()
+    prepare_publication([manifest])
+    assert ontology_target.read_bytes() == source.read_bytes()
+    assert shapes_target.read_bytes() == shapes.read_bytes()
+    assert prepare_publication([manifest]) == []
+
+    source.write_bytes(b"# Revised ontology\n")
+    assert prepare_publication([manifest], check=True) == [ontology_target]
+    assert ontology_target.read_bytes() != source.read_bytes()
+    prepare_publication([manifest])
+    assert ontology_target.read_bytes() == source.read_bytes()

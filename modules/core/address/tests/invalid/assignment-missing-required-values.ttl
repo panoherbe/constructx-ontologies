@@ -1,4 +1,4 @@
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:missing-address

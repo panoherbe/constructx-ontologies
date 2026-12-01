@@ -9,9 +9,9 @@ The Address Core Shapes validate the general contracts of the Address Ontology i
 
 ```text
 Shape graph: modules/core/address/shapes/conx-addr-core.shacl.ttl
-Shape IRI:   https://www.construct-x.org/shapes/address/core
-Version IRI: https://www.construct-x.org/shapes/address/core/0.3.0
-Namespace:   https://www.construct-x.org/shapes/address/core#
+Shape IRI:   https://w3id.org/constructx/shapes/address/core
+Version IRI: https://w3id.org/constructx/shapes/address/core/0.3.0
+Namespace:   https://w3id.org/constructx/shapes/address/core#
 Version:     0.3.0
 ```
 

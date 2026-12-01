@@ -5,8 +5,7 @@ from rdflib import Graph, RDF, OWL, URIRef
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CONX_AUTHORITY = "https://www.construct-x.org"
-SEMVER_RE = re.compile(r"^https://www\.construct-x\.org/ontology/[a-z][a-z0-9-]*/\d+\.\d+\.\d+$")
+CONX_BASES = ("https://www.construct-x.org/", "https://w3id.org/constructx/")
 CLASS_RE = re.compile(r"^[A-Z][A-Za-z0-9]*$")
 OBJECT_PROPERTY_RE = re.compile(r"^(has|is|belongsTo|contains|classifiedAs)[A-Z]?[A-Za-z0-9]*$")
 DATA_PROPERTY_RE = re.compile(r"^[a-z][A-Za-z0-9]*$")
@@ -32,9 +31,9 @@ MODULES = [
     },
     {
         "path": ROOT / "modules/core/address/ontology/conx-addr.ttl",
-        "ontology_iri": URIRef("https://www.construct-x.org/ontology/address"),
-        "version_iri": URIRef("https://www.construct-x.org/ontology/address/0.3.0"),
-        "namespace": "https://www.construct-x.org/ontology/address#",
+        "ontology_iri": URIRef("https://w3id.org/constructx/address"),
+        "version_iri": URIRef("https://w3id.org/constructx/address/0.3.0"),
+        "namespace": "https://w3id.org/constructx/address#",
         "prefix": "conx-addr",
         "known_object_property_deviations": set(),
         "known_data_property_deviations": set(),
@@ -67,7 +66,9 @@ def test_construct_x_ontology_iri_namespace_version_and_prefix() -> None:
 
         assert list(graph.subjects(RDF.type, OWL.Ontology)) == [module["ontology_iri"]]
         assert list(graph.objects(module["ontology_iri"], OWL.versionIRI)) == [module["version_iri"]]
-        assert SEMVER_RE.match(str(module["version_iri"]))
+        graph_iri, version = str(module["version_iri"]).rsplit("/", 1)
+        assert graph_iri == str(module["ontology_iri"])
+        assert re.fullmatch(r"\d+\.\d+\.\d+", version)
         assert dict(graph.namespaces())[module["prefix"]] == URIRef(module["namespace"])
 
 
@@ -86,7 +87,7 @@ def test_construct_x_terms_do_not_include_repository_categories_or_old_segments(
             str(node)
             for triple in graph
             for node in triple
-            if isinstance(node, URIRef) and str(node).startswith(CONX_AUTHORITY)
+            if isinstance(node, URIRef) and str(node).startswith(CONX_BASES)
         }
 
         assert construct_terms

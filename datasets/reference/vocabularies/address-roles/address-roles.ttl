@@ -1,7 +1,7 @@
 # baseURI: https://www.construct-x.org/vocab/address-role
 # prefix: roles
 
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix roles: <https://www.construct-x.org/vocab/address-role#> .

@@ -25,17 +25,17 @@ general Core rules and later application profiles to be versioned
 independently:
 
 ```text
-Stable Core shape graph: https://www.construct-x.org/shapes/address/core
-Core shape version:      https://www.construct-x.org/shapes/address/core/0.3.0
-Shape namespace:         https://www.construct-x.org/shapes/address/core#
+Stable Core shape graph: https://w3id.org/constructx/shapes/address/core
+Core shape version:      https://w3id.org/constructx/shapes/address/core/0.3.0
+Shape namespace:         https://w3id.org/constructx/shapes/address/core#
 ```
 
 Address Ontology example:
 
 ```text
-Ontology IRI: https://www.construct-x.org/ontology/address
-Version IRI:  https://www.construct-x.org/ontology/address/0.3.0
-Namespace:    https://www.construct-x.org/ontology/address#
+Ontology IRI: https://w3id.org/constructx/address
+Version IRI:  https://w3id.org/constructx/address/0.3.0
+Namespace:    https://w3id.org/constructx/address#
 ```
 
 <a id="2-referenzvokabulare"></a>

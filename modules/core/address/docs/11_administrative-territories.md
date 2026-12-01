@@ -18,7 +18,7 @@ The datatypes of the ISO identifiers come from the versioned [Identifier Scheme 
 
 ```turtle
 @prefix areas: <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#> .
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix countries: <https://www.construct-x.org/vocab/country#> .
 @prefix ex: <https://example.org/id/> .
 

@@ -11,7 +11,7 @@ VOCABULARY_FILE = VOCABULARY_DIR / "address-roles.ttl"
 METADATA_FILE = VOCABULARY_DIR / "dataset.yaml"
 ONTOLOGY_FILE = ROOT / "modules/core/address/ontology/conx-addr.ttl"
 
-CONX_ADDR = Namespace("https://www.construct-x.org/ontology/address#")
+CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
 ROLES = Namespace("https://www.construct-x.org/vocab/address-role#")
 SCHEMA = Namespace("https://schema.org/")
 SCHEME = URIRef("https://www.construct-x.org/vocab/address-role")
@@ -68,8 +68,8 @@ def test_address_role_dataset_metadata_is_explicit() -> None:
         {
             "id": "address",
             "version": "0.3.0",
-            "ontology_iri": "https://www.construct-x.org/ontology/address",
-            "version_iri": "https://www.construct-x.org/ontology/address/0.3.0",
+            "ontology_iri": "https://w3id.org/constructx/address",
+            "version_iri": "https://w3id.org/constructx/address/0.3.0",
         }
     ]
 

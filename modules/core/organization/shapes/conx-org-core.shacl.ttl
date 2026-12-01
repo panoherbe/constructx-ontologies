@@ -2,7 +2,7 @@
 # prefix: conx-org-sh
 
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-agent: <https://www.construct-x.org/ontology/agent#> .
 @prefix conx-id-sh: <https://www.construct-x.org/shapes/identifier/core#> .
 @prefix conx-org: <https://www.construct-x.org/ontology/organization#> .

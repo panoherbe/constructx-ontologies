@@ -1,8 +1,8 @@
-# baseURI: https://www.construct-x.org/shapes/address/core
+# baseURI: https://w3id.org/constructx/shapes/address/core
 # prefix: conx-addr-sh
 
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
-@prefix conx-addr-sh: <https://www.construct-x.org/shapes/address/core#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
+@prefix conx-addr-sh: <https://w3id.org/constructx/shapes/address/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -10,7 +10,7 @@
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/shapes/address/core>
+<https://w3id.org/constructx/shapes/address/core>
   a owl:Ontology ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-08-18"^^xsd:date ;
@@ -31,7 +31,7 @@
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Address Core Shapes"@en ;
   dcterms:title "Construct-X Address Core Shapes"@de ;
-  owl:versionIRI <https://www.construct-x.org/shapes/address/core/0.3.0> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/address/core/0.3.0> ;
   owl:versionInfo "0.3.0" ;
 .
 

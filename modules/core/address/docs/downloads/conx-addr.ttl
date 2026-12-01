@@ -1,7 +1,7 @@
-# baseURI: https://www.construct-x.org/ontology/address
+# baseURI: https://w3id.org/constructx/address
 # prefix: conx-addr
 
-@prefix conx-addr: <https://www.construct-x.org/ontology/address#> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -10,7 +10,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/ontology/address>
+<https://w3id.org/constructx/address>
   a owl:Ontology ;
   dcterms:bibliographicCitation "Construct-X Address Ontology, version 0.3.0"@en ;
   dcterms:bibliographicCitation "Construct-X Adressontologie, Version 0.3.0"@de ;
@@ -37,8 +37,8 @@
   dcterms:title "Construct-X Address Ontology"@en ;
   dcterms:title "Construct-X Adressontologie"@de ;
   vann:preferredNamespacePrefix "conx-addr" ;
-  vann:preferredNamespaceUri "https://www.construct-x.org/ontology/address#" ;
-  owl:versionIRI <https://www.construct-x.org/ontology/address/0.3.0> ;
+  vann:preferredNamespaceUri "https://w3id.org/constructx/address#" ;
+  owl:versionIRI <https://w3id.org/constructx/address/0.3.0> ;
   owl:versionInfo "0.3.0" ;
 .
 

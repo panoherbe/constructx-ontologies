@@ -14,6 +14,8 @@
 
 ## Unreleased
 
+- Adopt the pilot identifiers in the active draft. Bind `conx-addr:` to `https://w3id.org/constructx/address#` and the Core shape terms to `https://w3id.org/constructx/shapes/address/core#`. The terms and constraints match pilot version `0.3.0`.
+
 - Added `docs/09_confluence-overview.md` as the sole publication source for the concise Confluence module page.
 - Standardized the documentation package and added accessible examples.
 - Aligned Address Shapes and all related reference vocabularies with the network-wide Shape-Set, SemVer graph and hash-namespace conventions.

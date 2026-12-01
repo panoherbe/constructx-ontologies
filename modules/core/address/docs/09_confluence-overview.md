@@ -87,7 +87,7 @@ Das Modul besitzt keine verpflichtende Abhängigkeit von einem anderen Construct
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
 | Version | `0.3.0` |
-| Ontologie-IRI | `https://www.construct-x.org/ontology/address` |
+| Ontologie-IRI | `https://w3id.org/constructx/address` |
 | Präfix | `conx-addr` |
 
 - [Ontologie](../ontology/conx-addr.ttl)

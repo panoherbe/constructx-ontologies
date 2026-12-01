@@ -40,9 +40,7 @@ conditions. It does not impose global ISOProps rules on unrelated assignments.
 
 ## Public IRIs
 
-Public ontology IRIs follow `https://www.construct-x.org/ontology/{module}`.
-Repository categories are not part of these IRIs. See the
-[namespace concept](construct-x-namespace-konzept.md) for the full rules.
+The target ontology IRI is `https://w3id.org/constructx/{module}`. Address uses this base in the integrated network, including its Core shapes and the modules and reference datasets that use Address terms. The active module manifests record the IRIs used by the integrated network. See the [namespace and IRI concept](construct-x-namespace-konzept.md).
 
 <a id="repository-dokumentation-und-confluence"></a>
 

@@ -14,7 +14,7 @@ DATA_FILE = DATASET_DIR / "data/nuts-2-regions.ttl"
 METADATA_FILE = DATASET_DIR / "dataset.yaml"
 
 ADMS = Namespace("http://www.w3.org/ns/adms#")
-CONX_ADDR = Namespace("https://www.construct-x.org/ontology/address#")
+CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
 COUNTRIES = Namespace("https://www.construct-x.org/vocab/country#")
 ID_SCHEME = Namespace("https://www.construct-x.org/vocab/identifier-scheme#")
 NUTS = Namespace("https://www.construct-x.org/vocab/administrative-area/nuts-2#")

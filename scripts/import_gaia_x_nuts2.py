@@ -29,7 +29,7 @@ SOURCE_RELEASE = URIRef(
 GAIA_X_ENUM = URIRef("https://w3id.org/gaia-x/development#NUTS2Region")
 
 ADMS = Namespace("http://www.w3.org/ns/adms#")
-ADDR = Namespace("https://www.construct-x.org/ontology/address#")
+ADDR = Namespace("https://w3id.org/constructx/address#")
 COUNTRIES = Namespace("https://www.construct-x.org/vocab/country#")
 ID_SCHEME = Namespace("https://www.construct-x.org/vocab/identifier-scheme#")
 NUTS = Namespace("https://www.construct-x.org/vocab/administrative-area/nuts-2#")

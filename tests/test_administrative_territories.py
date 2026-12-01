@@ -16,7 +16,7 @@ AREA_FILE = AREA_DIR / "data/administrative-areas.ttl"
 EXAMPLE_FILE = ROOT / "modules/core/address/examples/rub-address.ttl"
 
 ADMS = Namespace("http://www.w3.org/ns/adms#")
-CONX_ADDR = Namespace("https://www.construct-x.org/ontology/address#")
+CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
 COUNTRIES = Namespace("https://www.construct-x.org/vocab/country#")
 AREAS = Namespace("https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#")
 ID_SCHEME = Namespace("https://www.construct-x.org/vocab/identifier-scheme#")

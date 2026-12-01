@@ -5,6 +5,17 @@ documentation, examples, SHACL validation rules and reference data.
 
 **Status:** Draft. Each module is versioned independently.
 
+## Address and the project namespace
+
+The project namespace is `https://w3id.org/constructx/`.
+Address is the first active module under this base. For example, a postal
+address now has the class IRI `https://w3id.org/constructx/address#Address`.
+Read the [Address class definition](modules/core/address/docs/address.html#Address),
+download the [Turtle ontology](modules/core/address/ontology/ontology.ttl), or
+inspect the [Core validation rules](modules/core/address/shapes/core.ttl).
+Public w3id registration is pending. The proposed rules cover future Core
+modules as soon as their files are published at the same module-relative paths.
+
 ## Core Modules
 
 | Module | Version | Purpose |
