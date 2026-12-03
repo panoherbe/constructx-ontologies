@@ -83,7 +83,7 @@ Organization spezialisiert `core/agent` und verwendet Personen aus `core/person`
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
 | Version | `0.1.0` |
-| Ontologie-IRI | `https://www.construct-x.org/ontology/organization` |
+| Ontologie-IRI | `https://w3id.org/constructx/organization` |
 | Präfix | `conx-org` |
 
 - [Ontologie](../ontology/conx-org.ttl)

@@ -1,5 +1,5 @@
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix conx-org: <https://www.construct-x.org/ontology/organization#> .
+@prefix conx-org: <https://w3id.org/constructx/organization#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:host

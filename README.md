@@ -14,8 +14,9 @@ Read the [Address class definition](modules/core/address/docs/address.html#Addre
 download the [Turtle ontology](modules/core/address/ontology/ontology.ttl), or
 inspect the [Core validation rules](modules/core/address/shapes/core.ttl).
 [Agent](modules/core/agent/docs/agent.html#Agent),
-[Contact](modules/core/contact/docs/contact.html#ContactPoint) and
-[Person](modules/core/person/docs/person.html#Person) also use this base.
+[Contact](modules/core/contact/docs/contact.html#ContactPoint),
+[Person](modules/core/person/docs/person.html#Person) and
+[Organization](modules/core/organization/docs/organization.html#Organization) also use this base.
 Public w3id registration is pending. The proposed rules cover future Core
 modules as soon as their files are published at the same module-relative paths.
 

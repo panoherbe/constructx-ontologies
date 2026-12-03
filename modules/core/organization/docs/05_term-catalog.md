@@ -24,9 +24,9 @@ Foundations:
 ## 2. Namespace
 
 ```text
-Ontology IRI: https://www.construct-x.org/ontology/organization
-Version IRI:  https://www.construct-x.org/ontology/organization/0.1.0
-Namespace:    https://www.construct-x.org/ontology/organization#
+Ontology IRI: https://w3id.org/constructx/organization
+Version IRI:  https://w3id.org/constructx/organization/0.1.0
+Namespace:    https://w3id.org/constructx/organization#
 Prefix:       conx-org
 ```
 

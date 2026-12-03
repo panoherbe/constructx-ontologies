@@ -31,11 +31,11 @@ REFERENCE_FILES = (
     ROOT / "datasets/reference/vocabularies/contact-platform/contact-platform.ttl",
 )
 
-CONX_ORG = Namespace("https://www.construct-x.org/ontology/organization#")
-CONX_ORG_SH = Namespace("https://www.construct-x.org/shapes/organization/core#")
+CONX_ORG = Namespace("https://w3id.org/constructx/organization#")
+CONX_ORG_SH = Namespace("https://w3id.org/constructx/shapes/organization/core#")
 ADMS = Namespace("http://www.w3.org/ns/adms#")
 SH = Namespace("http://www.w3.org/ns/shacl#")
-SHAPE_GRAPH_IRI = URIRef("https://www.construct-x.org/shapes/organization/core")
+SHAPE_GRAPH_IRI = URIRef("https://w3id.org/constructx/shapes/organization/core")
 
 EXPECTED_ERROR_IDS = {
     "ORG-001",
@@ -129,7 +129,7 @@ def test_organization_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/shapes/organization/core/0.3.0")
+        URIRef("https://w3id.org/constructx/shapes/organization/core/0.3.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
         Literal("0.3.0")

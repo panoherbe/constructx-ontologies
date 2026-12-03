@@ -4,9 +4,9 @@ type: core
 status: draft
 version: 0.1.0
 
-ontology_iri: https://www.construct-x.org/ontology/organization
-version_iri: https://www.construct-x.org/ontology/organization/0.1.0
-namespace: https://www.construct-x.org/ontology/organization#
+ontology_iri: https://w3id.org/constructx/organization
+version_iri: https://w3id.org/constructx/organization/0.1.0
+namespace: https://w3id.org/constructx/organization#
 preferred_namespace_prefix: conx-org
 created: 2026-08-27
 license: https://creativecommons.org/licenses/by/4.0/
@@ -14,9 +14,9 @@ publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-9
 
 shape_sets:
   core:
-    graph_iri: https://www.construct-x.org/shapes/organization/core
-    version_iri: https://www.construct-x.org/shapes/organization/core/0.3.0
-    namespace: https://www.construct-x.org/shapes/organization/core#
+    graph_iri: https://w3id.org/constructx/shapes/organization/core
+    version_iri: https://w3id.org/constructx/shapes/organization/core/0.3.0
+    namespace: https://w3id.org/constructx/shapes/organization/core#
     version: 0.3.0
     artifact: shapes/conx-org-core.shacl.ttl
 

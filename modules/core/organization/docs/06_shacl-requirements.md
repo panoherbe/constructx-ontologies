@@ -23,9 +23,9 @@ Foundations:
 
 ```text
 Shape graph: modules/core/organization/shapes/conx-org-core.shacl.ttl
-Shape IRI:   https://www.construct-x.org/shapes/organization/core
-Version IRI: https://www.construct-x.org/shapes/organization/core/0.3.0
-Namespace:   https://www.construct-x.org/shapes/organization/core#
+Shape IRI:   https://w3id.org/constructx/shapes/organization/core
+Version IRI: https://w3id.org/constructx/shapes/organization/core/0.3.0
+Namespace:   https://w3id.org/constructx/shapes/organization/core#
 Prefix:      conx-org-sh
 Version:     0.3.0
 ```
@@ -521,7 +521,7 @@ The following prefixes apply to all examples in this document:
 ```turtle
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-person: <https://w3id.org/constructx/person#> .
-@prefix conx-org: <https://www.construct-x.org/ontology/organization#> .
+@prefix conx-org: <https://w3id.org/constructx/organization#> .
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-contact: <https://w3id.org/constructx/contact#> .
 @prefix roles: <https://www.construct-x.org/vocab/address-role#> .

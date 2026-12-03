@@ -1,12 +1,12 @@
-# baseURI: https://www.construct-x.org/shapes/organization/core
+# baseURI: https://w3id.org/constructx/shapes/organization/core
 # prefix: conx-org-sh
 
 @prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-id-sh: <https://www.construct-x.org/shapes/identifier/core#> .
-@prefix conx-org: <https://www.construct-x.org/ontology/organization#> .
-@prefix conx-org-sh: <https://www.construct-x.org/shapes/organization/core#> .
+@prefix conx-org: <https://w3id.org/constructx/organization#> .
+@prefix conx-org-sh: <https://w3id.org/constructx/shapes/organization/core#> .
 @prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -17,7 +17,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/shapes/organization/core>
+<https://w3id.org/constructx/shapes/organization/core>
   a owl:Ontology ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-08-27"^^xsd:date ;
@@ -39,7 +39,7 @@
   dcterms:title "Construct-X Organization Core Shapes"@de ;
   dcterms:title "Construct-X Organization Core Shapes"@en ;
   owl:imports <https://www.construct-x.org/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://www.construct-x.org/shapes/organization/core/0.3.0> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/organization/core/0.3.0> ;
   owl:versionInfo "0.3.0" ;
 .
 
@@ -117,11 +117,11 @@ conx-org-sh:OrganizationShape
         SELECT $this
         WHERE {
           {
-            $this <https://www.construct-x.org/ontology/organization#subOrganizationOf> $this .
+            $this <https://w3id.org/constructx/organization#subOrganizationOf> $this .
           }
           UNION
           {
-            $this <https://www.construct-x.org/ontology/organization#hasSubOrganization> $this .
+            $this <https://w3id.org/constructx/organization#hasSubOrganization> $this .
           }
         }
       """ ;
@@ -333,7 +333,7 @@ conx-org-sh:OrganizationalUnitShape
       sh:select """
         SELECT $this
         WHERE {
-          $this <https://www.construct-x.org/ontology/organization#unitOf> $this .
+          $this <https://w3id.org/constructx/organization#unitOf> $this .
         }
       """ ;
       sh:message "[UNIT-011] Eine Organisationseinheit darf nicht unitOf ihrer selbst sein."@de ;
@@ -385,8 +385,8 @@ conx-org-sh:MembershipShape
       sh:select """
         SELECT $this
         WHERE {
-          $this <https://www.construct-x.org/ontology/organization#member> ?same ;
-                <https://www.construct-x.org/ontology/organization#membershipOrganization> ?same .
+          $this <https://w3id.org/constructx/organization#member> ?same ;
+                <https://w3id.org/constructx/organization#membershipOrganization> ?same .
         }
       """ ;
       sh:message "[MEM-020] Eine Organisation darf nicht Mitglied ihrer selbst sein."@de ;

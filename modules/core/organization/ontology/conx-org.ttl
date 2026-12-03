@@ -1,8 +1,8 @@
-# baseURI: https://www.construct-x.org/ontology/organization
+# baseURI: https://w3id.org/constructx/organization
 # prefix: conx-org
 
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-org: <https://www.construct-x.org/ontology/organization#> .
+@prefix conx-org: <https://w3id.org/constructx/organization#> .
 @prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix org: <http://www.w3.org/ns/org#> .
@@ -14,7 +14,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/ontology/organization>
+<https://w3id.org/constructx/organization>
   a owl:Ontology ;
   dcterms:bibliographicCitation "Construct-X Organization Ontology, version 0.1.0"@en ;
   dcterms:bibliographicCitation "Construct-X Organisationsontologie, Version 0.1.0"@de ;
@@ -42,8 +42,8 @@
   dcterms:title "Construct-X Organization Ontology"@en ;
   dcterms:title "Construct-X Organisationsontologie"@de ;
   vann:preferredNamespacePrefix "conx-org" ;
-  vann:preferredNamespaceUri "https://www.construct-x.org/ontology/organization#" ;
-  owl:versionIRI <https://www.construct-x.org/ontology/organization/0.1.0> ;
+  vann:preferredNamespaceUri "https://w3id.org/constructx/organization#" ;
+  owl:versionIRI <https://w3id.org/constructx/organization/0.1.0> ;
   owl:versionInfo "0.1.0" ;
 .
 

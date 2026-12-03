@@ -18,7 +18,7 @@ EXAMPLES = MODULE / "examples/reporting-actors"
 S = Namespace("https://www.construct-x.org/ontology/status#")
 AGENT = Namespace("https://w3id.org/constructx/agent#")
 PERSON = Namespace("https://w3id.org/constructx/person#")
-ORG = Namespace("https://www.construct-x.org/ontology/organization#")
+ORG = Namespace("https://w3id.org/constructx/organization#")
 ACTORS = {
     "person": {
         "class": PERSON.Person,

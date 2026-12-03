@@ -8,8 +8,8 @@ from rdflib.collection import Collection
 ROOT = Path(__file__).resolve().parents[1]
 MODULE_ROOT = ROOT / "modules/core/organization"
 ONTOLOGY_FILE = MODULE_ROOT / "ontology/conx-org.ttl"
-ONTOLOGY_IRI = URIRef("https://www.construct-x.org/ontology/organization")
-CONX_ORG = Namespace("https://www.construct-x.org/ontology/organization#")
+ONTOLOGY_IRI = URIRef("https://w3id.org/constructx/organization")
+CONX_ORG = Namespace("https://w3id.org/constructx/organization#")
 CONX_AGENT = Namespace("https://w3id.org/constructx/agent#")
 CONX_PERSON = Namespace("https://w3id.org/constructx/person#")
 ORG = Namespace("http://www.w3.org/ns/org#")
@@ -197,9 +197,9 @@ def test_organization_module_metadata_matches_the_implementation() -> None:
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-org-core.shacl.ttl"
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
-        "graph_iri": "https://www.construct-x.org/shapes/organization/core",
-        "version_iri": "https://www.construct-x.org/shapes/organization/core/0.3.0",
-        "namespace": "https://www.construct-x.org/shapes/organization/core#",
+        "graph_iri": "https://w3id.org/constructx/shapes/organization/core",
+        "version_iri": "https://w3id.org/constructx/shapes/organization/core/0.3.0",
+        "namespace": "https://w3id.org/constructx/shapes/organization/core#",
         "version": "0.3.0",
         "artifact": "shapes/conx-org-core.shacl.ttl",
     }

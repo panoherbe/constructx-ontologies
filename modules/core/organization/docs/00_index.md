@@ -2,7 +2,7 @@
 
 **Status:** Confirmed through domain review and implemented  
 **Version:** 0.1.0  
-**As of:** 3 September 2026  
+**As of:** 3 December 2026\
 **Scope:** `core/organization`
 
 ## 1. Overview
@@ -31,9 +31,10 @@ The easiest starting point is the [Conceptual Model](03_concept-model.md).
 
 ## 4. Technical Artifacts
 
-- T-Box: `../ontology/conx-org.ttl`
-- Core Shapes: `../shapes/conx-org-core.shacl.ttl`
-- HTML documentation: `organization.html`
+The [Organization class](organization.html#Organization) has the IRI `https://w3id.org/constructx/organization#Organization`.
+The [Turtle ontology](../ontology/ontology.ttl) and the [Core SHACL rules](../shapes/core.ttl)
+are generated from the [ontology source](../ontology/conx-org.ttl) and
+[shape source](../shapes/conx-org-core.shacl.ttl).
 
 ## 5. Examples and Tests
 
