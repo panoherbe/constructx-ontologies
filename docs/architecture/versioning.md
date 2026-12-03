@@ -38,6 +38,29 @@ Version IRI:  https://w3id.org/constructx/address/0.3.0
 Namespace:    https://w3id.org/constructx/address#
 ```
 
+### Publishing an exact version
+
+For each Core graph under `https://w3id.org/constructx/`, the Pages publisher
+uses the corresponding version from `module.yaml`. Contact has two such graphs.
+
+| Version requested | File inside `modules/core/contact/` |
+| --- | --- |
+| `contact/0.2.0` | [versions/0.2.0/ontology.ttl](../../modules/core/contact/versions/0.2.0/ontology.ttl) |
+| `shapes/contact/core/0.3.0` | [versions/0.3.0/shapes/core.ttl](../../modules/core/contact/versions/0.3.0/shapes/core.ttl) |
+
+Run `uv run python -m scripts.prepare_w3id_redirects` to prepare the files.
+The publisher checks the RDF version declarations, copies the canonical Turtle
+bytes and refuses to replace an existing snapshot with different content.
+When a graph changes, assign a new version to that graph in the manifest and
+RDF. Update consumers that should use the new edition. Earlier snapshot files
+stay in Git and on Pages. During review, changes under existing version paths
+should consist only of new files.
+
+Before submitting the [version redirect proposal](../../publication/w3id/PULL_REQUEST.md),
+publish these files to Pages and check that the target URLs serve Turtle.
+After the extension is deployed at w3id, a version IRI will redirect to its
+snapshot independently of the current edition.
+
 <a id="2-referenzvokabulare"></a>
 
 ## 2. Reference Vocabularies

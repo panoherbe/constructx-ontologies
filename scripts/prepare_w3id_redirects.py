@@ -1,23 +1,36 @@
 """Prepare or check the GitHub Pages files served by the generic Core redirects."""
 
 import argparse
+import os
 import re
+from dataclasses import dataclass
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
+from rdflib import Graph
+
 from scripts.generate_docs import read_yaml_file, repository_root
+from scripts.validate import SEMVER_RE, validate_graph_version
 
 
 NAMESPACE = "https://w3id.org/constructx"
 RESERVED = {"alignment", "catalog", "docs", "id", "shapes", "vocab"}
 
 
-def publication_files(manifest: Path) -> dict[Path, Path]:
-    """Return each public Turtle filename and its canonical source."""
+@dataclass(frozen=True)
+class PublishedGraph:
+    source: Path
+    current: Path
+    snapshot: Path
+    iri: str
+    version: str
+
+
+def _published_graphs(manifest: Path) -> list[PublishedGraph]:
     module = manifest.parent.resolve()
     metadata = read_yaml_file(manifest)
     if not metadata["ontology_iri"].startswith(f"{NAMESPACE}/"):
-        return {}
+        return []
     slug = module.name
     if slug != metadata["id"] or slug in RESERVED or not re.fullmatch(r"[a-z][a-z0-9-]*", slug):
         raise ValueError(f"{manifest}: invalid public Core module ID {slug!r}")
@@ -29,7 +42,9 @@ def publication_files(manifest: Path) -> dict[Path, Path]:
     if artifacts["html_documentation"] != html or not (module / html).is_file():
         raise ValueError(f"{manifest}: expected the declared HTML reference at {html}")
 
-    sources = {"ontology/ontology.ttl": artifacts["ontology"]}
+    sources = [
+        ("ontology/ontology.ttl", "ontology.ttl", artifacts["ontology"], metadata["ontology_iri"], metadata)
+    ]
     if artifacts.get("core_shapes"):
         core = metadata["shape_sets"]["core"]
         if (
@@ -37,40 +52,78 @@ def publication_files(manifest: Path) -> dict[Path, Path]:
             or core["artifact"] != artifacts["core_shapes"]
         ):
             raise ValueError(f"{manifest}: inconsistent Core shape graph or artifact")
-        sources["shapes/core.ttl"] = core["artifact"]
+        sources.append(("shapes/core.ttl", "shapes/core.ttl", core["artifact"], core["graph_iri"], core))
 
-    files = {}
-    for relative, artifact in sources.items():
+    graphs = []
+    for relative, filename, artifact, iri, graph_metadata in sources:
+        version = str(graph_metadata["version"])
+        if not version.isascii() or not SEMVER_RE.fullmatch(version):
+            raise ValueError(f"{manifest}: invalid graph version {version!r}")
+        if graph_metadata["version_iri"] != f"{iri}/{version}":
+            raise ValueError(f"{manifest}: invalid version or version IRI for {iri}")
         source = (module / artifact).resolve()
-        target = module / relative
         if not source.is_relative_to(module) or not source.is_file():
             raise ValueError(f"{manifest}: missing module-local source {artifact!r}")
-        if target.resolve() != target:
-            raise ValueError(f"{manifest}: public target must be a regular module-local file: {target}")
-        files[target] = source
-    return files
+        current = module / relative
+        snapshot = module / "versions" / version / filename
+        for target in (current, snapshot):
+            if target.resolve() != target:
+                raise ValueError(f"{manifest}: public target must be a regular module-local file: {target}")
+        graphs.append(PublishedGraph(source, current, snapshot, iri, version))
+    return graphs
+
+
+def publication_files(manifest: Path) -> dict[Path, Path]:
+    """Map the current and version-specific Pages filenames to their canonical sources."""
+    return {path: graph.source for graph in _published_graphs(manifest) for path in (graph.current, graph.snapshot)}
+
+
+def _write_copy(target: Path, data: bytes, *, immutable: bool) -> None:
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(dir=target.parent, delete=False) as temp:
+        pending = Path(temp.name)
+    try:
+        pending.write_bytes(data)
+        if immutable:
+            # Windows rename and POSIX link both fail if another writer claimed the version.
+            try:
+                if os.name == "nt":
+                    pending.rename(target)
+                else:
+                    os.link(pending, target)
+            except FileExistsError:
+                if target.read_bytes() != data:
+                    raise ValueError(f"{target}: snapshot content differs; bump the graph version")
+        else:
+            pending.replace(target)
+    finally:
+        pending.unlink(missing_ok=True)
 
 
 def prepare_publication(manifests: list[Path], *, check: bool = False) -> list[Path]:
-    files = {}
+    snapshots = {}
+    current = {}
     for manifest in manifests:
-        files.update(publication_files(manifest))
-    changed = []
-    for target, source in files.items():
-        data = source.read_bytes()
-        if target.is_file() and target.read_bytes() == data:
-            continue
-        changed.append(target)
-        if not check:
-            target.parent.mkdir(parents=True, exist_ok=True)
-            with NamedTemporaryFile(dir=target.parent, delete=False) as temp:
-                pending = Path(temp.name)
-            try:
-                pending.write_bytes(data)
-                pending.replace(target)
-            finally:
-                pending.unlink(missing_ok=True)
-    return changed
+        for entry in _published_graphs(manifest):
+            data = entry.source.read_bytes()
+            rdf = Graph().parse(data=data, format="turtle", publicID=entry.iri)
+            errors = validate_graph_version(
+                rdf, entry.iri, f"{entry.iri}/{entry.version}", entry.version, str(entry.source)
+            )
+            if errors:
+                raise ValueError("\n".join(errors))
+            if not entry.snapshot.exists():
+                snapshots[entry.snapshot] = data
+            elif entry.snapshot.read_bytes() != data:
+                raise ValueError(f"{entry.snapshot}: snapshot content differs; bump the graph version")
+            if not entry.current.is_file() or entry.current.read_bytes() != data:
+                current[entry.current] = data
+    if not check:
+        for target, data in snapshots.items():
+            _write_copy(target, data, immutable=True)
+        for target, data in current.items():
+            _write_copy(target, data, immutable=False)
+    return [*snapshots, *current]
 
 
 def main() -> None:
@@ -79,7 +132,10 @@ def main() -> None:
     args = parser.parse_args()
     root = repository_root()
     manifests = sorted((root / "modules/core").glob("*/module.yaml"))
-    changed = prepare_publication(manifests, check=args.check)
+    try:
+        changed = prepare_publication(manifests, check=args.check)
+    except ValueError as exc:
+        parser.exit(1, f"{exc}\n")
     for path in changed:
         print(path.relative_to(root).as_posix())
     if args.check and changed:

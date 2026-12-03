@@ -106,7 +106,7 @@ The IRI without a revision segment may point to the current revision of the conc
 
 The project base is `https://w3id.org/constructx/`. The active Address, Agent, Contact, Person and Organization ontologies use this base, as do the Core shape graphs for Address, Contact, Person and Organization. Examples for other modules describe their intended identifiers. Consult each module or dataset manifest for its current identifiers.
 
-Public IRIs should remain stable in terms of their domain meaning. Repository categories such as `core`, `domain`, and `alignments` must not be part of public ontology IRIs. The Address module in `modules/core/address` uses the proposed public path `/constructx/address`. Reserve the first path segments `shapes`, `vocab`, `id`, `alignment`, `catalog` and `docs` for the resource families below. Each module name must be unique across the network.
+Public IRIs should remain stable in terms of their domain meaning. Repository categories such as `core`, `domain`, and `alignments` must not be part of public ontology IRIs. The Address module in `modules/core/address` uses the registered public path `/constructx/address`. Reserve the first path segments `shapes`, `vocab`, `id`, `alignment`, `catalog` and `docs` for the resource families below. Each module name must be unique across the network.
 
 <a id="3-orientierung-an-etablierten-vorbildern"></a>
 
@@ -429,7 +429,7 @@ The original Turtle filenames are recorded in each `module.yaml`. Run
 `uv run python -m scripts.prepare_w3id_redirects` to copy those sources to the
 public filenames, then publish the HTML and Turtle files together.
 Announce a module once its public representations use its new identifiers.
-The [submission draft](../../publication/w3id/PULL_REQUEST.md) describes the checks.
+The [registered rules](https://github.com/perma-id/w3id.org/pull/7361) cover these current graph IRIs.
 
 <a id="82-ontologieversionen"></a>
 
@@ -439,7 +439,18 @@ The [submission draft](../../publication/w3id/PULL_REQUEST.md) describes the che
 GET https://w3id.org/constructx/address/0.3.0
 ```
 
-Once published, this IRI must return the immutable state of the specified Address edition.
+The proposed version rules return Turtle for any Accept header. A version
+selects one graph. The Contact ontology and its shapes, for example, use
+different version numbers.
+
+| Version IRI path under `/constructx/` | File relative to the repository root |
+| --- | --- |
+| `{module}/{version}` | `modules/core/{module}/versions/{version}/ontology.ttl` |
+| `shapes/{module}/core/{version}` | `modules/core/{module}/versions/{version}/shapes/core.ttl` |
+
+The [versioning guide](versioning.md) explains how to preserve published
+graphs. The [w3id follow-up](../../publication/w3id/PULL_REQUEST.md) proposes
+the additional routes for all Core modules.
 
 <a id="83-referenzvokabulare"></a>
 
@@ -563,8 +574,8 @@ Repository:    modules/core/vso/ontology/conx-vso.ttl
 
 The [Address module](../../modules/core/address/docs/00_index.md#address-identifiers-and-publication)
 uses the identifiers below for its ontology, shapes, examples and documentation.
-It retains the pilot's draft version `0.3.0`. Public version redirects require
-immutable snapshots of the ontology and shape graph.
+It retains the pilot's draft version `0.3.0`. The versioned [ontology](../../modules/core/address/versions/0.3.0/ontology.ttl) and
+[Core shapes](../../modules/core/address/versions/0.3.0/shapes/core.ttl) are preserved separately.
 
 ```text
 Ontology IRI:  https://w3id.org/constructx/address
@@ -653,7 +664,7 @@ Technical adjustments:
 
 ### Publication status
 
-- Address was the first module prepared for registration. Agent, Contact, Person and Organization follow the same project base. The unversioned paths above are covered by the [w3id submission](../../publication/w3id/PULL_REQUEST.md). Public resolution of a versioned import requires an immutable target and a corresponding redirect. Existing publisher and reference vocabulary IRIs are used as recorded by their owners.
+- The [Construct-X namespace](https://w3id.org/constructx/) is registered. The current module and Core shape IRIs are covered by the [original registration](https://github.com/perma-id/w3id.org/pull/7361). The [follow-up proposal](../../publication/w3id/PULL_REQUEST.md) adds version-specific Turtle redirects. Existing publisher and reference vocabulary IRIs are used as recorded by their owners.
 
 <a id="13-verbindliche-empfehlung"></a>
 

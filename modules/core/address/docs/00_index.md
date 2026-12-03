@@ -73,6 +73,6 @@ byte-identical publication copies `ontology/ontology.ttl` and `shapes/core.ttl`.
 To check the active graph identifiers, the examples and the HTML download,
 run `uv run pytest -q tests/test_address_w3id_pilot.py` from the repository root.
 
-GitHub Pages can serve the files above directly from the repository root.
-The [w3id submission draft](../../../../publication/w3id/PULL_REQUEST.md)
-records the intended redirects and the public checks required after review.
+The [registered Address IRI](https://w3id.org/constructx/address) serves the
+current graph. The [ontology snapshot](../versions/0.3.0/ontology.ttl) and
+[shapes snapshot](../versions/0.3.0/shapes/core.ttl) preserve edition 0.3.0.

@@ -7,7 +7,7 @@ from pyshacl import validate
 from rdflib import Graph, Literal, Namespace, URIRef
 from rdflib.namespace import DCTERMS, OWL, RDF, SH
 
-from scripts.prepare_w3id_redirects import prepare_publication
+from scripts.prepare_w3id_redirects import prepare_publication, publication_files
 
 
 MODULE = Path(__file__).resolve().parents[1] / "modules/core/address"
@@ -54,9 +54,14 @@ def test_public_files_and_html_download_match_the_active_manifest(slug: str, anc
     artifacts = metadata["artifacts"]
     ontology = module / artifacts["ontology"]
     assert (module / "ontology/ontology.ttl").read_bytes() == ontology.read_bytes()
+    for public_file, canonical in publication_files(module / "module.yaml").items():
+        assert public_file.read_bytes() == canonical.read_bytes()
+    assert (module / "versions" / metadata["version"] / "ontology.ttl").read_bytes() == ontology.read_bytes()
     shapes = module / "shapes/core.ttl"
     if artifacts["core_shapes"]:
         assert shapes.read_bytes() == (module / artifacts["core_shapes"]).read_bytes()
+        version = metadata["shape_sets"]["core"]["version"]
+        assert (module / "versions" / version / "shapes/core.ttl").read_bytes() == shapes.read_bytes()
     else:
         assert not shapes.exists()
     page = module / artifacts["html_documentation"]
@@ -67,26 +72,65 @@ def test_public_files_and_html_download_match_the_active_manifest(slug: str, anc
     assert (page.parent / download["href"]).read_bytes() == ontology.read_bytes()
 
 
+def test_versioned_core_imports_have_matching_snapshots() -> None:
+    base = "https://w3id.org/constructx/"
+    core = MODULE.parent
+    available = set()
+    for snapshot in core.glob("*/versions/*/**/*.ttl"):
+        module, _, version, *filename = snapshot.relative_to(core).parts
+        if filename == ["ontology.ttl"]:
+            graph_iri = base + module
+        else:
+            assert filename == ["shapes", "core.ttl"], snapshot
+            graph_iri = f"{base}shapes/{module}/core"
+        graph = Graph().parse(snapshot, format="turtle")
+        version_iri = URIRef(f"{graph_iri}/{version}")
+        assert list(graph.objects(URIRef(graph_iri), OWL.versionIRI)) == [version_iri]
+        available.add(version_iri)
+
+    for manifest in core.glob("*/module.yaml"):
+        artifacts = yaml.safe_load(manifest.read_text(encoding="utf-8"))["artifacts"]
+        for key in ("ontology", "core_shapes"):
+            if artifacts.get(key):
+                graph = Graph().parse(manifest.parent / artifacts[key], format="turtle")
+                for imported in graph.objects(None, OWL.imports):
+                    if str(imported).startswith(base) and str(imported).rsplit("/", 1)[-1][:1].isdigit():
+                        assert imported in available, (manifest, imported)
+
+
+def graph_bytes(iri: str, version: str) -> bytes:
+    return (
+        "@prefix owl: <http://www.w3.org/2002/07/owl#> .\n"
+        f'<{iri}> a owl:Ontology ; owl:versionIRI <{iri}/{version}> ; owl:versionInfo "{version}" .\n'
+    ).encode()
+
+
 def test_new_module_publishes_from_its_own_manifest_and_detects_stale_copies(tmp_path: Path) -> None:
     module = tmp_path / "modules/core/site-access"
     for folder in ("docs", "ontology", "shapes"):
         (module / folder).mkdir(parents=True)
     source = module / "ontology/conx-sa.ttl"
     shapes = module / "shapes/conx-sa-extra.shacl.ttl"
-    source.write_bytes(b"# Ontology\n")
-    shapes.write_bytes(b"# Shapes\r\n")
+    iri = "https://w3id.org/constructx/site-access"
+    shape_iri = "https://w3id.org/constructx/shapes/site-access/core"
+    source.write_bytes(graph_bytes(iri, "1.0.0"))
+    shapes.write_bytes(graph_bytes(shape_iri, "0.2.0"))
     (module / "docs/site-access.html").write_text("<html></html>", encoding="utf-8")
     manifest = module / "module.yaml"
     metadata = {
         "id": "site-access",
         "ontology_iri": "https://www.construct-x.org/ontology/site-access",
+        "version": "1.0.0",
+        "version_iri": iri + "/1.0.0",
         "artifacts": {
             "html_documentation": "docs/site-access.html",
             "ontology": "ontology/conx-sa.ttl",
             "core_shapes": "shapes/conx-sa-extra.shacl.ttl",
         },
         "shape_sets": {"core": {
-            "graph_iri": "https://w3id.org/constructx/shapes/site-access/core",
+            "graph_iri": shape_iri,
+            "version": "0.2.0",
+            "version_iri": shape_iri + "/0.2.0",
             "artifact": "shapes/conx-sa-extra.shacl.ttl",
         }},
     }
@@ -95,17 +139,39 @@ def test_new_module_publishes_from_its_own_manifest_and_detects_stale_copies(tmp
     assert prepare_publication([manifest]) == []
     assert not ontology_target.exists() and not shapes_target.exists()
 
-    metadata["ontology_iri"] = "https://w3id.org/constructx/site-access"
+    metadata["ontology_iri"] = iri
     manifest.write_text(yaml.safe_dump(metadata), encoding="utf-8")
-    assert set(prepare_publication([manifest], check=True)) == {ontology_target, shapes_target}
-    assert not ontology_target.exists() and not shapes_target.exists()
+    snapshot = module / "versions/1.0.0/ontology.ttl"
+    shape_snapshot = module / "versions/0.2.0/shapes/core.ttl"
+    targets = {ontology_target, shapes_target, snapshot, shape_snapshot}
+    assert set(prepare_publication([manifest], check=True)) == targets
+    assert not any(p.exists() for p in targets)
     prepare_publication([manifest])
     assert ontology_target.read_bytes() == source.read_bytes()
     assert shapes_target.read_bytes() == shapes.read_bytes()
     assert prepare_publication([manifest]) == []
 
-    source.write_bytes(b"# Revised ontology\n")
+    ontology_target.write_bytes(b"# Stale current copy\n")
     assert prepare_publication([manifest], check=True) == [ontology_target]
     assert ontology_target.read_bytes() != source.read_bytes()
     prepare_publication([manifest])
     assert ontology_target.read_bytes() == source.read_bytes()
+
+    original = snapshot.read_bytes()
+    source.write_bytes(original + b"# Same version, different bytes\n")
+    for check in (True, False):
+        with pytest.raises(ValueError, match="bump the graph version"):
+            prepare_publication([manifest], check=check)
+    assert original == snapshot.read_bytes() == ontology_target.read_bytes()
+
+    metadata.update(version="1.0.1", version_iri=iri + "/1.0.1")
+    manifest.write_text(yaml.safe_dump(metadata), encoding="utf-8")
+    with pytest.raises(ValueError, match="owl:versionIRI"):
+        prepare_publication([manifest])
+    next_snapshot = module / "versions/1.0.1/ontology.ttl"
+    assert not next_snapshot.exists()
+    source.write_bytes(graph_bytes(iri, "1.0.1"))
+    assert set(prepare_publication([manifest])) == {next_snapshot, ontology_target}
+    assert next_snapshot.read_bytes() == ontology_target.read_bytes() == source.read_bytes()
+    assert snapshot.read_bytes() == original
+    assert shape_snapshot.read_bytes() == shapes.read_bytes()

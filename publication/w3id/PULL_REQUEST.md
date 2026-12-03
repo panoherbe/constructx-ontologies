@@ -1,29 +1,20 @@
-# Register /constructx/ for the Construct-X Core Ontologies
+# constructx: resolve versioned Core ontology and shape IRIs
 
-## Brief description
+The Construct-X Core Ontologies use version IRIs in `owl:imports` so that
+validators can load the exact edition of a graph. This extends the namespace
+registered in [PR #7361](https://github.com/perma-id/w3id.org/pull/7361).
 
-We request `https://w3id.org/constructx/` as the persistent namespace for
-the Construct-X Core Ontologies. These ontologies define shared terms for
-exchanging construction data. Address is the first module to use the namespace.
-For example, `https://w3id.org/constructx/address#Address` identifies the class
-for a postal address.
+The two new rules return HTTP 303 to a version-specific Turtle file on GitHub
+Pages. The ontology and its Core SHACL graph each have their own version.
+For example, the Contact ontology is at version 0.2.0 and its shapes are at 0.3.0.
 
-The proposed rules redirect the project root to our overview on GitHub Pages.
-For a module IRI, browsers receive the HTML reference by default and clients
-requesting `text/turtle` receive the RDF ontology. Each Core SHACL graph has
-its own IRI. The same rules cover future Core modules as they are published.
+| IRI | Turtle target |
+| --- | --- |
+| `https://w3id.org/constructx/contact/0.2.0` | [Contact ontology 0.2.0](https://project-construct-x.github.io/constructx-ontologies/modules/core/contact/versions/0.2.0/ontology.ttl) |
+| `https://w3id.org/constructx/shapes/contact/core/0.3.0` | [Contact Core shapes 0.3.0](https://project-construct-x.github.io/constructx-ontologies/modules/core/contact/versions/0.3.0/shapes/core.ttl) |
 
-| Requested path under `/constructx/` | HTTP response | Target |
-| --- | --- | --- |
-| Project root | 302 | [Project overview](https://project-construct-x.github.io/constructx-ontologies/) |
-| `address` | 303, HTML by default | [Address reference](https://project-construct-x.github.io/constructx-ontologies/modules/core/address/docs/address.html) |
-| `address` with `Accept: text/turtle` | 303 | [Address ontology](https://project-construct-x.github.io/constructx-ontologies/modules/core/address/ontology/ontology.ttl) |
-| `shapes/address/core` | 303 | [Address Core shapes](https://project-construct-x.github.io/constructx-ontologies/modules/core/address/shapes/core.ttl) |
+Each new graph version gets its own file. The same rules serve future numeric
+versions and Core modules under these paths. The original module IRIs continue
+to serve HTML or Turtle according to the request's `Accept` header.
 
-We tested the redirect rules with Apache. All four public targets returned
-HTTP 200. The HTML reference contains the `#Address` anchor, and both RDF
-files were served as `text/turtle`.
-
-## Maintainer
-
-Sven Zentgraf · [@TC131425](https://github.com/TC131425) · [sven.zentgraf@rub.de](mailto:sven.zentgraf@rub.de)
+Maintainer: Sven Zentgraf · [@TC131425](https://github.com/TC131425) · [sven.zentgraf@rub.de](mailto:sven.zentgraf@rub.de)

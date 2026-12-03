@@ -80,8 +80,10 @@ For a Core module migrated to w3id, generate its HTML at `docs/{module}.html`.
 Before publishing to Pages, run `uv run python -m scripts.prepare_w3id_redirects`
 from the repository root. This copies the ontology and, when declared, its Core
 shapes from their manifest paths to `ontology/ontology.ttl` and `shapes/core.ttl`
-in each migrated module. Run the same command with `--check` to detect missing or
-stale copies. Publish the copies together with the HTML and the module sources.
+in each migrated module. It also creates a write-once Turtle snapshot per
+graph version. Run the same command with `--check` to check the publication
+without writing. Publish the current files, version directories and HTML together.
+See [Versioning](../architecture/versioning.md) for a worked example.
 
 Examples:
 

@@ -7,7 +7,11 @@ RewriteEngine On
 RewriteRule ^$ https://project-construct-x.github.io/constructx-ontologies/ [R=302,L]
 
 # Leave the other project resource families available for their own rules.
-RewriteRule ^(?:shapes/)?(?:alignment|catalog|docs|id|shapes|vocab)(?:/core)?/?$ - [L]
+RewriteRule ^(?:shapes/)?(?:alignment|catalog|docs|id|shapes|vocab)(?:/core)?(?:/[0-9]+\.[0-9]+\.[0-9]+)?/?$ - [L]
+
+# Version IRIs always return the requested graph as Turtle.
+RewriteRule ^shapes/([a-z][a-z0-9-]*)/core/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/modules/core/$1/versions/$2/shapes/core.ttl [R=303,L]
+RewriteRule ^([a-z][a-z0-9-]*)/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/modules/core/$1/versions/$2/ontology.ttl [R=303,L]
 
 RewriteRule ^shapes/([a-z][a-z0-9-]*)/core/?$ https://project-construct-x.github.io/constructx-ontologies/modules/core/$1/shapes/core.ttl [R=303,L]
 
