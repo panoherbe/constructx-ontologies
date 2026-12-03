@@ -1,8 +1,8 @@
 # Domain-Specific SHACL Requirements for the Organization MVP
 
 **Status:** Implemented  
-**Version:** 0.3.0  
-**As of:** 26 November 2026  
+**Version:** 0.3.1\
+**As of:** 3 December 2026\
 **Scope:** Organization Core Shapes
 
 ## 1. Purpose
@@ -24,13 +24,13 @@ Foundations:
 ```text
 Shape graph: modules/core/organization/shapes/conx-org-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/organization/core
-Version IRI: https://w3id.org/constructx/shapes/organization/core/0.3.0
+Version IRI: https://w3id.org/constructx/shapes/organization/core/0.3.1
 Namespace:   https://w3id.org/constructx/shapes/organization/core#
 Prefix:      conx-org-sh
-Version:     0.3.0
+Version:     0.3.1
 ```
 
-These IRIs are implemented as binding identifiers in the shape graph and module metadata for shape version `0.3.0`.
+These IRIs are implemented as binding identifiers in the shape graph and module metadata for shape version `0.3.1`.
 
 ## 3. Validation Principles
 

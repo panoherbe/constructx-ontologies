@@ -77,7 +77,7 @@ Die gemeinsamen Regeln verwenden ADMS und SKOS direkt. Person, Organization und 
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
 | Version | `0.1.0` |
-| Ontologie-IRI | `https://www.construct-x.org/ontology/identifier` |
+| Ontologie-IRI | `https://w3id.org/constructx/identifier` |
 | Shape-Präfix | `conx-id-sh` |
 
 - [Ontologie-Metadaten](../ontology/conx-id.ttl)

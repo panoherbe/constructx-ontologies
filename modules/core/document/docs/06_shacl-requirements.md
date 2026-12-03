@@ -1,8 +1,8 @@
 # Domain-Specific SHACL Requirements for the Document Core Module
 
 **Status:** Implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.1.1\
+**As of:** 3 December 2026\
 **Scope:** Document Core Shapes  
 **Implementation status:** Core shape graph and automated test cases available
 
@@ -15,10 +15,10 @@ This document describes the binding data quality requirements of the Document Co
 ```text
 Shape graph: modules/core/document/shapes/conx-doc-core.shacl.ttl
 Shape IRI:   https://www.construct-x.org/shapes/document/core
-Version IRI: https://www.construct-x.org/shapes/document/core/0.1.0
+Version IRI: https://www.construct-x.org/shapes/document/core/0.1.1
 Namespace:   https://www.construct-x.org/shapes/document/core#
 Prefix:      conx-doc-sh
-Version:     0.1.0
+Version:     0.1.1
 ```
 
 ## 3. Validation Principles

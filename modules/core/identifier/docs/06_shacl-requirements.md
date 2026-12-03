@@ -11,7 +11,7 @@ The shape provides a single reusable minimal contract for Identifier resources.
 
 ## 2. Shape Set
 
-`conx-id-sh:ADMSIdentifierShape` is located in the shape graph `https://www.construct-x.org/shapes/identifier/core`.
+`conx-id-sh:ADMSIdentifierShape` is located in the shape graph `https://w3id.org/constructx/shapes/identifier/core`.
 
 ## 3. Core Requirements
 

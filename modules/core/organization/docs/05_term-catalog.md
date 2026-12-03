@@ -4,7 +4,7 @@
 **Version:** 0.1.0  
 **As of:** 3 September 2026  
 **Scope:** `core/organization`  
-**Implementation status:** T-Box and Core Shapes 0.1.0 implemented
+**Implementation status:** T-Box 0.1.0 and Core Shapes 0.3.1 implemented
 
 ## 1. Purpose
 
@@ -71,7 +71,7 @@ skos:         http://www.w3.org/2004/02/skos/core#
 
 ### 4.2 Local Properties
 
-| Property | Domain | Range | Core SHACL 0.1.0 |
+| Property | Domain | Range | Core SHACL 0.3.1 |
 | --- | --- | --- | --- |
 | `conx-org:name` | `Organization` | `xsd:string` or `rdf:langString` | `1..n` |
 | `conx-org:legalName` | `LegalEntity` | `xsd:string` or `rdf:langString` | `1..n` |

@@ -1,8 +1,8 @@
 # Domain SHACL Requirements for the Person MVP
 
 **Status:** Implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.1.1\
+**As of:** 3 December 2026\
 **Scope:** Person Core Shapes
 
 ## 1. Purpose
@@ -16,10 +16,10 @@ The executable shape graph is located at `shapes/conx-person-core.shacl.ttl`. Co
 ```text
 Shape graph: modules/core/person/shapes/conx-person-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/person/core
-Version IRI: https://w3id.org/constructx/shapes/person/core/0.1.0
+Version IRI: https://w3id.org/constructx/shapes/person/core/0.1.1
 Namespace:   https://w3id.org/constructx/shapes/person/core#
 Prefix:      conx-person-sh
-Version:     0.1.0
+Version:     0.1.1
 ```
 
 The IRIs and version are specified in `module.yaml` and the shape graph.

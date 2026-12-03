@@ -61,6 +61,8 @@ stable IRI `https://www.construct-x.org/vocab/identifier-scheme`, with version
 5. The issuing agency can be documented using `adms:schemaAgency`.
 6. A resource may have multiple identifiers from different schemes.
 
+The [shared Core shapes](../../modules/core/identifier/versions/0.1.0/shapes/core.ttl) declare the version IRI `https://w3id.org/constructx/shapes/identifier/core/0.1.0`.
+
 The same pattern is reused for person, organization, membership, document,
 and document-reference identifiers. Additional domain modules can use it
 without defining their own identifier structure.

@@ -1,8 +1,8 @@
 # Document Core Shapes
 
 **Status:** Implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.1.1\
+**As of:** 3 December 2026\
 **Scope:** Document Core Shapes
 
 The Document Core Shapes validate the general, cross-domain data contracts of the Construct-X Document Ontology. The T-Box remains semantically open under the open-world assumption; the core profile checks concrete data submissions.
@@ -10,12 +10,12 @@ The Document Core Shapes validate the general, cross-domain data contracts of th
 ```text
 Shape graph: modules/core/document/shapes/conx-doc-core.shacl.ttl
 Shape IRI:   https://www.construct-x.org/shapes/document/core
-Version IRI: https://www.construct-x.org/shapes/document/core/0.1.0
+Version IRI: https://www.construct-x.org/shapes/document/core/0.1.1
 Namespace:   https://www.construct-x.org/shapes/document/core#
-Version:     0.1.0
+Version:     0.1.1
 ```
 
-The shape graph imports the versioned contract `https://www.construct-x.org/shapes/identifier/core/0.1.0`.
+The shape graph imports the versioned contract `https://w3id.org/constructx/shapes/identifier/core/0.1.0`.
 
 ## 1. Target Strategy
 

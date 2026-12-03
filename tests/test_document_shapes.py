@@ -113,13 +113,13 @@ def test_document_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/shapes/document/core/0.1.0")
+        URIRef("https://www.construct-x.org/shapes/document/core/0.1.1")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
-        Literal("0.1.0")
+        Literal("0.1.1")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.imports)) == [
-        URIRef("https://www.construct-x.org/shapes/identifier/core/0.1.0")
+        URIRef("https://w3id.org/constructx/shapes/identifier/core/0.1.0")
     ]
 
 
@@ -163,9 +163,9 @@ def test_document_module_metadata_registers_the_core_shape_set() -> None:
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-doc-core.shacl.ttl"
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://www.construct-x.org/shapes/document/core",
-        "version_iri": "https://www.construct-x.org/shapes/document/core/0.1.0",
+        "version_iri": "https://www.construct-x.org/shapes/document/core/0.1.1",
         "namespace": "https://www.construct-x.org/shapes/document/core#",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "artifact": "shapes/conx-doc-core.shacl.ttl",
     }
 

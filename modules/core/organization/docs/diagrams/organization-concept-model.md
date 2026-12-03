@@ -2,7 +2,7 @@
 
 **Status:** Domain model of implemented version 0.1.0  
 **As of:** 27 August 2026  
-**Implementation status:** T-Box and Core Shapes 0.1.0 implemented
+**Implementation status:** T-Box 0.1.0 and Core Shapes 0.3.1 implemented
 
 The model is presented from four perspectives, keeping the class hierarchy, master data, organizational parts, and process roles separately readable.
 

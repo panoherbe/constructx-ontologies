@@ -11,7 +11,7 @@ The catalog documents the directly reused terms.
 
 ## 2. Namespaces
 
-The shape namespace is `https://www.construct-x.org/shapes/identifier/core#`. The domain concepts originate from ADMS and SKOS.
+The shape namespace is `https://w3id.org/constructx/shapes/identifier/core#`. The domain concepts originate from ADMS and SKOS.
 
 ## 3. Classes
 

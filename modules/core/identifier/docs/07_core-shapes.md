@@ -7,7 +7,7 @@
 
 ## 1. Purpose
 
-The shape graph `https://www.construct-x.org/shapes/identifier/core` provides the reusable `conx-id-sh:ADMSIdentifierShape`.
+The shape graph `https://w3id.org/constructx/shapes/identifier/core` provides the reusable `conx-id-sh:ADMSIdentifierShape`.
 
 ## 2. Validated Contract
 

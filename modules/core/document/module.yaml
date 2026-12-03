@@ -15,17 +15,17 @@ publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-9
 shape_sets:
   core:
     graph_iri: https://www.construct-x.org/shapes/document/core
-    version_iri: https://www.construct-x.org/shapes/document/core/0.1.0
+    version_iri: https://www.construct-x.org/shapes/document/core/0.1.1
     namespace: https://www.construct-x.org/shapes/document/core#
-    version: 0.1.0
+    version: 0.1.1
     artifact: shapes/conx-doc-core.shacl.ttl
 
 dependencies:
   - id: identifier
     relation: shape-imported
-    shape_graph_iri: https://www.construct-x.org/shapes/identifier/core
-    version_iri: https://www.construct-x.org/shapes/identifier/core/0.1.0
-    namespace: https://www.construct-x.org/shapes/identifier/core#
+    shape_graph_iri: https://w3id.org/constructx/shapes/identifier/core
+    version_iri: https://w3id.org/constructx/shapes/identifier/core/0.1.0
+    namespace: https://w3id.org/constructx/shapes/identifier/core#
     used_terms:
       - conx-id-sh:ADMSIdentifierShape
   - id: document-type

@@ -141,9 +141,9 @@ def test_document_module_metadata_matches_the_implementation() -> None:
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://www.construct-x.org/shapes/document/core",
-        "version_iri": "https://www.construct-x.org/shapes/document/core/0.1.0",
+        "version_iri": "https://www.construct-x.org/shapes/document/core/0.1.1",
         "namespace": "https://www.construct-x.org/shapes/document/core#",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "artifact": "shapes/conx-doc-core.shacl.ttl",
     }
 

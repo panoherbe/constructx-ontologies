@@ -1,5 +1,9 @@
 # Changelog
 
+## Core shapes 0.1.1 - 2026-12-03
+
+- Import the shared [Identifier shapes 0.1.0](../identifier/versions/0.1.0/shapes/core.ttl) under their w3id IRI.
+
 ## Unreleased - 2026-09-03
 
 - Added `docs/09_confluence-overview.md` as the sole publication source for the concise Confluence module page.

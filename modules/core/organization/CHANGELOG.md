@@ -1,5 +1,9 @@
 # Changelog
 
+## Core shapes 0.3.1 - 2026-12-03
+
+- Import the shared [Identifier shapes 0.1.0](../identifier/versions/0.1.0/shapes/core.ttl) under their w3id IRI.
+
 ## Unreleased
 
 - Adopt `https://w3id.org/constructx/organization#` for Organization terms and

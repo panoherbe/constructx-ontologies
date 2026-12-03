@@ -198,9 +198,9 @@ def test_organization_module_metadata_matches_the_implementation() -> None:
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/organization/core",
-        "version_iri": "https://w3id.org/constructx/shapes/organization/core/0.3.0",
+        "version_iri": "https://w3id.org/constructx/shapes/organization/core/0.3.1",
         "namespace": "https://w3id.org/constructx/shapes/organization/core#",
-        "version": "0.3.0",
+        "version": "0.3.1",
         "artifact": "shapes/conx-org-core.shacl.ttl",
     }
 

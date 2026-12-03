@@ -3,7 +3,7 @@
 
 @prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
-@prefix conx-id-sh: <https://www.construct-x.org/shapes/identifier/core#> .
+@prefix conx-id-sh: <https://w3id.org/constructx/shapes/identifier/core#> .
 @prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix conx-person-sh: <https://w3id.org/constructx/shapes/person/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -33,13 +33,13 @@
   dcterms:description "Validierungsregeln für die allgemeinen, anwendungsfallunabhängigen Verträge der Construct-X Personenontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Person Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-08-25"^^xsd:date ;
+  dcterms:modified "2026-12-03"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Person Core Shapes"@de ;
   dcterms:title "Construct-X Person Core Shapes"@en ;
-  owl:imports <https://www.construct-x.org/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/person/core/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.0> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/person/core/0.1.1> ;
+  owl:versionInfo "0.1.1" ;
 .
 
 ## Reusable literal contracts

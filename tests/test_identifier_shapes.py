@@ -13,10 +13,10 @@ SHAPES_FILE = MODULE_DIR / "shapes/conx-id-core.shacl.ttl"
 VALID_DIR = MODULE_DIR / "tests/valid"
 INVALID_DIR = MODULE_DIR / "tests/invalid"
 
-CONX_ID_SH = Namespace("https://www.construct-x.org/shapes/identifier/core#")
+CONX_ID_SH = Namespace("https://w3id.org/constructx/shapes/identifier/core#")
 SH = Namespace("http://www.w3.org/ns/shacl#")
-ONTOLOGY_IRI = URIRef("https://www.construct-x.org/ontology/identifier")
-SHAPE_GRAPH_IRI = URIRef("https://www.construct-x.org/shapes/identifier/core")
+ONTOLOGY_IRI = URIRef("https://w3id.org/constructx/identifier")
+SHAPE_GRAPH_IRI = URIRef("https://w3id.org/constructx/shapes/identifier/core")
 
 
 def load_graph(path: Path) -> Graph:
@@ -41,11 +41,11 @@ def test_identifier_ontology_and_shape_metadata_are_versioned() -> None:
 
     assert (ONTOLOGY_IRI, RDF.type, OWL.Ontology) in ontology_graph
     assert list(ontology_graph.objects(ONTOLOGY_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/ontology/identifier/0.1.0")
+        URIRef("https://w3id.org/constructx/identifier/0.1.0")
     ]
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in shapes_graph
     assert list(shapes_graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/shapes/identifier/core/0.1.0")
+        URIRef("https://w3id.org/constructx/shapes/identifier/core/0.1.0")
     ]
     assert list(shapes_graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
         Literal("0.1.0")
@@ -102,7 +102,7 @@ def test_shared_identifier_shape_has_no_local_identifier_class() -> None:
     local_classes = {
         subject
         for subject in ontology_graph.subjects(RDF.type, OWL.Class)
-        if str(subject).startswith("https://www.construct-x.org/ontology/identifier#")
+        if str(subject).startswith("https://w3id.org/constructx/identifier#")
     }
 
     assert local_classes == set()

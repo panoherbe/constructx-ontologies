@@ -1,8 +1,8 @@
 # Person Core Shapes
 
 **Status:** Implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.1.1\
+**As of:** 3 December 2026\
 **Scope:** Person Core Shapes
 
 The Person Core Shapes validate the general, use-case-independent data contracts of the Construct-X Person ontology. The T-Box remains semantically open under the open-world assumption; the Core profile, by contrast, checks specific data submissions.
@@ -10,9 +10,9 @@ The Person Core Shapes validate the general, use-case-independent data contracts
 ```text
 Shape graph: modules/core/person/shapes/conx-person-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/person/core
-Version IRI: https://w3id.org/constructx/shapes/person/core/0.1.0
+Version IRI: https://w3id.org/constructx/shapes/person/core/0.1.1
 Namespace:   https://w3id.org/constructx/shapes/person/core#
-Version:     0.1.0
+Version:     0.1.1
 ```
 
 ## 1. Validated Contracts
