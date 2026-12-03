@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore the Construct-X Core ontologies and find documentation, RDF data and SHACL validation rules for the Address Ontology.">
+  <meta name="description" content="Explore the Construct-X Core ontologies for construction data, with examples, Turtle files and SHACL validation rules.">
   <title>Construct-X Core Ontologies</title>
   <link rel="stylesheet" href="site.css">
 </head>
@@ -13,7 +13,7 @@
     <div class="wrap bar">
       <a class="brand" href="index.html" aria-label="Construct-X home">Construct-X</a>
       <nav aria-label="Project links">
-        <a href="#address">Address Ontology</a>
+        <a href="#core-modules">Core modules</a>
         <a href="https://github.com/project-construct-x/constructx-ontologies">GitHub repository</a>
       </nav>
     </div>
@@ -23,7 +23,7 @@
       <h1 id="title">Core ontologies</h1>
       <div class="intro-copy">
         <p>Shared terms for construction data, from the people and organizations on a project to the documents and addresses they use.</p>
-        <a href="https://github.com/project-construct-x/constructx-ontologies#core-modules">Browse all Core modules <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/project-construct-x/constructx-ontologies#core-modules">View all Core modules on GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </section>
     <section id="address" class="pilot" aria-labelledby="pilot-title">
@@ -44,11 +44,50 @@
         <a href="modules/core/address/tests/valid/complete-address.ttl">Read the example in Turtle <span aria-hidden="true">→</span></a>
       </figure>
     </section>
-    <section class="files" aria-labelledby="files-title">
-      <h2 id="files-title">Ontology and validation files</h2>
+    <section id="core-modules" class="files" aria-labelledby="files-title">
+      <h2 id="files-title">Ontology references and downloads</h2>
       <ul>
-        <li><a href="modules/core/address/ontology/ontology.ttl" download>Address ontology <span aria-hidden="true">↓</span></a><p>Classes and properties in RDF Turtle.</p></li>
-        <li><a href="modules/core/address/shapes/core.ttl" download>Core SHACL shapes <span aria-hidden="true">↓</span></a><p>Rules for validating address data.</p></li>
+        <li>
+          <a href="modules/core/address/docs/address.html">Address <span aria-hidden="true">→</span></a>
+          <p>Describe a postal address and the gate where a delivery should arrive.</p>
+          <p>
+            <a href="modules/core/address/ontology/ontology.ttl" download aria-label="Address ontology (Turtle)">Ontology (Turtle)</a>
+            <span aria-hidden="true">·</span>
+            <a href="modules/core/address/shapes/core.ttl" download aria-label="Address validation rules (SHACL)">Validation rules (SHACL)</a>
+          </p>
+        </li>
+        <li>
+          <a href="modules/core/agent/docs/agent.html">Agent <span aria-hidden="true">→</span></a>
+          <p>A project participant can be a person or a company. Both are agents.</p>
+          <p><a href="modules/core/agent/ontology/ontology.ttl" download aria-label="Agent ontology (Turtle)">Ontology (Turtle)</a></p>
+        </li>
+        <li>
+          <a href="modules/core/contact/docs/contact.html">Contact <span aria-hidden="true">→</span></a>
+          <p>Record the email address and phone number a supplier can use for invoice queries.</p>
+          <p>
+            <a href="modules/core/contact/ontology/ontology.ttl" download aria-label="Contact ontology (Turtle)">Ontology (Turtle)</a>
+            <span aria-hidden="true">·</span>
+            <a href="modules/core/contact/shapes/core.ttl" download aria-label="Contact validation rules (SHACL)">Validation rules (SHACL)</a>
+          </p>
+        </li>
+        <li>
+          <a href="modules/core/organization/docs/organization.html">Organization <span aria-hidden="true">→</span></a>
+          <p>Describe a company, its departments and the people authorized to represent it.</p>
+          <p>
+            <a href="modules/core/organization/ontology/ontology.ttl" download aria-label="Organization ontology (Turtle)">Ontology (Turtle)</a>
+            <span aria-hidden="true">·</span>
+            <a href="modules/core/organization/shapes/core.ttl" download aria-label="Organization validation rules (SHACL)">Validation rules (SHACL)</a>
+          </p>
+        </li>
+        <li>
+          <a href="modules/core/person/docs/person.html">Person <span aria-hidden="true">→</span></a>
+          <p>Record details such as a person's given name, family name or date of birth.</p>
+          <p>
+            <a href="modules/core/person/ontology/ontology.ttl" download aria-label="Person ontology (Turtle)">Ontology (Turtle)</a>
+            <span aria-hidden="true">·</span>
+            <a href="modules/core/person/shapes/core.ttl" download aria-label="Person validation rules (SHACL)">Validation rules (SHACL)</a>
+          </p>
+        </li>
       </ul>
     </section>
   </main>
