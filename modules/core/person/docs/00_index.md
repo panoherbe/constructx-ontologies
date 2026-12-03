@@ -2,7 +2,7 @@
 
 **Status:** Confirmed through domain review and implemented  
 **Version:** 0.1.0  
-**As of:** 3 September 2026  
+**As of:** 3 December 2026\
 **Scope:** `core/person`
 
 ## 1. Overview
@@ -31,10 +31,12 @@ The easiest starting point is the [Conceptual Model](03_concept-model.md).
 
 ## 4. Technical Artifacts
 
-- T-Box: `../ontology/conx-person.ttl`
-- Core Shapes: `../shapes/conx-person-core.shacl.ttl`
-- HTML documentation: `person.html`
-- Reference vocabularies: `human-sex` and `gender`
+The [Person class](person.html#Person) has the IRI `https://w3id.org/constructx/person#Person`.
+The [Turtle ontology](../ontology/ontology.ttl) and the [Core SHACL rules](../shapes/core.ttl)
+are generated from the [ontology source](../ontology/conx-person.ttl) and
+[shape source](../shapes/conx-person-core.shacl.ttl).
+
+Reference vocabularies: `human-sex` and `gender`.
 
 ## 5. Examples and Tests
 

@@ -16,9 +16,9 @@ The specifications form the domain basis of the implemented T-Box and Core Shape
 ### Person Ontology
 
 ```text
-Ontology IRI: https://www.construct-x.org/ontology/person
-Version IRI:  https://www.construct-x.org/ontology/person/0.1.0
-Namespace:    https://www.construct-x.org/ontology/person#
+Ontology IRI: https://w3id.org/constructx/person
+Version IRI:  https://w3id.org/constructx/person/0.1.0
+Namespace:    https://w3id.org/constructx/person#
 Prefix:       conx-person
 ```
 
@@ -459,7 +459,7 @@ The maximum values are SHACL decisions and should not automatically be adopted a
 ## 15. Compact Target Profile Example
 
 ```turtle
-@prefix conx-person: <https://www.construct-x.org/ontology/person#> .
+@prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix human-sex: <https://www.construct-x.org/vocab/human-sex#> .
 @prefix gender: <https://www.construct-x.org/vocab/gender#> .
 @prefix country: <https://www.construct-x.org/vocab/country#> .

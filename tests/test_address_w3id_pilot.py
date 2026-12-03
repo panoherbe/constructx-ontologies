@@ -44,6 +44,7 @@ def test_active_address_identifiers_and_validation() -> None:
 
 @pytest.mark.parametrize(("slug", "anchor"), [
     ("address", "Address"), ("agent", "Agent"), ("contact", "ContactPoint"),
+    ("person", "Person"),
 ])
 def test_public_files_and_html_download_match_the_active_manifest(slug: str, anchor: str) -> None:
     module = MODULE.parent / slug

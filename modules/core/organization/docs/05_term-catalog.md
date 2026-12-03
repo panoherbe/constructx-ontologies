@@ -36,7 +36,7 @@ Reused namespaces:
 
 ```text
 conx-agent:   https://w3id.org/constructx/agent#
-conx-person:  https://www.construct-x.org/ontology/person#
+conx-person:  https://w3id.org/constructx/person#
 conx-addr:    https://w3id.org/constructx/address#
 conx-contact: https://w3id.org/constructx/contact#
 adms:         http://www.w3.org/ns/adms#

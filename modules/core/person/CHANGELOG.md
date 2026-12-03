@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Adopt `https://w3id.org/constructx/person#` for Person terms and
+  `https://w3id.org/constructx/shapes/person/core#` for the Core shapes.
+  The ontology retains draft version `0.1.0` and the shapes retain `0.1.0`.
+
 ## Unreleased - 2026-09-03
 
 - Added `docs/09_confluence-overview.md` as the sole publication source for the concise Confluence module page.

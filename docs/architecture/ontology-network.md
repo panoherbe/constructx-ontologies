@@ -40,7 +40,7 @@ conditions. It does not impose global ISOProps rules on unrelated assignments.
 
 ## Public IRIs
 
-The target ontology IRI is `https://w3id.org/constructx/{module}`. Address, Agent and Contact use this base in the integrated network. For example, Person and Organization refer to `https://w3id.org/constructx/agent#Agent`. Address and Contact also use w3id IRIs for their Core shape graphs. The active module manifests record their current IRIs. See the [namespace and IRI concept](construct-x-namespace-konzept.md).
+The target ontology IRI is `https://w3id.org/constructx/{module}`. Address, Agent, Contact and Person use this base in the integrated network. For example, Person and Organization refer to `https://w3id.org/constructx/agent#Agent`. Address, Contact and Person also use w3id IRIs for their Core shape graphs. The active module manifests record their current IRIs. See the [namespace and IRI concept](construct-x-namespace-konzept.md).
 
 <a id="repository-dokumentation-und-confluence"></a>
 

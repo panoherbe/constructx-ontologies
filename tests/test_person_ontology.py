@@ -8,8 +8,8 @@ from rdflib.collection import Collection
 ROOT = Path(__file__).resolve().parents[1]
 MODULE_ROOT = ROOT / "modules/core/person"
 ONTOLOGY_FILE = MODULE_ROOT / "ontology/conx-person.ttl"
-ONTOLOGY_IRI = URIRef("https://www.construct-x.org/ontology/person")
-CONX_PERSON = Namespace("https://www.construct-x.org/ontology/person#")
+ONTOLOGY_IRI = URIRef("https://w3id.org/constructx/person")
+CONX_PERSON = Namespace("https://w3id.org/constructx/person#")
 CONX_AGENT = Namespace("https://w3id.org/constructx/agent#")
 CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
 FOAF = Namespace("http://xmlns.com/foaf/0.1/")
@@ -122,7 +122,7 @@ def test_person_module_metadata_records_referenced_dependencies() -> None:
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-person-core.shacl.ttl"
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"]["graph_iri"] == (
-        "https://www.construct-x.org/shapes/person/core"
+        "https://w3id.org/constructx/shapes/person/core"
     )
 
     dependencies = {dependency["id"]: dependency for dependency in metadata["dependencies"]}

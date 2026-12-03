@@ -183,7 +183,7 @@ The Agent module therefore has no dedicated shape artifact in version `0.1.0`.
 
 ```turtle
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-person: <https://www.construct-x.org/ontology/person#> .
+@prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:person-123 a conx-person:Person .

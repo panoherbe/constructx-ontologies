@@ -22,12 +22,12 @@ REFERENCE_FILES = (
     / "datasets/reference/administrative-territories/iso-3166-1-countries/data/countries.ttl",
 )
 
-CONX_PERSON = Namespace("https://www.construct-x.org/ontology/person#")
-CONX_PERSON_SH = Namespace("https://www.construct-x.org/shapes/person/core#")
+CONX_PERSON = Namespace("https://w3id.org/constructx/person#")
+CONX_PERSON_SH = Namespace("https://w3id.org/constructx/shapes/person/core#")
 ADMS = Namespace("http://www.w3.org/ns/adms#")
 SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
 SH = Namespace("http://www.w3.org/ns/shacl#")
-SHAPE_GRAPH_IRI = URIRef("https://www.construct-x.org/shapes/person/core")
+SHAPE_GRAPH_IRI = URIRef("https://w3id.org/constructx/shapes/person/core")
 
 
 def load_graph(path: Path) -> Graph:
@@ -74,7 +74,7 @@ def test_person_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/shapes/person/core/0.1.0")
+        URIRef("https://w3id.org/constructx/shapes/person/core/0.1.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [Literal("0.1.0")]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.imports)) == [
@@ -110,9 +110,9 @@ def test_person_module_metadata_registers_the_core_shape_set() -> None:
 
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-person-core.shacl.ttl"
     assert metadata["shape_sets"]["core"] == {
-        "graph_iri": "https://www.construct-x.org/shapes/person/core",
-        "version_iri": "https://www.construct-x.org/shapes/person/core/0.1.0",
-        "namespace": "https://www.construct-x.org/shapes/person/core#",
+        "graph_iri": "https://w3id.org/constructx/shapes/person/core",
+        "version_iri": "https://w3id.org/constructx/shapes/person/core/0.1.0",
+        "namespace": "https://w3id.org/constructx/shapes/person/core#",
         "version": "0.1.0",
         "artifact": "shapes/conx-person-core.shacl.ttl",
     }

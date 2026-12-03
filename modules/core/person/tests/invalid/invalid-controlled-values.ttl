@@ -1,5 +1,5 @@
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
-@prefix conx-person: <https://www.construct-x.org/ontology/person#> .
+@prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix ex: <https://example.org/id/> .
 @prefix gender: <https://www.construct-x.org/vocab/gender#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .

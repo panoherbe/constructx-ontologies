@@ -37,9 +37,9 @@ dependencies:
       - conx-agent:Agent
   - id: person
     relation: referenced-not-imported
-    ontology_iri: https://www.construct-x.org/ontology/person
-    version_iri: https://www.construct-x.org/ontology/person/0.1.0
-    namespace: https://www.construct-x.org/ontology/person#
+    ontology_iri: https://w3id.org/constructx/person
+    version_iri: https://w3id.org/constructx/person/0.1.0
+    namespace: https://w3id.org/constructx/person#
     used_terms:
       - conx-person:Person
   - id: address

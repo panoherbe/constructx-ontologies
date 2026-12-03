@@ -17,7 +17,7 @@ MODULE = ROOT / "modules/core/status"
 EXAMPLES = MODULE / "examples/reporting-actors"
 S = Namespace("https://www.construct-x.org/ontology/status#")
 AGENT = Namespace("https://w3id.org/constructx/agent#")
-PERSON = Namespace("https://www.construct-x.org/ontology/person#")
+PERSON = Namespace("https://w3id.org/constructx/person#")
 ORG = Namespace("https://www.construct-x.org/ontology/organization#")
 ACTORS = {
     "person": {

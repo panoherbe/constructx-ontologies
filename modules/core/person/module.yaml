@@ -4,9 +4,9 @@ type: core
 status: draft
 version: 0.1.0
 
-ontology_iri: https://www.construct-x.org/ontology/person
-version_iri: https://www.construct-x.org/ontology/person/0.1.0
-namespace: https://www.construct-x.org/ontology/person#
+ontology_iri: https://w3id.org/constructx/person
+version_iri: https://w3id.org/constructx/person/0.1.0
+namespace: https://w3id.org/constructx/person#
 preferred_namespace_prefix: conx-person
 created: 2026-08-25
 license: https://creativecommons.org/licenses/by/4.0/
@@ -14,9 +14,9 @@ publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-9
 
 shape_sets:
   core:
-    graph_iri: https://www.construct-x.org/shapes/person/core
-    version_iri: https://www.construct-x.org/shapes/person/core/0.1.0
-    namespace: https://www.construct-x.org/shapes/person/core#
+    graph_iri: https://w3id.org/constructx/shapes/person/core
+    version_iri: https://w3id.org/constructx/shapes/person/core/0.1.0
+    namespace: https://w3id.org/constructx/shapes/person/core#
     version: 0.1.0
     artifact: shapes/conx-person-core.shacl.ttl
 

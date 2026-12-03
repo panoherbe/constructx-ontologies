@@ -3,7 +3,7 @@
 
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-org: <https://www.construct-x.org/ontology/organization#> .
-@prefix conx-person: <https://www.construct-x.org/ontology/person#> .
+@prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix org: <http://www.w3.org/ns/org#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .

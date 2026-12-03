@@ -1,5 +1,5 @@
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix conx-person: <https://www.construct-x.org/ontology/person#> .
+@prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix country: <https://www.construct-x.org/vocab/country#> .
 @prefix ex: <https://example.org/id/> .
 @prefix gender: <https://www.construct-x.org/vocab/gender#> .

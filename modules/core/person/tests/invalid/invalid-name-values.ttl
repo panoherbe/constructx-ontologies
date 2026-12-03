@@ -1,4 +1,4 @@
-@prefix conx-person: <https://www.construct-x.org/ontology/person#> .
+@prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix ex: <https://example.org/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 

@@ -1,9 +1,9 @@
-# baseURI: https://www.construct-x.org/ontology/person
+# baseURI: https://w3id.org/constructx/person
 # prefix: conx-person
 
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-person: <https://www.construct-x.org/ontology/person#> .
+@prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -15,7 +15,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/ontology/person>
+<https://w3id.org/constructx/person>
   a owl:Ontology ;
   dcterms:bibliographicCitation "Construct-X Person Ontology, version 0.1.0"@en ;
   dcterms:bibliographicCitation "Construct-X Personenontologie, Version 0.1.0"@de ;
@@ -43,8 +43,8 @@
   dcterms:title "Construct-X Person Ontology"@en ;
   dcterms:title "Construct-X Personenontologie"@de ;
   vann:preferredNamespacePrefix "conx-person" ;
-  vann:preferredNamespaceUri "https://www.construct-x.org/ontology/person#" ;
-  owl:versionIRI <https://www.construct-x.org/ontology/person/0.1.0> ;
+  vann:preferredNamespaceUri "https://w3id.org/constructx/person#" ;
+  owl:versionIRI <https://w3id.org/constructx/person/0.1.0> ;
   owl:versionInfo "0.1.0" ;
 .
 

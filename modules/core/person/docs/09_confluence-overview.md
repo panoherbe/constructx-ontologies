@@ -84,7 +84,7 @@ Jede Person benötigt mindestens einen vollständigen Namen und einen Vornamen. 
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
 | Version | `0.1.0` |
-| Ontologie-IRI | `https://www.construct-x.org/ontology/person` |
+| Ontologie-IRI | `https://w3id.org/constructx/person` |
 | Präfix | `conx-person` |
 
 - [Ontologie](../ontology/conx-person.ttl)

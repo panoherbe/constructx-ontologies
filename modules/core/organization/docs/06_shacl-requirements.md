@@ -520,7 +520,7 @@ The following prefixes apply to all examples in this document:
 
 ```turtle
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-person: <https://www.construct-x.org/ontology/person#> .
+@prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix conx-org: <https://www.construct-x.org/ontology/organization#> .
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-contact: <https://w3id.org/constructx/contact#> .

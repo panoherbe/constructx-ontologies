@@ -1,11 +1,11 @@
-# baseURI: https://www.construct-x.org/shapes/person/core
+# baseURI: https://w3id.org/constructx/shapes/person/core
 # prefix: conx-person-sh
 
 @prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-id-sh: <https://www.construct-x.org/shapes/identifier/core#> .
-@prefix conx-person: <https://www.construct-x.org/ontology/person#> .
-@prefix conx-person-sh: <https://www.construct-x.org/shapes/person/core#> .
+@prefix conx-person: <https://w3id.org/constructx/person#> .
+@prefix conx-person-sh: <https://w3id.org/constructx/shapes/person/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix gender: <https://www.construct-x.org/vocab/gender#> .
 @prefix human-sex: <https://www.construct-x.org/vocab/human-sex#> .
@@ -16,7 +16,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/shapes/person/core>
+<https://w3id.org/constructx/shapes/person/core>
   a owl:Ontology ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-08-25"^^xsd:date ;
@@ -38,7 +38,7 @@
   dcterms:title "Construct-X Person Core Shapes"@de ;
   dcterms:title "Construct-X Person Core Shapes"@en ;
   owl:imports <https://www.construct-x.org/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://www.construct-x.org/shapes/person/core/0.1.0> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/person/core/0.1.0> ;
   owl:versionInfo "0.1.0" ;
 .
 

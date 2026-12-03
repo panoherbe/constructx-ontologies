@@ -15,9 +15,9 @@ The executable shape graph is located at `shapes/conx-person-core.shacl.ttl`. Co
 
 ```text
 Shape graph: modules/core/person/shapes/conx-person-core.shacl.ttl
-Shape IRI:   https://www.construct-x.org/shapes/person/core
-Version IRI: https://www.construct-x.org/shapes/person/core/0.1.0
-Namespace:   https://www.construct-x.org/shapes/person/core#
+Shape IRI:   https://w3id.org/constructx/shapes/person/core
+Version IRI: https://w3id.org/constructx/shapes/person/core/0.1.0
+Namespace:   https://w3id.org/constructx/shapes/person/core#
 Prefix:      conx-person-sh
 Version:     0.1.0
 ```
