@@ -2,7 +2,7 @@
 
 **Status:** Confirmed through domain review and implemented  
 **Version:** 0.1.0  
-**As of:** 3 September 2026  
+**As of:** 3 December 2026\
 **Scope:** `core/document`
 
 ## 1. Overview
@@ -31,10 +31,11 @@ The easiest starting point is the [Conceptual Model](03_concept-model.md).
 
 ## 4. Technical Artifacts
 
-- T-Box: `../ontology/conx-doc.ttl`
-- Core Shapes: `../shapes/conx-doc-core.shacl.ttl`
-- HTML documentation: `document.html`
-- Reference vocabularies: document type and document status
+The [Document class](document.html#Document) has the IRI `https://w3id.org/constructx/document#Document`. An inspection report uses this class whether it is available as a PDF, as XML, or in both formats.
+
+- [Current ontology](../ontology/ontology.ttl) and [ontology version 0.1.0](../versions/0.1.0/ontology.ttl)
+- [Current Core shapes](../shapes/core.ttl) and [shape version 0.1.1](../versions/0.1.1/shapes/core.ttl)
+- Reference vocabularies for [document type](../../../../datasets/reference/vocabularies/document-type/README.md) and [document status](../../../../datasets/reference/vocabularies/document-status/README.md)
 
 ## 5. Examples and Tests
 

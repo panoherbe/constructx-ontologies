@@ -16,8 +16,9 @@ inspect the [Core validation rules](modules/core/address/shapes/core.ttl).
 [Agent](modules/core/agent/docs/agent.html#Agent),
 [Contact](modules/core/contact/docs/contact.html#ContactPoint),
 [Person](modules/core/person/docs/person.html#Person),
-[Organization](modules/core/organization/docs/organization.html#Organization) and
-[Identifier](modules/core/identifier/docs/identifier.html#metadata) also use this base.
+[Organization](modules/core/organization/docs/organization.html#Organization),
+[Identifier](modules/core/identifier/docs/identifier.html#metadata) and
+[Document](modules/core/document/docs/document.html#Document) also use this base.
 The [registered namespace](https://w3id.org/constructx/) serves the current Core
 graphs as their files are published on GitHub Pages. The proposed extension for
 exact graph versions is described in the [versioning guide](docs/architecture/versioning.md).

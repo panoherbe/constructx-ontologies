@@ -1,9 +1,9 @@
-# baseURI: https://www.construct-x.org/shapes/document/core
+# baseURI: https://w3id.org/constructx/shapes/document/core
 # prefix: conx-doc-sh
 
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix conx-doc: <https://www.construct-x.org/ontology/document#> .
-@prefix conx-doc-sh: <https://www.construct-x.org/shapes/document/core#> .
+@prefix conx-doc: <https://w3id.org/constructx/document#> .
+@prefix conx-doc-sh: <https://w3id.org/constructx/shapes/document/core#> .
 @prefix conx-id-sh: <https://w3id.org/constructx/shapes/identifier/core#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -16,7 +16,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/shapes/document/core>
+<https://w3id.org/constructx/shapes/document/core>
   a owl:Ontology ;
   dcterms:created "2026-09-01"^^xsd:date ;
   dcterms:creator [
@@ -37,7 +37,7 @@
   dcterms:title "Construct-X Document Core Shapes"@en ;
   dcterms:title "Construct-X Document Core Shapes"@de ;
   owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://www.construct-x.org/shapes/document/core/0.1.1> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/document/core/0.1.1> ;
   owl:versionInfo "0.1.1" ;
 .
 

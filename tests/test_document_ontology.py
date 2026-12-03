@@ -7,8 +7,8 @@ from rdflib import Graph, Namespace, OWL, RDF, RDFS, URIRef, XSD
 ROOT = Path(__file__).resolve().parents[1]
 MODULE_ROOT = ROOT / "modules/core/document"
 ONTOLOGY_FILE = MODULE_ROOT / "ontology/conx-doc.ttl"
-ONTOLOGY_IRI = URIRef("https://www.construct-x.org/ontology/document")
-CONX_DOC = Namespace("https://www.construct-x.org/ontology/document#")
+ONTOLOGY_IRI = URIRef("https://w3id.org/constructx/document")
+CONX_DOC = Namespace("https://w3id.org/constructx/document#")
 ADMS = Namespace("http://www.w3.org/ns/adms#")
 DCAT = Namespace("http://www.w3.org/ns/dcat#")
 SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
@@ -140,9 +140,9 @@ def test_document_module_metadata_matches_the_implementation() -> None:
     )
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
-        "graph_iri": "https://www.construct-x.org/shapes/document/core",
-        "version_iri": "https://www.construct-x.org/shapes/document/core/0.1.1",
-        "namespace": "https://www.construct-x.org/shapes/document/core#",
+        "graph_iri": "https://w3id.org/constructx/shapes/document/core",
+        "version_iri": "https://w3id.org/constructx/shapes/document/core/0.1.1",
+        "namespace": "https://w3id.org/constructx/shapes/document/core#",
         "version": "0.1.1",
         "artifact": "shapes/conx-doc-core.shacl.ttl",
     }

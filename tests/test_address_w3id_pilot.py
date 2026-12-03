@@ -47,6 +47,7 @@ def test_active_address_identifiers_and_validation() -> None:
     ("person", "Person"),
     ("organization", "Organization"),
     ("identifier", "metadata"),
+    ("document", "Document"),
 ])
 def test_public_files_and_html_download_match_the_active_manifest(slug: str, anchor: str) -> None:
     module = MODULE.parent / slug

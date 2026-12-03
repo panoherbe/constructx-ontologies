@@ -1,8 +1,8 @@
-# baseURI: https://www.construct-x.org/ontology/document
+# baseURI: https://w3id.org/constructx/document
 # prefix: conx-doc
 
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix conx-doc: <https://www.construct-x.org/ontology/document#> .
+@prefix conx-doc: <https://w3id.org/constructx/document#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
@@ -14,7 +14,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/ontology/document>
+<https://w3id.org/constructx/document>
   a owl:Ontology ;
   dcterms:bibliographicCitation "Construct-X Document Ontology, version 0.1.0"@en ;
   dcterms:bibliographicCitation "Construct-X Dokumentontologie, Version 0.1.0"@de ;
@@ -33,7 +33,7 @@
   dcterms:description "Definiert den fachlichen Kern fuer Dokumente, kontextbezogene Dokumentreferenzen, technische Distributionen sowie kontrollierte Dokumenttypen und Dokumentstatus im Construct-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines the semantic core for documents, contextual document references, technical distributions, and controlled document types and statuses in the Construct-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-08-27"^^xsd:date ;
+  dcterms:modified "2026-12-03"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://www.dublincore.org/specifications/dublin-core/dcmi-terms/> ;
   dcterms:source <https://www.w3.org/TR/vocab-dcat-3/> ;
@@ -43,8 +43,8 @@
   dcterms:title "Construct-X Document Ontology"@en ;
   dcterms:title "Construct-X Dokumentontologie"@de ;
   vann:preferredNamespacePrefix "conx-doc" ;
-  vann:preferredNamespaceUri "https://www.construct-x.org/ontology/document#" ;
-  owl:versionIRI <https://www.construct-x.org/ontology/document/0.1.0> ;
+  vann:preferredNamespaceUri "https://w3id.org/constructx/document#" ;
+  owl:versionIRI <https://w3id.org/constructx/document/0.1.0> ;
   owl:versionInfo "0.1.0" ;
 .
 

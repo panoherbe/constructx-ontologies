@@ -2,7 +2,7 @@
 
 **Status:** Implemented  
 **Version:** 0.1.0  
-**As of:** 3 September 2026  
+**As of:** 3 December 2026\
 **Scope:** `core/document`  
 **Implementation status:** T-Box, reference vocabularies, and Core Shapes implemented
 
@@ -15,9 +15,9 @@ This catalog describes the local terms of Document T-Box 0.1.0 and the associate
 ### Document Ontology
 
 ```text
-Ontology IRI: https://www.construct-x.org/ontology/document
-Version IRI:  https://www.construct-x.org/ontology/document/0.1.0
-Namespace:    https://www.construct-x.org/ontology/document#
+Ontology IRI: https://w3id.org/constructx/document
+Version IRI:  https://w3id.org/constructx/document/0.1.0
+Namespace:    https://w3id.org/constructx/document#
 Prefix:       conx-doc
 ```
 
@@ -25,7 +25,7 @@ Prefix:       conx-doc
 
 ```text
 Vocabulary IRI: https://www.construct-x.org/vocab/document-type
-Version IRI:    https://www.construct-x.org/vocab/document-type/0.1.0
+Version IRI:    https://www.construct-x.org/vocab/document-type/0.1.1
 Namespace:      https://www.construct-x.org/vocab/document-type#
 Prefix:         document-type
 ```
@@ -34,7 +34,7 @@ Prefix:         document-type
 
 ```text
 Vocabulary IRI: https://www.construct-x.org/vocab/document-status
-Version IRI:    https://www.construct-x.org/vocab/document-status/0.1.0
+Version IRI:    https://www.construct-x.org/vocab/document-status/0.1.1
 Namespace:      https://www.construct-x.org/vocab/document-status#
 Prefix:         document-status
 ```
@@ -167,7 +167,7 @@ General document metadata is defined locally and aligned with external concepts.
 
 ### 6.1 Document Types
 
-Reference vocabulary 0.1.0 contains:
+Reference vocabulary 0.1.1 contains:
 
 ```text
 document-type:contract
@@ -182,7 +182,7 @@ document-type:other
 
 ### 6.2 Document Status
 
-Reference vocabulary 0.1.0 contains:
+Reference vocabulary 0.1.1 contains:
 
 ```text
 document-status:draft

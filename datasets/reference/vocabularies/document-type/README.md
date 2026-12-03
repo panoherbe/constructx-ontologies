@@ -2,7 +2,9 @@
 
 Controlled reference vocabulary for values of `conx-doc:documentType`.
 
-## Version 0.1.0
+## Version 0.1.1
+
+This edition classifies the values using [the Document ontology](../../../../modules/core/document/docs/document.html#DocumentType). The [previous edition](versions/0.1.0.ttl) preserves the earlier class IRI.
 
 Included document types:
 

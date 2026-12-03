@@ -14,9 +14,9 @@ This document describes the binding data quality requirements of the Document Co
 
 ```text
 Shape graph: modules/core/document/shapes/conx-doc-core.shacl.ttl
-Shape IRI:   https://www.construct-x.org/shapes/document/core
-Version IRI: https://www.construct-x.org/shapes/document/core/0.1.1
-Namespace:   https://www.construct-x.org/shapes/document/core#
+Shape IRI:   https://w3id.org/constructx/shapes/document/core
+Version IRI: https://w3id.org/constructx/shapes/document/core/0.1.1
+Namespace:   https://w3id.org/constructx/shapes/document/core#
 Prefix:      conx-doc-sh
 Version:     0.1.1
 ```

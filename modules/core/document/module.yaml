@@ -4,9 +4,9 @@ type: core
 status: draft
 version: 0.1.0
 
-ontology_iri: https://www.construct-x.org/ontology/document
-version_iri: https://www.construct-x.org/ontology/document/0.1.0
-namespace: https://www.construct-x.org/ontology/document#
+ontology_iri: https://w3id.org/constructx/document
+version_iri: https://w3id.org/constructx/document/0.1.0
+namespace: https://w3id.org/constructx/document#
 preferred_namespace_prefix: conx-doc
 created: 2026-08-27
 license: https://creativecommons.org/licenses/by/4.0/
@@ -14,9 +14,9 @@ publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-9
 
 shape_sets:
   core:
-    graph_iri: https://www.construct-x.org/shapes/document/core
-    version_iri: https://www.construct-x.org/shapes/document/core/0.1.1
-    namespace: https://www.construct-x.org/shapes/document/core#
+    graph_iri: https://w3id.org/constructx/shapes/document/core
+    version_iri: https://w3id.org/constructx/shapes/document/core/0.1.1
+    namespace: https://w3id.org/constructx/shapes/document/core#
     version: 0.1.1
     artifact: shapes/conx-doc-core.shacl.ttl
 
@@ -31,7 +31,7 @@ dependencies:
   - id: document-type
     relation: referenced-not-imported
     vocabulary_iri: https://www.construct-x.org/vocab/document-type
-    version_iri: https://www.construct-x.org/vocab/document-type/0.1.0
+    version_iri: https://www.construct-x.org/vocab/document-type/0.1.1
     namespace: https://www.construct-x.org/vocab/document-type#
     used_terms:
       - document-type:contract
@@ -45,7 +45,7 @@ dependencies:
   - id: document-status
     relation: referenced-not-imported
     vocabulary_iri: https://www.construct-x.org/vocab/document-status
-    version_iri: https://www.construct-x.org/vocab/document-status/0.1.0
+    version_iri: https://www.construct-x.org/vocab/document-status/0.1.1
     namespace: https://www.construct-x.org/vocab/document-status#
     used_terms:
       - document-status:draft

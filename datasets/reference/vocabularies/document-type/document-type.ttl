@@ -1,7 +1,7 @@
 # baseURI: https://www.construct-x.org/vocab/document-type
 # prefix: document-type
 
-@prefix conx-doc: <https://www.construct-x.org/ontology/document#> .
+@prefix conx-doc: <https://w3id.org/constructx/document#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix document-type: <https://www.construct-x.org/vocab/document-type#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -26,15 +26,15 @@
   dcterms:description "Kontrolliertes Construct-X-Referenzvokabular fuer fachuebergreifende Dokumenttypen."@de ;
   dcterms:description "Controlled Construct-X reference vocabulary for cross-domain document types."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-08-27"^^xsd:date ;
+  dcterms:modified "2026-12-03"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Document Types"@en ;
   dcterms:title "Construct-X Dokumenttypen"@de ;
-  schema:version "0.1.0" ;
+  schema:version "0.1.1" ;
   vann:preferredNamespacePrefix "document-type" ;
   vann:preferredNamespaceUri "https://www.construct-x.org/vocab/document-type#" ;
-  owl:versionIRI <https://www.construct-x.org/vocab/document-type/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:versionIRI <https://www.construct-x.org/vocab/document-type/0.1.1> ;
+  owl:versionInfo "0.1.1" ;
   skos:hasTopConcept document-type:contract,
                      document-type:invoice,
                      document-type:deliveryNote,

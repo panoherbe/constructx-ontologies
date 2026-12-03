@@ -6,7 +6,7 @@ from rdflib import Graph, Literal, Namespace, OWL, RDF, SKOS, URIRef
 
 ROOT = Path(__file__).resolve().parents[1]
 VOCABULARY_ROOT = ROOT / "datasets/reference/vocabularies"
-CONX_DOC = Namespace("https://www.construct-x.org/ontology/document#")
+CONX_DOC = Namespace("https://w3id.org/constructx/document#")
 DOCUMENT_TYPE = Namespace("https://www.construct-x.org/vocab/document-type#")
 DOCUMENT_STATUS = Namespace("https://www.construct-x.org/vocab/document-status#")
 
@@ -53,13 +53,13 @@ def test_document_reference_vocabularies_contain_the_approved_values() -> None:
 
         assert metadata["type"] == "reference-vocabulary"
         assert metadata["status"] == "draft"
-        assert metadata["version"] == "0.1.0"
+        assert metadata["version"] == "0.1.1"
         assert (scheme, RDF.type, OWL.Ontology) in graph
         assert (scheme, RDF.type, SKOS.ConceptScheme) in graph
         assert list(graph.objects(scheme, OWL.versionIRI)) == [
-            URIRef(f"{scheme}/0.1.0")
+            URIRef(f"{scheme}/0.1.1")
         ]
-        assert list(graph.objects(scheme, OWL.versionInfo)) == [Literal("0.1.0")]
+        assert list(graph.objects(scheme, OWL.versionInfo)) == [Literal("0.1.1")]
 
         concepts = set(graph.subjects(RDF.type, SKOS.Concept))
         assert concepts == set(expected_notations)

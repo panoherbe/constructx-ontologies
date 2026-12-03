@@ -2,7 +2,7 @@
 
 **Status:** Draft, domain-reviewed, and implemented  
 **Version:** 0.1.0  
-**As of:** 3 September 2026
+**As of:** 3 December 2026
 
 ## 1. Summary
 
@@ -33,7 +33,7 @@ all Core modules.
 
 ## 5. Technical Artifacts
 
-- Ontology: `ontology/conx-doc.ttl`
-- Core Shapes: `shapes/conx-doc-core.shacl.ttl`
-- Examples and tests: `tests/valid/` and `tests/invalid/`
-- Reference vocabularies: document type and document status
+- [Document class in the HTML reference](docs/document.html#Document)
+- [Ontology 0.1.0 in Turtle](versions/0.1.0/ontology.ttl) and [Core shapes 0.1.1](versions/0.1.1/shapes/core.ttl)
+- [Valid examples](tests/valid/) and [invalid examples](tests/invalid/)
+- Reference vocabularies for [document type](../../../datasets/reference/vocabularies/document-type/README.md) and [document status](../../../datasets/reference/vocabularies/document-status/README.md)

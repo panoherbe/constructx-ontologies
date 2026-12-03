@@ -1,4 +1,4 @@
-@prefix conx-doc: <https://www.construct-x.org/ontology/document#> .
+@prefix conx-doc: <https://w3id.org/constructx/document#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:minimal-document a conx-doc:Document .

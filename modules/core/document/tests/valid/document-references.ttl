@@ -1,5 +1,5 @@
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix conx-doc: <https://www.construct-x.org/ontology/document#> .
+@prefix conx-doc: <https://w3id.org/constructx/document#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix document-type: <https://www.construct-x.org/vocab/document-type#> .

@@ -1,5 +1,10 @@
 # Changelog
 
+## Namespace migration - 2026-12-03
+
+- Publish the [Document ontology 0.1.0](versions/0.1.0/ontology.ttl) and [Core shapes 0.1.1](versions/0.1.1/shapes/core.ttl) under `https://w3id.org/constructx/`. The Document classes and validation rules keep their existing meanings.
+- Use version 0.1.1 of the document type and status vocabularies. Their concepts now reference the Document classes under w3id.
+
 ## Core shapes 0.1.1 - 2026-12-03
 
 - Import the shared [Identifier shapes 0.1.0](../identifier/versions/0.1.0/shapes/core.ttl) under their w3id IRI.

@@ -20,10 +20,10 @@ REFERENCE_FILES = (
     ROOT / "datasets/reference/vocabularies/document-status/document-status.ttl",
 )
 
-CONX_DOC = Namespace("https://www.construct-x.org/ontology/document#")
-CONX_DOC_SH = Namespace("https://www.construct-x.org/shapes/document/core#")
+CONX_DOC = Namespace("https://w3id.org/constructx/document#")
+CONX_DOC_SH = Namespace("https://w3id.org/constructx/shapes/document/core#")
 SH = Namespace("http://www.w3.org/ns/shacl#")
-SHAPE_GRAPH_IRI = URIRef("https://www.construct-x.org/shapes/document/core")
+SHAPE_GRAPH_IRI = URIRef("https://w3id.org/constructx/shapes/document/core")
 
 EXPECTED_ERROR_IDS = {
     "DOC-CTX-001",
@@ -113,7 +113,7 @@ def test_document_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/shapes/document/core/0.1.1")
+        URIRef("https://w3id.org/constructx/shapes/document/core/0.1.1")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
         Literal("0.1.1")
@@ -162,9 +162,9 @@ def test_document_module_metadata_registers_the_core_shape_set() -> None:
 
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-doc-core.shacl.ttl"
     assert metadata["shape_sets"]["core"] == {
-        "graph_iri": "https://www.construct-x.org/shapes/document/core",
-        "version_iri": "https://www.construct-x.org/shapes/document/core/0.1.1",
-        "namespace": "https://www.construct-x.org/shapes/document/core#",
+        "graph_iri": "https://w3id.org/constructx/shapes/document/core",
+        "version_iri": "https://w3id.org/constructx/shapes/document/core/0.1.1",
+        "namespace": "https://w3id.org/constructx/shapes/document/core#",
         "version": "0.1.1",
         "artifact": "shapes/conx-doc-core.shacl.ttl",
     }
