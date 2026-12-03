@@ -35,7 +35,7 @@ The IRIs are established by the module metadata and T-Box 0.1.0.
 Reused namespaces:
 
 ```text
-conx-agent:   https://www.construct-x.org/ontology/agent#
+conx-agent:   https://w3id.org/constructx/agent#
 conx-person:  https://www.construct-x.org/ontology/person#
 conx-addr:    https://w3id.org/constructx/address#
 conx-contact: https://www.construct-x.org/ontology/contact#

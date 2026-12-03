@@ -2,7 +2,7 @@
 # prefix: conx-person
 
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
-@prefix conx-agent: <https://www.construct-x.org/ontology/agent#> .
+@prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-person: <https://www.construct-x.org/ontology/person#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .

@@ -104,7 +104,7 @@ The IRI without a revision segment may point to the current revision of the conc
 
 ## 2. Authority and Guiding Principle
 
-The project base is `https://w3id.org/constructx/`. The active Address ontology and its Core shapes use this base. Registration is pending. Examples for other modules describe their intended identifiers. Consult each module or dataset manifest for its current identifiers.
+The project base is `https://w3id.org/constructx/`. Address and Agent use this base, including the Address Core shape graph. Examples for other modules describe their intended identifiers. Consult each module or dataset manifest for its current identifiers.
 
 Public IRIs should remain stable in terms of their domain meaning. Repository categories such as `core`, `domain`, and `alignments` must not be part of public ontology IRIs. The Address module in `modules/core/address` uses the proposed public path `/constructx/address`. Reserve the first path segments `shapes`, `vocab`, `id`, `alignment`, `catalog` and `docs` for the resource families below. Each module name must be unique across the network.
 
@@ -422,11 +422,9 @@ graph has its own IRI and serves Turtle.
 | `{module}` (Turtle) | `modules/core/{module}/ontology/ontology.ttl` |
 | `shapes/{module}/core` | `modules/core/{module}/shapes/core.ttl` |
 
-GitHub Pages will use the public repository's `main` branch and root directory.
-The root README provides the project overview. The existing `gh-pages` pilot
-serves as the public preview until the switch. The initial w3id registration
-covers all Core modules following the table above. For example, publishing
-Contact makes its Turtle ontology available at `modules/core/contact/ontology/ontology.ttl`.
+GitHub Pages serves the [project overview](../../index.html) from the root of
+the public repository's `main` branch. Agent publishes its HTML reference and
+`ontology/ontology.ttl`. Address also publishes its Core shapes at `shapes/core.ttl`.
 The original Turtle filenames are recorded in each `module.yaml`. Run
 `uv run python -m scripts.prepare_w3id_redirects` to copy those sources to the
 public filenames, then publish the HTML and Turtle files together.
@@ -655,7 +653,7 @@ Technical adjustments:
 
 ### Publication status
 
-- The project has selected `https://w3id.org/constructx/`. The current Pages pilot covers Address. Switching Pages to the reviewed main-branch files and registering the namespace are separate steps. Existing publisher and reference vocabulary IRIs are used as recorded by their owners.
+- Address was the first module prepared for registration. Agent follows the same project base. The unversioned paths above are covered by the [w3id submission](../../publication/w3id/PULL_REQUEST.md). Public resolution of a versioned import requires an immutable target and a corresponding redirect. Existing publisher and reference vocabulary IRIs are used as recorded by their owners.
 
 <a id="13-verbindliche-empfehlung"></a>
 

@@ -13,6 +13,7 @@ address now has the class IRI `https://w3id.org/constructx/address#Address`.
 Read the [Address class definition](modules/core/address/docs/address.html#Address),
 download the [Turtle ontology](modules/core/address/ontology/ontology.ttl), or
 inspect the [Core validation rules](modules/core/address/shapes/core.ttl).
+[Agent](modules/core/agent/docs/agent.html#Agent) also uses this base.
 Public w3id registration is pending. The proposed rules cover future Core
 modules as soon as their files are published at the same module-relative paths.
 

@@ -24,9 +24,9 @@ shape_sets:
 dependencies:
   - id: agent
     relation: referenced-not-imported
-    ontology_iri: https://www.construct-x.org/ontology/agent
-    version_iri: https://www.construct-x.org/ontology/agent/0.1.0
-    namespace: https://www.construct-x.org/ontology/agent#
+    ontology_iri: https://w3id.org/constructx/agent
+    version_iri: https://w3id.org/constructx/agent/0.1.0
+    namespace: https://w3id.org/constructx/agent#
     used_terms:
       - conx-agent:Agent
   - id: participation-role

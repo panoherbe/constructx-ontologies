@@ -3,7 +3,7 @@
 
 @prefix conx-status: <https://www.construct-x.org/ontology/status#> .
 @prefix conx-status-sh: <https://www.construct-x.org/shapes/status/core#> .
-@prefix conx-agent: <https://www.construct-x.org/ontology/agent#> .
+@prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-vso: <https://www.construct-x.org/ontology/vso#> .
 @prefix vso-sh: <https://www.construct-x.org/shapes/vso/core#> .
 @prefix isoprops-sh: <https://www.construct-x.org/shapes/vso/isoprops#> .

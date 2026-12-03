@@ -8,7 +8,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Construct-X Agent Ontology</title>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Agent Ontology", "termSet": "https://www.construct-x.org/ontology/agent#", "url": "https://www.construct-x.org/ontology/agent"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Agent Ontology, version 0.1.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-25", "dateModified": "2026-08-25", "description": "Defines the minimal common superclass for agents in the Construct-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-agent.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "foaf", "url": "http://xmlns.com/foaf/0.1/"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Agent Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://www.construct-x.org/ontology/agent", "version": "0.1.0"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Agent Ontology", "termSet": "https://w3id.org/constructx/agent#", "url": "https://w3id.org/constructx/agent"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Agent Ontology, version 0.1.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-25", "dateModified": "2026-08-25", "description": "Defines the minimal common superclass for agents in the Construct-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-agent.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "foaf", "url": "http://xmlns.com/foaf/0.1/"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Agent Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/agent", "version": "0.1.0"}</script>
 <script data-ontolens-asset="cytoscape.min.js">/*!
 Copyright (c) 2016-2024, The Cytoscape Consortium.
 
@@ -10939,6 +10939,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
       list-style: none;
     }
     .datatype-inspector-list li { border-top: 1px solid var(--line); }
+    .datatype-inspector-list .enumeration-value { padding: 8px 2px; overflow-wrap: anywhere; white-space: pre-wrap; }
     .datatype-inspector-list a {
       display: block;
       padding: 9px 2px;
@@ -11054,7 +11055,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <section id="metadata">
       <h2>Ontology Metadata</h2>
       <table>
-        <tr><th>URI</th><td><a href="https://www.construct-x.org/ontology/agent">https://www.construct-x.org/ontology/agent</a></td></tr>
+        <tr><th>URI</th><td><a href="https://w3id.org/constructx/agent">https://w3id.org/constructx/agent</a></td></tr>
         <tr class="">
           <th>Title</th>
           <td><span class="term-label" lang="en">Construct-X Agent Ontology</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Construct-X Agent-Ontologie</span> <span class="lang">[de]</span></td>
@@ -11065,7 +11066,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Namespace URI</th>
-          <td>https://www.construct-x.org/ontology/agent#</td>
+          <td>https://w3id.org/constructx/agent#</td>
         </tr>
         <tr class="">
           <th>Prefix</th>
@@ -11077,7 +11078,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Version IRI</th>
-          <td><a href="https://www.construct-x.org/ontology/agent/0.1.0">https://www.construct-x.org/ontology/agent/0.1.0</a></td>
+          <td><a href="https://w3id.org/constructx/agent/0.1.0">https://w3id.org/constructx/agent/0.1.0</a></td>
         </tr>
         <tr class="">
           <th>Creation date</th>
@@ -11138,7 +11139,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <section id="prefixes">
       <h2>Namespace Prefixes</h2>
       <ul class="prefix-list">
-        <li><span class="curie">conx-agent</span> https://www.construct-x.org/ontology/agent#</li>
+        <li><span class="curie">conx-agent</span> https://w3id.org/constructx/agent#</li>
         <li><span class="curie">dcterms</span> http://purl.org/dc/terms/</li>
         <li><span class="curie">foaf</span> http://xmlns.com/foaf/0.1/</li>
         <li><span class="curie">owl</span> http://www.w3.org/2002/07/owl#</li>
@@ -11218,7 +11219,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
               <div class="graph-legend-row">
                 <span class="graph-legend-label">Ontologies</span>
                 <div class="legend ontology-legend" aria-label="Ontology colors">
-                  <span class="legend-item" data-ontology="https://www.construct-x.org/ontology/agent#" title="https://www.construct-x.org/ontology/agent#"><span class="ontology-swatch" style="--swatch-color:#155c63;--swatch-border:#0f4247"></span><span class="ontology-legend-name">conx-agent</span></span>
+                  <span class="legend-item" data-ontology="https://w3id.org/constructx/agent#" title="https://w3id.org/constructx/agent#"><span class="ontology-swatch" style="--swatch-color:#155c63;--swatch-border:#0f4247"></span><span class="ontology-legend-name">conx-agent</span></span>
                 </div>
               </div>
             </div>
@@ -11241,10 +11242,10 @@ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 -->
-<template id="graph-document-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></template>          <aside class="datatype-inspector" id="datatype-inspector" aria-live="polite" hidden>
+<template id="graph-document-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></template>          <aside class="datatype-inspector" id="datatype-inspector" aria-labelledby="datatype-inspector-title" aria-live="polite" hidden>
             <div class="datatype-inspector-header">
               <h3 id="datatype-inspector-title">Datatype properties</h3>
-              <button class="datatype-inspector-close" id="datatype-inspector-close" type="button" aria-label="Close datatype property details" title="Close">&times;</button>
+              <button class="datatype-inspector-close" id="datatype-inspector-close" type="button" aria-label="Close graph details" title="Close">&times;</button>
             </div>
             <p class="datatype-inspector-route" id="datatype-inspector-route"></p>
             <ul class="datatype-inspector-list" id="datatype-inspector-list"></ul>
@@ -11278,7 +11279,7 @@ PERFORMANCE OF THIS SOFTWARE.
       <span class="pill term-curie">conx-agent:Agent</span>
     </div>
     <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://www.construct-x.org/ontology/agent#Agent">https://www.construct-x.org/ontology/agent#Agent</a></td></tr>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/agent#Agent">https://w3id.org/constructx/agent#Agent</a></td></tr>
         <tr>
     <th>Labels</th>
     <td><span class="term-label" lang="en">Agent</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Akteur</span> <span class="lang">[de]</span></td>
@@ -11315,7 +11316,7 @@ PERFORMANCE OF THIS SOFTWARE.
     <div class="wrap">Generated by OntoLens.</div>
   </footer>
   <script>
-    window.ontolensVisualization = {"counts": {"edges": 0, "nodes": 1}, "elements": {"edges": [], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-agent:Agent", "href": "#Agent", "id": "https://www.construct-x.org/ontology/agent#Agent", "kind": "class", "label": "Agent", "ontology": "https://www.construct-x.org/ontology/agent#"}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-agent", "uri": "https://www.construct-x.org/ontology/agent#"}]};
+    window.ontolensVisualization = {"counts": {"edges": 0, "nodes": 1}, "elements": {"edges": [], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-agent:Agent", "href": "#Agent", "id": "https://w3id.org/constructx/agent#Agent", "kind": "class", "label": "Agent", "ontology": "https://w3id.org/constructx/agent#"}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-agent", "uri": "https://w3id.org/constructx/agent#"}]};
     (function () {
       const fallback = document.getElementById("visualization-fallback");
       const container = document.getElementById("ontology-graph");
@@ -11471,6 +11472,13 @@ PERFORMANCE OF THIS SOFTWARE.
             }
           },
           {
+            selector: "edge[edgeKind = 'rdf-property']",
+            style: {
+              "line-color": "#426a92", "target-arrow-color": "#426a92",
+              "line-style": "dashed", "line-dash-pattern": [8, 3, 2, 3], "width": 1.8
+            }
+          },
+          {
             selector: "edge[edgeKind = 'datatype-property']",
             style: {
               "line-color": "#66898c",
@@ -11592,8 +11600,8 @@ PERFORMANCE OF THIS SOFTWARE.
         const edges = originalElements.edges.filter(function (edge) {
           return (showDatatypeProperties || edge.data.edgeKind !== "datatype-property") && visibleNodeIds.has(edge.data.source) && visibleNodeIds.has(edge.data.target);
         });
-        const connectedLiterals = new Set(edges.filter(edge => edge.data.edgeKind === "datatype-property").map(edge => edge.data.target));
-        const connectedNodes = nodes.filter(node => node.data.kind !== "literal" || connectedLiterals.has(node.data.id));
+        const endpoints = new Set(edges.flatMap(edge => [edge.data.source, edge.data.target]));
+        const connectedNodes = nodes.filter(node => !["literal", "missing-endpoint"].includes(node.data.kind) || endpoints.has(node.data.id));
         return neighborhoodElements({ nodes: connectedNodes, edges }, focusId);
       }
 
@@ -11784,15 +11792,19 @@ PERFORMANCE OF THIS SOFTWARE.
         window.setTimeout(function () { cy.resize(); }, 0);
       }
 
+      function showGraphDetails(title, route, items) {
+        datatypeInspectorTitle.textContent = title;
+        datatypeInspectorRoute.textContent = route;
+        datatypeInspectorList.replaceChildren(...items);
+        datatypeInspector.hidden = false;
+        window.setTimeout(() => fitGraph(), 0);
+      }
+
       function showDatatypeInspector(edge) {
         const properties = edge.data("properties") || [];
-        if (!datatypeInspector || !datatypeInspectorTitle || !datatypeInspectorRoute || !datatypeInspectorList || !properties.length) {
-          return;
-        }
         const count = properties.length;
-        datatypeInspectorTitle.textContent = `${count} datatype ${count === 1 ? "property" : "properties"}`;
-        datatypeInspectorRoute.textContent = `${edge.source().data("label")} -> ${edge.target().data("label")}`;
-        datatypeInspectorList.replaceChildren(...properties.map(function (property) {
+        if (!count) return;
+        const items = properties.map(function (property) {
           const item = document.createElement("li");
           const link = document.createElement("a");
           const curie = document.createElement("small");
@@ -11802,11 +11814,21 @@ PERFORMANCE OF THIS SOFTWARE.
           link.appendChild(curie);
           item.appendChild(link);
           return item;
-        }));
-        datatypeInspector.hidden = false;
-        window.setTimeout(function () {
-          fitGraph();
-        }, 0);
+        });
+        showGraphDetails(`${count} datatype ${count === 1 ? "property" : "properties"}`,
+          `${edge.source().data("label")} -> ${edge.target().data("label")}`, items);
+      }
+
+      function showEnumeration(node) {
+        const values = node.data("oneOfValues");
+        const properties = node.connectedEdges().map(edge => edge.data("properties")?.map(p => p.title) || [edge.data("label")]).flat();
+        const items = values.map(value => {
+          const item = document.createElement("li");
+          item.className = "enumeration-value";
+          item.textContent = value;
+          return item;
+        });
+        showGraphDetails(`oneOf · ${values.length} values`, [...new Set(properties)].join(", "), items);
       }
 
       function safeFileName(extension) {
@@ -11840,6 +11862,13 @@ PERFORMANCE OF THIS SOFTWARE.
         return text.length <= maxLength ? text : `${text.slice(0, maxLength - 1)}...`;
       }
 
+      function exportRelationKeys() {
+        return [
+          {kind:"subClassOf", label:"rdfs:subClassOf", color:"#111111", dash:[]},
+          {kind:"rdf-property", label:"rdf:Property", color:"#426a92", dash:[8,3,2,3]}
+        ].filter(key => cy.edges(`[edgeKind = '${key.kind}']`).length);
+      }
+
       async function exportRaster(format) {
         positionEdgeLabels();
         fitGraph();
@@ -11847,10 +11876,10 @@ PERFORMANCE OF THIS SOFTWARE.
         const groups = datatypeLegendGroups();
         const ontologies = ontologyLegendEntries();
         const ontologyHeight = 44 + ontologies.length * 24;
-        const hasSubclass = cy.edges("[edgeKind = 'subClassOf']").length > 0;
-        const relationHeight = hasSubclass ? 36 : 0;
+        const relations = exportRelationKeys();
+        const relationHeight = 36 * relations.length;
         const options = { full: true, scale, bg: "#ffffff", output: "blob" };
-        if (!groups.length && !ontologies.length && !hasSubclass) {
+        if (!groups.length && !ontologies.length && !relations.length) {
           const graphOnly = format === "jpg" ? cy.jpg(options) : cy.png(options);
           downloadBlob(graphOnly, safeFileName(format));
           return;
@@ -11889,15 +11918,17 @@ PERFORMANCE OF THIS SOFTWARE.
         });
         context.fillStyle = "#0f4449";
         context.font = "600 16px system-ui, sans-serif";
-        if (hasSubclass) {
-          const y = ontologyHeight + 12;
-          context.strokeStyle = context.fillStyle = "#111111";
+        relations.forEach((key, index) => {
+          const y = ontologyHeight + 12 + 36 * index;
+          context.strokeStyle = context.fillStyle = key.color;
+          context.setLineDash(key.dash);
           context.lineWidth = 1.55;
           context.beginPath(); context.moveTo(legendX + 24, y); context.lineTo(legendX + 50, y); context.stroke();
           context.beginPath(); context.moveTo(legendX + 48, y - 4); context.lineTo(legendX + 55, y); context.lineTo(legendX + 48, y + 4); context.closePath(); context.fill();
           context.font = "12px system-ui, sans-serif";
-          context.fillText("rdfs:subClassOf", legendX + 66, y + 4);
-        }
+          context.fillText(key.label, legendX + 66, y + 4);
+        });
+        context.setLineDash([]);
         context.fillStyle = "#0f4449";
         context.font = "600 16px system-ui, sans-serif";
         if (groups.length) context.fillText("Datatype properties", legendX + 24, ontologyHeight + relationHeight + 30);
@@ -11954,10 +11985,10 @@ PERFORMANCE OF THIS SOFTWARE.
         const groups = datatypeLegendGroups();
         const ontologies = ontologyLegendEntries();
         const ontologyHeight = ontologies.length ? 44 + ontologies.length * 24 : 0;
-        const hasSubclass = cy.edges("[edgeKind = 'subClassOf']").length > 0;
-        const relationHeight = hasSubclass ? 36 : 0;
+        const relations = exportRelationKeys();
+        const relationHeight = 36 * relations.length;
         const graphWidth = Math.max(bounds.w + padding * 2, 640);
-        const legendWidth = groups.length || ontologies.length || hasSubclass ? 380 : 0;
+        const legendWidth = groups.length || ontologies.length || relations.length ? 380 : 0;
         const legendHeight = 54 + ontologyHeight + relationHeight + groups.reduce(function (height, group) {
           return height + 38 + group.properties.length * 18;
         }, 0);
@@ -11978,8 +12009,9 @@ PERFORMANCE OF THIS SOFTWARE.
           const y1 = source.y + offsetY;
           const x2 = target.x + offsetX;
           const y2 = target.y + offsetY;
-          const stroke = edgeKind === "datatype-property" ? "#66898c" : edgeKind === "object-property" ? "#0f4449" : "#111111";
-          const dash = edgeKind === "object-property" ? " stroke-dasharray=\"7 5\"" : edgeKind === "datatype-property" ? " stroke-dasharray=\"2 5\"" : "";
+          const stroke = edge.style("line-color");
+          const dashPattern = {"object-property":"7 5", "datatype-property":"2 5", "rdf-property":"8 3 2 3"}[edgeKind];
+          const dash = dashPattern ? ` stroke-dasharray="${dashPattern}"` : "";
           const marker = edge.data("arrow") === "none" || edgeKind === "equivalent-class" || edgeKind === "equivalent-class-parallel" ? "" : " marker-end=\"url(#arrow)\"";
           const placement = edgeLabelPositions.get(edge.id());
           const labelX = placement?.x ?? (x1 + x2) / 2;
@@ -12021,8 +12053,10 @@ PERFORMANCE OF THIS SOFTWARE.
           const y = minY + 54 + index * 24;
           return `<rect x="${legendX + 24}" y="${y - 10}" width="12" height="12" fill="${item.color}"/><text x="${legendX + 44}" y="${y}" font-family="system-ui, sans-serif" font-size="12" fill="#202124">${xmlEscape(shortened(item.label))}</text>`;
         }).join("");
-        const relationY = minY + ontologyHeight + 12;
-        const relationSvg = hasSubclass ? `<path d="M${legendX + 24} ${relationY}h26" fill="none" stroke="#111" stroke-width="1.55"/><path d="M${legendX + 48} ${relationY - 4}l7 4l-7 4Z" fill="#111"/><text x="${legendX + 66}" y="${relationY + 4}" font-family="system-ui, sans-serif" font-size="12" fill="#202124">rdfs:subClassOf</text>` : "";
+        const relationSvg = relations.map((key, index) => {
+          const y = minY + ontologyHeight + 12 + 36 * index;
+          return `<path d="M${legendX + 24} ${y}h26" fill="none" stroke="${key.color}" stroke-width="1.55" stroke-dasharray="${key.dash.join(' ') || 'none'}"/><path d="M${legendX + 48} ${y - 4}l7 4l-7 4Z" fill="${key.color}"/><text x="${legendX + 66}" y="${y + 4}" font-family="system-ui, sans-serif" font-size="12" fill="#202124">${key.label}</text>`;
+        }).join("");
         const ontologyTitle = relationSvg + (ontologies.length ? `<text x="${legendX + 24}" y="${minY + 30}" font-family="system-ui, sans-serif" font-size="16" fill="#0f4449">Ontologies</text>` : "");
         const legendSvg = groups.length ? `<line x1="${legendX}" y1="${minY}" x2="${legendX}" y2="${minY + height}" stroke="#d8e0e1"/><text x="${legendX + 24}" y="${minY + ontologyHeight + relationHeight + 30}" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#0f4449">Datatype properties</text>${groups.map(function (group) {
           const routeY = legendY;
@@ -12089,6 +12123,15 @@ PERFORMANCE OF THIS SOFTWARE.
       cy.on("mouseout", "edge", () => { container.removeAttribute("title"); });
       cy.on("tap", "edge[edgeKind = 'datatype-property']", function (event) {
         showDatatypeInspector(event.target);
+      });
+      cy.on("tap", "node[oneOfValues]", event => showEnumeration(event.target));
+      cy.on("mouseover", "node[oneOfValues]", function (event) {
+        container.title = `Show all ${event.target.data("oneOfValues").length} values`;
+        container.style.cursor = "pointer";
+      });
+      cy.on("mouseout", "node[oneOfValues]", function () {
+        container.removeAttribute("title");
+        container.style.cursor = "default";
       });
       cy.on("mouseover", "edge[edgeKind = 'datatype-property']", function () {
         container.style.cursor = "pointer";

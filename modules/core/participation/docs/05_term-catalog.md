@@ -45,7 +45,7 @@ The IRIs are established by module and dataset metadata and machine-readable art
 Reused namespaces:
 
 ```text
-conx-agent: https://www.construct-x.org/ontology/agent#
+conx-agent: https://w3id.org/constructx/agent#
 skos:       http://www.w3.org/2004/02/skos/core#
 xsd:        http://www.w3.org/2001/XMLSchema#
 ```

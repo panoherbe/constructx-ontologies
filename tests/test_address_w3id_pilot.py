@@ -1,5 +1,6 @@
 from pathlib import Path
 
+import pytest
 import yaml
 from bs4 import BeautifulSoup
 from pyshacl import validate
@@ -41,14 +42,24 @@ def test_active_address_identifiers_and_validation() -> None:
             assert any(str(path).startswith(str(ADDRESS)) for path in report.objects(None, SH.resultPath))
 
 
-def test_public_files_and_html_download_match_the_active_manifest() -> None:
-    artifacts = yaml.safe_load((MODULE / "module.yaml").read_text(encoding="utf-8"))["artifacts"]
-    assert (MODULE / "ontology/ontology.ttl").read_bytes() == (MODULE / artifacts["ontology"]).read_bytes()
-    assert (MODULE / "shapes/core.ttl").read_bytes() == (MODULE / artifacts["core_shapes"]).read_bytes()
-    page = MODULE / artifacts["html_documentation"]
+@pytest.mark.parametrize(("slug", "anchor"), [
+    ("address", "Address"), ("agent", "Agent"),
+])
+def test_public_files_and_html_download_match_the_active_manifest(slug: str, anchor: str) -> None:
+    module = MODULE.parent / slug
+    metadata = yaml.safe_load((module / "module.yaml").read_text(encoding="utf-8"))
+    assert metadata["ontology_iri"] == f"https://w3id.org/constructx/{slug}"
+    artifacts = metadata["artifacts"]
+    ontology = module / artifacts["ontology"]
+    assert (module / "ontology/ontology.ttl").read_bytes() == ontology.read_bytes()
+    shapes = module / "shapes/core.ttl"
+    if artifacts["core_shapes"]:
+        assert shapes.read_bytes() == (module / artifacts["core_shapes"]).read_bytes()
+    else:
+        assert not shapes.exists()
+    page = module / artifacts["html_documentation"]
     html = BeautifulSoup(page.read_bytes(), "html.parser")
-    assert html.find(id="Address") is not None
-    ontology = MODULE / artifacts["ontology"]
+    assert html.find(id=anchor) is not None
     download = html.find("a", href=f"downloads/{ontology.name}")
     assert download is not None
     assert (page.parent / download["href"]).read_bytes() == ontology.read_bytes()

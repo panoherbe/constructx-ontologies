@@ -79,7 +79,7 @@ Das Modul Agent besitzt bewusst kein eigenes Core Shape. Für die reine Oberklas
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
 | Version | `0.1.0` |
-| Ontologie-IRI | `https://www.construct-x.org/ontology/agent` |
+| Ontologie-IRI | `https://w3id.org/constructx/agent` |
 | Präfix | `conx-agent` |
 | Core Shape | Nicht erforderlich |
 

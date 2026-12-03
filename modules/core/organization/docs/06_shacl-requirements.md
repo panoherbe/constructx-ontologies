@@ -519,7 +519,7 @@ No new `conx-org:homepage` property is provided in either the shape or the T-Box
 The following prefixes apply to all examples in this document:
 
 ```turtle
-@prefix conx-agent: <https://www.construct-x.org/ontology/agent#> .
+@prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-person: <https://www.construct-x.org/ontology/person#> .
 @prefix conx-org: <https://www.construct-x.org/ontology/organization#> .
 @prefix conx-addr: <https://w3id.org/constructx/address#> .

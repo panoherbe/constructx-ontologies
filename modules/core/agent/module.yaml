@@ -4,9 +4,9 @@ type: core
 status: draft
 version: 0.1.0
 
-ontology_iri: https://www.construct-x.org/ontology/agent
-version_iri: https://www.construct-x.org/ontology/agent/0.1.0
-namespace: https://www.construct-x.org/ontology/agent#
+ontology_iri: https://w3id.org/constructx/agent
+version_iri: https://w3id.org/constructx/agent/0.1.0
+namespace: https://w3id.org/constructx/agent#
 preferred_namespace_prefix: conx-agent
 created: 2026-08-25
 license: https://creativecommons.org/licenses/by/4.0/

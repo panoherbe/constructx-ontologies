@@ -25,9 +25,9 @@ Prefix:       conx-person
 ### Agent Ontology
 
 ```text
-Ontology IRI: https://www.construct-x.org/ontology/agent
-Version IRI:  https://www.construct-x.org/ontology/agent/0.1.0
-Namespace:    https://www.construct-x.org/ontology/agent#
+Ontology IRI: https://w3id.org/constructx/agent
+Version IRI:  https://w3id.org/constructx/agent/0.1.0
+Namespace:    https://w3id.org/constructx/agent#
 Prefix:       conx-agent
 ```
 

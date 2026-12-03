@@ -2,7 +2,7 @@
 
 **Status:** Confirmed through domain review and implemented  
 **Version:** 0.1.0  
-**As of:** 3 September 2026  
+**As of:** 1 December 2026\
 **Scope:** `core/agent`
 
 ## 1. Overview
@@ -31,9 +31,10 @@ The easiest starting point is the [Conceptual Model](03_concept-model.md).
 
 ## 4. Technical Artifacts
 
-- T-Box: `../ontology/conx-agent.ttl`
-- Core Shapes: Not required
-- HTML documentation: `agent.html`
+The [Agent class](agent.html#Agent) has the IRI `https://w3id.org/constructx/agent#Agent`.
+Person and Organization use it as their common superclass. The
+[Turtle publication copy](../ontology/ontology.ttl) is generated from the
+[ontology source](../ontology/conx-agent.ttl). Agent has no separate SHACL graph.
 
 ## 5. Examples and Tests
 

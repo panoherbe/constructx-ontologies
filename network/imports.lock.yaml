@@ -215,9 +215,9 @@ dependencies:
     used_terms:
     - gx:NUTS2Region
   conx_agent:
-    ontology_iri: https://www.construct-x.org/ontology/agent
-    version_iri: https://www.construct-x.org/ontology/agent/0.1.0
-    namespace: https://www.construct-x.org/ontology/agent#
+    ontology_iri: https://w3id.org/constructx/agent
+    version_iri: https://w3id.org/constructx/agent/0.1.0
+    namespace: https://w3id.org/constructx/agent#
     tested_version: 0.1.0
     status: referenced-not-imported
     resolution: modules/core/agent/module.yaml

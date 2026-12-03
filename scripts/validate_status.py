@@ -32,7 +32,7 @@ SHAPE_DEPENDENCIES = (
 ONTOLOGY_DEPENDENCIES = (
     ("modules/core/status/ontology/conx-status.ttl", STATUS_ONTOLOGY),
     ("modules/core/agent/ontology/conx-agent.ttl",
-     "https://www.construct-x.org/ontology/agent"),
+     "https://w3id.org/constructx/agent"),
     ("modules/core/vso/ontology/conx-vso.ttl",
      "https://www.construct-x.org/ontology/vso"),
 )

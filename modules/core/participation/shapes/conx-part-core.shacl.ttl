@@ -1,7 +1,7 @@
 # baseURI: https://www.construct-x.org/shapes/participation/core
 # prefix: conx-part-sh
 
-@prefix conx-agent: <https://www.construct-x.org/ontology/agent#> .
+@prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-part: <https://www.construct-x.org/ontology/participation#> .
 @prefix conx-part-sh: <https://www.construct-x.org/shapes/participation/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .

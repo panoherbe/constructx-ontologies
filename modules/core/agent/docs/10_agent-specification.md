@@ -23,9 +23,9 @@ The class is not defined as `conx-person:Agent`. Otherwise, the Organization mod
 ## 3. Public IRIs
 
 ```text
-Ontology IRI: https://www.construct-x.org/ontology/agent
-Version IRI:  https://www.construct-x.org/ontology/agent/0.1.0
-Namespace:    https://www.construct-x.org/ontology/agent#
+Ontology IRI: https://w3id.org/constructx/agent
+Version IRI:  https://w3id.org/constructx/agent/0.1.0
+Namespace:    https://w3id.org/constructx/agent#
 Prefix:       conx-agent
 ```
 
@@ -182,7 +182,7 @@ The Agent module therefore has no dedicated shape artifact in version `0.1.0`.
 ## 12. Conceptual Example
 
 ```turtle
-@prefix conx-agent: <https://www.construct-x.org/ontology/agent#> .
+@prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-person: <https://www.construct-x.org/ontology/person#> .
 @prefix ex: <https://example.org/id/> .
 

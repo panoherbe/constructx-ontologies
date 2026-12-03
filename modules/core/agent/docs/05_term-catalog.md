@@ -11,7 +11,7 @@ The catalog documents the deliberately minimal set of public terms.
 
 ## 2. Namespace
 
-`https://www.construct-x.org/ontology/agent#` with the prefix `conx-agent`.
+`https://w3id.org/constructx/agent#` with the prefix `conx-agent`.
 
 ## 3. Classes
 

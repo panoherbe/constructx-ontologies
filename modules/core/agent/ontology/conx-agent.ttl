@@ -1,7 +1,7 @@
-# baseURI: https://www.construct-x.org/ontology/agent
+# baseURI: https://w3id.org/constructx/agent
 # prefix: conx-agent
 
-@prefix conx-agent: <https://www.construct-x.org/ontology/agent#> .
+@prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -10,7 +10,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/ontology/agent>
+<https://w3id.org/constructx/agent>
   a owl:Ontology ;
   dcterms:bibliographicCitation "Construct-X Agent Ontology, version 0.1.0"@en ;
   dcterms:bibliographicCitation "Construct-X Agent-Ontologie, Version 0.1.0"@de ;
@@ -36,8 +36,8 @@
   dcterms:title "Construct-X Agent Ontology"@en ;
   dcterms:title "Construct-X Agent-Ontologie"@de ;
   vann:preferredNamespacePrefix "conx-agent" ;
-  vann:preferredNamespaceUri "https://www.construct-x.org/ontology/agent#" ;
-  owl:versionIRI <https://www.construct-x.org/ontology/agent/0.1.0> ;
+  vann:preferredNamespaceUri "https://w3id.org/constructx/agent#" ;
+  owl:versionIRI <https://w3id.org/constructx/agent/0.1.0> ;
   owl:versionInfo "0.1.0" ;
 .
 

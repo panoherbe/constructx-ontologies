@@ -9,7 +9,7 @@ MODULE_ROOT = ROOT / "modules/core/participation"
 ONTOLOGY_FILE = MODULE_ROOT / "ontology/conx-part.ttl"
 ONTOLOGY_IRI = URIRef("https://www.construct-x.org/ontology/participation")
 CONX_PART = Namespace("https://www.construct-x.org/ontology/participation#")
-CONX_AGENT = Namespace("https://www.construct-x.org/ontology/agent#")
+CONX_AGENT = Namespace("https://w3id.org/constructx/agent#")
 SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
 
 

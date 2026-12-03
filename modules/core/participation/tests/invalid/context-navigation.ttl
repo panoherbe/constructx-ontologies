@@ -1,6 +1,6 @@
 @prefix ex: <https://example.org/participation-navigation/> .
 @prefix part: <https://www.construct-x.org/ontology/participation#> .
-@prefix agent: <https://www.construct-x.org/ontology/agent#> .
+@prefix agent: <https://w3id.org/constructx/agent#> .
 @prefix role: <https://www.construct-x.org/vocab/participation-role#> .
 
 # Wrong target and a participation belonging to a different context.

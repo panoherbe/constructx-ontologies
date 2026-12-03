@@ -7,8 +7,8 @@ from rdflib import Graph, Namespace, OWL, RDF, RDFS, URIRef
 ROOT = Path(__file__).resolve().parents[1]
 MODULE_ROOT = ROOT / "modules/core/agent"
 ONTOLOGY_FILE = MODULE_ROOT / "ontology/conx-agent.ttl"
-ONTOLOGY_IRI = URIRef("https://www.construct-x.org/ontology/agent")
-CONX_AGENT = Namespace("https://www.construct-x.org/ontology/agent#")
+ONTOLOGY_IRI = URIRef("https://w3id.org/constructx/agent")
+CONX_AGENT = Namespace("https://w3id.org/constructx/agent#")
 FOAF = Namespace("http://xmlns.com/foaf/0.1/")
 SEMIC_AGENT = URIRef("http://data.europa.eu/m8g/Agent")
 
