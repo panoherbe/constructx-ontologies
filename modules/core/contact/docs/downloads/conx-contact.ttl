@@ -1,8 +1,8 @@
-# baseURI: https://www.construct-x.org/ontology/contact
+# baseURI: https://w3id.org/constructx/contact
 # prefix: conx-contact
 
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
-@prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
+@prefix conx-contact: <https://w3id.org/constructx/contact#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -13,7 +13,7 @@
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/ontology/contact>
+<https://w3id.org/constructx/contact>
   a owl:Ontology ;
   dcterms:bibliographicCitation "Construct-X Contact Ontology, version 0.2.0"@en ;
   dcterms:bibliographicCitation "Construct-X Kontaktontologie, Version 0.2.0"@de ;
@@ -40,8 +40,8 @@
   dcterms:title "Construct-X Contact Ontology"@en ;
   dcterms:title "Construct-X Kontaktontologie"@de ;
   vann:preferredNamespacePrefix "conx-contact" ;
-  vann:preferredNamespaceUri "https://www.construct-x.org/ontology/contact#" ;
-  owl:versionIRI <https://www.construct-x.org/ontology/contact/0.2.0> ;
+  vann:preferredNamespaceUri "https://w3id.org/constructx/contact#" ;
+  owl:versionIRI <https://w3id.org/constructx/contact/0.2.0> ;
   owl:versionInfo "0.2.0" ;
 .
 

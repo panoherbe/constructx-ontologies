@@ -14,9 +14,9 @@ This catalog describes the local terms of Contact T-Box 0.2.0 and the associated
 ### Contact Ontology
 
 ```text
-Ontology IRI: https://www.construct-x.org/ontology/contact
-Version IRI:  https://www.construct-x.org/ontology/contact/0.2.0
-Namespace:    https://www.construct-x.org/ontology/contact#
+Ontology IRI: https://w3id.org/constructx/contact
+Version IRI:  https://w3id.org/constructx/contact/0.2.0
+Namespace:    https://w3id.org/constructx/contact#
 Prefix:       conx-contact
 ```
 
@@ -329,7 +329,7 @@ The platform vocabulary should not be considered exhaustive.
 ## 7. Compact Target Example
 
 ```turtle
-@prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
+@prefix conx-contact: <https://w3id.org/constructx/contact#> .
 @prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .
 @prefix contact-purpose: <https://www.construct-x.org/vocab/contact-purpose#> .
 @prefix contact-usage: <https://www.construct-x.org/vocab/contact-usage#> .

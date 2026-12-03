@@ -82,7 +82,7 @@ Postalische Kontaktmethoden verweisen auf `core/address`. Kanal, Nutzung, Zweck 
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
 | Version | `0.2.0` |
-| Ontologie-IRI | `https://www.construct-x.org/ontology/contact` |
+| Ontologie-IRI | `https://w3id.org/constructx/contact` |
 | Präfix | `conx-contact` |
 
 - [Ontologie](../ontology/conx-contact.ttl)

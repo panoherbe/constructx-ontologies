@@ -9,9 +9,9 @@ The Contact Core Shapes validate the general, use-case-independent data contract
 
 ```text
 Shape graph: modules/core/contact/shapes/conx-contact-core.shacl.ttl
-Shape IRI:   https://www.construct-x.org/shapes/contact/core
-Version IRI: https://www.construct-x.org/shapes/contact/core/0.3.0
-Namespace:   https://www.construct-x.org/shapes/contact/core#
+Shape IRI:   https://w3id.org/constructx/shapes/contact/core
+Version IRI: https://w3id.org/constructx/shapes/contact/core/0.3.0
+Namespace:   https://w3id.org/constructx/shapes/contact/core#
 Version:     0.3.0
 ```
 

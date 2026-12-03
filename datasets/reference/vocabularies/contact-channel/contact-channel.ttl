@@ -1,7 +1,7 @@
 # baseURI: https://www.construct-x.org/vocab/contact-channel
 # prefix: contact-channel
 
-@prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
+@prefix conx-contact: <https://w3id.org/constructx/contact#> .
 @prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .

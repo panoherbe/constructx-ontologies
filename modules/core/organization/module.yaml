@@ -55,9 +55,9 @@ dependencies:
       - conx-addr:hasLocationRole
   - id: contact
     relation: referenced-not-imported
-    ontology_iri: https://www.construct-x.org/ontology/contact
-    version_iri: https://www.construct-x.org/ontology/contact/0.2.0
-    namespace: https://www.construct-x.org/ontology/contact#
+    ontology_iri: https://w3id.org/constructx/contact
+    version_iri: https://w3id.org/constructx/contact/0.2.0
+    namespace: https://w3id.org/constructx/contact#
     used_terms:
       - conx-contact:hasContactPoint
   - id: address-roles

@@ -1,9 +1,9 @@
-# baseURI: https://www.construct-x.org/shapes/contact/core
+# baseURI: https://w3id.org/constructx/shapes/contact/core
 # prefix: conx-contact-sh
 
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
-@prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
-@prefix conx-contact-sh: <https://www.construct-x.org/shapes/contact/core#> .
+@prefix conx-contact: <https://w3id.org/constructx/contact#> .
+@prefix conx-contact-sh: <https://w3id.org/constructx/shapes/contact/core#> .
 @prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .
 @prefix contact-platform: <https://www.construct-x.org/vocab/contact-platform#> .
 @prefix contact-purpose: <https://www.construct-x.org/vocab/contact-purpose#> .
@@ -16,7 +16,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/shapes/contact/core>
+<https://w3id.org/constructx/shapes/contact/core>
   a owl:Ontology ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-08-27"^^xsd:date ;
@@ -37,7 +37,7 @@
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Contact Core Shapes"@de ;
   dcterms:title "Construct-X Contact Core Shapes"@en ;
-  owl:versionIRI <https://www.construct-x.org/shapes/contact/core/0.3.0> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/contact/core/0.3.0> ;
   owl:versionInfo "0.3.0" ;
 .
 

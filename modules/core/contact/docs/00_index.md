@@ -2,7 +2,7 @@
 
 **Status:** Confirmed through domain review and implemented  
 **Version:** 0.2.0  
-**As of:** 19 November 2026  
+**As of:** 1 December 2026\
 **Scope:** `core/contact`
 
 ## 1. Overview
@@ -31,9 +31,11 @@ The easiest starting point is the [Conceptual Model](03_concept-model.md).
 
 ## 4. Technical Artifacts
 
-- T-Box: `../ontology/conx-contact.ttl`
-- Core Shapes: `../shapes/conx-contact-core.shacl.ttl`
-- HTML documentation: `contact.html`
+The [ContactPoint class](contact.html#ContactPoint) has the IRI
+`https://w3id.org/constructx/contact#ContactPoint`. An accounting desk with
+an email address is one example. The [Turtle ontology](../ontology/ontology.ttl)
+is generated from the [ontology source](../ontology/conx-contact.ttl), and the
+[Core SHACL graph](../shapes/core.ttl) from its [shape source](../shapes/conx-contact-core.shacl.ttl).
 
 ## 5. Examples and Tests
 

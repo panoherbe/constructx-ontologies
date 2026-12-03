@@ -20,10 +20,10 @@ REFERENCE_FILES = (
     ROOT / "datasets/reference/vocabularies/address-roles/address-roles.ttl",
 )
 
-CONX_CONTACT = Namespace("https://www.construct-x.org/ontology/contact#")
-CONX_CONTACT_SH = Namespace("https://www.construct-x.org/shapes/contact/core#")
+CONX_CONTACT = Namespace("https://w3id.org/constructx/contact#")
+CONX_CONTACT_SH = Namespace("https://w3id.org/constructx/shapes/contact/core#")
 SH = Namespace("http://www.w3.org/ns/shacl#")
-SHAPE_GRAPH_IRI = URIRef("https://www.construct-x.org/shapes/contact/core")
+SHAPE_GRAPH_IRI = URIRef("https://w3id.org/constructx/shapes/contact/core")
 
 
 def load_graph(path: Path) -> Graph:
@@ -70,7 +70,7 @@ def test_contact_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/shapes/contact/core/0.3.0")
+        URIRef("https://w3id.org/constructx/shapes/contact/core/0.3.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
         Literal("0.3.0")

@@ -15,8 +15,8 @@ publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-9
 dependencies:
   - id: contact
     version: 0.2.0
-    ontology_iri: https://www.construct-x.org/ontology/contact
-    version_iri: https://www.construct-x.org/ontology/contact/0.2.0
+    ontology_iri: https://w3id.org/constructx/contact
+    version_iri: https://w3id.org/constructx/contact/0.2.0
 
 artifacts:
   data: contact-platform.ttl

@@ -8,8 +8,8 @@ from rdflib.collection import Collection
 ROOT = Path(__file__).resolve().parents[1]
 MODULE_ROOT = ROOT / "modules/core/contact"
 ONTOLOGY_FILE = MODULE_ROOT / "ontology/conx-contact.ttl"
-ONTOLOGY_IRI = URIRef("https://www.construct-x.org/ontology/contact")
-CONX_CONTACT = Namespace("https://www.construct-x.org/ontology/contact#")
+ONTOLOGY_IRI = URIRef("https://w3id.org/constructx/contact")
+CONX_CONTACT = Namespace("https://w3id.org/constructx/contact#")
 CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
 SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
 
@@ -142,9 +142,9 @@ def test_contact_module_metadata_registers_core_shapes_and_dependencies() -> Non
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-contact-core.shacl.ttl"
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
-        "graph_iri": "https://www.construct-x.org/shapes/contact/core",
-        "version_iri": "https://www.construct-x.org/shapes/contact/core/0.3.0",
-        "namespace": "https://www.construct-x.org/shapes/contact/core#",
+        "graph_iri": "https://w3id.org/constructx/shapes/contact/core",
+        "version_iri": "https://w3id.org/constructx/shapes/contact/core/0.3.0",
+        "namespace": "https://w3id.org/constructx/shapes/contact/core#",
         "version": "0.3.0",
         "artifact": "shapes/conx-contact-core.shacl.ttl",
     }

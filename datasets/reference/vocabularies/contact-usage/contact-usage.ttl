@@ -1,7 +1,7 @@
 # baseURI: https://www.construct-x.org/vocab/contact-usage
 # prefix: contact-usage
 
-@prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
+@prefix conx-contact: <https://w3id.org/constructx/contact#> .
 @prefix contact-usage: <https://www.construct-x.org/vocab/contact-usage#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .

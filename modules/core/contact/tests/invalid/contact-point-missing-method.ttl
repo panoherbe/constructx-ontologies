@@ -1,4 +1,4 @@
-@prefix conx-contact: <https://www.construct-x.org/ontology/contact#> .
+@prefix conx-contact: <https://w3id.org/constructx/contact#> .
 @prefix contact-usage: <https://www.construct-x.org/vocab/contact-usage#> .
 @prefix ex: <https://example.org/id/> .
 

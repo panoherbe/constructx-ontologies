@@ -6,7 +6,7 @@ from rdflib import Graph, Literal, Namespace, OWL, RDF, SKOS, URIRef
 
 ROOT = Path(__file__).resolve().parents[1]
 VOCABULARY_ROOT = ROOT / "datasets/reference/vocabularies"
-CONX_CONTACT = Namespace("https://www.construct-x.org/ontology/contact#")
+CONX_CONTACT = Namespace("https://w3id.org/constructx/contact#")
 CONTACT_CHANNEL = Namespace("https://www.construct-x.org/vocab/contact-channel#")
 CONTACT_USAGE = Namespace("https://www.construct-x.org/vocab/contact-usage#")
 CONTACT_PURPOSE = Namespace("https://www.construct-x.org/vocab/contact-purpose#")
