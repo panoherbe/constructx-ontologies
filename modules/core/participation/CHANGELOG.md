@@ -1,5 +1,9 @@
 # Changelog
 
+## Namespace migration · 4 December 2026
+
+- Publish [ontology 0.3.0](versions/0.3.0/ontology.ttl) and [Core shapes 0.3.0](versions/0.3.0/shapes/core.ttl) under `https://w3id.org/constructx/participation`.
+
 ## 0.3.0 - 2026-11-19
 
 - Rename `participant`, `role`, and `context` to `hasParticipant`, `hasRole`, and `hasContext`. Migrate these predicates in RDF data and queries. `hasParticipation` is now the inverse of `hasContext`.

@@ -21,10 +21,10 @@ ROLE_VOCABULARY_FILE = (
 VALID_DIR = MODULE_DIR / "tests/valid"
 INVALID_DIR = MODULE_DIR / "tests/invalid"
 
-CONX_PART = Namespace("https://www.construct-x.org/ontology/participation#")
-CONX_PART_SH = Namespace("https://www.construct-x.org/shapes/participation/core#")
+CONX_PART = Namespace("https://w3id.org/constructx/participation#")
+CONX_PART_SH = Namespace("https://w3id.org/constructx/shapes/participation/core#")
 SH = Namespace("http://www.w3.org/ns/shacl#")
-SHAPE_GRAPH_IRI = URIRef("https://www.construct-x.org/shapes/participation/core")
+SHAPE_GRAPH_IRI = URIRef("https://w3id.org/constructx/shapes/participation/core")
 EXPECTED_ERROR_IDS = {
     "PART-001",
     "PART-002",
@@ -102,7 +102,7 @@ def test_participation_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/shapes/participation/core/0.3.0")
+        URIRef("https://w3id.org/constructx/shapes/participation/core/0.3.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
         Literal("0.3.0")

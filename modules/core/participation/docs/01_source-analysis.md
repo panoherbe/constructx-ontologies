@@ -5,7 +5,7 @@
 **As of:** 19 November 2026  
 **Research cutoff date:** 27 August 2026  
 **Scope:** `core/participation`  
-**Implementation status:** T-Box and Core Shapes 0.3.0; role vocabulary unchanged at 0.1.0
+**Implementation status:** T-Box and Core Shapes 0.3.0; role vocabulary 0.2.1
 
 ## 1. Purpose and Method
 
@@ -444,7 +444,7 @@ The boundary with `core/organization:Membership` is particularly important:
 | Role class | Local `Role` as a subclass of `skos:Concept` |
 | Concept Scheme | No universal requirement for every role value; Construct-X vocabularies are maintained as Concept Schemes |
 | Role representation | Roles are individuals rather than role classes |
-| Initial vocabulary | Separate MVP artifact with `ClientRole`, `ContractorRole`, `SupplierRole`, `ArchitectRole`, and `EngineerRole`; further roles originate in the respective domain modules |
+| Initial vocabulary | Separate MVP artifact with `CommissioningPartyRole`, `ContractorRole`, `SupplierRole`, `ArchitectRole`, and `EngineerRole`; further roles originate in the respective domain modules |
 | Time | Optional start and end dates of validity |
 | Membership | Remains separate from Participation |
 | Alignments | No external equivalence assertions or alignment axioms in the MVP |

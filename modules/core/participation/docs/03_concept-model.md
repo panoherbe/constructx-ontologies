@@ -82,7 +82,7 @@ Multiple Agents are not grouped in one Participation. If multiple Agents act joi
 
 The local class `Role` is a subclass of `skos:Concept`. Its instances are controlled role values:
 
-- `ClientRole`
+- `CommissioningPartyRole`
 - `ContractorRole`
 - `SupplierRole`
 - `ArchitectRole`
@@ -204,10 +204,10 @@ Origin, evidence, provenance, power of attorney, and authorization are neither m
 
 ## 14. Overall Conceptual Example
 
-The example uses Participation 0.3.0 and the unchanged role vocabulary 0.1.0:
+The example uses Participation 0.3.0 and the role vocabulary 0.2.1:
 
 ```turtle
-@prefix conx-part: <https://www.construct-x.org/ontology/participation#> .
+@prefix conx-part: <https://w3id.org/constructx/participation#> .
 @prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix ex: <https://example.org/id/> .
@@ -244,6 +244,6 @@ The same company holds two different roles in the same contract. Two Participati
 8. Membership remains an independent organizational concept.
 9. There are no role-specific shortcut properties in the core and no external alignment axioms. Domain modules may specialize `hasParticipation` by role.
 10. Origin, evidence, status, provenance, power of attorney, and authorization are excluded.
-11. A minimal role vocabulary with the approved roles `ClientRole`, `ContractorRole`, `SupplierRole`, `ArchitectRole`, and `EngineerRole` is provided separately from the T-Box.
+11. A minimal role vocabulary with the approved roles `CommissioningPartyRole`, `ContractorRole`, `SupplierRole`, `ArchitectRole`, and `EngineerRole` is provided separately from the T-Box.
 12. Cardinality, date ordering, and uniqueness are implemented in SHACL rather than strict OWL cardinalities.
 13. Further roles are derived during development of the responsible domain module rather than incorporated into the core preemptively.

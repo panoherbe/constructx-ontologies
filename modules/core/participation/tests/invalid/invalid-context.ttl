@@ -1,5 +1,5 @@
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-part: <https://www.construct-x.org/ontology/participation#> .
+@prefix conx-part: <https://w3id.org/constructx/participation#> .
 @prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .
 @prefix ex: <https://example.org/id/> .
 
@@ -8,7 +8,7 @@ ex:agent-a a conx-agent:Agent .
 ex:multiple-contexts
   a conx-part:Participation ;
   conx-part:hasParticipant ex:agent-a ;
-  conx-part:hasRole part-role:ClientRole ;
+  conx-part:hasRole part-role:CommissioningPartyRole ;
   conx-part:hasContext ex:context-a, ex:context-b ;
 .
 

@@ -80,7 +80,7 @@ Jede Participation benötigt genau einen Agenten, eine Rolle und einen Kontext. 
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
 | Version | `0.3.0` |
-| Ontologie-IRI | `https://www.construct-x.org/ontology/participation` |
+| Ontologie-IRI | `https://w3id.org/constructx/participation` |
 | Präfix | `conx-part` |
 
 - [Ontologie](../ontology/conx-part.ttl)

@@ -89,7 +89,7 @@ The Participation T-Box defines only the general class `Role` as a subclass of `
 
 The minimal `participation-role` vocabulary contains only:
 
-- `ClientRole`,
+- `CommissioningPartyRole`,
 - `ContractorRole`,
 - `SupplierRole`,
 - `ArchitectRole`,

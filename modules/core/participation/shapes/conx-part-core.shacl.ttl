@@ -1,16 +1,16 @@
-# baseURI: https://www.construct-x.org/shapes/participation/core
+# baseURI: https://w3id.org/constructx/shapes/participation/core
 # prefix: conx-part-sh
 
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-part: <https://www.construct-x.org/ontology/participation#> .
-@prefix conx-part-sh: <https://www.construct-x.org/shapes/participation/core#> .
+@prefix conx-part: <https://w3id.org/constructx/participation#> .
+@prefix conx-part-sh: <https://w3id.org/constructx/shapes/participation/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix schema: <https://schema.org/> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/shapes/participation/core>
+<https://w3id.org/constructx/shapes/participation/core>
   a owl:Ontology ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-08-27"^^xsd:date ;
@@ -27,11 +27,11 @@
   dcterms:description "Validierungsregeln fuer die allgemeinen, anwendungsfallunabhaengigen Vertraege der Construct-X Participation-Ontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Participation Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-11-19"^^xsd:date ;
+  dcterms:modified "2026-12-04"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Participation Core Shapes"@de ;
   dcterms:title "Construct-X Participation Core Shapes"@en ;
-  owl:versionIRI <https://www.construct-x.org/shapes/participation/core/0.3.0> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/participation/core/0.3.0> ;
   owl:versionInfo "0.3.0" ;
 .
 
@@ -87,13 +87,13 @@ conx-part-sh:ParticipationShape
       sh:select """
         SELECT DISTINCT $this
         WHERE {
-          $this <https://www.construct-x.org/ontology/participation#hasParticipant> ?agent ;
-                <https://www.construct-x.org/ontology/participation#hasRole> ?role ;
-                <https://www.construct-x.org/ontology/participation#hasContext> ?context .
-          ?other a <https://www.construct-x.org/ontology/participation#Participation> ;
-                 <https://www.construct-x.org/ontology/participation#hasParticipant> ?agent ;
-                 <https://www.construct-x.org/ontology/participation#hasRole> ?role ;
-                 <https://www.construct-x.org/ontology/participation#hasContext> ?context .
+          $this <https://w3id.org/constructx/participation#hasParticipant> ?agent ;
+                <https://w3id.org/constructx/participation#hasRole> ?role ;
+                <https://w3id.org/constructx/participation#hasContext> ?context .
+          ?other a <https://w3id.org/constructx/participation#Participation> ;
+                 <https://w3id.org/constructx/participation#hasParticipant> ?agent ;
+                 <https://w3id.org/constructx/participation#hasRole> ?role ;
+                 <https://w3id.org/constructx/participation#hasContext> ?context .
           FILTER (?other != $this)
           FILTER (STR(?other) < STR($this))
         }
@@ -272,9 +272,9 @@ conx-part-sh:HasParticipationShape
     sh:message "[PART-061] The linked Participation must explicitly identify the source resource as its context."@en ;
     sh:select """
       SELECT $this ?value WHERE {
-        $this <https://www.construct-x.org/ontology/participation#hasParticipation> ?value .
+        $this <https://w3id.org/constructx/participation#hasParticipation> ?value .
         FILTER NOT EXISTS {
-          ?value <https://www.construct-x.org/ontology/participation#hasContext> $this .
+          ?value <https://w3id.org/constructx/participation#hasContext> $this .
         }
       }
     """ ;

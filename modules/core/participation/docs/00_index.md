@@ -2,12 +2,12 @@
 
 **Status:** Confirmed through domain review and implemented  
 **Version:** 0.3.0  
-**As of:** 19 November 2026  
+**As of:** 4 December 2026\
 **Scope:** `core/participation`
 
 ## 1. Overview
 
-Participation describes an Agent's role in a domain context. Since 0.2.0, the participation can also be reached from the context through `hasParticipation`. The general roles remain separate at version 0.1.0.
+Participation describes an Agent's role in a domain context. Since 0.2.0, the participation can also be reached from the context through `hasParticipation`. The general roles are published separately in version 0.2.1.
 
 ## 2. Introduction for Nontechnical Readers
 
@@ -30,6 +30,8 @@ The easiest starting point is the [Conceptual Model](03_concept-model.md).
 | [Concept Diagram](08_concept-diagram.md) | Visual summary |
 
 ## 4. Technical Artifacts
+
+The [Participation reference](participation.html#Participation) describes the ontology at `https://w3id.org/constructx/participation`. Download the [ontology 0.3.0](../versions/0.3.0/ontology.ttl) and [Core shapes 0.3.0](../versions/0.3.0/shapes/core.ttl).
 
 - T-Box: `../ontology/conx-part.ttl`
 - Core Shapes: `../shapes/conx-part-core.shacl.ttl`

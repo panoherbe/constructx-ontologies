@@ -1,5 +1,5 @@
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-part: <https://www.construct-x.org/ontology/participation#> .
+@prefix conx-part: <https://w3id.org/constructx/participation#> .
 @prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix ex: <https://example.org/id/> .
@@ -10,7 +10,7 @@ ex:not-a-role a skos:Concept .
 ex:multiple-roles
   a conx-part:Participation ;
   conx-part:hasParticipant ex:agent-a ;
-  conx-part:hasRole part-role:ClientRole, part-role:ContractorRole ;
+  conx-part:hasRole part-role:CommissioningPartyRole, part-role:ContractorRole ;
   conx-part:hasContext ex:context-a ;
 .
 

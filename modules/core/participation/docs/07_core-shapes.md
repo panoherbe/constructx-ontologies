@@ -9,9 +9,9 @@ The Participation Core Shapes validate the general, use-case-independent data co
 
 ```text
 Shape graph: modules/core/participation/shapes/conx-part-core.shacl.ttl
-Shape IRI:   https://www.construct-x.org/shapes/participation/core
-Version IRI: https://www.construct-x.org/shapes/participation/core/0.3.0
-Namespace:   https://www.construct-x.org/shapes/participation/core#
+Shape IRI:   https://w3id.org/constructx/shapes/participation/core
+Version IRI: https://w3id.org/constructx/shapes/participation/core/0.3.0
+Namespace:   https://w3id.org/constructx/shapes/participation/core#
 Version:     0.3.0
 ```
 

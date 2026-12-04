@@ -1,5 +1,5 @@
 @prefix conx-org: <https://w3id.org/constructx/organization#> .
-@prefix conx-part: <https://www.construct-x.org/ontology/participation#> .
+@prefix conx-part: <https://w3id.org/constructx/participation#> .
 @prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .
 @prefix ex: <https://example.org/id/> .

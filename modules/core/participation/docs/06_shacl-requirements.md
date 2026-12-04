@@ -30,9 +30,9 @@ Foundations:
 
 ```text
 Shape graph: modules/core/participation/shapes/conx-part-core.shacl.ttl
-Shape IRI:   https://www.construct-x.org/shapes/participation/core
-Version IRI: https://www.construct-x.org/shapes/participation/core/0.3.0
-Namespace:   https://www.construct-x.org/shapes/participation/core#
+Shape IRI:   https://w3id.org/constructx/shapes/participation/core
+Version IRI: https://w3id.org/constructx/shapes/participation/core/0.3.0
+Namespace:   https://w3id.org/constructx/shapes/participation/core#
 Prefix:      conx-part-sh
 Version:     0.3.0
 ```
@@ -259,7 +259,7 @@ Every value in the minimal vocabulary must:
 5. have one German and one English preferred label,
 6. have one German and one English definition.
 
-Version `0.1.0` of the vocabulary contains exactly the five approved initial values. This closed scope is a version-specific statement about the reference dataset rather than a global restriction on all Participations.
+Version `0.2.1` of the vocabulary lists five current values and retains the deprecated ClientRole IRI for older consumers. This closed scope is a version-specific statement about the reference dataset rather than a global restriction on all Participations.
 
 Further roles, such as delivery note roles, are defined during development of the respective domain module and may use their own Concept Scheme.
 
@@ -369,7 +369,7 @@ Expected violation: `PART-023`.
 ex:invalid-d
     a conx-part:Participation ;
     conx-part:hasParticipant ex:agent-a ;
-    conx-part:hasRole part-role:ClientRole ;
+    conx-part:hasRole part-role:CommissioningPartyRole ;
     conx-part:hasContext "Vertrag X" .
 ```
 

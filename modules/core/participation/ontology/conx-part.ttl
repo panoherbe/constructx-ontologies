@@ -1,8 +1,8 @@
-# baseURI: https://www.construct-x.org/ontology/participation
+# baseURI: https://w3id.org/constructx/participation
 # prefix: conx-part
 
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-part: <https://www.construct-x.org/ontology/participation#> .
+@prefix conx-part: <https://w3id.org/constructx/participation#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -11,7 +11,7 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/ontology/participation>
+<https://w3id.org/constructx/participation>
   a owl:Ontology ;
   dcterms:bibliographicCitation "Construct-X Participation Ontology, version 0.3.0"@en ;
   dcterms:bibliographicCitation "Construct-X Participation-Ontologie, Version 0.3.0"@de ;
@@ -30,7 +30,7 @@
   dcterms:description "Definiert eine allgemeine qualifizierte Zuordnung genau eines Agenten zu genau einer Rolle in genau einem fachlichen Kontext."@de ;
   dcterms:description "Defines a general qualified assignment of exactly one agent to exactly one role in exactly one domain context."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-11-19"^^xsd:date ;
+  dcterms:modified "2026-12-04"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://www.w3.org/TR/swbp-n-aryRelations/> ;
   dcterms:source <https://www.w3.org/TR/vocab-org/> ;
@@ -38,8 +38,8 @@
   dcterms:title "Construct-X Participation Ontology"@en ;
   dcterms:title "Construct-X Participation-Ontologie"@de ;
   vann:preferredNamespacePrefix "conx-part" ;
-  vann:preferredNamespaceUri "https://www.construct-x.org/ontology/participation#" ;
-  owl:versionIRI <https://www.construct-x.org/ontology/participation/0.3.0> ;
+  vann:preferredNamespaceUri "https://w3id.org/constructx/participation#" ;
+  owl:versionIRI <https://w3id.org/constructx/participation/0.3.0> ;
   owl:versionInfo "0.3.0" ;
 .
 

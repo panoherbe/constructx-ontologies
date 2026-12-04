@@ -25,9 +25,9 @@ Foundations:
 ### 2.1 Participation Ontology
 
 ```text
-Ontology IRI: https://www.construct-x.org/ontology/participation
-Version IRI:  https://www.construct-x.org/ontology/participation/0.3.0
-Namespace:    https://www.construct-x.org/ontology/participation#
+Ontology IRI: https://w3id.org/constructx/participation
+Version IRI:  https://w3id.org/constructx/participation/0.3.0
+Namespace:    https://w3id.org/constructx/participation#
 Prefix:       conx-part
 ```
 
@@ -35,12 +35,12 @@ Prefix:       conx-part
 
 ```text
 Vocabulary IRI: https://www.construct-x.org/vocab/participation-role
-Version IRI:    https://www.construct-x.org/vocab/participation-role/0.1.0
+Version IRI:    https://www.construct-x.org/vocab/participation-role/0.2.1
 Namespace:      https://www.construct-x.org/vocab/participation-role#
 Prefix:         part-role
 ```
 
-The IRIs are established by module and dataset metadata and machine-readable artifacts: T-Box/Core Shapes 0.3.0, role vocabulary 0.1.0.
+The IRIs are established by module and dataset metadata and machine-readable artifacts: T-Box/Core Shapes 0.3.0, role vocabulary 0.2.1.
 
 Reused namespaces:
 
@@ -125,7 +125,7 @@ The instance asserts an effective role assignment. It does not assert that the c
 | English label | Role |
 | Definition | Function designated by a controlled term that an Agent holds within a Participation in relation to a context |
 | Superclass | `skos:Concept` |
-| Instances | Role values as individuals, such as Client or Contractor |
+| Instances | Role values as individuals, such as Commissioning party or Contractor |
 | Concept Scheme | No universal requirement; intended for Construct-X-maintained vocabularies |
 | Primary sources | W3C ORG `Role`, DCAT `Role`, IFC `IfcActorRole` |
 | Alignment | No alignment in the MVP; external class-based role models require later transformation |
@@ -213,13 +213,13 @@ The MVP should contain a small, separately versioned SKOS Concept Scheme. It pro
 
 | IRI Suffix | Notation | German | English | Binding Meaning |
 | --- | --- | --- | --- | --- |
-| `ClientRole` | `client` | Auftraggeber | Client | Agent on whose behalf or in whose interest the respective context is handled |
+| `CommissioningPartyRole` | `commissioning-party` | Auftraggeber | Commissioning party | Agent that commissions the work in the given context |
 | `ContractorRole` | `contractor` | Auftragnehmer | Contractor | Agent contractually obliged within the context to perform agreed services |
 | `SupplierRole` | `supplier` | Lieferant | Supplier | Agent providing goods, materials, or equipment within the context |
 | `ArchitectRole` | `architect` | Architekt | Architect | Agent performing an architectural planning or design function within the context |
 | `EngineerRole` | `engineer` | Ingenieur | Engineer | Agent performing an engineering planning, calculation, or design function within the context |
 
-These five values form the approved, source-based initial scope. `ArchitectRole` and `EngineerRole` designate only a function in the specified context. They classify the Agent as neither a profession nor an organization type. Likewise, `ClientRole`, `ContractorRole`, and `SupplierRole` are not treated as Agent or Organization classes.
+These five values form the approved, source-based initial scope. `ArchitectRole` and `EngineerRole` designate only a function in the specified context. They classify the Agent as neither a profession nor an organization type. Likewise, `CommissioningPartyRole`, `ContractorRole`, and `SupplierRole` are not treated as Agent or Organization classes.
 
 Domain-specific roles, such as delivery note roles, are not added preemptively to this minimal vocabulary. Their role sets are derived during development of the respective domain module from its own competency questions and sources. Such roles may be maintained in a separate SKOS Concept Scheme while still being used as `conx-part:Role`.
 

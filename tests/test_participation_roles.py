@@ -7,11 +7,11 @@ from rdflib import Graph, Literal, Namespace, OWL, RDF, SKOS, URIRef
 ROOT = Path(__file__).resolve().parents[1]
 VOCABULARY_DIR = ROOT / "datasets/reference/vocabularies/participation-role"
 METADATA_FILE = VOCABULARY_DIR / "dataset.yaml"
-CONX_PART = Namespace("https://www.construct-x.org/ontology/participation#")
+CONX_PART = Namespace("https://w3id.org/constructx/participation#")
 PART_ROLE = Namespace("https://www.construct-x.org/vocab/participation-role#")
 SCHEME = URIRef("https://www.construct-x.org/vocab/participation-role")
 EXPECTED_NOTATIONS = {
-    PART_ROLE.ClientRole: Literal("client"),
+    PART_ROLE.CommissioningPartyRole: Literal("commissioning-party"),
     PART_ROLE.ContractorRole: Literal("contractor"),
     PART_ROLE.SupplierRole: Literal("supplier"),
     PART_ROLE.ArchitectRole: Literal("architect"),
@@ -33,15 +33,16 @@ def test_participation_role_vocabulary_contains_exactly_the_approved_values() ->
     assert metadata["id"] == "participation-role"
     assert metadata["type"] == "reference-vocabulary"
     assert metadata["status"] == "draft"
-    assert metadata["version"] == "0.1.0"
+    assert metadata["version"] == "0.2.1"
     assert (SCHEME, RDF.type, OWL.Ontology) in graph
     assert (SCHEME, RDF.type, SKOS.ConceptScheme) in graph
     assert list(graph.objects(SCHEME, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/vocab/participation-role/0.1.0")
+        URIRef("https://www.construct-x.org/vocab/participation-role/0.2.1")
     ]
-    assert list(graph.objects(SCHEME, OWL.versionInfo)) == [Literal("0.1.0")]
+    assert list(graph.objects(SCHEME, OWL.versionInfo)) == [Literal("0.2.1")]
 
-    concepts = set(graph.subjects(RDF.type, SKOS.Concept))
+    concepts = set(graph.subjects(SKOS.inScheme, SCHEME))
+    assert (PART_ROLE.ClientRole, OWL.deprecated, Literal(True)) in graph
     assert concepts == set(EXPECTED_NOTATIONS)
     assert set(graph.objects(SCHEME, SKOS.hasTopConcept)) == concepts
 

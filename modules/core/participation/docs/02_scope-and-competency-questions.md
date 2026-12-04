@@ -283,7 +283,7 @@ The [Implemented Term Catalog](05_term-catalog.md) and [Domain Conceptual Model]
 8. external alignments and direct role properties are outside the MVP,
 9. a minimal role vocabulary is established as a separate MVP artifact.
 
-The public terms, property names, date datatypes, and initial role vocabulary are confirmed. Further roles are derived only from the sources and competency questions of the responsible domain module. The [Module Boundaries](04_module-boundaries.md), [SHACL Requirements Document](06_shacl-requirements.md), T-Box, role vocabulary 0.1.0, and [Core Shapes](07_core-shapes.md) 0.3.0 are implemented.
+The public terms, property names, date datatypes, and initial role vocabulary are confirmed. Further roles are derived only from the sources and competency questions of the responsible domain module. The [Module Boundaries](04_module-boundaries.md), [SHACL Requirements Document](06_shacl-requirements.md), T-Box, role vocabulary 0.2.1, and [Core Shapes](07_core-shapes.md) 0.3.0 are implemented.
 
 ## 10. Illustrative Example
 

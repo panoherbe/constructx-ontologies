@@ -1,5 +1,5 @@
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-part: <https://www.construct-x.org/ontology/participation#> .
+@prefix conx-part: <https://w3id.org/constructx/participation#> .
 @prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix ex: <https://example.org/id/> .
@@ -34,7 +34,7 @@ ex:end-only
 ex:same-day
   a conx-part:Participation ;
   conx-part:hasParticipant ex:agent-a ;
-  conx-part:hasRole part-role:ClientRole ;
+  conx-part:hasRole part-role:CommissioningPartyRole ;
   conx-part:hasContext ex:project-a ;
   conx-part:startDate "2026-05-12"^^xsd:date ;
   conx-part:endDate "2026-05-12"^^xsd:date ;

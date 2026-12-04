@@ -3,11 +3,11 @@
 Controlled reference vocabulary for general roles of agents in
 `conx-part:Participation`.
 
-## Version 0.1.0
+## Version 0.2.1
 
 Included values:
 
-- `part-role:ClientRole`
+- `part-role:CommissioningPartyRole`
 - `part-role:ContractorRole`
 - `part-role:SupplierRole`
 - `part-role:ArchitectRole`
@@ -20,3 +20,12 @@ the agent by profession or organization type.
 Domain-specific roles are derived during development of the responsible
 domain module and maintained in separate SKOS Concept Schemes. This minimal
 vocabulary is neither a universal nor a closed list of roles.
+
+## Migrating existing assignments
+
+Use `part-role:CommissioningPartyRole` for the agent commissioning the work.
+Version 0.2.0 retains `part-role:ClientRole` as a deprecated term with a
+`dcterms:isReplacedBy` link. Consumers pinned to [version 0.1.0](versions/0.1.0.ttl)
+can continue to load that graph.
+
+The [0.2.0 graph](versions/0.2.0.ttl) uses the earlier Participation class IRI.

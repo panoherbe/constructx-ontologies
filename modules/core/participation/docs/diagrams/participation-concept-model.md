@@ -197,7 +197,7 @@ flowchart TB
     RoleClass["conx-part:Role"]
     Scheme["Participation Role Concept Scheme: separate reference vocabulary"]
 
-    Client["ClientRole: client"]
+    Client["CommissioningPartyRole: commissioning-party"]
     Contractor["ContractorRole: contractor"]
     Supplier["SupplierRole: supplier"]
     Architect["ArchitectRole: architect"]

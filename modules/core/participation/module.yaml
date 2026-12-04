@@ -4,20 +4,20 @@ type: core
 status: draft
 version: 0.3.0
 
-ontology_iri: https://www.construct-x.org/ontology/participation
-version_iri: https://www.construct-x.org/ontology/participation/0.3.0
-namespace: https://www.construct-x.org/ontology/participation#
+ontology_iri: https://w3id.org/constructx/participation
+version_iri: https://w3id.org/constructx/participation/0.3.0
+namespace: https://w3id.org/constructx/participation#
 preferred_namespace_prefix: conx-part
 created: 2026-08-27
-modified: 2026-11-19
+modified: 2026-12-04
 license: https://creativecommons.org/licenses/by/4.0/
 publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 shape_sets:
   core:
-    graph_iri: https://www.construct-x.org/shapes/participation/core
-    version_iri: https://www.construct-x.org/shapes/participation/core/0.3.0
-    namespace: https://www.construct-x.org/shapes/participation/core#
+    graph_iri: https://w3id.org/constructx/shapes/participation/core
+    version_iri: https://w3id.org/constructx/shapes/participation/core/0.3.0
+    namespace: https://w3id.org/constructx/shapes/participation/core#
     version: 0.3.0
     artifact: shapes/conx-part-core.shacl.ttl
 
@@ -32,10 +32,10 @@ dependencies:
   - id: participation-role
     relation: referenced-not-imported
     vocabulary_iri: https://www.construct-x.org/vocab/participation-role
-    version_iri: https://www.construct-x.org/vocab/participation-role/0.1.0
+    version_iri: https://www.construct-x.org/vocab/participation-role/0.2.1
     namespace: https://www.construct-x.org/vocab/participation-role#
     used_terms:
-      - part-role:ClientRole
+      - part-role:CommissioningPartyRole
       - part-role:ContractorRole
       - part-role:SupplierRole
       - part-role:ArchitectRole

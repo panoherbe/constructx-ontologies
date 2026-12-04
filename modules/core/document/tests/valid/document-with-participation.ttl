@@ -1,6 +1,6 @@
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-doc: <https://w3id.org/constructx/document#> .
-@prefix conx-part: <https://www.construct-x.org/ontology/participation#> .
+@prefix conx-part: <https://w3id.org/constructx/participation#> .
 @prefix document-type: <https://www.construct-x.org/vocab/document-type#> .
 @prefix ex: <https://example.org/id/> .
 @prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .

@@ -104,7 +104,7 @@ The IRI without a revision segment may point to the current revision of the conc
 
 ## 2. Authority and Guiding Principle
 
-The project base is `https://w3id.org/constructx/`. The active Address, Agent, Contact, Person, Organization, Identifier, Document, VSO and Status ontologies use this base, as do the Core shape graphs for Address, Contact, Person, Organization, Identifier, Document, VSO and Status. Examples for other modules describe their intended identifiers. Consult each module or dataset manifest for its current identifiers.
+The project base is `https://w3id.org/constructx/`. The active Address, Agent, Contact, Person, Organization, Identifier, Document, VSO, Status and Participation ontologies use this base, as do the Core shape graphs for Address, Contact, Person, Organization, Identifier, Document, VSO, Status and Participation. Examples for other modules describe their intended identifiers. Consult each module or dataset manifest for its current identifiers.
 
 Public IRIs should remain stable in terms of their domain meaning. Repository categories such as `core`, `domain`, and `alignments` must not be part of public ontology IRIs. The Address module in `modules/core/address` uses the registered public path `/constructx/address`. Reserve the first path segments `shapes`, `vocab`, `id`, `alignment`, `catalog` and `docs` for the resource families below. Each module name must be unique across the network.
 
@@ -424,7 +424,7 @@ graph has its own IRI and serves Turtle.
 
 GitHub Pages serves the [project overview](../../index.html) from the root of
 the public repository's `main` branch. Agent publishes its HTML reference and
-`ontology/ontology.ttl`. Address, Contact, Person, Organization, Identifier, Document, VSO and Status also publish their Core shapes at `shapes/core.ttl`.
+`ontology/ontology.ttl`. Address, Contact, Person, Organization, Identifier, Document, VSO, Status and Participation also publish their Core shapes at `shapes/core.ttl`.
 The original Turtle filenames are recorded in each `module.yaml`. Run
 `uv run python -m scripts.prepare_w3id_redirects` to copy those sources to the
 public filenames, then publish the HTML and Turtle files together.
@@ -558,7 +558,7 @@ modified: 2026-08-18
 
 ## 10. Examples from Current Modules
 
-These examples apply the target naming rules to the repository layout. Address uses them in the active module. The VSO and Participation examples illustrate how a later migration would look.
+These examples apply the target naming rules to the repository layout. Address, VSO and Participation use the identifiers shown below.
 
 ### 10.1 VSO
 

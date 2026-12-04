@@ -40,9 +40,9 @@ MODULES = [
     },
     {
         "path": ROOT / "modules/core/participation/ontology/conx-part.ttl",
-        "ontology_iri": URIRef("https://www.construct-x.org/ontology/participation"),
-        "version_iri": URIRef("https://www.construct-x.org/ontology/participation/0.3.0"),
-        "namespace": "https://www.construct-x.org/ontology/participation#",
+        "ontology_iri": URIRef("https://w3id.org/constructx/participation"),
+        "version_iri": URIRef("https://w3id.org/constructx/participation/0.3.0"),
+        "namespace": "https://w3id.org/constructx/participation#",
         "prefix": "conx-part",
         "known_object_property_deviations": set(),
         "known_data_property_deviations": set(),
