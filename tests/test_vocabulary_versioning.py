@@ -21,6 +21,7 @@ DATASET_FILES = (
     ROOT / "datasets/reference/vocabularies/contact-purpose/dataset.yaml",
     ROOT / "datasets/reference/vocabularies/contact-platform/dataset.yaml",
     ROOT / "datasets/reference/vocabularies/participation-role/dataset.yaml",
+    ROOT / "datasets/reference/vocabularies/contract-type/dataset.yaml",
     ROOT / "datasets/reference/vocabularies/document-type/dataset.yaml",
     ROOT / "datasets/reference/vocabularies/document-status/dataset.yaml",
     ROOT / "datasets/reference/vocabularies/status-kind/dataset.yaml",

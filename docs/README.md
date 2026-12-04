@@ -11,6 +11,7 @@ RDF or SHACL experience.
 | Address | [Documentation](../modules/core/address/docs/00_index.md) | [German overview](../modules/core/address/docs/09_confluence-overview.md) |
 | Agent | [Documentation](../modules/core/agent/docs/00_index.md) | [German overview](../modules/core/agent/docs/09_confluence-overview.md) |
 | Contact | [Documentation](../modules/core/contact/docs/00_index.md) | [German overview](../modules/core/contact/docs/09_confluence-overview.md) |
+| Contract | [Documentation](../modules/core/contract/docs/00_index.md) | [German overview](../modules/core/contract/docs/09_confluence-overview.md) |
 | Document | [Documentation](../modules/core/document/docs/00_index.md) | [German overview](../modules/core/document/docs/09_confluence-overview.md) |
 | Identifier | [Documentation](../modules/core/identifier/docs/00_index.md) | [German overview](../modules/core/identifier/docs/09_confluence-overview.md) |
 | Organization | [Documentation](../modules/core/organization/docs/00_index.md) | [German overview](../modules/core/organization/docs/09_confluence-overview.md) |

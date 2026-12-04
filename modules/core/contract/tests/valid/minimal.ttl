@@ -1,0 +1,21 @@
+@prefix c: <https://w3id.org/constructx/contract#> .
+@prefix part: <https://w3id.org/constructx/participation#> .
+@prefix agent: <https://w3id.org/constructx/agent#> .
+@prefix role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix ex: <https://example.org/contracts/> .
+
+ex:planning a c:Contract ;
+    c:hasContractParticipation ex:planningClient, ex:planningContractor .
+
+ex:city a agent:Agent .
+ex:office a agent:Agent .
+
+ex:planningClient a c:ContractParticipation ;
+    part:hasContext ex:planning ;
+    part:hasParticipant ex:city ;
+    part:hasRole role:CommissioningPartyRole .
+
+ex:planningContractor a c:ContractParticipation ;
+    part:hasContext ex:planning ;
+    part:hasParticipant ex:office ;
+    part:hasRole role:ContractorRole .

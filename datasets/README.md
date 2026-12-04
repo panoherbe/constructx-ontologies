@@ -12,15 +12,16 @@ or documented by the Core modules.
 - [Construct-X Contact Platforms](reference/vocabularies/contact-platform/README.md) — 0.1.0
 - [Construct-X Contact Purposes](reference/vocabularies/contact-purpose/README.md) — 0.1.0
 - [Construct-X Contact Usage](reference/vocabularies/contact-usage/README.md) — 0.1.0
-- [Construct-X Document Statuses](reference/vocabularies/document-status/README.md) — 0.1.0
-- [Construct-X Document Types](reference/vocabularies/document-type/README.md) — 0.1.0
+- [Construct-X Contract Types](reference/vocabularies/contract-type/README.md) — 0.1.0
+- [Construct-X Document Statuses](reference/vocabularies/document-status/README.md) — 0.1.1
+- [Construct-X Document Types](reference/vocabularies/document-type/README.md) — 0.1.1
 - [Construct-X Gender](reference/vocabularies/gender/README.md) — 0.1.0
 - [Construct-X Human Sex](reference/vocabularies/human-sex/README.md) — 0.1.0
 - [Construct-X Identifier Scheme Datatypes](reference/vocabularies/identifier-scheme/README.md) — 0.2.0
-- [Construct-X Participation Roles](reference/vocabularies/participation-role/README.md) — 0.1.0
-- [Construct-X Status kinds](reference/vocabularies/status-kind/README.md) — 0.1.0
-- [Construct-X Status reasons](reference/vocabularies/status-reason/README.md) — 0.1.0
-- [Construct-X Status values](reference/vocabularies/status-value/README.md) — 0.1.0
+- [Construct-X Participation Roles](reference/vocabularies/participation-role/README.md) — 0.2.1
+- [Construct-X Status kinds](reference/vocabularies/status-kind/README.md) — 0.1.1
+- [Construct-X Status reasons](reference/vocabularies/status-reason/README.md) — 0.1.1
+- [Construct-X Status values](reference/vocabularies/status-value/README.md) — 0.1.1
 
 For example, Address can reference the country concept for Germany; its
 identifier uses an ISO 3166 datatype from the shared identifier-scheme

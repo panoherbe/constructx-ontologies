@@ -10,7 +10,7 @@ separate so they can be maintained and validated independently.
 
 ## Structure
 
-- `modules/core/` contains the ten Core modules listed in the [module index](../README.md).
+- `modules/core/` contains the eleven Core modules listed in the [module index](../README.md).
 - `datasets/reference/` contains their controlled vocabularies and administrative reference data.
 - `profiles/construct-x/vso-isoprops/` contains the validation dependency used by Status conditions.
 - `network/` records external references and validation dependencies.
@@ -19,8 +19,8 @@ separate so they can be maintained and validated independently.
 
 ## Current Modules
 
-Address, Agent, Contact, Document, Identifier, Organization, Participation,
-Person, Status and VSO are included. Their versions and registered artifacts
+Address, Agent, Contact, Contract, Document, Identifier, Organization,
+Participation, Person, Status and VSO are included. Their versions and registered artifacts
 are listed in the [generated overview](../generated/module-overview.md).
 
 For example, Person and Organization specialize Agent. Participation connects
@@ -40,7 +40,7 @@ conditions. It does not impose global ISOProps rules on unrelated assignments.
 
 ## Public IRIs
 
-The target ontology IRI is `https://w3id.org/constructx/{module}`. Address, Agent, Contact, Person, Organization, Identifier, Document, VSO, Status and Participation use this base in the integrated network. For example, Person and Organization refer to `https://w3id.org/constructx/agent#Agent`. Address, Contact, Person, Organization, Identifier, Document, VSO, Status and Participation also use w3id IRIs for their Core shape graphs. The active module manifests record their current IRIs. See the [namespace and IRI concept](construct-x-namespace-konzept.md).
+All Core ontologies use `https://w3id.org/constructx/{module}`. For example, Person and Organization refer to `https://w3id.org/constructx/agent#Agent`. Each module with Core validation rules publishes them at `https://w3id.org/constructx/shapes/{module}/core`. Each module manifest records the exact graph versions. See the [namespace and IRI concept](construct-x-namespace-konzept.md).
 
 <a id="repository-dokumentation-und-confluence"></a>
 

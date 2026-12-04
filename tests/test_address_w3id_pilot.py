@@ -51,6 +51,7 @@ def test_active_address_identifiers_and_validation() -> None:
     ("vso", "AssignedProperty"),
     ("status", "StatusAssignment"),
     ("participation", "Participation"),
+    ("contract", "Contract"),
 ])
 def test_public_files_and_html_download_match_the_active_manifest(slug: str, anchor: str) -> None:
     module = MODULE.parent / slug

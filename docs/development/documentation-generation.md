@@ -95,3 +95,11 @@ modules/core/status/ontology/conx-status.ttl -> modules/core/status/docs/status.
 
 OntoLens reads the ontology and generates a static review and publication view.
 It does not modify domain axioms.
+
+To reproduce the Contract page from the repository root with the same OntoLens version, run:
+
+```shell
+ontolens modules/core/contract/ontology/conx-contract.ttl --format turtle --language en --custom-annotations --theme light --show-missing-endpoints --include-external-classes -o build/contract.html
+```
+
+The CLI writes `contract.html` into a timestamped directory under `build/`. The repository generator writes the same HTML to [the stable Contract page](../../modules/core/contract/docs/contract.html).

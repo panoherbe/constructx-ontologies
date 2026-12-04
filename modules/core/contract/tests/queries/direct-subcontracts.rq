@@ -1,0 +1,17 @@
+PREFIX c: <https://w3id.org/constructx/contract#>
+PREFIX part: <https://w3id.org/constructx/participation#>
+PREFIX role: <https://www.construct-x.org/vocab/participation-role#>
+
+SELECT DISTINCT ?parent ?subcontract ?type ?commissioningParty ?contractor WHERE {
+    ?parent (c:hasSubcontract|^c:isSubcontractOf) ?subcontract .
+    OPTIONAL { ?subcontract c:hasContractType ?type . }
+    ?commission a c:ContractParticipation ;
+        part:hasContext ?subcontract ;
+        part:hasRole role:CommissioningPartyRole ;
+        part:hasParticipant ?commissioningParty .
+    ?execution a c:ContractParticipation ;
+        part:hasContext ?subcontract ;
+        part:hasRole role:ContractorRole ;
+        part:hasParticipant ?contractor .
+}
+ORDER BY ?parent ?subcontract ?type

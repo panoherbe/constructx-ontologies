@@ -16,6 +16,7 @@ Current Core modules:
 - `contact`: contact points and communication channels
 - `organization`: organizations, legal entities, organizational units, memberships, and legal representations
 - `participation`: qualified roles of agents in domain contexts
+- [`contract`](contract/docs/00_index.md): bilateral agreements, commissioning parties and contractors, project references, contract types and direct subcontracts
 - `document`: documents, contextual references, technical distributions, document types, and document statuses
 - `status`: timestamped status assignments, reusable status vocabularies, optional history, and VSO/ISOProps conditions
 

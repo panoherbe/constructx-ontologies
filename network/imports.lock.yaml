@@ -308,3 +308,55 @@ dependencies:
     - modules/core/person
     used_terms:
     - person:Person
+
+  conx_participation:
+    ontology_iri: https://w3id.org/constructx/participation
+    version_iri: https://w3id.org/constructx/participation/0.3.0
+    namespace: https://w3id.org/constructx/participation#
+    tested_version: 0.3.0
+    status: imported
+    resolution: modules/core/participation/module.yaml
+    used_terms:
+      - conx-part:Participation
+      - conx-part:Role
+      - conx-part:hasParticipant
+      - conx-part:hasRole
+      - conx-part:hasContext
+      - conx-part:hasParticipation
+    used_by:
+      - modules/core/contract
+
+  contract-participation-core-shapes:
+    shape_graph_iri: https://w3id.org/constructx/shapes/participation/core
+    version_iri: https://w3id.org/constructx/shapes/participation/core/0.3.0
+    namespace: https://w3id.org/constructx/shapes/participation/core#
+    tested_version: 0.3.0
+    status: shape-imported
+    resolution: modules/core/participation/shapes/conx-part-core.shacl.ttl
+    used_by:
+      - modules/core/contract
+
+  participation-role:
+    vocabulary_iri: https://www.construct-x.org/vocab/participation-role
+    version_iri: https://www.construct-x.org/vocab/participation-role/0.2.1
+    namespace: https://www.construct-x.org/vocab/participation-role#
+    tested_version: 0.2.1
+    status: referenced-not-imported
+    resolution: datasets/reference/vocabularies/participation-role/dataset.yaml
+    used_terms:
+      - part-role:CommissioningPartyRole
+      - part-role:ContractorRole
+      - part-role:SupplierRole
+    used_by:
+      - modules/core/contract
+      - modules/core/participation
+
+  contract-type:
+    vocabulary_iri: https://www.construct-x.org/vocab/contract-type
+    version_iri: https://www.construct-x.org/vocab/contract-type/0.1.0
+    namespace: https://www.construct-x.org/vocab/contract-type#
+    tested_version: 0.1.0
+    status: referenced-not-imported
+    resolution: datasets/reference/vocabularies/contract-type/dataset.yaml
+    used_by:
+      - modules/core/contract

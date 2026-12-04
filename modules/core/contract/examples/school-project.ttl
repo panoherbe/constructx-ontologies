@@ -1,0 +1,46 @@
+@prefix c: <https://w3id.org/constructx/contract#> .
+@prefix part: <https://w3id.org/constructx/participation#> .
+@prefix agent: <https://w3id.org/constructx/agent#> .
+@prefix role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix ex: <https://example.org/contracts/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# The city commissions both design and supervision for one school.
+ex:school rdfs:label "School construction project"@en .
+ex:city a agent:Agent ; rdfs:label "City of Bochum"@en .
+ex:office a agent:Agent ; rdfs:label "West Engineering"@en .
+ex:alex a agent:Agent ; rdfs:label "Alex Example"@en .
+
+ex:planning a c:Contract ;
+    c:hasProjectContext ex:school ;
+    c:hasContractParticipation ex:planningClient, ex:planningContractor ;
+    part:hasParticipation ex:designEngineer .
+ex:supervision a c:Contract ;
+    c:hasProjectContext ex:school ;
+    c:hasContractParticipation ex:supervisionClient, ex:supervisionContractor .
+
+ex:planningClient a c:ContractParticipation ;
+    part:hasContext ex:planning ;
+    part:hasParticipant ex:city ;
+    part:hasRole role:CommissioningPartyRole .
+
+ex:planningContractor a c:ContractParticipation ;
+    part:hasContext ex:planning ;
+    part:hasParticipant ex:office ;
+    part:hasRole role:ContractorRole .
+
+# Alex participates as an engineer. The office is the contracting party.
+ex:designEngineer a part:Participation ;
+    part:hasContext ex:planning ;
+    part:hasParticipant ex:alex ;
+    part:hasRole role:EngineerRole .
+
+ex:supervisionClient a c:ContractParticipation ;
+    part:hasContext ex:supervision ;
+    part:hasParticipant ex:city ;
+    part:hasRole role:CommissioningPartyRole .
+
+ex:supervisionContractor a c:ContractParticipation ;
+    part:hasContext ex:supervision ;
+    part:hasParticipant ex:office ;
+    part:hasRole role:ContractorRole .

@@ -20,8 +20,9 @@ inspect the [Core validation rules](modules/core/address/shapes/core.ttl).
 [Identifier](modules/core/identifier/docs/identifier.html#metadata),
 [Document](modules/core/document/docs/document.html#Document),
 [VSO](modules/core/vso/docs/vso.html#AssignedProperty),
-[Status](modules/core/status/docs/status.html#StatusAssignment) and
-[Participation](modules/core/participation/docs/participation.html#Participation) also use this base.
+[Status](modules/core/status/docs/status.html#StatusAssignment),
+[Participation](modules/core/participation/docs/participation.html#Participation) and
+[Contract](modules/core/contract/docs/contract.html#Contract) also use this base.
 The [registered namespace](https://w3id.org/constructx/) serves the current Core
 graphs as their files are published on GitHub Pages. The proposed extension for
 exact graph versions is described in the [versioning guide](docs/architecture/versioning.md).
@@ -33,6 +34,7 @@ exact graph versions is described in the [versioning guide](docs/architecture/ve
 | [Address](modules/core/address/README.md) | 0.3.0 | Structured addresses and location assignments with an address, a geographic reference, or both |
 | [Agent](modules/core/agent/README.md) | 0.1.0 | Shared superclass for actors |
 | [Contact](modules/core/contact/README.md) | 0.2.0 | Contact points and communication methods |
+| [Contract](modules/core/contract/README.md) | 0.2.0 | Bilateral agreements, contract parties and direct subcontracts |
 | [Document](modules/core/document/README.md) | 0.1.0 | Documents, references and technical distributions |
 | [Identifier](modules/core/identifier/README.md) | 0.1.0 | Shared ADMS/SKOS identifier contract |
 | [Organization](modules/core/organization/README.md) | 0.1.0 | Organizations, units, memberships and representation |

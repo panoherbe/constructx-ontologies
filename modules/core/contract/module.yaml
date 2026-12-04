@@ -1,0 +1,83 @@
+id: contract
+title: Construct-X Contract Ontology
+type: core
+status: draft
+version: 0.2.0
+ontology_iri: https://w3id.org/constructx/contract
+version_iri: https://w3id.org/constructx/contract/0.2.0
+namespace: https://w3id.org/constructx/contract#
+preferred_namespace_prefix: conx-contract
+created: 2026-11-19
+modified: 2026-12-04
+license: https://creativecommons.org/licenses/by/4.0/
+publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+
+shape_sets:
+  core:
+    graph_iri: https://w3id.org/constructx/shapes/contract/core
+    version_iri: https://w3id.org/constructx/shapes/contract/core/0.2.0
+    namespace: https://w3id.org/constructx/shapes/contract/core#
+    version: 0.2.0
+    artifact: shapes/conx-contract-core.shacl.ttl
+
+dependencies:
+  - id: participation
+    relation: imported
+    ontology_iri: https://w3id.org/constructx/participation
+    version_iri: https://w3id.org/constructx/participation/0.3.0
+    namespace: https://w3id.org/constructx/participation#
+    used_terms: [conx-part:Participation, conx-part:Role, conx-part:hasParticipation, conx-part:hasParticipant, conx-part:hasContext, conx-part:hasRole]
+  - id: participation-core-shapes
+    relation: shape-imported
+    shape_graph_iri: https://w3id.org/constructx/shapes/participation/core
+    version_iri: https://w3id.org/constructx/shapes/participation/core/0.3.0
+    namespace: https://w3id.org/constructx/shapes/participation/core#
+    used_terms: [conx-part-sh:ParticipationShape, conx-part-sh:HasParticipationShape]
+  - id: agent
+    relation: referenced-not-imported
+    ontology_iri: https://w3id.org/constructx/agent
+    version_iri: https://w3id.org/constructx/agent/0.1.0
+    namespace: https://w3id.org/constructx/agent#
+    used_terms: [conx-agent:Agent]
+  - id: participation-role
+    relation: referenced-not-imported
+    vocabulary_iri: https://www.construct-x.org/vocab/participation-role
+    version_iri: https://www.construct-x.org/vocab/participation-role/0.2.1
+    namespace: https://www.construct-x.org/vocab/participation-role#
+    used_terms: [part-role:CommissioningPartyRole, part-role:ContractorRole]
+  - id: contract-type
+    relation: referenced-not-imported
+    vocabulary_iri: https://www.construct-x.org/vocab/contract-type
+    version_iri: https://www.construct-x.org/vocab/contract-type/0.1.0
+    namespace: https://www.construct-x.org/vocab/contract-type#
+  - id: skos
+    relation: referenced-not-imported
+    ontology_iri: http://www.w3.org/2004/02/skos/core
+    namespace: http://www.w3.org/2004/02/skos/core#
+    used_terms: [skos:Concept, skos:inScheme]
+
+maintainers:
+  - AP 3.4
+
+artifacts:
+  readme: README.md
+  changelog: CHANGELOG.md
+  ontology: ontology/conx-contract.ttl
+  core_shapes: shapes/conx-contract-core.shacl.ttl
+  strict_shapes: null
+  documentation: docs/00_index.md
+  source_analysis: docs/01_source-analysis.md
+  scope_and_competency_questions: docs/02_scope-and-competency-questions.md
+  concept_model: docs/03_concept-model.md
+  module_boundaries: docs/04_module-boundaries.md
+  term_catalog: docs/05_term-catalog.md
+  shacl_requirements: docs/06_shacl-requirements.md
+  core_shapes_documentation: docs/07_core-shapes.md
+  concept_model_diagram: docs/08_concept-diagram.md
+  confluence_overview: docs/09_confluence-overview.md
+  html_documentation: docs/contract.html
+  examples:
+    - examples/school-project.ttl
+    - examples/school-subcontracts.ttl
+  subcontract_query: tests/queries/direct-subcontracts.rq
+  competency_query: tests/queries/project-contract-parties.rq

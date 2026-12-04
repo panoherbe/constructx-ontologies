@@ -1,0 +1,24 @@
+id: contract-type
+title: Construct-X Contract Types
+type: reference-vocabulary
+status: draft
+version: 0.1.0
+
+vocabulary_iri: https://www.construct-x.org/vocab/contract-type
+version_iri: https://www.construct-x.org/vocab/contract-type/0.1.0
+namespace: https://www.construct-x.org/vocab/contract-type#
+preferred_namespace_prefix: contract-type
+created: 2026-11-24
+license: https://creativecommons.org/licenses/by/4.0/
+publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+
+dependencies:
+  - id: contract
+    version: 0.2.0
+    ontology_iri: https://w3id.org/constructx/contract
+    version_iri: https://w3id.org/constructx/contract/0.2.0
+
+artifacts:
+  data: contract-type.ttl
+  documentation: README.md
+  changelog: CHANGELOG.md

@@ -1,0 +1,45 @@
+@prefix c: <https://w3id.org/constructx/contract#> .
+@prefix part: <https://w3id.org/constructx/participation#> .
+@prefix role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix ct: <https://www.construct-x.org/vocab/contract-type#> .
+@prefix agent: <https://w3id.org/constructx/agent#> .
+@prefix ex: <https://example.org/school-contracts/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:school rdfs:label "Park Primary School project"@en .
+ex:city a agent:Agent ; rdfs:label "City of Lindenfeld"@en .
+ex:nordbau a agent:Agent ; rdfs:label "Nordbau GmbH"@en .
+ex:lichtplan a agent:Agent ; rdfs:label "Lichtplan engineering office"@en .
+
+# The city commissions Nordbau to build the school.
+ex:construction a c:Contract ;
+    c:hasProjectContext ex:school ;
+    c:hasContractType ct:construction ;
+    c:hasSubcontract ex:electricalDesign ;
+    c:hasContractParticipation ex:cityOnConstruction, ex:nordbauOnConstruction .
+
+ex:cityOnConstruction a c:ContractParticipation ;
+    part:hasContext ex:construction ;
+    part:hasParticipant ex:city ;
+    part:hasRole role:CommissioningPartyRole .
+
+ex:nordbauOnConstruction a c:ContractParticipation ;
+    part:hasContext ex:construction ;
+    part:hasParticipant ex:nordbau ;
+    part:hasRole role:ContractorRole .
+
+# Nordbau now commissions Lichtplan under a separate design agreement.
+ex:electricalDesign a c:Contract ;
+    c:hasProjectContext ex:school ;
+    c:hasContractType ct:design ;
+    c:hasContractParticipation ex:nordbauOnDesign, ex:lichtplanOnDesign .
+
+ex:nordbauOnDesign a c:ContractParticipation ;
+    part:hasContext ex:electricalDesign ;
+    part:hasParticipant ex:nordbau ;
+    part:hasRole role:CommissioningPartyRole .
+
+ex:lichtplanOnDesign a c:ContractParticipation ;
+    part:hasContext ex:electricalDesign ;
+    part:hasParticipant ex:lichtplan ;
+    part:hasRole role:ContractorRole .
