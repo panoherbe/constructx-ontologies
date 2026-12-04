@@ -1,6 +1,5 @@
-@prefix conx-status: <https://www.construct-x.org/ontology/status#> .
+@prefix conx-status: <https://w3id.org/constructx/status#> .
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix conx-vso: <https://www.construct-x.org/ontology/vso#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -21,8 +20,8 @@
   dcterms:created "2026-11-10"^^xsd:date ;
   vann:preferredNamespacePrefix "status-kind" ;
   vann:preferredNamespaceUri "https://www.construct-x.org/vocab/status-kind#" ;
-  owl:versionIRI <https://www.construct-x.org/vocab/status-kind/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:versionIRI <https://www.construct-x.org/vocab/status-kind/0.1.1> ;
+  owl:versionInfo "0.1.1" ;
   skos:hasTopConcept status-kind:TransportStatus, status-kind:TemperatureInspection, status-kind:QuantityInspection .
 
 status-kind:TransportStatus a conx-status:StatusKind, skos:Concept ;

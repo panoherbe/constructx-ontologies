@@ -2,9 +2,9 @@ id: status-reason
 title: Construct-X Status reasons
 type: reference-vocabulary
 status: draft
-version: 0.1.0
+version: 0.1.1
 vocabulary_iri: https://www.construct-x.org/vocab/status-reason
-version_iri: https://www.construct-x.org/vocab/status-reason/0.1.0
+version_iri: https://www.construct-x.org/vocab/status-reason/0.1.1
 namespace: https://www.construct-x.org/vocab/status-reason#
 preferred_namespace_prefix: status-reason
 created: 2026-11-10
@@ -13,9 +13,11 @@ publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-9
 dependencies:
   - id: status
     version: 0.1.1
-    ontology_iri: https://www.construct-x.org/ontology/status
-    version_iri: https://www.construct-x.org/ontology/status/0.1.1
+    ontology_iri: https://w3id.org/constructx/status
+    version_iri: https://w3id.org/constructx/status/0.1.1
 artifacts:
   data: status-reason.ttl
   documentation: README.md
   changelog: CHANGELOG.md
+  release_files:
+    - versions/0.1.0.ttl

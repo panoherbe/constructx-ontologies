@@ -58,7 +58,7 @@ def test_dependency_targets_are_scoped_but_rules_are_reused(source) -> None:
                 pending.append(triple[2])
     assert isomorphic(expected, actual)
     assert list(vso_source.triples((None, SH.targetClass, None)))
-    assert list(combined.triples((None, SH.targetObjectsOf, URIRef("https://www.construct-x.org/ontology/status#hasCondition"))))
+    assert list(combined.triples((None, SH.targetObjectsOf, URIRef("https://w3id.org/constructx/status#hasCondition"))))
 
 
 def test_structured_resource_is_not_a_numeric_measurement() -> None:
@@ -72,7 +72,7 @@ def test_structured_resource_is_not_a_numeric_measurement() -> None:
 def test_new_measurement_has_a_separate_assignment_and_state() -> None:
     graph = Graph().parse(MODULE / "examples/status-with-condition.ttl")
     graph.parse(data="""
-      @prefix s: <https://www.construct-x.org/ontology/status#> .
+      @prefix s: <https://w3id.org/constructx/status#> .
       @prefix kind: <https://www.construct-x.org/vocab/status-kind#> .
       @prefix value: <https://www.construct-x.org/vocab/status-value#> .
       @prefix vso: <https://w3id.org/constructx/vso#> .
@@ -92,7 +92,7 @@ def test_new_measurement_has_a_separate_assignment_and_state() -> None:
       ex:state2 a vso:PropertyState ; schema:value "5.0"^^xsd:decimal ;
         vso:hasUsedUnit unit:DEG_C .
     """, format="turtle")
-    graph.set((EX.delivery, URIRef("https://www.construct-x.org/ontology/status#hasCurrentStatus"), EX.s2))
+    graph.set((EX.delivery, URIRef("https://w3id.org/constructx/status#hasCurrentStatus"), EX.s2))
     conforms, _, report = validate_status(graph)
     assert conforms, report
     assert len(list(graph.objects(EX.measuredState, SCHEMA.value))) == 1

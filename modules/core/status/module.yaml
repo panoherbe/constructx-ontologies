@@ -3,9 +3,9 @@ title: Construct-X Status Ontology
 type: core
 status: draft
 version: 0.1.1
-ontology_iri: https://www.construct-x.org/ontology/status
-version_iri: https://www.construct-x.org/ontology/status/0.1.1
-namespace: https://www.construct-x.org/ontology/status#
+ontology_iri: https://w3id.org/constructx/status
+version_iri: https://w3id.org/constructx/status/0.1.1
+namespace: https://w3id.org/constructx/status#
 preferred_namespace_prefix: conx-status
 created: 2026-11-10
 modified: 2026-12-04
@@ -14,9 +14,9 @@ license: https://creativecommons.org/licenses/by/4.0/
 publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 shape_sets:
   core:
-    graph_iri: https://www.construct-x.org/shapes/status/core
-    version_iri: https://www.construct-x.org/shapes/status/core/0.1.1
-    namespace: https://www.construct-x.org/shapes/status/core#
+    graph_iri: https://w3id.org/constructx/shapes/status/core
+    version_iri: https://w3id.org/constructx/shapes/status/core/0.1.1
+    namespace: https://w3id.org/constructx/shapes/status/core#
     version: 0.1.1
     artifact: shapes/conx-status-core.shacl.ttl
 dependencies:
@@ -48,15 +48,15 @@ dependencies:
   - id: status-kind
     relation: validated-with
     vocabulary_iri: https://www.construct-x.org/vocab/status-kind
-    version_iri: https://www.construct-x.org/vocab/status-kind/0.1.0
+    version_iri: https://www.construct-x.org/vocab/status-kind/0.1.1
   - id: status-value
     relation: validated-with
     vocabulary_iri: https://www.construct-x.org/vocab/status-value
-    version_iri: https://www.construct-x.org/vocab/status-value/0.1.0
+    version_iri: https://www.construct-x.org/vocab/status-value/0.1.1
   - id: status-reason
     relation: validated-with
     vocabulary_iri: https://www.construct-x.org/vocab/status-reason
-    version_iri: https://www.construct-x.org/vocab/status-reason/0.1.0
+    version_iri: https://www.construct-x.org/vocab/status-reason/0.1.1
 maintainers: [AP 3.4]
 artifacts:
   readme: README.md

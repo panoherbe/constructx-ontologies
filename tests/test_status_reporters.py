@@ -15,7 +15,7 @@ from scripts.validate_status import (
 
 MODULE = ROOT / "modules/core/status"
 EXAMPLES = MODULE / "examples/reporting-actors"
-S = Namespace("https://www.construct-x.org/ontology/status#")
+S = Namespace("https://w3id.org/constructx/status#")
 AGENT = Namespace("https://w3id.org/constructx/agent#")
 PERSON = Namespace("https://w3id.org/constructx/person#")
 ORG = Namespace("https://w3id.org/constructx/organization#")

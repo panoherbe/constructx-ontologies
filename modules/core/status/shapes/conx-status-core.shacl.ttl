@@ -1,8 +1,8 @@
-# baseURI: https://www.construct-x.org/shapes/status/core
+# baseURI: https://w3id.org/constructx/shapes/status/core
 # prefix: conx-status-sh
 
-@prefix conx-status: <https://www.construct-x.org/ontology/status#> .
-@prefix conx-status-sh: <https://www.construct-x.org/shapes/status/core#> .
+@prefix conx-status: <https://w3id.org/constructx/status#> .
+@prefix conx-status-sh: <https://w3id.org/constructx/shapes/status/core#> .
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-vso: <https://w3id.org/constructx/vso#> .
 @prefix vso-sh: <https://w3id.org/constructx/shapes/vso/core#> .
@@ -14,7 +14,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/shapes/status/core> a owl:Ontology ;
+<https://w3id.org/constructx/shapes/status/core> a owl:Ontology ;
   dcterms:title "Construct-X Status Core Shapes"@en, "Construct-X Status Core Shapes"@de ;
   dcterms:description "Validation contracts for status assignments and managed reference vocabularies; condition constraints reuse scoped VSO and ISOProps shapes."@en ;
   dcterms:description "Prüfverträge für Statusangaben und eigene Referenzvokabulare; Conditions verwenden gezielt eingebundene VSO- und ISOProps-Shapes."@de ;
@@ -23,7 +23,7 @@
   dcterms:modified "2026-12-04"^^xsd:date ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
-  owl:versionIRI <https://www.construct-x.org/shapes/status/core/0.1.1> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/status/core/0.1.1> ;
   owl:versionInfo "0.1.1" .
 
 # Dependency shape definitions are loaded without global targets by scripts/validate_status.py.
@@ -166,7 +166,7 @@ conx-status-sh:AllowedValueConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-022] The selected value must have an explicit hasAllowedStatusValue link from the selected kind."@en,
              "[STATUS-022] Der ausgewählte Wert muss der ausgewählten Statusart explizit über hasAllowedStatusValue zugeordnet sein."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT $this ?value WHERE {
@@ -179,7 +179,7 @@ conx-status-sh:PreviousContextConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-051] The previous assignment must belong to the same resource and status kind."@en,
              "[STATUS-051] Der Vorgänger muss zum selben Bezugsobjekt und zur selben Statusart gehören."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT $this ?value WHERE {
@@ -196,7 +196,7 @@ conx-status-sh:HistoryCycleConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-052] previousStatus must not form a cycle, including self-links."@en,
              "[STATUS-052] previousStatus darf keinen Zyklus bilden, auch keinen Selbstverweis."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT $this WHERE { $this s:previousStatus+ $this . }
@@ -206,7 +206,7 @@ conx-status-sh:HistoryTimeConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-053] The predecessor must not be later than the assignment when UTC offsets are taken into account."@en,
              "[STATUS-053] Der Vorgänger darf unter Berücksichtigung der UTC-Offsets nicht später als die Angabe liegen."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT $this ?value WHERE {
@@ -222,7 +222,7 @@ conx-status-sh:ImmediatePreviousConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-054] previousStatus skips a known assignment ordered between the endpoints by time or explicit predecessor links for the same owner and kind."@en,
              "[STATUS-054] previousStatus überspringt eine durch Zeit oder explizite Vorgängerbeziehungen dazwischen eingeordnete Angabe desselben Objekts und derselben Art."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT DISTINCT $this ?value WHERE {
@@ -261,7 +261,7 @@ conx-status-sh:CurrentMembershipConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-062] A current assignment must also be explicitly linked by hasStatus from this resource."@en,
              "[STATUS-062] Eine aktuelle Angabe muss zusätzlich explizit über hasStatus mit diesem Bezugsobjekt verbunden sein."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT $this ?value WHERE {
@@ -274,7 +274,7 @@ conx-status-sh:CurrentKindUniquenessConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-063] At most one current assignment per resource and status kind is allowed."@en,
              "[STATUS-063] Je Bezugsobjekt und Statusart ist höchstens eine aktuelle Angabe zulässig."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT DISTINCT $this WHERE {
@@ -289,7 +289,7 @@ conx-status-sh:CurrentLatestConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-064] hasCurrentStatus must not select an assignment superseded by a later business instant or an explicit successor at the same instant, for this resource and kind."@en,
              "[STATUS-064] hasCurrentStatus darf keine Angabe auswählen, die für dieses Objekt und diese Art durch einen späteren fachlichen Zeitpunkt oder einen expliziten Nachfolger zum selben Zeitpunkt überholt ist."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT DISTINCT $this ?value WHERE {
       $this s:hasCurrentStatus ?value ; s:hasStatus ?other .
@@ -307,7 +307,7 @@ conx-status-sh:CurrentUnambiguousConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-065] Equal-time assignments for this resource and kind have no known order. Omit hasCurrentStatus until the latest assignment is unambiguous; recordedAt and status values do not break ties."@en,
              "[STATUS-065] Für zeitgleiche Angaben dieses Objekts und dieser Art ist keine Reihenfolge bekannt. hasCurrentStatus muss fehlen, bis die neueste Angabe eindeutig ist; recordedAt und Statuswerte lösen keinen Gleichstand auf."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT DISTINCT $this ?value WHERE {
       $this s:hasCurrentStatus ?value ; s:hasStatus ?other .
@@ -413,7 +413,7 @@ conx-status-sh:UniqueNotationConstraint a sh:SPARQLConstraint ;
   sh:message "[STATUS-VOCAB-016] A managed code must be unique among concepts in each scheme."@en,
              "[STATUS-VOCAB-016] Ein eigener Code muss innerhalb jedes Vokabulars eindeutig sein."@de ;
   sh:select """
-    PREFIX s: <https://www.construct-x.org/ontology/status#>
+    PREFIX s: <https://w3id.org/constructx/status#>
     PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
     PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     SELECT $this ?value WHERE {

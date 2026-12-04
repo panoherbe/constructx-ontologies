@@ -1,5 +1,9 @@
 # Changelog
 
+## Namespace migration · 4 December 2026
+
+- Publish [ontology 0.1.1](versions/0.1.1/ontology.ttl) and [Core shapes 0.1.1](versions/0.1.1/shapes/core.ttl) under `https://w3id.org/constructx/status`.
+
 ## 0.1.1 · 4 December 2026
 
 - Reference the w3id edition of VSO in the range of `hasCondition` and in the local validation bundle.

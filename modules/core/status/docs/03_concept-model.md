@@ -129,7 +129,7 @@ This retention rule is an application responsibility across snapshots.
 A delivery was shipped at 10:00 in UTC+01:00:
 
 ```turtle
-@prefix s: <https://www.construct-x.org/ontology/status#> .
+@prefix s: <https://w3id.org/constructx/status#> .
 @prefix kind: <https://www.construct-x.org/vocab/status-kind#> .
 @prefix value: <https://www.construct-x.org/vocab/status-value#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .

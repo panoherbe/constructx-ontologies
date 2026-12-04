@@ -5,7 +5,7 @@ from rdflib import Literal, Namespace, URIRef, XSD
 from scripts.validate_status import ROOT, load_status_data, validate_status
 
 MODULE = ROOT / "modules/core/status"
-S = Namespace("https://www.construct-x.org/ontology/status#")
+S = Namespace("https://w3id.org/constructx/status#")
 EX = Namespace("https://example.org/status/")
 ISO = Namespace("https://w3id.org/isoprops#")
 SCHEMA = Namespace("https://schema.org/")

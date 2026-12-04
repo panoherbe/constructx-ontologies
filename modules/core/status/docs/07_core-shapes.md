@@ -14,7 +14,7 @@
 - [ISOProps graph](../../../../profiles/construct-x/vso-isoprops/shapes/conx-vso-isoprops.shacl.ttl)
 
 The stable Status shape graph is
-`https://www.construct-x.org/shapes/status/core`, version 0.1.1.
+`https://w3id.org/constructx/shapes/status/core`, version 0.1.1.
 
 ## 2. Shape Composition
 

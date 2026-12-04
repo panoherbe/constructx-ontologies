@@ -1,7 +1,7 @@
 # An organization reports that an object has been shipped.
 # Load modules/core/organization/ontology/conx-org.ttl as additional context.
 # The Organization -> Agent relationship comes from that Core ontology.
-@prefix s: <https://www.construct-x.org/ontology/status#> .
+@prefix s: <https://w3id.org/constructx/status#> .
 @prefix org: <https://w3id.org/constructx/organization#> .
 @prefix kind: <https://www.construct-x.org/vocab/status-kind#> .
 @prefix value: <https://www.construct-x.org/vocab/status-value#> .

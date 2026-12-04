@@ -31,8 +31,10 @@ These publication requirements do not impose our metadata policy on external con
 
 ## 5. Version and validation
 
-Version: **0.1.0**, status: **draft**. Stable graph: `https://www.construct-x.org/vocab/status-kind`.
-Release graph: `https://www.construct-x.org/vocab/status-kind/0.1.0`. Term IRIs retain their identity across
+Version: **0.1.1**, status: **draft**. Stable graph: `https://www.construct-x.org/vocab/status-kind`.
+Release graph: `https://www.construct-x.org/vocab/status-kind/0.1.1`. Term IRIs retain their identity across
 compatible releases. See [dataset.yaml](dataset.yaml) and [CHANGELOG.md](CHANGELOG.md).
 Validate with the Status Core shapes and the pinned reference graphs;
 see the module's [validation guide](../../../../modules/core/status/docs/07_core-shapes.md).
+
+The [0.1.0 graph](versions/0.1.0.ttl) preserves the earlier Status class IRIs.

@@ -5,7 +5,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 MODULE = ROOT / "modules/core/status"
-S = Namespace("https://www.construct-x.org/ontology/status#")
+S = Namespace("https://w3id.org/constructx/status#")
 
 
 def ontology() -> Graph:

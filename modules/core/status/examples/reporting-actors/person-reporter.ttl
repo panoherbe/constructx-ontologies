@@ -1,7 +1,7 @@
 # A person reports that an object has been delivered.
 # Load modules/core/person/ontology/conx-person.ttl as additional context.
 # The Person -> Agent relationship comes from that Core ontology, not this data.
-@prefix s: <https://www.construct-x.org/ontology/status#> .
+@prefix s: <https://w3id.org/constructx/status#> .
 @prefix person: <https://w3id.org/constructx/person#> .
 @prefix kind: <https://www.construct-x.org/vocab/status-kind#> .
 @prefix value: <https://www.construct-x.org/vocab/status-value#> .

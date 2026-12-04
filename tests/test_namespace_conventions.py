@@ -13,9 +13,9 @@ DATA_PROPERTY_RE = re.compile(r"^[a-z][A-Za-z0-9]*$")
 MODULES = [
     {
         "path": ROOT / "modules/core/status/ontology/conx-status.ttl",
-        "ontology_iri": URIRef("https://www.construct-x.org/ontology/status"),
-        "version_iri": URIRef("https://www.construct-x.org/ontology/status/0.1.1"),
-        "namespace": "https://www.construct-x.org/ontology/status#",
+        "ontology_iri": URIRef("https://w3id.org/constructx/status"),
+        "version_iri": URIRef("https://w3id.org/constructx/status/0.1.1"),
+        "namespace": "https://w3id.org/constructx/status#",
         "prefix": "conx-status",
         "known_object_property_deviations": {"previousStatus", "reportedBy"},
         "known_data_property_deviations": set(),

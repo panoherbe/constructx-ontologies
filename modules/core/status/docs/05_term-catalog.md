@@ -7,7 +7,7 @@
 
 ## 1. Namespace and Classes
 
-Namespace: `https://www.construct-x.org/ontology/status#`; prefix: `conx-status`.
+Namespace: `https://w3id.org/constructx/status#`; prefix: `conx-status`.
 
 | Class | Meaning |
 | --- | --- |

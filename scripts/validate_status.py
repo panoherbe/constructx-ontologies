@@ -21,8 +21,8 @@ from rdflib.plugins.parsers.notation3 import RDFSink, SinkParser
 ROOT = Path(__file__).resolve().parents[1]
 SH = Namespace("http://www.w3.org/ns/shacl#")
 STATUS_VERSION = "0.1.1"
-STATUS_ONTOLOGY = "https://www.construct-x.org/ontology/status"
-STATUS_SHAPES = "https://www.construct-x.org/shapes/status/core"
+STATUS_ONTOLOGY = "https://w3id.org/constructx/status"
+STATUS_SHAPES = "https://w3id.org/constructx/shapes/status/core"
 SHAPE_DEPENDENCIES = (
     ("modules/core/vso/shapes/conx-vso-core.shacl.ttl",
      "https://w3id.org/constructx/shapes/vso/core"),
@@ -118,7 +118,7 @@ def load_status_vocabularies(root: Path = ROOT) -> Graph:
         result += load_pinned_graph(
             root,
             f"datasets/reference/vocabularies/{name}/{name}.ttl",
-            f"https://www.construct-x.org/vocab/{name}",
+            f"https://www.construct-x.org/vocab/{name}", "0.1.1",
         )
     return result
 

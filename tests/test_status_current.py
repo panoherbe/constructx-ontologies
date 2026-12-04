@@ -4,7 +4,7 @@ from rdflib import BNode, Graph, Literal, Namespace, RDF, XSD
 
 from scripts.validate_status import validate_status
 
-S = Namespace("https://www.construct-x.org/ontology/status#")
+S = Namespace("https://w3id.org/constructx/status#")
 K = Namespace("https://www.construct-x.org/vocab/status-kind#")
 V = Namespace("https://www.construct-x.org/vocab/status-value#")
 EX = Namespace("https://example.org/current-status/")

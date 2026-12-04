@@ -10,7 +10,7 @@ from scripts.validate_status import ROOT, load_status_data, load_status_shapes, 
 
 MODULE = ROOT / "modules/core/status"
 SH = Namespace("http://www.w3.org/ns/shacl#")
-S = Namespace("https://www.construct-x.org/ontology/status#")
+S = Namespace("https://w3id.org/constructx/status#")
 
 INVALID_CASES = {
     "current-outdated.ttl": ["STATUS-064"],
@@ -176,7 +176,7 @@ def test_every_new_named_constraint_has_bilingual_diagnostics() -> None:
 
 def test_references_cannot_bypass_assignment_validation() -> None:
     data = Graph().parse(data="""
-      @prefix s: <https://www.construct-x.org/ontology/status#> .
+      @prefix s: <https://w3id.org/constructx/status#> .
       <https://example.org/resource> s:hasCurrentStatus <https://example.org/missing> .
     """, format="turtle")
     conforms, report, _ = validate_status(data)
