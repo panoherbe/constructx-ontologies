@@ -1,7 +1,7 @@
-# baseURI: https://www.construct-x.org/ontology/vso
+# baseURI: https://w3id.org/constructx/vso
 # prefix: conx-vso
 
-@prefix conx-vso: <https://www.construct-x.org/ontology/vso#> .
+@prefix conx-vso: <https://w3id.org/constructx/vso#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix opm: <https://w3id.org/opm#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -12,10 +12,10 @@
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/ontology/vso>
+<https://w3id.org/constructx/vso>
   rdf:type owl:Ontology ;
   dcterms:created "2026-08-06"^^xsd:date ;
-  dcterms:modified "2026-09-01"^^xsd:date ;
+  dcterms:modified "2026-12-04"^^xsd:date ;
   dcterms:description "Definiert ein systemneutrales Referenzmodell für die Zuweisung von Merkmalsdefinitionen, die Abbildung ihrer Zustände und die Angabe der jeweils verwendeten Einheit."@de ;
   dcterms:description "Defines a system-neutral reference model for assigning property definitions, representing their states, and specifying the unit used for each state."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -23,8 +23,8 @@
   dcterms:title "Construct-X Value Semantics Ontology"@en ;
   dcterms:title "Construct-X-Ontologie zur Wertsemantik"@de ;
   vann:preferredNamespacePrefix "conx-vso";
-  vann:preferredNamespaceUri "https://www.construct-x.org/ontology/vso#" ;
-  owl:versionIRI <https://www.construct-x.org/ontology/vso/0.1.0> ;
+  vann:preferredNamespaceUri "https://w3id.org/constructx/vso#" ;
+  owl:versionIRI <https://w3id.org/constructx/vso/0.1.0> ;
   owl:versionInfo "0.1.0" ;
   .
 
@@ -104,6 +104,3 @@ conx-vso:hasUsedUnit
   rdfs:range qudt:Unit ;
   rdfs:subPropertyOf owl:topObjectProperty ;
 .
-
-
-

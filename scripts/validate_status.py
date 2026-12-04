@@ -20,21 +20,21 @@ from rdflib.plugins.parsers.notation3 import RDFSink, SinkParser
 
 ROOT = Path(__file__).resolve().parents[1]
 SH = Namespace("http://www.w3.org/ns/shacl#")
-VERSION = "0.1.0"
+STATUS_VERSION = "0.1.1"
 STATUS_ONTOLOGY = "https://www.construct-x.org/ontology/status"
 STATUS_SHAPES = "https://www.construct-x.org/shapes/status/core"
 SHAPE_DEPENDENCIES = (
     ("modules/core/vso/shapes/conx-vso-core.shacl.ttl",
-     "https://www.construct-x.org/shapes/vso/core"),
+     "https://w3id.org/constructx/shapes/vso/core"),
     ("profiles/construct-x/vso-isoprops/shapes/conx-vso-isoprops.shacl.ttl",
-     "https://www.construct-x.org/shapes/vso/isoprops"),
+     "https://w3id.org/constructx/shapes/vso/isoprops"),
 )
 ONTOLOGY_DEPENDENCIES = (
-    ("modules/core/status/ontology/conx-status.ttl", STATUS_ONTOLOGY),
+    ("modules/core/status/ontology/conx-status.ttl", STATUS_ONTOLOGY, STATUS_VERSION),
     ("modules/core/agent/ontology/conx-agent.ttl",
-     "https://w3id.org/constructx/agent"),
+     "https://w3id.org/constructx/agent", "0.1.0"),
     ("modules/core/vso/ontology/conx-vso.ttl",
-     "https://www.construct-x.org/ontology/vso"),
+     "https://w3id.org/constructx/vso", "0.1.0"),
 )
 VOCABULARIES = ("status-kind", "status-value", "status-reason")
 BUNDLE_FILES = {"shapes": "shapes.ttl", "ontology": "ontology.ttl", "vocabularies": "vocabularies.ttl"}
@@ -65,7 +65,7 @@ def load_status_data(path: Path) -> Graph:
     return graph
 
 
-def load_pinned_graph(root: Path, relative: str, graph_iri: str) -> Graph:
+def load_pinned_graph(root: Path, relative: str, graph_iri: str, version: str = "0.1.0") -> Graph:
     path = root / relative
     if not path.is_file():
         raise StatusDependencyError(f"Missing status validation dependency: {path}")
@@ -74,11 +74,11 @@ def load_pinned_graph(root: Path, relative: str, graph_iri: str) -> Graph:
     if (
         (subject, RDF.type, OWL.Ontology) not in graph
         or set(graph.objects(subject, OWL.versionIRI))
-        != {URIRef(f"{graph_iri}/{VERSION}")}
-        or set(graph.objects(subject, OWL.versionInfo)) != {Literal(VERSION)}
+        != {URIRef(f"{graph_iri}/{version}")}
+        or set(graph.objects(subject, OWL.versionInfo)) != {Literal(version)}
     ):
         raise StatusDependencyError(
-            f"Expected {graph_iri}/{VERSION} metadata in {path}"
+            f"Expected {graph_iri}/{version} metadata in {path}"
         )
     return graph
 
@@ -95,7 +95,7 @@ def copy_graph(source: Graph) -> Graph:
 def load_status_shapes(root: Path = ROOT) -> Graph:
     """Return the complete shape bundle, scoped to Status and its conditions."""
     result = load_pinned_graph(
-        root, "modules/core/status/shapes/conx-status-core.shacl.ttl", STATUS_SHAPES
+        root, "modules/core/status/shapes/conx-status-core.shacl.ttl", STATUS_SHAPES, STATUS_VERSION
     )
     for relative, iri in SHAPE_DEPENDENCIES:
         dependency = load_pinned_graph(root, relative, iri)
@@ -107,8 +107,8 @@ def load_status_shapes(root: Path = ROOT) -> Graph:
 
 def load_status_ontology(root: Path = ROOT) -> Graph:
     result = Graph()
-    for relative, iri in ONTOLOGY_DEPENDENCIES:
-        result += load_pinned_graph(root, relative, iri)
+    for relative, iri, version in ONTOLOGY_DEPENDENCIES:
+        result += load_pinned_graph(root, relative, iri, version)
     return result
 
 

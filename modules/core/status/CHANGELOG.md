@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 · 4 December 2026
+
+- Reference the w3id edition of VSO in the range of `hasCondition` and in the local validation bundle.
+
 ## 0.1.0 draft corrections — 2026-11-11
 
 - Support recordedAt end-of-day notation (24:00:00) through portable SHACL-SPARQL checks, preserving input spellings, optionality, calendar validity and offset limits; cover rollovers and invalid variants in API, CLI and exported-package tests.

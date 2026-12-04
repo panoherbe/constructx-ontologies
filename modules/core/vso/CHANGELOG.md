@@ -1,5 +1,9 @@
 # Changelog
 
+## Namespace migration · 4 December 2026
+
+- Publish [ontology 0.1.0](versions/0.1.0/ontology.ttl) and [Core shapes 0.1.0](versions/0.1.0/shapes/core.ttl) under `https://w3id.org/constructx/vso`.
+
 ## Unreleased
 
 - 2026-11-03: Aligned the concise Confluence summary and its index entry with

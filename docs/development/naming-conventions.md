@@ -80,7 +80,7 @@ Construct-X prefixes use the pattern `conx-{module-abbreviation}`. The module ab
 Example:
 
 ```turtle
-@prefix conx-vso: <https://www.construct-x.org/ontology/vso#> .
+@prefix conx-vso: <https://w3id.org/constructx/vso#> .
 ```
 
 <a id="ontologiebegriffe"></a>

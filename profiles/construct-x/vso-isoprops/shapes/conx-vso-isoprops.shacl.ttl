@@ -1,8 +1,8 @@
-# baseURI: https://www.construct-x.org/shapes/vso/isoprops
+# baseURI: https://w3id.org/constructx/shapes/vso/isoprops
 # prefix: conx-vso-isoprops-sh
 
-@prefix conx-vso: <https://www.construct-x.org/ontology/vso#> .
-@prefix conx-vso-isoprops-sh: <https://www.construct-x.org/shapes/vso/isoprops#> .
+@prefix conx-vso: <https://w3id.org/constructx/vso#> .
+@prefix conx-vso-isoprops-sh: <https://w3id.org/constructx/shapes/vso/isoprops#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix isoprops: <https://w3id.org/isoprops#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -12,11 +12,11 @@
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://www.construct-x.org/shapes/vso/isoprops>
+<https://w3id.org/constructx/shapes/vso/isoprops>
   a owl:Ontology ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-09-01"^^xsd:date ;
-  dcterms:modified "2026-11-11"^^xsd:date ;
+  dcterms:modified "2026-12-04"^^xsd:date ;
   dcterms:description "ISOProps-v2.2-Profil für Merkmalszuweisungen der Construct-X Value Semantics Ontology."@de ;
   dcterms:description "ISOProps v2.2 profile for property assignments of the Construct-X Value Semantics Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -24,7 +24,7 @@
   dcterms:source <https://w3id.org/isoprops> ;
   dcterms:title "Construction-X VSO ISOProps Profile Shapes"@de ;
   dcterms:title "Construction-X VSO ISOProps Profile Shapes"@en ;
-  owl:versionIRI <https://www.construct-x.org/shapes/vso/isoprops/0.1.0> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/vso/isoprops/0.1.0> ;
   owl:versionInfo "0.1.0" ;
 .
 
@@ -256,7 +256,7 @@ conx-vso-isoprops-sh:UsedUnitAllowedConstraint
   sh:message "[ISOP-ASSIGN-UNIT-002] Die verwendete Einheit ist für die referenzierte ISOProps-Merkmalsdefinition nicht zugelassen."@de ;
   sh:message "[ISOP-ASSIGN-UNIT-002] The used unit is not allowed by the referenced ISOProps property definition."@en ;
   sh:select """
-    PREFIX conx-vso: <https://www.construct-x.org/ontology/vso#>
+    PREFIX conx-vso: <https://w3id.org/constructx/vso#>
     PREFIX isoprops: <https://w3id.org/isoprops#>
     SELECT $this ?usedUnit
     WHERE {
@@ -273,7 +273,7 @@ conx-vso-isoprops-sh:ValueDatatypeConstraint
   sh:message "[ISOP-VALUE-001] schema:value entspricht nicht der konservativen RDF-Abbildung des ISOProps-Datentyps."@de ;
   sh:message "[ISOP-VALUE-001] schema:value does not match the conservative RDF mapping of the ISOProps datatype."@en ;
   sh:select """
-    PREFIX conx-vso: <https://www.construct-x.org/ontology/vso#>
+    PREFIX conx-vso: <https://w3id.org/constructx/vso#>
     PREFIX isoprops: <https://w3id.org/isoprops#>
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
     PREFIX schema: <https://schema.org/>

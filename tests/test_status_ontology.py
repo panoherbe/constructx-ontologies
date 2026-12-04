@@ -42,7 +42,7 @@ def test_module_metadata_matches_ontology_and_shape_versions() -> None:
     metadata = yaml.safe_load((MODULE / "module.yaml").read_text(encoding="utf-8"))
     graph = ontology()
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.1.0"
+    assert metadata["version"] == "0.1.1"
     assert (URIRef(metadata["ontology_iri"]), OWL.versionIRI, URIRef(metadata["version_iri"])) in graph
     assert metadata["shape_sets"]["core"]["artifact"] == metadata["artifacts"]["core_shapes"]
     for field, relative in metadata["artifacts"].items():

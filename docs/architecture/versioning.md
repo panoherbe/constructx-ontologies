@@ -59,6 +59,8 @@ should consist only of new files.
 For example, the Person shapes 0.1.1 and Organization shapes 0.3.1 import the w3id edition of the
 [Identifier shapes 0.1.0](../../modules/core/identifier/versions/0.1.0/shapes/core.ttl). The earlier Person 0.1.0 and Organization 0.3.0 shape files preserve their original import IRI.
 
+VSO also publishes its [ISOProps profile](../../modules/core/vso/shapes/isoprops.ttl) and the [0.1.0 snapshot](../../modules/core/vso/versions/0.1.0/shapes/isoprops.ttl). The current w3id rules match the `core` shape set. Resolving the `isoprops` shape set through w3id requires a redirect for named profiles. The relative Pages links point directly to the files.
+
 Before submitting the [version redirect proposal](../../publication/w3id/PULL_REQUEST.md),
 publish these files to Pages and check that the target URLs serve Turtle.
 After the extension is deployed at w3id, a version IRI will redirect to its

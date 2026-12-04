@@ -43,7 +43,7 @@ def _published_graphs(manifest: Path) -> list[PublishedGraph]:
         raise ValueError(f"{manifest}: expected the declared HTML reference at {html}")
 
     sources = [
-        ("ontology/ontology.ttl", "ontology.ttl", artifacts["ontology"], metadata["ontology_iri"], metadata)
+        ("ontology/ontology.ttl", "ontology.ttl", module, artifacts["ontology"], metadata["ontology_iri"], metadata)
     ]
     if artifacts.get("core_shapes"):
         core = metadata["shape_sets"]["core"]
@@ -52,18 +52,34 @@ def _published_graphs(manifest: Path) -> list[PublishedGraph]:
             or core["artifact"] != artifacts["core_shapes"]
         ):
             raise ValueError(f"{manifest}: inconsistent Core shape graph or artifact")
-        sources.append(("shapes/core.ttl", "shapes/core.ttl", core["artifact"], core["graph_iri"], core))
+        sources.append(("shapes/core.ttl", "shapes/core.ttl", module, core["artifact"], core["graph_iri"], core))
+
+    profiles = module.parents[2] / "profiles"
+    shape_sets = {"core"}
+    for relative_manifest in metadata.get("publication_profiles", []):
+        profile_manifest = (profiles / relative_manifest).resolve()
+        if not profile_manifest.is_relative_to(profiles) or profile_manifest.name != "profile.yaml":
+            raise ValueError(f"{manifest}: invalid profile manifest {relative_manifest!r}")
+        profile = read_yaml_file(profile_manifest)
+        name = profile["shape_set"]
+        if (profile["target_module"] != slug or not re.fullmatch(r"[a-z][a-z0-9-]*", name)
+                or name in shape_sets or profile["graph_iri"] != f"{NAMESPACE}/shapes/{slug}/{name}"):
+            raise ValueError(f"{profile_manifest}: inconsistent or duplicate public shape set")
+        shape_sets.add(name)
+        filename = f"shapes/{name}.ttl"
+        sources.append((filename, filename, profile_manifest.parent, profile["artifacts"]["shapes"],
+                        profile["graph_iri"], profile))
 
     graphs = []
-    for relative, filename, artifact, iri, graph_metadata in sources:
+    for relative, filename, source_dir, artifact, iri, graph_metadata in sources:
         version = str(graph_metadata["version"])
         if not version.isascii() or not SEMVER_RE.fullmatch(version):
             raise ValueError(f"{manifest}: invalid graph version {version!r}")
         if graph_metadata["version_iri"] != f"{iri}/{version}":
             raise ValueError(f"{manifest}: invalid version or version IRI for {iri}")
-        source = (module / artifact).resolve()
-        if not source.is_relative_to(module) or not source.is_file():
-            raise ValueError(f"{manifest}: missing module-local source {artifact!r}")
+        source = (source_dir / artifact).resolve()
+        if not source.is_relative_to(source_dir) or not source.is_file():
+            raise ValueError(f"{manifest}: missing local source {artifact!r}")
         current = module / relative
         snapshot = module / "versions" / version / filename
         for target in (current, snapshot):

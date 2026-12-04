@@ -78,7 +78,7 @@ def test_incomplete_bundle_is_a_setup_error(exported_bundle, tmp_path, mutation)
 def test_export_does_not_apply_isoprops_to_unrelated_vso(exported_bundle):
     data = load_status_data(MODULE / "examples/status-with-condition.ttl")
     data.parse(data='''
-      @prefix v: <https://www.construct-x.org/ontology/vso#> .
+      @prefix v: <https://w3id.org/constructx/vso#> .
       @prefix schema: <https://schema.org/> .
       <urn:object> v:hasProperty <urn:assignment> .
       <urn:assignment> a v:AssignedProperty ; v:hasPropertyReference <urn:definition> ;

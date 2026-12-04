@@ -11,7 +11,7 @@ The catalog provides a compact explanation of the public VSO terms.
 
 ## 2. Namespace
 
-`https://www.construct-x.org/ontology/vso#` with the prefix `conx-vso`.
+`https://w3id.org/constructx/vso#` with the prefix `conx-vso`.
 
 ## 3. Classes
 

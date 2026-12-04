@@ -14,7 +14,7 @@ MODULES = [
     {
         "path": ROOT / "modules/core/status/ontology/conx-status.ttl",
         "ontology_iri": URIRef("https://www.construct-x.org/ontology/status"),
-        "version_iri": URIRef("https://www.construct-x.org/ontology/status/0.1.0"),
+        "version_iri": URIRef("https://www.construct-x.org/ontology/status/0.1.1"),
         "namespace": "https://www.construct-x.org/ontology/status#",
         "prefix": "conx-status",
         "known_object_property_deviations": {"previousStatus", "reportedBy"},
@@ -22,9 +22,9 @@ MODULES = [
     },
     {
         "path": ROOT / "modules/core/vso/ontology/conx-vso.ttl",
-        "ontology_iri": URIRef("https://www.construct-x.org/ontology/vso"),
-        "version_iri": URIRef("https://www.construct-x.org/ontology/vso/0.1.0"),
-        "namespace": "https://www.construct-x.org/ontology/vso#",
+        "ontology_iri": URIRef("https://w3id.org/constructx/vso"),
+        "version_iri": URIRef("https://w3id.org/constructx/vso/0.1.0"),
+        "namespace": "https://w3id.org/constructx/vso#",
         "prefix": "conx-vso",
         "known_object_property_deviations": set(),
         "known_data_property_deviations": set(),

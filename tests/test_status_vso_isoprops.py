@@ -10,7 +10,7 @@ from scripts.validate_status import (
 )
 
 MODULE = ROOT / "modules/core/status"
-VSO = Namespace("https://www.construct-x.org/ontology/vso#")
+VSO = Namespace("https://w3id.org/constructx/vso#")
 EX = Namespace("https://example.org/status/")
 SCHEMA = Namespace("https://schema.org/")
 
@@ -18,7 +18,7 @@ SCHEMA = Namespace("https://schema.org/")
 def test_unrelated_vso_data_does_not_acquire_isoprops_requirements() -> None:
     graph = Graph().parse(MODULE / "examples/status-with-condition.ttl")
     graph.parse(data="""
-      @prefix vso: <https://www.construct-x.org/ontology/vso#> .
+      @prefix vso: <https://w3id.org/constructx/vso#> .
       @prefix schema: <https://schema.org/> .
       @prefix ex: <https://example.org/unrelated/> .
       ex:object vso:hasProperty ex:assignment .
@@ -75,7 +75,7 @@ def test_new_measurement_has_a_separate_assignment_and_state() -> None:
       @prefix s: <https://www.construct-x.org/ontology/status#> .
       @prefix kind: <https://www.construct-x.org/vocab/status-kind#> .
       @prefix value: <https://www.construct-x.org/vocab/status-value#> .
-      @prefix vso: <https://www.construct-x.org/ontology/vso#> .
+      @prefix vso: <https://w3id.org/constructx/vso#> .
       @prefix schema: <https://schema.org/> .
       @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
       @prefix unit: <http://qudt.org/vocab/unit/> .

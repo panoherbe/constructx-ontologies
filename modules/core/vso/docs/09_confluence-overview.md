@@ -81,7 +81,7 @@ ISOProps-Regeln ergänzen, ohne den offenen VSO Core zu verändern.
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
 | Version | `0.1.0` |
-| Ontologie-IRI | `https://www.construct-x.org/ontology/vso` |
+| Ontologie-IRI | `https://w3id.org/constructx/vso` |
 | Präfix | `conx-vso` |
 
 - [Ontologie](../ontology/conx-vso.ttl)

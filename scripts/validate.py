@@ -469,9 +469,10 @@ def validate_profile_yaml(path: Path, root: Path) -> ValidationResult:
     ):
         result.errors.append(f"{label}: invalid shape_set: {shape_set}")
 
-    expected_graph_iri = (
-        f"https://www.construct-x.org/shapes/{target_module}/{shape_set}"
-    )
+    base = "https://www.construct-x.org"
+    if isinstance(graph_iri, str) and graph_iri.startswith(f"{W3ID_BASE}/"):
+        base = W3ID_BASE
+    expected_graph_iri = f"{base}/shapes/{target_module}/{shape_set}"
     if graph_iri != expected_graph_iri:
         result.errors.append(f"{label}: graph_iri must be {expected_graph_iri}")
     if version_iri != f"{graph_iri}/{version}":

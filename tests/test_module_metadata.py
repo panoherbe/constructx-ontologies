@@ -16,9 +16,9 @@ def test_vso_module_yaml_can_be_read() -> None:
     metadata = load_yaml(VSO_MODULE_FILE)
     assert metadata["id"] == "vso"
     assert metadata["type"] == "core"
-    assert metadata["ontology_iri"] == "https://www.construct-x.org/ontology/vso"
-    assert metadata["version_iri"] == "https://www.construct-x.org/ontology/vso/0.1.0"
-    assert metadata["namespace"] == "https://www.construct-x.org/ontology/vso#"
+    assert metadata["ontology_iri"] == "https://w3id.org/constructx/vso"
+    assert metadata["version_iri"] == "https://w3id.org/constructx/vso/0.1.0"
+    assert metadata["namespace"] == "https://w3id.org/constructx/vso#"
     assert metadata["preferred_namespace_prefix"] == "conx-vso"
     assert metadata["artifacts"]["ontology"] == "ontology/conx-vso.ttl"
     assert metadata["artifacts"]["html_documentation"] == "docs/vso.html"

@@ -14,12 +14,12 @@ VALID_DIR = MODULE_DIR / "tests/valid"
 INVALID_DIR = MODULE_DIR / "tests/invalid"
 EXAMPLES_DIR = MODULE_DIR / "examples"
 
-CONX_VSO = Namespace("https://www.construct-x.org/ontology/vso#")
-CONX_VSO_SH = Namespace("https://www.construct-x.org/shapes/vso/core#")
+CONX_VSO = Namespace("https://w3id.org/constructx/vso#")
+CONX_VSO_SH = Namespace("https://w3id.org/constructx/shapes/vso/core#")
 OPM = Namespace("https://w3id.org/opm#")
 SCHEMA = Namespace("https://schema.org/")
 SH = Namespace("http://www.w3.org/ns/shacl#")
-SHAPE_GRAPH_IRI = URIRef("https://www.construct-x.org/shapes/vso/core")
+SHAPE_GRAPH_IRI = URIRef("https://w3id.org/constructx/shapes/vso/core")
 
 EXPECTED_OWL_CARDINALITIES = {
     CONX_VSO.AssignedProperty: {
@@ -98,7 +98,7 @@ def test_vso_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/shapes/vso/core/0.1.0")
+        URIRef("https://w3id.org/constructx/shapes/vso/core/0.1.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [Literal("0.1.0")]
 
@@ -140,9 +140,9 @@ def test_vso_module_metadata_registers_the_core_shape_set() -> None:
 
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-vso-core.shacl.ttl"
     assert metadata["shape_sets"]["core"] == {
-        "graph_iri": "https://www.construct-x.org/shapes/vso/core",
-        "version_iri": "https://www.construct-x.org/shapes/vso/core/0.1.0",
-        "namespace": "https://www.construct-x.org/shapes/vso/core#",
+        "graph_iri": "https://w3id.org/constructx/shapes/vso/core",
+        "version_iri": "https://w3id.org/constructx/shapes/vso/core/0.1.0",
+        "namespace": "https://w3id.org/constructx/shapes/vso/core#",
         "version": "0.1.0",
         "artifact": "shapes/conx-vso-core.shacl.ttl",
     }

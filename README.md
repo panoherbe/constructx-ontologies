@@ -17,8 +17,9 @@ inspect the [Core validation rules](modules/core/address/shapes/core.ttl).
 [Contact](modules/core/contact/docs/contact.html#ContactPoint),
 [Person](modules/core/person/docs/person.html#Person),
 [Organization](modules/core/organization/docs/organization.html#Organization),
-[Identifier](modules/core/identifier/docs/identifier.html#metadata) and
-[Document](modules/core/document/docs/document.html#Document) also use this base.
+[Identifier](modules/core/identifier/docs/identifier.html#metadata),
+[Document](modules/core/document/docs/document.html#Document) and
+[VSO](modules/core/vso/docs/vso.html#AssignedProperty) also use this base.
 The [registered namespace](https://w3id.org/constructx/) serves the current Core
 graphs as their files are published on GitHub Pages. The proposed extension for
 exact graph versions is described in the [versioning guide](docs/architecture/versioning.md).
@@ -35,7 +36,7 @@ exact graph versions is described in the [versioning guide](docs/architecture/ve
 | [Organization](modules/core/organization/README.md) | 0.1.0 | Organizations, units, memberships and representation |
 | [Participation](modules/core/participation/README.md) | 0.2.0 | Roles of agents in business contexts |
 | [Person](modules/core/person/README.md) | 0.1.0 | Core data of natural persons |
-| [Status](modules/core/status/README.md) | 0.1.0 | Timestamped status assignments, history and optional conditions |
+| [Status](modules/core/status/README.md) | 0.1.1 | Timestamped status assignments, history and optional conditions |
 | [VSO](modules/core/vso/README.md) | 0.1.0 | Property assignments, values and units |
 
 Domain ontologies and optional alignments are outside this distribution.

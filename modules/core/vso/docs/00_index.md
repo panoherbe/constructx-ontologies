@@ -2,7 +2,7 @@
 
 **Status:** Confirmed through domain review and implemented  
 **Version:** 0.1.0  
-**As of:** 3 September 2026  
+**As of:** 4 December 2026\
 **Scope:** `core/vso`
 
 ## 1. Overview
@@ -30,6 +30,8 @@ The easiest starting point is the [Conceptual Model](03_concept-model.md).
 | [Conceptual Diagram](08_concept-diagram.md) | Visual overview |
 
 ## 4. Technical Artifacts
+
+The [VSO reference](vso.html#AssignedProperty) describes the ontology at `https://w3id.org/constructx/vso`. Download the [ontology 0.1.0](../versions/0.1.0/ontology.ttl) and [Core shapes 0.1.0](../versions/0.1.0/shapes/core.ttl). The [ISOProps profile shapes](../versions/0.1.0/shapes/isoprops.ttl) validate a measurement against its property definition.
 
 - T-Box: `../ontology/conx-vso.ttl`
 - Core Shapes: `../shapes/conx-vso-core.shacl.ttl`

@@ -12,9 +12,9 @@ license: https://creativecommons.org/licenses/by/4.0/
 publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 dependencies:
   - id: status
-    version: 0.1.0
+    version: 0.1.1
     ontology_iri: https://www.construct-x.org/ontology/status
-    version_iri: https://www.construct-x.org/ontology/status/0.1.0
+    version_iri: https://www.construct-x.org/ontology/status/0.1.1
   - id: status-value
     version: 0.1.0
     vocabulary_iri: https://www.construct-x.org/vocab/status-value

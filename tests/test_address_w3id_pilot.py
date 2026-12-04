@@ -48,6 +48,7 @@ def test_active_address_identifiers_and_validation() -> None:
     ("organization", "Organization"),
     ("identifier", "metadata"),
     ("document", "Document"),
+    ("vso", "AssignedProperty"),
 ])
 def test_public_files_and_html_download_match_the_active_manifest(slug: str, anchor: str) -> None:
     module = MODULE.parent / slug
@@ -83,8 +84,8 @@ def test_versioned_core_imports_have_matching_snapshots() -> None:
         if filename == ["ontology.ttl"]:
             graph_iri = base + module
         else:
-            assert filename == ["shapes", "core.ttl"], snapshot
-            graph_iri = f"{base}shapes/{module}/core"
+            assert len(filename) == 2 and filename[0] == "shapes", snapshot
+            graph_iri = f"{base}shapes/{module}/{snapshot.stem}"
         graph = Graph().parse(snapshot, format="turtle")
         version_iri = URIRef(f"{graph_iri}/{version}")
         assert list(graph.objects(URIRef(graph_iri), OWL.versionIRI)) == [version_iri]

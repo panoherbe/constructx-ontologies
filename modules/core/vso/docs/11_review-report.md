@@ -14,10 +14,10 @@ The VSO remains system-neutral. OPM, QUDT and Schema.org are referenced but not 
 
 - Ontology triples: 73
 - Shape graph triples: 78
-- Ontology IRI: `https://www.construct-x.org/ontology/vso`
-- Version IRI: `https://www.construct-x.org/ontology/vso/0.1.0`
-- Shape graph IRI: `https://www.construct-x.org/shapes/vso/core`
-- Shape version IRI: `https://www.construct-x.org/shapes/vso/core/0.1.0`
+- Ontology IRI: `https://w3id.org/constructx/vso`
+- Version IRI: `https://w3id.org/constructx/vso/0.1.0`
+- Shape graph IRI: `https://w3id.org/constructx/shapes/vso/core`
+- Shape version IRI: `https://w3id.org/constructx/shapes/vso/core/0.1.0`
 - Preferred prefix: `conx-vso`
 - `owl:imports`: none
 - Ontology A-Box instances: none

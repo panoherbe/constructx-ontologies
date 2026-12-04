@@ -2,22 +2,22 @@ id: status
 title: Construct-X Status Ontology
 type: core
 status: draft
-version: 0.1.0
+version: 0.1.1
 ontology_iri: https://www.construct-x.org/ontology/status
-version_iri: https://www.construct-x.org/ontology/status/0.1.0
+version_iri: https://www.construct-x.org/ontology/status/0.1.1
 namespace: https://www.construct-x.org/ontology/status#
 preferred_namespace_prefix: conx-status
 created: 2026-11-10
-modified: 2026-11-11
+modified: 2026-12-04
 validation_bundle: status
 license: https://creativecommons.org/licenses/by/4.0/
 publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 shape_sets:
   core:
     graph_iri: https://www.construct-x.org/shapes/status/core
-    version_iri: https://www.construct-x.org/shapes/status/core/0.1.0
+    version_iri: https://www.construct-x.org/shapes/status/core/0.1.1
     namespace: https://www.construct-x.org/shapes/status/core#
-    version: 0.1.0
+    version: 0.1.1
     artifact: shapes/conx-status-core.shacl.ttl
 dependencies:
   - id: agent
@@ -28,18 +28,18 @@ dependencies:
     used_terms: [conx-agent:Agent]
   - id: vso
     relation: referenced-not-imported
-    ontology_iri: https://www.construct-x.org/ontology/vso
-    version_iri: https://www.construct-x.org/ontology/vso/0.1.0
-    namespace: https://www.construct-x.org/ontology/vso#
+    ontology_iri: https://w3id.org/constructx/vso
+    version_iri: https://w3id.org/constructx/vso/0.1.0
+    namespace: https://w3id.org/constructx/vso#
     used_terms: [conx-vso:AssignedProperty, conx-vso:PropertyState]
   - id: vso-core-shapes
     relation: validated-with
-    shape_graph_iri: https://www.construct-x.org/shapes/vso/core
-    version_iri: https://www.construct-x.org/shapes/vso/core/0.1.0
+    shape_graph_iri: https://w3id.org/constructx/shapes/vso/core
+    version_iri: https://w3id.org/constructx/shapes/vso/core/0.1.0
   - id: vso-isoprops
     relation: validated-with
-    shape_graph_iri: https://www.construct-x.org/shapes/vso/isoprops
-    version_iri: https://www.construct-x.org/shapes/vso/isoprops/0.1.0
+    shape_graph_iri: https://w3id.org/constructx/shapes/vso/isoprops
+    version_iri: https://w3id.org/constructx/shapes/vso/isoprops/0.1.0
   - id: skos
     relation: referenced-not-imported
     ontology_iri: http://www.w3.org/2004/02/skos/core

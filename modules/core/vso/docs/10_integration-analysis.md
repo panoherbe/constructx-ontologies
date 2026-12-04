@@ -5,11 +5,11 @@ Source file: `modules/core/vso/ontology/conx-vso.ttl`
 ## Parsed Metadata
 
 - Triple count: 73
-- Ontology IRI: `https://www.construct-x.org/ontology/vso`
-- Version IRI: `https://www.construct-x.org/ontology/vso/0.1.0`
+- Ontology IRI: `https://w3id.org/constructx/vso`
+- Version IRI: `https://w3id.org/constructx/vso/0.1.0`
 - Version info: `0.1.0`
 - Preferred namespace prefix: `conx-vso`
-- Preferred namespace URI: `https://www.construct-x.org/ontology/vso#`
+- Preferred namespace URI: `https://w3id.org/constructx/vso#`
 - Created: `2026-08-06`
 - License: `https://creativecommons.org/licenses/by/4.0/`
 - Publisher: `https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1`
@@ -25,9 +25,9 @@ Previous technical identifiers found before this task:
 
 Applied namespace concept:
 
-- Ontology IRI: `https://www.construct-x.org/ontology/vso`
-- Namespace: `https://www.construct-x.org/ontology/vso#`
-- Version IRI: `https://www.construct-x.org/ontology/vso/0.1.0`
+- Ontology IRI: `https://w3id.org/constructx/vso`
+- Namespace: `https://w3id.org/constructx/vso#`
+- Version IRI: `https://w3id.org/constructx/vso/0.1.0`
 - Repository path: `modules/core/vso/ontology/conx-vso.ttl`
 
 The prefix `conx-vso` already matched the convention and was retained.

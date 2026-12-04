@@ -1,4 +1,4 @@
-@prefix conx-vso: <https://www.construct-x.org/ontology/vso#> .
+@prefix conx-vso: <https://w3id.org/constructx/vso#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:orphan-assignment

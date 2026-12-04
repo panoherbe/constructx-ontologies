@@ -224,9 +224,9 @@ dependencies:
     used_by:
     - modules/core/status
   conx_vso:
-    ontology_iri: https://www.construct-x.org/ontology/vso
-    version_iri: https://www.construct-x.org/ontology/vso/0.1.0
-    namespace: https://www.construct-x.org/ontology/vso#
+    ontology_iri: https://w3id.org/constructx/vso
+    version_iri: https://w3id.org/constructx/vso/0.1.0
+    namespace: https://w3id.org/constructx/vso#
     tested_version: 0.1.0
     status: referenced-not-imported
     resolution: modules/core/vso/module.yaml
@@ -234,9 +234,9 @@ dependencies:
     - modules/core/status
   conx_status:
     ontology_iri: https://www.construct-x.org/ontology/status
-    version_iri: https://www.construct-x.org/ontology/status/0.1.0
+    version_iri: https://www.construct-x.org/ontology/status/0.1.1
     namespace: https://www.construct-x.org/ontology/status#
-    tested_version: 0.1.0
+    tested_version: 0.1.1
     status: referenced-not-imported
     resolution: modules/core/status/module.yaml
     used_by:
@@ -273,18 +273,18 @@ dependencies:
     - modules/core/status
     - datasets/reference/vocabularies/status-kind
   status-vso-core-shapes:
-    shape_graph_iri: https://www.construct-x.org/shapes/vso/core
-    version_iri: https://www.construct-x.org/shapes/vso/core/0.1.0
-    namespace: https://www.construct-x.org/shapes/vso/core#
+    shape_graph_iri: https://w3id.org/constructx/shapes/vso/core
+    version_iri: https://w3id.org/constructx/shapes/vso/core/0.1.0
+    namespace: https://w3id.org/constructx/shapes/vso/core#
     tested_version: 0.1.0
     status: validated-with
     resolution: modules/core/vso/shapes/conx-vso-core.shacl.ttl
     used_by:
     - modules/core/status
   status-vso-isoprops:
-    shape_graph_iri: https://www.construct-x.org/shapes/vso/isoprops
-    version_iri: https://www.construct-x.org/shapes/vso/isoprops/0.1.0
-    namespace: https://www.construct-x.org/shapes/vso/isoprops#
+    shape_graph_iri: https://w3id.org/constructx/shapes/vso/isoprops
+    version_iri: https://w3id.org/constructx/shapes/vso/isoprops/0.1.0
+    namespace: https://w3id.org/constructx/shapes/vso/isoprops#
     tested_version: 0.1.0
     status: validated-with
     resolution: profiles/construct-x/vso-isoprops/profile.yaml

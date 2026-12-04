@@ -1,7 +1,7 @@
 # Überblick über das Status-Core-Modul
 
 **Status:** Implementiert; Entwurfsversion  
-**Version:** 0.1.0  
+**Version:** 0.1.1\
 **Stand:** 17. November 2026  
 **Geltungsbereich:** `core/status`
 
@@ -28,7 +28,7 @@ Das Modul umfasst Statusangaben, wiederverwendbare Statusarten, Statuswerte und
 Statusgründe, optionale Verweise innerhalb der Statushistorie sowie die Anbindung
 von Messwerten über VSO/ISOProps. Korrekturen, numerische Intervalle, Regeln für
 Workflow-Übergänge und die Umstellung des bestehenden Document-Status gehören
-nicht zum Umfang der Version 0.1.0.
+nicht zum Umfang der Version 0.1.1.
 
 ## 4. Modellübersicht
 
@@ -109,7 +109,7 @@ zeigen beide Fälle mit ausführbaren Anleitungen zur Validierung.
 
 ## 8. Version, Status und Artefakte
 
-Version 0.1.0 liegt als Entwurf vor. Die technischen Grundlagen sind die
+Version 0.1.1 liegt als Entwurf vor. Die technischen Grundlagen sind die
 [Ontologie](../ontology/conx-status.ttl), die [Core Shapes](07_core-shapes.md),
 der [HTML-Katalog](status.html) und das [Änderungsprotokoll](../CHANGELOG.md).
 Die Anwendung muss historische Messwerte aufbewahren. Eine Prüfung des

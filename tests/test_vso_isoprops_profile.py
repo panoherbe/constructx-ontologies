@@ -18,9 +18,9 @@ VALID_DIR = PROFILE_DIR / "tests/valid"
 INVALID_DIR = PROFILE_DIR / "tests/invalid"
 EXAMPLES_DIR = PROFILE_DIR / "examples"
 
-PROFILE_SHAPES = Namespace("https://www.construct-x.org/shapes/vso/isoprops#")
+PROFILE_SHAPES = Namespace("https://w3id.org/constructx/shapes/vso/isoprops#")
 SH = Namespace("http://www.w3.org/ns/shacl#")
-SHAPE_GRAPH_IRI = URIRef("https://www.construct-x.org/shapes/vso/isoprops")
+SHAPE_GRAPH_IRI = URIRef("https://w3id.org/constructx/shapes/vso/isoprops")
 
 EXPECTED_ERROR_IDS = {
     "ISOP-REF-001",
@@ -78,7 +78,7 @@ def test_isoprops_profile_shape_graph_has_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/shapes/vso/isoprops/0.1.0")
+        URIRef("https://w3id.org/constructx/shapes/vso/isoprops/0.1.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [Literal("0.1.0")]
     assert not list(graph.objects(None, OWL.imports))
@@ -88,8 +88,8 @@ def test_profile_metadata_records_isoprops_v22_without_importing_it() -> None:
     metadata = yaml.safe_load(PROFILE_FILE.read_text(encoding="utf-8"))
     dependency = next(item for item in metadata["dependencies"] if item["id"] == "isoprops")
 
-    assert metadata["graph_iri"] == "https://www.construct-x.org/shapes/vso/isoprops"
-    assert metadata["version_iri"] == "https://www.construct-x.org/shapes/vso/isoprops/0.1.0"
+    assert metadata["graph_iri"] == "https://w3id.org/constructx/shapes/vso/isoprops"
+    assert metadata["version_iri"] == "https://w3id.org/constructx/shapes/vso/isoprops/0.1.0"
     assert dependency["ontology_iri"] == "https://w3id.org/isoprops"
     assert dependency["version_iri"] == "https://w3id.org/isoprops"
     assert dependency["version"] == "v2.2"

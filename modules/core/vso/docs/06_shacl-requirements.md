@@ -11,7 +11,7 @@ The Core Shapes validate the system-neutral contract for property assignments.
 
 ## 2. Shape Set
 
-The graph is located at `shapes/conx-vso-core.shacl.ttl` and has the IRI `https://www.construct-x.org/shapes/vso/core`.
+The graph is located at `shapes/conx-vso-core.shacl.ttl` and has the IRI `https://w3id.org/constructx/shapes/vso/core`.
 
 ## 3. Core Requirements
 

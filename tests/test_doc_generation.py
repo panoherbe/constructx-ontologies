@@ -81,7 +81,7 @@ def test_profile_overview_registers_the_vso_isoprops_profile() -> None:
     overview = render_profile_overview(ROOT)
 
     assert "vso-isoprops" in overview
-    assert "https://www.construct-x.org/shapes/vso/isoprops" in overview
+    assert "https://w3id.org/constructx/shapes/vso/isoprops" in overview
     assert (
         "profiles/construct-x/vso-isoprops/shapes/"
         "conx-vso-isoprops.shacl.ttl"

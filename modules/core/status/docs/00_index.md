@@ -1,13 +1,13 @@
 # Status Module Index
 
 **Status:** Implemented; draft release  
-**Version:** 0.1.0  
+**Version:** 0.1.1\
 **As of:** 17 November 2026  
 **Scope:** `core/status`
 
 ## 1. Overview
 
-The module is implemented as draft version 0.1.0. The ontology defines the
+The module is implemented as draft version 0.1.1. The ontology defines the
 vocabulary; the SHACL graph defines validation requirements. The complete
 runtime bundle is assembled by [validate_status.py](../../../../scripts/validate_status.py).
 It can also be exported as a complete standalone package using
