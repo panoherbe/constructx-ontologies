@@ -1,8 +1,8 @@
 # Status SHACL Requirements
 
 **Status:** Implemented; draft release  
-**Version:** 0.1.1\
-**As of:** 11 November 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/status`
 
 ## 1. Validation Contract
@@ -46,7 +46,7 @@ and, for values, the compatibility link. The validator does not fetch URLs.
 | `STATUS-063` | `CurrentKindUniquenessConstraint` | At most one current assignment per resource and status kind is allowed. |
 | `STATUS-064` | `CurrentLatestConstraint` | A current selection must not be superseded by a later business instant or an explicit successor at the same instant, for the same object and kind. |
 | `STATUS-065` | `CurrentUnambiguousConstraint` | Equal-time assignments competing with the current selection must have a known predecessor order; unresolved latest ties prohibit a current link. |
-| `STATUS-080` | `KindConceptShape / ValueConceptShape / ReasonConceptShape` | Vocabulary references must be correctly typed IRIs. |
+| `STATUS-080` | `StatusKindShape / StatusValueShape / StatusReasonShape` | Vocabulary references must be correctly typed IRIs. |
 | `STATUS-081` | `AllowedValueLinkShape` | An allowed value must be a StatusValue IRI. |
 | `STATUS-082` | `AllowedReasonLinkShape` | An applicability declaration must reference a StatusReason IRI. |
 | `STATUS-VOCAB-001` | `ManagedMetadataPolicyShape` | Managed vocabulary metadata policy. |

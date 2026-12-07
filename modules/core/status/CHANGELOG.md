@@ -1,5 +1,18 @@
 # Changelog
 
+## Core shapes 0.2.0 - 2026-12-07
+
+[Core shapes 0.2.0](versions/0.2.0/shapes/core.ttl).
+
+Update shape references in validation reports and queries using this mapping. The Status ontology is still at `0.1.1`.
+
+| Previous name | New name |
+| --- | --- |
+| `conx-status-sh:KindConceptShape` | `conx-status-sh:StatusKindShape` |
+| `conx-status-sh:ValueConceptShape` | `conx-status-sh:StatusValueShape` |
+| `conx-status-sh:ReasonConceptShape` | `conx-status-sh:StatusReasonShape` |
+
+
 ## Namespace migration · 4 December 2026
 
 - Publish [ontology 0.1.1](versions/0.1.1/ontology.ttl) and [Core shapes 0.1.1](versions/0.1.1/shapes/core.ttl) under `https://w3id.org/constructx/status`.

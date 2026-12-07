@@ -21,6 +21,7 @@ from rdflib.plugins.parsers.notation3 import RDFSink, SinkParser
 ROOT = Path(__file__).resolve().parents[1]
 SH = Namespace("http://www.w3.org/ns/shacl#")
 STATUS_VERSION = "0.1.1"
+STATUS_SHAPES_VERSION = "0.2.0"
 STATUS_ONTOLOGY = "https://w3id.org/constructx/status"
 STATUS_SHAPES = "https://w3id.org/constructx/shapes/status/core"
 SHAPE_DEPENDENCIES = (
@@ -95,7 +96,7 @@ def copy_graph(source: Graph) -> Graph:
 def load_status_shapes(root: Path = ROOT) -> Graph:
     """Return the complete shape bundle, scoped to Status and its conditions."""
     result = load_pinned_graph(
-        root, "modules/core/status/shapes/conx-status-core.shacl.ttl", STATUS_SHAPES, STATUS_VERSION
+        root, "modules/core/status/shapes/conx-status-core.shacl.ttl", STATUS_SHAPES, STATUS_SHAPES_VERSION
     )
     for relative, iri in SHAPE_DEPENDENCIES:
         dependency = load_pinned_graph(root, relative, iri)

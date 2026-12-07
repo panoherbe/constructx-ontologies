@@ -20,11 +20,11 @@
   dcterms:description "Prüfverträge für Statusangaben und eigene Referenzvokabulare; Conditions verwenden gezielt eingebundene VSO- und ISOProps-Shapes."@de ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-11-10"^^xsd:date ;
-  dcterms:modified "2026-12-04"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/status/core/0.1.1> ;
-  owl:versionInfo "0.1.1" .
+  owl:versionIRI <https://w3id.org/constructx/shapes/status/core/0.2.0> ;
+  owl:versionInfo "0.2.0" .
 
 # Dependency shape definitions are loaded without global targets by scripts/validate_status.py.
 # They are invoked below through sh:node; no remote imports or broad VSO targets are used.
@@ -322,7 +322,7 @@ conx-status-sh:CurrentUnambiguousConstraint a sh:SPARQLConstraint ;
     }
   """ .
 
-conx-status-sh:KindConceptShape a sh:NodeShape ;
+conx-status-sh:StatusKindShape a sh:NodeShape ;
   sh:targetClass conx-status:StatusKind ;
   sh:targetObjectsOf conx-status:hasStatusKind ; sh:targetSubjectsOf conx-status:hasAllowedStatusValue, conx-status:hasAllowedStatusReason ;
   sh:nodeKind sh:IRI ; sh:class conx-status:StatusKind ;
@@ -331,7 +331,7 @@ conx-status-sh:KindConceptShape a sh:NodeShape ;
   sh:node conx-status-sh:ManagedMetadataPolicyShape ;
   sh:property conx-status-sh:AllowedValueLinkShape, conx-status-sh:AllowedReasonLinkShape .
 
-conx-status-sh:ValueConceptShape a sh:NodeShape ;
+conx-status-sh:StatusValueShape a sh:NodeShape ;
   sh:targetClass conx-status:StatusValue ;
   sh:targetObjectsOf conx-status:hasStatusValue, conx-status:hasAllowedStatusValue ;
   sh:nodeKind sh:IRI ; sh:class conx-status:StatusValue ;
@@ -339,7 +339,7 @@ conx-status-sh:ValueConceptShape a sh:NodeShape ;
              "[STATUS-080] Ein StatusValue-Verweis muss eine korrekt typisierte IRI sein."@de ;
   sh:node conx-status-sh:ManagedMetadataPolicyShape .
 
-conx-status-sh:ReasonConceptShape a sh:NodeShape ;
+conx-status-sh:StatusReasonShape a sh:NodeShape ;
   sh:targetClass conx-status:StatusReason ;
   sh:targetObjectsOf conx-status:hasStatusReason, conx-status:hasAllowedStatusReason ;
   sh:nodeKind sh:IRI ; sh:class conx-status:StatusReason ;

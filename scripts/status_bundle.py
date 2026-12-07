@@ -9,11 +9,13 @@ import shutil
 
 if __package__:
     from .validate_status import (
-        BUNDLE_FILES, ROOT, STATUS_VERSION, load_status_ontology, load_status_shapes, load_status_vocabularies,
+        BUNDLE_FILES, ROOT, STATUS_SHAPES_VERSION, STATUS_VERSION,
+        load_status_ontology, load_status_shapes, load_status_vocabularies,
     )
 else:
     from validate_status import (
-        BUNDLE_FILES, ROOT, STATUS_VERSION, load_status_ontology, load_status_shapes, load_status_vocabularies,
+        BUNDLE_FILES, ROOT, STATUS_SHAPES_VERSION, STATUS_VERSION,
+        load_status_ontology, load_status_shapes, load_status_vocabularies,
     )
 
 
@@ -36,6 +38,7 @@ def build_status_bundle(root: Path, output: Path) -> list[Path]:
     manifest = output / "bundle.json"
     manifest.write_text(json.dumps({
         "format": 1, "module": "status", "version": STATUS_VERSION,
+        "shapes_version": STATUS_SHAPES_VERSION,
         "sha256": checksums,
     }, indent=2) + "\n", encoding="utf-8")
     runner = output / "validate.py"

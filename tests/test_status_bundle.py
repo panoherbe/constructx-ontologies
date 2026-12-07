@@ -1,9 +1,11 @@
+import json
 import shutil
 import subprocess
 import sys
 
 import pytest
-from rdflib import Graph
+from rdflib import Graph, Namespace, URIRef
+from rdflib.namespace import OWL, SH
 
 from scripts.status_bundle import build_status_bundle
 from scripts.validate_status import ROOT, StatusDependencyError, load_status_data, validate_status
@@ -16,6 +18,21 @@ def exported_bundle(tmp_path_factory):
     directory = tmp_path_factory.mktemp("status-export")
     build_status_bundle(ROOT, directory)
     return directory
+
+
+def test_export_identifies_both_graph_versions_and_the_named_concept_shapes(exported_bundle):
+    manifest = json.loads((exported_bundle / "bundle.json").read_text(encoding="utf-8"))
+    ontology = load_status_data(exported_bundle / "ontology.ttl")
+    shapes = load_status_data(exported_bundle / "shapes.ttl")
+    ontology_iri = URIRef("https://w3id.org/constructx/status")
+    shapes_iri = URIRef("https://w3id.org/constructx/shapes/status/core")
+    assert manifest["version"] == str(ontology.value(ontology_iri, OWL.versionInfo))
+    assert manifest["shapes_version"] == str(shapes.value(shapes_iri, OWL.versionInfo))
+
+    terms = Namespace(f"{ontology_iri}#")
+    rules = Namespace(f"{shapes_iri}#")
+    for name in ("StatusKind", "StatusValue", "StatusReason"):
+        assert set(shapes.subjects(SH.targetClass, terms[name])) == {rules[f"{name}Shape"]}
 
 
 @pytest.mark.parametrize("fixture,expected,message", [

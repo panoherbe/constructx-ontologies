@@ -1,8 +1,8 @@
 # Status Core Shapes
 
 **Status:** Implemented; draft release  
-**Version:** 0.1.1\
-**As of:** 11 November 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/status`
 
 ## 1. Artifacts
@@ -14,7 +14,7 @@
 - [ISOProps graph](../../../../profiles/construct-x/vso-isoprops/shapes/conx-vso-isoprops.shacl.ttl)
 
 The stable Status shape graph is
-`https://w3id.org/constructx/shapes/status/core`, version 0.1.1.
+`https://w3id.org/constructx/shapes/status/core`, version 0.2.0.
 
 ## 2. Shape Composition
 
@@ -49,7 +49,7 @@ show valid end-of-day spellings. An
 [invalid calendar date at midnight](../tests/invalid/recorded-at-midnight-invalid-date.ttl)
 still fails STATUS-032.
 
-KindConceptShape, ValueConceptShape and ReasonConceptShape validate references.
+StatusKindShape, StatusValueShape and StatusReasonShape validate references.
 ManagedMetadataPolicyShape applies the local publication requirements only to
 the three Construct-X status vocabulary namespaces.
 

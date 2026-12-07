@@ -2,7 +2,8 @@
 
 **Status:** Implementiert; Entwurfsversion  
 **Version:** 0.1.1\
-**Stand:** 17. November 2026  
+**Core Shapes:** 0.2.0\
+**Stand:** 7. Dezember 2026\
 **Geltungsbereich:** `core/status`
 
 ## 1. Zweck
@@ -109,7 +110,7 @@ zeigen beide Fälle mit ausführbaren Anleitungen zur Validierung.
 
 ## 8. Version, Status und Artefakte
 
-Version 0.1.1 liegt als Entwurf vor. Die technischen Grundlagen sind die
+Die Status-Ontologie liegt in Version 0.1.1 vor, die zugehörigen Prüfregeln in Version 0.2.0. Die technischen Grundlagen sind die
 [Ontologie](../ontology/conx-status.ttl), die [Core Shapes](07_core-shapes.md),
 der [HTML-Katalog](status.html) und das [Änderungsprotokoll](../CHANGELOG.md).
 Die Anwendung muss historische Messwerte aufbewahren. Eine Prüfung des
