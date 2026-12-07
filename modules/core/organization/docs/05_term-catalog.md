@@ -1,10 +1,10 @@
 # Term Catalog for the Organization MVP
 
 **Status:** Implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/organization`  
-**Implementation status:** T-Box 0.1.0 and Core Shapes 0.3.1 implemented
+**Implementation status:** T-Box 0.2.0 and Core Shapes 0.4.0 implemented
 
 ## 1. Purpose
 
@@ -25,12 +25,12 @@ Foundations:
 
 ```text
 Ontology IRI: https://w3id.org/constructx/organization
-Version IRI:  https://w3id.org/constructx/organization/0.1.0
+Version IRI:  https://w3id.org/constructx/organization/0.2.0
 Namespace:    https://w3id.org/constructx/organization#
 Prefix:       conx-org
 ```
 
-The IRIs are established by the module metadata and T-Box 0.1.0.
+The IRIs are established by the module metadata and T-Box 0.2.0.
 
 Reused namespaces:
 
@@ -54,7 +54,7 @@ skos:         http://www.w3.org/2004/02/skos/core#
 7. SHACL handles minimum and maximum cardinalities, datatypes, and closed profile rules.
 8. Domain-specific identifiers exclusively use `adms:Identifier`; no local Identifier class is introduced.
 9. Address and Contact are connected through the existing assignment properties with unrestricted domains.
-10. Jurisdiction-specific identifier, legal-form, and register rules are outside version 0.1.0.
+10. Jurisdiction-specific identifier, legal-form, and register rules are outside version 0.2.0.
 11. Organization, unit, membership, and representation instances receive IRIs in their data holder's namespace.
 
 ## 4. Term Overview
@@ -71,22 +71,22 @@ skos:         http://www.w3.org/2004/02/skos/core#
 
 ### 4.2 Local Properties
 
-| Property | Domain | Range | Core SHACL 0.3.1 |
+| Property | Domain | Range | Core SHACL 0.4.0 |
 | --- | --- | --- | --- |
 | `conx-org:name` | `Organization` | `xsd:string` or `rdf:langString` | `1..n` |
 | `conx-org:legalName` | `LegalEntity` | `xsd:string` or `rdf:langString` | `1..n` |
 | `conx-org:alternativeName` | `Organization` | `xsd:string` or `rdf:langString` | `0..n` |
-| `conx-org:legalForm` | `LegalEntity` | `skos:Concept` | `0..1` |
+| `conx-org:hasLegalForm` | `LegalEntity` | `skos:Concept` | `0..1` |
 | `conx-org:registrationDate` | `LegalEntity` | `xsd:date` | `1` |
-| `conx-org:activity` | `Organization` | `skos:Concept` | `0..n` |
+| `conx-org:hasActivityClassification` | `Organization` | `skos:Concept` | `0..n` |
 | `conx-org:subOrganizationOf` | `Organization` | `Organization` | `0..n` |
 | `conx-org:hasSubOrganization` | `Organization` | `Organization` | `0..n` |
 | `conx-org:unitOf` | `OrganizationalUnit` | `Organization` | `1..n` |
 | `conx-org:hasUnit` | `Organization` | `OrganizationalUnit` | `0..n` |
-| `conx-org:member` | `Membership` | `conx-agent:Agent` | `1` |
-| `conx-org:membershipOrganization` | `Membership` | `Organization` | `1` |
-| `conx-org:representedOrganization` | `LegalRepresentation` | `LegalEntity` | `1` |
-| `conx-org:representative` | `LegalRepresentation` | `conx-person:Person` | `1` |
+| `conx-org:identifiesMember` | `Membership` | `conx-agent:Agent` | `1` |
+| `conx-org:isMembershipIn` | `Membership` | `Organization` | `1` |
+| `conx-org:hasRepresentedOrganization` | `LegalRepresentation` | `LegalEntity` | `1` |
+| `conx-org:hasRepresentative` | `LegalRepresentation` | `conx-person:Person` | `1` |
 
 ### 4.3 Reused Properties
 
@@ -164,7 +164,7 @@ An organizational unit may have its own address, contact points, and identifiers
 | --- | --- |
 | Definition | Separate relationship through which an Agent is a member of an Organization |
 | Superclass | No local superclass |
-| Core requirements | Exactly one `member` and exactly one `membershipOrganization` |
+| Core requirements | Exactly one `identifiesMember` and exactly one `isMembershipIn` |
 | Primary source | W3C Organization Ontology `org:Membership` |
 | Alignment | Assess alignment with `org:Membership`, `org:member`, and `org:organization` |
 | Possible identifier | Membership number as `adms:identifier` of the Membership |
@@ -175,8 +175,8 @@ Example:
 ```turtle
 ex:membership-4711
     a conx-org:Membership ;
-    conx-org:member ex:bau-gmbh ;
-    conx-org:membershipOrganization ex:bauverband .
+    conx-org:identifiesMember ex:bau-gmbh ;
+    conx-org:isMembershipIn ex:bauverband .
 ```
 
 Role, status, and validity period are not introduced as mandatory concepts in the MVP. The relationship resource allows these extensions later.
@@ -187,7 +187,7 @@ Role, status, and validity period are not introduced as mandatory concepts in th
 | --- | --- |
 | Definition | Relationship through which a Person legally represents a Legal Entity |
 | Superclass | No local superclass |
-| Core requirements | Exactly one `representedOrganization` and exactly one `representative` |
+| Core requirements | Exactly one `hasRepresentedOrganization` and exactly one `hasRepresentative` |
 | Primary sources | SEMIC Power of Attorney, Schema.org `legalRepresentative`, UBL, and BRIS requirements |
 | Alignment | No direct class equivalent confirmed; assess property mappings later |
 | Data protection boundary | No copies of the person's names, title, date of birth, or place of birth |
@@ -197,8 +197,8 @@ Example:
 ```turtle
 ex:representation-1
     a conx-org:LegalRepresentation ;
-    conx-org:representedOrganization ex:bau-gmbh ;
-    conx-org:representative ex:person-123 .
+    conx-org:hasRepresentedOrganization ex:bau-gmbh ;
+    conx-org:hasRepresentative ex:person-123 .
 ```
 
 The separate resource allows future information on representation type, period, or joint representation without burdening the MVP with these details.
@@ -244,7 +244,7 @@ The value may be identical to `name`, but is not automatically derived from it. 
 
 A general name history and temporal validity of individual names are outside the MVP.
 
-### 6.4 `conx-org:legalForm`
+### 6.4 `conx-org:hasLegalForm`
 
 | Item | Specification |
 | --- | --- |
@@ -271,7 +271,7 @@ Free text may occur in external sources, but is not the preferred normative rang
 
 `registrationDate` is not automatically the founding date or actual start of business activity. `foundingDate` and `activityStartDate` are not introduced in the MVP.
 
-### 6.6 `conx-org:activity`
+### 6.6 `conx-org:hasActivityClassification`
 
 | Item | Specification |
 | --- | --- |
@@ -283,7 +283,7 @@ Free text may occur in external sources, but is not the preferred normative rang
 | Sources | SEMIC `legalEntityActivity`, NACE, Schema.org |
 | Value set | Open in the MVP; NACE Rev. 2.1 is the preferred European source |
 
-Distinguishing primary and secondary activities is outside version 0.1.0.
+Distinguishing primary and secondary activities is outside version 0.2.0.
 
 ## 7. Structural Properties
 
@@ -340,7 +340,7 @@ Multiple values remain possible for matrix organizations. A future narrower prof
 
 ## 8. Membership Properties
 
-### 8.1 `conx-org:member`
+### 8.1 `conx-org:identifiesMember`
 
 | Item | Specification |
 | --- | --- |
@@ -352,7 +352,7 @@ Multiple values remain possible for matrix organizations. A future narrower prof
 
 The range permits people and organizations. A Membership itself is not an Agent.
 
-### 8.2 `conx-org:membershipOrganization`
+### 8.2 `conx-org:isMembershipIn`
 
 | Item | Specification |
 | --- | --- |
@@ -367,7 +367,7 @@ Direct shortcuts such as `hasMember` and `memberOf` are not introduced as a seco
 
 ## 9. Representation Properties
 
-### 9.1 `conx-org:representedOrganization`
+### 9.1 `conx-org:hasRepresentedOrganization`
 
 | Item | Specification |
 | --- | --- |
@@ -377,7 +377,7 @@ Direct shortcuts such as `hasMember` and `memberOf` are not introduced as a seco
 | Core SHACL | Exactly one value |
 | Source | SEMIC, Schema.org, UBL, and register requirements |
 
-### 9.2 `conx-org:representative`
+### 9.2 `conx-org:hasRepresentative`
 
 | Item | Specification |
 | --- | --- |
@@ -478,7 +478,7 @@ No local `homepage` property is introduced.
 - at least one non-empty `legalName` value,
 - exactly one `registrationDate` as `xsd:date`,
 - at least one structurally valid ADMS identifier,
-- `legalForm` at most once and as a `skos:Concept`,
+- `hasLegalForm` at most once and as a `skos:Concept`,
 - requirements for a legal-location assignment checked against the existing Address Shapes in the SHACL requirements document.
 
 ### 12.3 Organizational Unit Core
@@ -489,8 +489,8 @@ No local `homepage` property is introduced.
 
 ### 12.4 Relationship Core
 
-- `Membership`: exactly one `member` and one `membershipOrganization`,
-- `LegalRepresentation`: exactly one `representedOrganization` and one `representative` Person,
+- `Membership`: exactly one `identifiesMember` and one `isMembershipIn`,
+- `LegalRepresentation`: exactly one `hasRepresentedOrganization` and one `hasRepresentative` Person,
 - no embedded names or dates of birth in the representation.
 
 ## 13. Decisions for the SHACL Requirements
@@ -499,7 +499,7 @@ The previously open acceptance points are resolved in the [SHACL Requirements Do
 
 1. `registrationDate` is mandatory exactly once as `xsd:date` for every `LegalEntity`.
 2. Every `LegalEntity` requires at least one structured ADMS identifier; specific identification schemes remain open in the core.
-3. `legalForm` remains optional and is limited to at most one SKOS concept.
+3. `hasLegalForm` remains optional and is limited to at most one SKOS concept.
 4. Membership role and validity period are not yet part of the MVP.
 5. Hierarchy relationship pairs are implemented as OWL inverses; SHACL does not require both directions to be supplied explicitly.
 6. Every `LegalEntity` requires at least one LocationAssignment with `LegalAddressRole`.

@@ -26,10 +26,10 @@ flowchart TB
 
         Legal -->|"rdfs:subClassOf"| Org
         Unit -->|"rdfs:subClassOf"| Org
-        Membership -->|"member"| Agent
-        Membership -->|"membershipOrganization"| Org
-        Representation -->|"representative"| Person
-        Representation -->|"representedOrganization"| Legal
+        Membership -->|"identifiesMember"| Agent
+        Membership -->|"isMembershipIn"| Org
+        Representation -->|"hasRepresentative"| Person
+        Representation -->|"hasRepresentedOrganization"| Legal
     end
 
     subgraph CONTACT["core/contact"]

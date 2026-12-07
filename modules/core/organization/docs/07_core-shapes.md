@@ -1,8 +1,8 @@
 # Organization Core Shapes
 
 **Status:** Implemented  
-**Version:** 0.3.1\
-**As of:** 3 December 2026\
+**Version:** 0.4.0\
+**As of:** 7 December 2026\
 **Scope:** Organization Core Shapes
 
 The Organization Core Shapes validate the general, use-case-independent data contracts of the Construct-X Organization Ontology. The T-Box remains semantically open under the open-world assumption; the core profile checks concrete data submissions.
@@ -10,9 +10,9 @@ The Organization Core Shapes validate the general, use-case-independent data con
 ```text
 Shape graph: modules/core/organization/shapes/conx-org-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/organization/core
-Version IRI: https://w3id.org/constructx/shapes/organization/core/0.3.1
+Version IRI: https://w3id.org/constructx/shapes/organization/core/0.4.0
 Namespace:   https://w3id.org/constructx/shapes/organization/core#
-Version:     0.3.1
+Version:     0.4.0
 ```
 
 ## 1. Validated Contracts
@@ -20,7 +20,7 @@ Version:     0.3.1
 - All five local resource types are referenced through IRIs and appropriately typed.
 - Every `Organization` has at least one non-empty name.
 - Every `LegalEntity` additionally has a legal name, exactly one registration date as `xsd:date`, at least one structured ADMS identifier, and at least one LocationAssignment with `LegalAddressRole`.
-- `legalForm` is optional, occurs at most once, and references a SKOS concept.
+- `hasLegalForm` is optional, occurs at most once, and references a SKOS concept.
 - Every `OrganizationalUnit` has at least one `unitOf` relationship.
 - Every `Membership` links exactly one Agent to exactly one Organization.
 - Every `LegalRepresentation` links exactly one Legal Entity to exactly one Person.

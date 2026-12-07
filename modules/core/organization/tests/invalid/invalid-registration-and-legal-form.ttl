@@ -12,7 +12,7 @@ ex:invalid-registration
   conx-org:legalName "Datumsfehler GmbH" ;
   conx-org:registrationDate "2020"^^xsd:gYear,
                             "2020-01-02"^^xsd:date ;
-  conx-org:legalForm "GmbH",
+  conx-org:hasLegalForm "GmbH",
                      ex:legal-form-gmbh ;
   adms:identifier [
       a adms:Identifier ;

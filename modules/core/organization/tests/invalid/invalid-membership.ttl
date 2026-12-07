@@ -19,30 +19,30 @@ ex:member-two
 
 []
   a conx-org:Membership ;
-  conx-org:member ex:member-one ;
-  conx-org:membershipOrganization ex:host ;
+  conx-org:identifiesMember ex:member-one ;
+  conx-org:isMembershipIn ex:host ;
 .
 
 ex:untyped-membership
-  conx-org:member ex:member-one ;
-  conx-org:membershipOrganization ex:host ;
+  conx-org:identifiesMember ex:member-one ;
+  conx-org:isMembershipIn ex:host ;
 .
 
 ex:ambiguous-membership
   a conx-org:Membership ;
-  conx-org:member ex:member-one,
+  conx-org:identifiesMember ex:member-one,
                   ex:member-two ;
 .
 
 ex:membership-with-invalid-id
   a conx-org:Membership ;
-  conx-org:member ex:member-one ;
-  conx-org:membershipOrganization ex:host ;
+  conx-org:identifiesMember ex:member-one ;
+  conx-org:isMembershipIn ex:host ;
   adms:identifier "MEM-4711" ;
 .
 
 ex:self-membership
   a conx-org:Membership ;
-  conx-org:member ex:host ;
-  conx-org:membershipOrganization ex:host ;
+  conx-org:identifiesMember ex:host ;
+  conx-org:isMembershipIn ex:host ;
 .

@@ -1,5 +1,21 @@
 # Changelog
 
+## Ontology 0.2.0 and Core shapes 0.4.0 - 2026-12-07
+
+[Ontology 0.2.0](versions/0.2.0/ontology.ttl) and [Core shapes 0.4.0](versions/0.4.0/shapes/core.ttl).
+
+Use the new predicate IRIs in Turtle data, SPARQL queries and SHACL paths. Each relationship keeps its direction and meaning.
+
+| Previous name | New name |
+| --- | --- |
+| `conx-org:activity` | `conx-org:hasActivityClassification` |
+| `conx-org:legalForm` | `conx-org:hasLegalForm` |
+| `conx-org:member` | `conx-org:identifiesMember` |
+| `conx-org:membershipOrganization` | `conx-org:isMembershipIn` |
+| `conx-org:representedOrganization` | `conx-org:hasRepresentedOrganization` |
+| `conx-org:representative` | `conx-org:hasRepresentative` |
+
+
 ## Core shapes 0.3.1 - 2026-12-03
 
 - Import the shared [Identifier shapes 0.1.0](../identifier/versions/0.1.0/shapes/core.ttl) under their w3id IRI.

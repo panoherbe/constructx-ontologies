@@ -93,7 +93,7 @@ More suitable owners exist for the relationships discussed so far:
 | Relationship | Owner | Use of `Agent` |
 | --- | --- | --- |
 | Contact assignment | `core/contact` | `hasContactPoint` remains unrestricted in domain and can be used for agents |
-| Membership | `core/organization` | `member` uses `conx-agent:Agent` as its range |
+| Membership | `core/organization` | `identifiesMember` uses `conx-agent:Agent` as its range |
 | Legal representation | `core/organization` | The represented resource is a Legal Entity; the representing resource is a Person |
 | Project participation | Project module | The participant may be an Agent |
 | `issuedBy` | Identifier/identity model | The issuer may be an Agent |

@@ -1,8 +1,8 @@
 # Concept Diagram of the Organization Module
 
 **Status:** Implemented Documentation View  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/organization`
 
 ## 1. Core Model
@@ -12,10 +12,10 @@ flowchart TB
     Agent[Agent] --> Organization[Organization]
     Organization --> LegalEntity[LegalEntity]
     Organization --> Unit[OrganizationalUnit]
-    Membership[Membership] -->|member| Agent
-    Membership -->|membershipOrganization| Organization
-    Representation[LegalRepresentation] -->|representedOrganization| LegalEntity
-    Representation -->|representative| Person[Person]
+    Membership[Membership] -->|identifiesMember| Agent
+    Membership -->|isMembershipIn| Organization
+    Representation[LegalRepresentation] -->|hasRepresentedOrganization| LegalEntity
+    Representation -->|hasRepresentative| Person[Person]
 ```
 
 ## 2. Illustrative Example

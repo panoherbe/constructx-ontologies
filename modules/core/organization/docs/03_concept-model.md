@@ -1,10 +1,10 @@
 # Domain Conceptual Model of the Organization Ontology
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/organization`  
-**Implementation status:** T-Box 0.1.0 and Core Shapes 0.3.1 implemented
+**Implementation status:** T-Box 0.2.0 and Core Shapes 0.4.0 implemented
 
 ## 1. Purpose
 
@@ -69,7 +69,7 @@ In the implemented core profile, each organizational unit requires at least one 
 
 ## 4. No General `EconomicActor`
 
-Version 0.1.0 introduces no class `EconomicActor`, `Enterprise`, or local `EconomicOperator`.
+Version 0.2.0 introduces no class `EconomicActor`, `Enterprise`, or local `EconomicOperator`.
 
 Depending on the legal and process context, the EU concepts “enterprise” and “economic operator” also encompass natural persons, public bodies, and temporary groups. This makes them unsuitable as fixed organization subclasses.
 
@@ -108,7 +108,7 @@ The term catalog specifies exactly one complete `xsd:date`. The [SHACL Requireme
 
 ### 5.3 Legal Form and Activity
 
-`legalForm` and `activity` reference controlled concepts. The MVP does not yet establish closed value sets:
+`hasLegalForm` and `hasActivityClassification` reference controlled concepts. The MVP does not yet establish closed value sets:
 
 - ISO 20275/GLEIF is the preferred candidate for legal forms,
 - NACE Rev. 2.1 is the preferred European candidate for activities.
@@ -135,7 +135,7 @@ The stable resource IRI and domain-specific identifiers remain separate.
 | Technical | DID | Control of an identifier, not automatically legal identity |
 | Membership | Association or guild membership number | Identifier of the `Membership` |
 
-Version 0.1.0 does not place these schemes in a global allowlist. The implemented Core Shape checks the ADMS structure, but does not replace a national register service.
+Version 0.2.0 does not place these schemes in a global allowlist. The implemented Core Shape checks the ADMS structure, but does not replace a national register service.
 
 ## 7. Organizational Hierarchy
 
@@ -186,8 +186,8 @@ A membership links an Agent to an Organization:
 
 | Resource | Property | Target |
 | --- | --- | --- |
-| `Membership` | `member` | `Agent` |
-| `Membership` | `membershipOrganization` | `Organization` |
+| `Membership` | `identifiesMember` | `Agent` |
+| `Membership` | `isMembershipIn` | `Organization` |
 
 The member may be:
 
@@ -212,8 +212,8 @@ Legal representation is modeled as a separate relationship resource:
 
 | Resource | Property | Target |
 | --- | --- | --- |
-| `LegalRepresentation` | `representedOrganization` | `LegalEntity` |
-| `LegalRepresentation` | `representative` | `Person` |
+| `LegalRepresentation` | `hasRepresentedOrganization` | `LegalEntity` |
+| `LegalRepresentation` | `hasRepresentative` | `Person` |
 
 The resource prevents duplication of personal data. In the MVP, it contains only the two required relationships.
 
@@ -225,7 +225,7 @@ Future extensions may add:
 - register reference,
 - external evidence resource.
 
-These extensions are outside version 0.1.0. A direct parallel property `hasLegalRepresentative` is not initially introduced.
+These extensions are outside version 0.2.0. A direct parallel property `hasLegalRepresentative` is not initially introduced.
 
 ## 11. Address and Contact
 
@@ -322,14 +322,14 @@ ex:einkauf
 
 ex:membership-4711
     a conx-org:Membership ;
-    conx-org:member ex:bau-gmbh ;
-    conx-org:membershipOrganization ex:bauverband ;
+    conx-org:identifiesMember ex:bau-gmbh ;
+    conx-org:isMembershipIn ex:bauverband ;
     adms:identifier ex:membership-number-4711 .
 
 ex:representation-1
     a conx-org:LegalRepresentation ;
-    conx-org:representedOrganization ex:bau-gmbh ;
-    conx-org:representative ex:person-123 .
+    conx-org:hasRepresentedOrganization ex:bau-gmbh ;
+    conx-org:hasRepresentative ex:person-123 .
 ```
 
 The referenced Identifier, Address, Contact, and Person resources are described by their responsible models and are not duplicated here.
@@ -351,4 +351,4 @@ The referenced Identifier, Address, Contact, and Person resources are described 
 
 ## 16. Implementation Status
 
-The complete domain-specific [SHACL Requirements Document](06_shacl-requirements.md) is derived from this model. The T-Box, shape graph, and valid and invalid test graphs are implemented for version `0.1.0`. Next steps are generated HTML documentation, network metadata, and subsequently independent alignments or stricter domain-specific profiles.
+The complete domain-specific [SHACL Requirements Document](06_shacl-requirements.md) is derived from this model. The [ontology reference](organization.html) documents T-Box 0.2.0. The Core shapes 0.4.0 check its relationships against the valid and invalid test graphs.

@@ -1,8 +1,8 @@
 # Domain Organization Diagram
 
-**Status:** Domain model of implemented version 0.1.0  
-**As of:** 27 August 2026  
-**Implementation status:** T-Box 0.1.0 and Core Shapes 0.3.1 implemented
+**Status:** Domain model of implemented version 0.2.0\
+**As of:** 7 December 2026\
+**Implementation status:** T-Box 0.2.0 and Core Shapes 0.4.0 implemented
 
 The model is presented from four perspectives, keeping the class hierarchy, master data, organizational parts, and process roles separately readable.
 
@@ -17,7 +17,7 @@ flowchart TB
         Person -->|"rdfs:subClassOf"| Agent
     end
 
-    subgraph ORGANIZATION["core/organization - MVP 0.1.0"]
+    subgraph ORGANIZATION["core/organization - MVP 0.2.0"]
         direction TB
         Org["Organization: organized collective actor"]
         Legal["LegalEntity: separate legal identity"]
@@ -29,10 +29,10 @@ flowchart TB
         Legal -->|"rdfs:subClassOf"| Org
         Unit -->|"rdfs:subClassOf"| Org
 
-        Membership -->|"member 1"| Agent
-        Membership -->|"membershipOrganization 1"| Org
-        Representation -->|"representedOrganization 1"| Legal
-        Representation -->|"representative 1"| Person
+        Membership -->|"identifiesMember 1"| Agent
+        Membership -->|"isMembershipIn 1"| Org
+        Representation -->|"hasRepresentedOrganization 1"| Legal
+        Representation -->|"hasRepresentative 1"| Person
     end
 
     Org -->|"rdfs:subClassOf"| Agent
@@ -70,7 +70,7 @@ flowchart LR
         direction TB
         Legal["LegalEntity"]
         Names["Names: name 1..*; legalName 1..*; alternativeName 0..*"]
-        Registration["Registration: registrationDate 1; legalForm 0..1; activity 0..*"]
+        Registration["Registration: registrationDate 1; hasLegalForm 0..1; activity 0..*"]
 
         Legal --- Names
         Legal --- Registration
@@ -202,12 +202,12 @@ flowchart TB
     MembershipOrg["Membership"]
     Representation["LegalRepresentation"]
 
-    MembershipPerson -->|"member"| Person
-    MembershipPerson -->|"membershipOrganization"| HostOrg
-    MembershipOrg -->|"member"| MemberOrg
-    MembershipOrg -->|"membershipOrganization"| HostOrg
-    Representation -->|"representative"| Person
-    Representation -->|"representedOrganization"| Legal
+    MembershipPerson -->|"identifiesMember"| Person
+    MembershipPerson -->|"isMembershipIn"| HostOrg
+    MembershipOrg -->|"identifiesMember"| MemberOrg
+    MembershipOrg -->|"isMembershipIn"| HostOrg
+    Representation -->|"hasRepresentative"| Person
+    Representation -->|"hasRepresentedOrganization"| Legal
 
     subgraph PROCESS["Outside core/organization"]
         direction LR

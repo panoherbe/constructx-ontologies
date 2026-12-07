@@ -129,10 +129,10 @@ def test_organization_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://w3id.org/constructx/shapes/organization/core/0.3.1")
+        URIRef("https://w3id.org/constructx/shapes/organization/core/0.4.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
-        Literal("0.3.1")
+        Literal("0.4.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.imports)) == [
         URIRef("https://w3id.org/constructx/shapes/identifier/core/0.1.0")

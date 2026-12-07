@@ -16,8 +16,8 @@
 
 <https://w3id.org/constructx/organization>
   a owl:Ontology ;
-  dcterms:bibliographicCitation "Construct-X Organization Ontology, version 0.1.0"@en ;
-  dcterms:bibliographicCitation "Construct-X Organisationsontologie, Version 0.1.0"@de ;
+  dcterms:bibliographicCitation "Construct-X Organization Ontology, version 0.2.0"@en ;
+  dcterms:bibliographicCitation "Construct-X Organisationsontologie, Version 0.2.0"@de ;
   dcterms:contributor "Construction-X Arbeitspaket 3.4"@de ;
   dcterms:created "2026-08-27"^^xsd:date ;
   dcterms:creator [
@@ -33,7 +33,7 @@
   dcterms:description "Definiert den fachlichen Kern für Organisationen, rechtliche Einheiten, Organisationseinheiten, Mitgliedschaften und rechtliche Vertretungen im Construct-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines the domain core for organizations, legal entities, organizational units, memberships, and legal representations in the Construct-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-08-27"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://www.w3.org/TR/vocab-org/> ;
   dcterms:source <https://semiceu.github.io/Core-Business-Vocabulary/releases/2.3.0/> ;
@@ -43,8 +43,8 @@
   dcterms:title "Construct-X Organisationsontologie"@de ;
   vann:preferredNamespacePrefix "conx-org" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/organization#" ;
-  owl:versionIRI <https://w3id.org/constructx/organization/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:versionIRI <https://w3id.org/constructx/organization/0.2.0> ;
+  owl:versionInfo "0.2.0" ;
 .
 
 ## Classes
@@ -142,23 +142,23 @@ conx-org:registrationDate
 
 ## Object properties
 
-conx-org:legalForm
+conx-org:hasLegalForm
   a owl:ObjectProperty ;
   rdfs:comment "Verknüpft eine Legal Entity mit einer kontrolliert beschriebenen Rechtsform."@de ;
   rdfs:comment "Links a Legal Entity to a controlled legal-form concept."@en ;
   rdfs:domain conx-org:LegalEntity ;
-  rdfs:label "legal form"@en ;
-  rdfs:label "Rechtsform"@de ;
+  rdfs:label "has legal form"@en ;
+  rdfs:label "hat Rechtsform"@de ;
   rdfs:range skos:Concept ;
 .
 
-conx-org:activity
+conx-org:hasActivityClassification
   a owl:ObjectProperty ;
   rdfs:comment "Verknüpft eine Organisation mit einem kontrolliert klassifizierten Tätigkeitsbereich."@de ;
   rdfs:comment "Links an Organization to a controlled activity classification."@en ;
   rdfs:domain conx-org:Organization ;
-  rdfs:label "activity"@en ;
-  rdfs:label "Tätigkeit"@de ;
+  rdfs:label "has activity classification"@en ;
+  rdfs:label "hat Tätigkeitsklassifikation"@de ;
   rdfs:range skos:Concept ;
 .
 
@@ -208,44 +208,44 @@ conx-org:hasUnit
   rdfs:subPropertyOf org:hasUnit ;
 .
 
-conx-org:member
+conx-org:identifiesMember
   a owl:ObjectProperty ;
   rdfs:comment "Bestimmt den Agenten, der Subjekt einer Mitgliedschaft ist."@de ;
   rdfs:comment "Identifies the Agent that is the subject of a Membership."@en ;
   rdfs:domain conx-org:Membership ;
-  rdfs:label "member"@en ;
-  rdfs:label "Mitglied"@de ;
+  rdfs:label "identifies member"@en ;
+  rdfs:label "benennt Mitglied"@de ;
   rdfs:range conx-agent:Agent ;
   rdfs:subPropertyOf org:member ;
 .
 
-conx-org:membershipOrganization
+conx-org:isMembershipIn
   a owl:ObjectProperty ;
   rdfs:comment "Bestimmt die Organisation, in der eine Mitgliedschaft besteht."@de ;
   rdfs:comment "Identifies the Organization in which a Membership exists."@en ;
   rdfs:domain conx-org:Membership ;
-  rdfs:label "membership organization"@en ;
-  rdfs:label "Mitgliedschaftsorganisation"@de ;
+  rdfs:label "is membership in"@en ;
+  rdfs:label "ist Mitgliedschaft in"@de ;
   rdfs:range conx-org:Organization ;
   rdfs:subPropertyOf org:organization ;
 .
 
-conx-org:representedOrganization
+conx-org:hasRepresentedOrganization
   a owl:ObjectProperty ;
   rdfs:comment "Bestimmt die Legal Entity, auf die sich eine rechtliche Vertretungsbeziehung bezieht."@de ;
   rdfs:comment "Identifies the Legal Entity to which a legal representation relationship applies."@en ;
   rdfs:domain conx-org:LegalRepresentation ;
-  rdfs:label "represented organization"@en ;
-  rdfs:label "vertretene Organisation"@de ;
+  rdfs:label "has represented organization"@en ;
+  rdfs:label "hat vertretene Organisation"@de ;
   rdfs:range conx-org:LegalEntity ;
 .
 
-conx-org:representative
+conx-org:hasRepresentative
   a owl:ObjectProperty ;
   rdfs:comment "Bestimmt die Person, die eine Legal Entity rechtlich vertritt."@de ;
   rdfs:comment "Identifies the Person who legally represents a Legal Entity."@en ;
   rdfs:domain conx-org:LegalRepresentation ;
-  rdfs:label "representative"@en ;
-  rdfs:label "vertretende Person"@de ;
+  rdfs:label "has representative"@en ;
+  rdfs:label "hat vertretende Person"@de ;
   rdfs:range conx-person:Person ;
 .

@@ -23,5 +23,5 @@ ex:invalid-alternative-name
 ex:invalid-activity
   a conx-org:Organization ;
   conx-org:name "Ungültige Tätigkeit" ;
-  conx-org:activity "Bauwirtschaft" ;
+  conx-org:hasActivityClassification "Bauwirtschaft" ;
 .

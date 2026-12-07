@@ -13,16 +13,16 @@ ex:not-a-person
 
 []
   a conx-org:LegalRepresentation ;
-  conx-org:representedOrganization ex:not-a-legal-entity ;
-  conx-org:representative ex:not-a-person ;
+  conx-org:hasRepresentedOrganization ex:not-a-legal-entity ;
+  conx-org:hasRepresentative ex:not-a-person ;
 .
 
 ex:untyped-representation
-  conx-org:representedOrganization ex:not-a-legal-entity ;
-  conx-org:representative ex:not-a-person ;
+  conx-org:hasRepresentedOrganization ex:not-a-legal-entity ;
+  conx-org:hasRepresentative ex:not-a-person ;
 .
 
 ex:incomplete-representation
   a conx-org:LegalRepresentation ;
-  conx-org:representedOrganization ex:not-a-legal-entity ;
+  conx-org:hasRepresentedOrganization ex:not-a-legal-entity ;
 .

@@ -13,8 +13,8 @@ ex:bau-gmbh
   conx-org:legalName "Bau Beispiel GmbH"@de ;
   conx-org:alternativeName "Bau Beispiel" ;
   conx-org:registrationDate "2018-04-12"^^xsd:date ;
-  conx-org:legalForm ex:legal-form-gmbh ;
-  conx-org:activity ex:construction-activity ;
+  conx-org:hasLegalForm ex:legal-form-gmbh ;
+  conx-org:hasActivityClassification ex:construction-activity ;
   adms:identifier ex:bau-gmbh-register-id ;
   conx-addr:hasLocationAssignment ex:bau-gmbh-legal-address ;
 .

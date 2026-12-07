@@ -33,6 +33,6 @@ ex:maria-beispiel
 
 ex:representation-1
   a conx-org:LegalRepresentation ;
-  conx-org:representedOrganization ex:bau-gmbh ;
-  conx-org:representative ex:maria-beispiel ;
+  conx-org:hasRepresentedOrganization ex:bau-gmbh ;
+  conx-org:hasRepresentative ex:maria-beispiel ;
 .

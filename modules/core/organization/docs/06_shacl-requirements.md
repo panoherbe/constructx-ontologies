@@ -1,8 +1,8 @@
 # Domain-Specific SHACL Requirements for the Organization MVP
 
 **Status:** Implemented  
-**Version:** 0.3.1\
-**As of:** 3 December 2026\
+**Version:** 0.4.0\
+**As of:** 7 December 2026\
 **Scope:** Organization Core Shapes
 
 ## 1. Purpose
@@ -24,13 +24,13 @@ Foundations:
 ```text
 Shape graph: modules/core/organization/shapes/conx-org-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/organization/core
-Version IRI: https://w3id.org/constructx/shapes/organization/core/0.3.1
+Version IRI: https://w3id.org/constructx/shapes/organization/core/0.4.0
 Namespace:   https://w3id.org/constructx/shapes/organization/core#
 Prefix:      conx-org-sh
-Version:     0.3.1
+Version:     0.4.0
 ```
 
-These IRIs are implemented as binding identifiers in the shape graph and module metadata for shape version `0.3.1`.
+These IRIs are implemented as binding identifiers in the shape graph and module metadata for shape version `0.4.0`.
 
 ## 3. Validation Principles
 
@@ -100,7 +100,7 @@ The SHACL questions identified in the term catalog are resolved for this require
 | --- | --- |
 | `registrationDate` | Mandatory exactly once as `xsd:date` for every `LegalEntity` |
 | ADMS identifier of a `LegalEntity` | At least one structurally valid identifier is mandatory; specific schemes remain open |
-| `legalForm` | Optional, at most one value as an IRI and `skos:Concept` |
+| `hasLegalForm` | Optional, at most one value as an IRI and `skos:Concept` |
 | Membership role and period | Outside the MVP |
 | Inverse hierarchy relationships | Implemented as OWL inverses; SHACL does not require both data directions |
 | Legal address | At least one LocationAssignment with `LegalAddressRole` per `LegalEntity` |
@@ -147,7 +147,7 @@ Targets:
 - `sh:targetClass conx-org:Organization`,
 - `sh:targetSubjectsOf conx-org:name`,
 - `sh:targetSubjectsOf conx-org:alternativeName`,
-- `sh:targetSubjectsOf conx-org:activity`,
+- `sh:targetSubjectsOf conx-org:hasActivityClassification`,
 - `sh:targetSubjectsOf conx-org:subOrganizationOf`,
 - `sh:targetSubjectsOf conx-org:hasSubOrganization`,
 - `sh:targetSubjectsOf conx-org:hasUnit`.
@@ -160,9 +160,9 @@ Targets:
 
 - `sh:targetClass conx-org:LegalEntity`,
 - `sh:targetSubjectsOf conx-org:legalName`,
-- `sh:targetSubjectsOf conx-org:legalForm`,
+- `sh:targetSubjectsOf conx-org:hasLegalForm`,
 - `sh:targetSubjectsOf conx-org:registrationDate`,
-- `sh:targetObjectsOf conx-org:representedOrganization`.
+- `sh:targetObjectsOf conx-org:hasRepresentedOrganization`.
 
 The shape additionally references the shared Organization contract so that name and general Organization properties are checked even for a resource typed only as `LegalEntity`.
 
@@ -181,8 +181,8 @@ This shape also references the shared Organization contract.
 Targets:
 
 - `sh:targetClass conx-org:Membership`,
-- `sh:targetSubjectsOf conx-org:member`,
-- `sh:targetSubjectsOf conx-org:membershipOrganization`.
+- `sh:targetSubjectsOf conx-org:identifiesMember`,
+- `sh:targetSubjectsOf conx-org:isMembershipIn`.
 
 An Agent or Organization does not become a Membership target merely by being the object of a Membership property.
 
@@ -191,8 +191,8 @@ An Agent or Organization does not become a Membership target merely by being the
 Targets:
 
 - `sh:targetClass conx-org:LegalRepresentation`,
-- `sh:targetSubjectsOf conx-org:representedOrganization`,
-- `sh:targetSubjectsOf conx-org:representative`.
+- `sh:targetSubjectsOf conx-org:hasRepresentedOrganization`,
+- `sh:targetSubjectsOf conx-org:hasRepresentative`.
 
 ## 8. Shared Literal Rules
 
@@ -227,7 +227,7 @@ The following are not permitted:
 | --- | --- | ---: | ---: | --- |
 | `ORG-010` | `conx-org:name` | 1 | Unbounded | Non-empty `xsd:string` or `rdf:langString` |
 | `ORG-011` | `conx-org:alternativeName` | 0 | Unbounded | Non-empty `xsd:string` or `rdf:langString` |
-| `ORG-020` | `conx-org:activity` | 0 | Unbounded | IRI and instance of `skos:Concept` |
+| `ORG-020` | `conx-org:hasActivityClassification` | 0 | Unbounded | IRI and instance of `skos:Concept` |
 | `ORG-030` | `adms:identifier` | 0 | Unbounded | Blank node or IRI, valid according to `conx-id-sh:ADMSIdentifierShape` |
 | `ORG-040` | `conx-org:subOrganizationOf` | 0 | Unbounded | IRI and instance of `conx-org:Organization` |
 | `ORG-041` | `conx-org:hasSubOrganization` | 0 | Unbounded | IRI and instance of `conx-org:Organization` |
@@ -260,7 +260,7 @@ Longer cycles such as A → B → C → A are not checked in the MVP. Whether th
 | --- | --- | --- | --- | --- |
 | `LE-010` | `conx-org:legalName` | 1 | Unbounded | Non-empty `xsd:string` or `rdf:langString` |
 | `LE-020` | `conx-org:registrationDate` | 1 | 1 | Lexically valid `xsd:date` |
-| `LE-030` | `conx-org:legalForm` | 0 | 1 | IRI and instance of `skos:Concept` |
+| `LE-030` | `conx-org:hasLegalForm` | 0 | 1 | IRI and instance of `skos:Concept` |
 | `LE-040` | `adms:identifier` | 1 | Unbounded | Blank node or IRI, valid according to `conx-id-sh:ADMSIdentifierShape` |
 | `LE-050` | `conx-addr:hasLocationAssignment` | Qualified minimum 1 | Unbounded | At least one LocationAssignment with `roles:LegalAddressRole` |
 
@@ -279,7 +279,7 @@ A time-dependent rule stating “registration date must not be in the future” 
 
 ### 10.4 Legal Form
 
-`legalForm` is optional in the MVP. If present, the value must:
+`hasLegalForm` is optional in the MVP. If present, the value must:
 
 1. be an IRI,
 2. be typed as `skos:Concept`.
@@ -362,7 +362,7 @@ A membership number belongs to the Membership rather than automatically to the m
 
 Multiple `unitOf` values remain permitted to support matrix organizations. A narrower profile may later require a primary parent organization or exactly one parent organization.
 
-An Organizational Unit requires neither `legalName`, `legalForm`, `registrationDate`, nor a legal address. It may have its own contacts, location assignments, and structured identifiers.
+An Organizational Unit requires neither `legalName`, `hasLegalForm`, `registrationDate`, nor a legal address. It may have its own contacts, location assignments, and structured identifiers.
 
 ## 13. `MembershipShape`
 
@@ -377,16 +377,16 @@ An Organizational Unit requires neither `legalName`, `legalForm`, `registrationD
 
 | ID | Property | Minimum | Maximum | Value Requirement |
 | --- | --- | ---: | ---: | --- |
-| `MEM-010` | `conx-org:member` | 1 | 1 | IRI and instance of `conx-agent:Agent` |
-| `MEM-011` | `conx-org:membershipOrganization` | 1 | 1 | IRI and instance of `conx-org:Organization` |
+| `MEM-010` | `conx-org:identifiesMember` | 1 | 1 | IRI and instance of `conx-agent:Agent` |
+| `MEM-011` | `conx-org:isMembershipIn` | 1 | 1 | IRI and instance of `conx-org:Organization` |
 | `MEM-012` | `adms:identifier` | 0 | Unbounded | Blank node or IRI, valid according to `conx-id-sh:ADMSIdentifierShape` |
 | `MEM-020` | Self-membership | 0 | 0 | The same IRI value must not be both member and receiving Organization |
 
 The member may be a person or an organization because both are subclasses of `Agent`. The Membership itself must not be used as a member unless it is additionally typed as an Agent contrary to the model; such multiple typing should be avoided from a domain perspective.
 
-Membership role, status, start, and end are outside version 0.1.0. Shapes must therefore neither require these elements nor report their absence.
+Membership role, status, start, and end are outside version 0.2.0. Shapes must therefore neither require these elements nor report their absence.
 
-The self-membership rule requires a SPARQL constraint or equivalent SHACL pattern comparing `member` and `membershipOrganization` values.
+The self-membership rule requires a SPARQL constraint or equivalent SHACL pattern comparing `identifiesMember` and `isMembershipIn` values.
 
 ## 14. `LegalRepresentationShape`
 
@@ -401,8 +401,8 @@ The self-membership rule requires a SPARQL constraint or equivalent SHACL patter
 
 | ID | Property | Minimum | Maximum | Value Requirement |
 | --- | --- | ---: | ---: | --- |
-| `REP-010` | `conx-org:representedOrganization` | 1 | 1 | IRI and instance of `conx-org:LegalEntity` |
-| `REP-011` | `conx-org:representative` | 1 | 1 | IRI and instance of `conx-person:Person` |
+| `REP-010` | `conx-org:hasRepresentedOrganization` | 1 | 1 | IRI and instance of `conx-org:LegalEntity` |
+| `REP-011` | `conx-org:hasRepresentative` | 1 | 1 | IRI and instance of `conx-person:Person` |
 
 The representation resource does not copy personal data. If a representation resource nevertheless uses properties such as `conx-person:birthDate` or `conx-person:fullName`, the Person Shape targets additionally recognize it as a personal-data resource, and it would have to satisfy the Person contract. The Organization Shape itself therefore does not use `sh:closed true`.
 
@@ -589,8 +589,8 @@ ex:planung-ag
     conx-org:name "Planung AG" ;
     conx-org:legalName "Planung Beispiel Aktiengesellschaft"@de ;
     conx-org:registrationDate "2020-02-03"^^xsd:date ;
-    conx-org:legalForm ex:legal-form-ag ;
-    conx-org:activity ex:nace-activity ;
+    conx-org:hasLegalForm ex:legal-form-ag ;
+    conx-org:hasActivityClassification ex:nace-activity ;
     adms:identifier ex:planung-ag-id ;
     conx-addr:hasLocationAssignment ex:planung-ag-legal-address .
 
@@ -628,8 +628,8 @@ Expected result: valid, provided both target resources are typed as Organization
 ```turtle
 ex:membership-4711
     a conx-org:Membership ;
-    conx-org:member ex:bau-gmbh ;
-    conx-org:membershipOrganization ex:bauverband ;
+    conx-org:identifiesMember ex:bau-gmbh ;
+    conx-org:isMembershipIn ex:bauverband ;
     adms:identifier ex:membership-number-4711 .
 
 ex:membership-number-4711
@@ -649,8 +649,8 @@ ex:person-123 a conx-person:Person ;
 
 ex:person-membership
     a conx-org:Membership ;
-    conx-org:member ex:person-123 ;
-    conx-org:membershipOrganization ex:bauverband .
+    conx-org:identifiesMember ex:person-123 ;
+    conx-org:isMembershipIn ex:bauverband .
 ```
 
 Expected result: valid. `Person` is a subclass of `Agent` through the loaded T-Box.
@@ -660,8 +660,8 @@ Expected result: valid. `Person` is a subclass of `Agent` through the loaded T-B
 ```turtle
 ex:representation-1
     a conx-org:LegalRepresentation ;
-    conx-org:representedOrganization ex:bau-gmbh ;
-    conx-org:representative ex:person-123 .
+    conx-org:hasRepresentedOrganization ex:bau-gmbh ;
+    conx-org:hasRepresentative ex:person-123 .
 ```
 
 Expected result: valid. The representation references the Person and contains no copied personal data.
@@ -724,7 +724,7 @@ ex:invalid-name-org
     a conx-org:Organization ;
     conx-org:name "   ", 42 ;
     conx-org:alternativeName "" ;
-    conx-org:activity "Bauwirtschaft" .
+    conx-org:hasActivityClassification "Bauwirtschaft" .
 ```
 
 Expected violations: `ORG-010`, `ORG-011`, `ORG-020`. An activity must reference a SKOS concept through an IRI.
@@ -757,7 +757,7 @@ Expected violation: `LE-020`; this isolated example additionally lacks an identi
 ```turtle
 ex:invalid-legal-form-company
     a conx-org:LegalEntity ;
-    conx-org:legalForm "GmbH",
+    conx-org:hasLegalForm "GmbH",
                        ex:legal-form-gmbh .
 
 ex:legal-form-gmbh a skos:Concept .
@@ -863,7 +863,7 @@ Expected violations: `ORG-040`, `ORG-041`, `ORG-042`, `ORG-043`.
 ```turtle
 ex:invalid-membership
     a conx-org:Membership ;
-    conx-org:member ex:bau-gmbh,
+    conx-org:identifiesMember ex:bau-gmbh,
                     ex:planung-ag .
 ```
 
@@ -874,8 +874,8 @@ Expected violations: `MEM-010`, `MEM-011`.
 ```turtle
 ex:self-membership
     a conx-org:Membership ;
-    conx-org:member ex:bauverband ;
-    conx-org:membershipOrganization ex:bauverband .
+    conx-org:identifiesMember ex:bauverband ;
+    conx-org:isMembershipIn ex:bauverband .
 ```
 
 Expected violation: `MEM-020`.
@@ -885,8 +885,8 @@ Expected violation: `MEM-020`.
 ```turtle
 ex:invalid-representation
     a conx-org:LegalRepresentation ;
-    conx-org:representedOrganization ex:bau-gmbh ;
-    conx-org:representative ex:bauverband .
+    conx-org:hasRepresentedOrganization ex:bau-gmbh ;
+    conx-org:hasRepresentative ex:bauverband .
 ```
 
 Expected violation: `REP-011`, because `ex:bauverband` is an Organization rather than a Person.
@@ -896,8 +896,8 @@ Expected violation: `REP-011`, because `ex:bauverband` is an Organization rather
 ```turtle
 ex:ambiguous-representation
     a conx-org:LegalRepresentation ;
-    conx-org:representedOrganization ex:bau-gmbh ;
-    conx-org:representative ex:person-123,
+    conx-org:hasRepresentedOrganization ex:bau-gmbh ;
+    conx-org:hasRepresentative ex:person-123,
                             ex:person-456 .
 ```
 
@@ -997,9 +997,9 @@ The `.shacl.ttl` implementation reflects the following confirmed points:
 2. `registrationDate` remains a mandatory single value.
 3. The structural identifier minimum is confirmed despite the open list of schemes.
 4. At least one legal address is confirmed as a Legal Entity Core requirement.
-5. `legalForm` remains optional.
+5. `hasLegalForm` remains optional.
 6. Membership and representation are sufficient without role, period, or credential.
 7. IRIs are mandatory for Membership and LegalRepresentation.
 8. The documented error codes and test scenarios are accepted as the implementation contract.
 
-The T-Box, shape graph, valid and invalid test graphs, and automated tests are implemented for version `0.1.0`. HTML documentation and network metadata will be updated in the subsequent documentation step.
+The fixtures exercise Core shapes 0.4.0 against T-Box 0.2.0. The [module manifest](../module.yaml) identifies both graphs.

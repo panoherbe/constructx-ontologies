@@ -1,10 +1,10 @@
 # Scope and Competency Questions of the Organization Ontology
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/organization`  
-**Implementation status:** T-Box 0.1.0 and Core Shapes 0.3.1 implemented
+**Implementation status:** T-Box 0.2.0 and Core Shapes 0.4.0 implemented
 
 ## 1. Purpose
 
@@ -48,10 +48,10 @@ This document defines the domain scope and competency questions of the MVP. The 
 
 | Resource | Property | Target |
 | --- | --- | --- |
-| `Membership` | `member` | `Agent` |
-| `Membership` | `membershipOrganization` | `Organization` |
-| `LegalRepresentation` | `representedOrganization` | `LegalEntity` |
-| `LegalRepresentation` | `representative` | `Person` |
+| `Membership` | `identifiesMember` | `Agent` |
+| `Membership` | `isMembershipIn` | `Organization` |
+| `LegalRepresentation` | `hasRepresentedOrganization` | `LegalEntity` |
+| `LegalRepresentation` | `hasRepresentative` | `Person` |
 | `Organization` | `hasLocationAssignment` | `LocationAssignment`, which references an `Address` |
 | `Organization` | `hasContactPoint` | `ContactPoint`, which references a `ContactMethod` |
 
@@ -83,7 +83,7 @@ A self-employed natural person remains a `conx-person:Person`. Economic activity
 
 Within a delivery, contract, or procurement context, the person may act as a seller, contractor, or economic operator through an Agent role assignment. Business identifiers, contacts, and location assignments may be linked to the person without creating a second artificial organization.
 
-A future `BusinessProfile` resource should be considered only if several separate business activities, trading names, or public business identities of the same person must be distinguished. It is outside version 0.1.0.
+A future `BusinessProfile` resource should be considered only if several separate business activities, trading names, or public business identities of the same person must be distinguished. It is outside version 0.2.0.
 
 ### OCQ-04: How are organization names distinguished?
 
@@ -114,7 +114,7 @@ A fixed global list of VAT ID, LEI, EUID, EORI, and GLN would be incorrect. Thes
 - GLN for GS1-identified legal entities, functions, or locations,
 - DID for technical control, rather than sole proof of legal identity.
 
-Version 0.1.0 therefore checks the ADMS structure but not a jurisdiction-dependent allowlist. Business-partner-specific customer, supplier, tenant, or location numbers belong to the respective relationship or process resource rather than generally to the organization.
+Version 0.2.0 therefore checks the ADMS structure but not a jurisdiction-dependent allowlist. Business-partner-specific customer, supplier, tenant, or location numbers belong to the respective relationship or process resource rather than generally to the organization.
 
 ### OCQ-07: How are organizational units and locations separated?
 
@@ -139,10 +139,10 @@ Membership is a separate relationship between an `Agent` and an `Organization`:
 
 | Resource | Property | Target |
 | --- | --- | --- |
-| `Membership` | `member` | `Agent` |
-| `Membership` | `membershipOrganization` | `Organization` |
+| `Membership` | `identifiesMember` | `Agent` |
+| `Membership` | `isMembershipIn` | `Organization` |
 
-The `member` may be a person or an organization. This also supports membership in an association, guild, or statutory accident insurance institution. A membership number is modeled as an `adms:Identifier` of the `Membership` because it identifies the specific membership within the receiving organization's system.
+The `identifiesMember` may be a person or an organization. This also supports membership in an association, guild, or statutory accident insurance institution. A membership number is modeled as an `adms:Identifier` of the `Membership` because it identifies the specific membership within the receiving organization's system.
 
 Membership role, status, and period are plausible extensions, but will only be assessed as binding requirements when defining SHACL and subsequent development stages.
 
@@ -158,8 +158,8 @@ Legal representation is modeled in the Organization module as a separate relatio
 
 | Resource | Property | Target |
 | --- | --- | --- |
-| `LegalRepresentation` | `representedOrganization` | `LegalEntity` |
-| `LegalRepresentation` | `representative` | `Person` |
+| `LegalRepresentation` | `hasRepresentedOrganization` | `LegalEntity` |
+| `LegalRepresentation` | `hasRepresentative` | `Person` |
 
 The representation resource contains no copies of title, given name, family name, date of birth, or place of birth. These remain exclusively on the referenced person. Representation type, validity, sole/joint representation, and evidence may be added later without changing the basic pattern.
 

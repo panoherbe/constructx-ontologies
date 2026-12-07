@@ -136,7 +136,7 @@ flowchart TB
         Membership["Membership: Agent + Organization"]
         Organization["Organization"]
 
-        Membership -->|"membershipOrganization 1"| Organization
+        Membership -->|"isMembershipIn 1"| Organization
     end
 
     subgraph PARTICIPATION["core/participation - T-Box 0.2.0"]
@@ -148,7 +148,7 @@ flowchart TB
     end
 
     Person -->|"hasLocationAssignment 0..*"| LocationAssignment
-    Membership -->|"member 1"| Agent
+    Membership -->|"identifiesMember 1"| Agent
     Participation -->|"hasParticipant 1"| Agent
 
     classDef agent fill:#e7f0f7,stroke:#315b7d,color:#172b3a,stroke-width:2px;

@@ -23,8 +23,8 @@ ex:maria-beispiel
 
 ex:organization-membership
   a conx-org:Membership ;
-  conx-org:member ex:bauunternehmen ;
-  conx-org:membershipOrganization ex:bauverband ;
+  conx-org:identifiesMember ex:bauunternehmen ;
+  conx-org:isMembershipIn ex:bauverband ;
   adms:identifier ex:membership-number-4711 ;
 .
 
@@ -36,6 +36,6 @@ ex:membership-number-4711
 
 ex:person-membership
   a conx-org:Membership ;
-  conx-org:member ex:maria-beispiel ;
-  conx-org:membershipOrganization ex:bauverband ;
+  conx-org:identifiesMember ex:maria-beispiel ;
+  conx-org:isMembershipIn ex:bauverband ;
 .

@@ -2,13 +2,14 @@
 
 
 
+
 <!doctype html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Construct-X Organization Ontology</title>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Organization Ontology", "termSet": "https://w3id.org/constructx/organization#", "url": "https://w3id.org/constructx/organization"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Organization Ontology, version 0.1.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-27", "dateModified": "2026-08-27", "description": "Defines the domain core for organizations, legal entities, organizational units, memberships, and legal representations in the Construct-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-org.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "conx-agent", "url": "https://w3id.org/constructx/agent#"}, {"@type": "CreativeWork", "name": "conx-person", "url": "https://w3id.org/constructx/person#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "org", "url": "http://www.w3.org/ns/org#"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Organization Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/organization", "version": "0.1.0"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Organization Ontology", "termSet": "https://w3id.org/constructx/organization#", "url": "https://w3id.org/constructx/organization"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Organization Ontology, version 0.2.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-27", "dateModified": "2026-12-07", "description": "Defines the domain core for organizations, legal entities, organizational units, memberships, and legal representations in the Construct-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-org.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "conx-agent", "url": "https://w3id.org/constructx/agent#"}, {"@type": "CreativeWork", "name": "conx-person", "url": "https://w3id.org/constructx/person#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "org", "url": "http://www.w3.org/ns/org#"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Organization Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/organization", "version": "0.2.0"}</script>
 <script data-ontolens-asset="cytoscape.min.js">/*!
 Copyright (c) 2016-2024, The Cytoscape Consortium.
 
@@ -10537,6 +10538,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     h3 { margin: 26px 0 10px; color: var(--brand-dark); font-size: 1.15rem; }
     a { color: #0b5cad; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .union-operator { color: var(--muted); }
     table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; }
     th, td { padding: 9px 10px; border: 1px solid var(--line); vertical-align: top; text-align: left; }
     th { width: 230px; background: var(--panel); font-weight: 650; }
@@ -11005,7 +11007,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
       <div class="hero-copy">
         <h1>Construct-X Organization Ontology</h1>
 <p class="subtitle">Defines the domain core for organizations, legal entities, organizational units, memberships, and legal representations in the Construct-X ontology network.</p>        <div class="hero-meta">
-<span class="version">Version 0.1.0</span><span class="hero-stat">Prefix conx-org</span>          <span class="hero-stat">5 classes</span>
+<span class="version">Version 0.2.0</span><span class="hero-stat">Prefix conx-org</span>          <span class="hero-stat">5 classes</span>
           <span class="hero-stat">14 properties</span>
         </div>
       </div>
@@ -11064,8 +11066,20 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <a class="toc-heading" href="#object-properties">Object Properties</a>
     <ul>
         <li>
-    <a href="#activity">activity</a>
-        <span class="toc-alt">Tätigkeit <span lang="de">[de]</span></span>
+    <a href="#hasActivityClassification">has activity classification</a>
+        <span class="toc-alt">hat Tätigkeitsklassifikation <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#hasLegalForm">has legal form</a>
+        <span class="toc-alt">hat Rechtsform <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#hasRepresentative">has representative</a>
+        <span class="toc-alt">hat vertretende Person <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#hasRepresentedOrganization">has represented organization</a>
+        <span class="toc-alt">hat vertretene Organisation <span lang="de">[de]</span></span>
   </li>
         <li>
     <a href="#hasSubOrganization">has sub-organization</a>
@@ -11076,24 +11090,12 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         <span class="toc-alt">hat Organisationseinheit <span lang="de">[de]</span></span>
   </li>
         <li>
-    <a href="#legalForm">legal form</a>
-        <span class="toc-alt">Rechtsform <span lang="de">[de]</span></span>
+    <a href="#identifiesMember">identifies member</a>
+        <span class="toc-alt">benennt Mitglied <span lang="de">[de]</span></span>
   </li>
         <li>
-    <a href="#member">member</a>
-        <span class="toc-alt">Mitglied <span lang="de">[de]</span></span>
-  </li>
-        <li>
-    <a href="#membershipOrganization">membership organization</a>
-        <span class="toc-alt">Mitgliedschaftsorganisation <span lang="de">[de]</span></span>
-  </li>
-        <li>
-    <a href="#representative">representative</a>
-        <span class="toc-alt">vertretende Person <span lang="de">[de]</span></span>
-  </li>
-        <li>
-    <a href="#representedOrganization">represented organization</a>
-        <span class="toc-alt">vertretene Organisation <span lang="de">[de]</span></span>
+    <a href="#isMembershipIn">is membership in</a>
+        <span class="toc-alt">ist Mitgliedschaft in <span lang="de">[de]</span></span>
   </li>
         <li>
     <a href="#subOrganizationOf">sub-organization of</a>
@@ -11136,6 +11138,9 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <main>
     <section id="metadata">
       <h2>Ontology Metadata</h2>
+      <p class="muted">RDF languages in this document:
+de, en (primary).
+      </p>
       <table>
         <tr><th>URI</th><td><a href="https://w3id.org/constructx/organization">https://w3id.org/constructx/organization</a></td></tr>
         <tr class="">
@@ -11156,11 +11161,11 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Version info</th>
-          <td>0.1.0</td>
+          <td>0.2.0</td>
         </tr>
         <tr class="">
           <th>Version IRI</th>
-          <td><a href="https://w3id.org/constructx/organization/0.1.0">https://w3id.org/constructx/organization/0.1.0</a></td>
+          <td><a href="https://w3id.org/constructx/organization/0.2.0">https://w3id.org/constructx/organization/0.2.0</a></td>
         </tr>
         <tr class="">
           <th>Creation date</th>
@@ -11168,7 +11173,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Modification Date</th>
-          <td>2026-08-27</td>
+          <td>2026-12-07</td>
         </tr>
         <tr class="">
           <th>License</th>
@@ -11176,7 +11181,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Citation</th>
-          <td>Construct-X Organization Ontology, version 0.1.0 <span class="lang">[en]</span><br>Construct-X Organisationsontologie, Version 0.1.0 <span class="lang">[de]</span></td>
+          <td>Construct-X Organization Ontology, version 0.2.0 <span class="lang">[en]</span><br>Construct-X Organisationsontologie, Version 0.2.0 <span class="lang">[de]</span></td>
         </tr>
         <tr class="">
           <th>Publisher</th>
@@ -11512,17 +11517,17 @@ PERFORMANCE OF THIS SOFTWARE.
   </article>
 
         <h3 id="object-properties">Object Properties</h3>
-  <article id="activity" class="term">
-    <h3>activity</h3>
+  <article id="hasActivityClassification" class="term">
+    <h3>has activity classification</h3>
     <div class="term-meta">
       <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-org:activity</span>
+      <span class="pill term-curie">conx-org:hasActivityClassification</span>
     </div>
     <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#activity">https://w3id.org/constructx/organization#activity</a></td></tr>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#hasActivityClassification">https://w3id.org/constructx/organization#hasActivityClassification</a></td></tr>
         <tr>
     <th>Labels</th>
-    <td><span class="term-label" lang="en">activity</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Tätigkeit</span> <span class="lang">[de]</span></td>
+    <td><span class="term-label" lang="en">has activity classification</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat Tätigkeitsklassifikation</span> <span class="lang">[de]</span></td>
   </tr>
 
         <tr>
@@ -11540,6 +11545,108 @@ PERFORMANCE OF THIS SOFTWARE.
         <tr>
     <th>Range</th>
     <td><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></td>
+  </tr>
+
+      
+      
+    </table>
+  </article>
+  <article id="hasLegalForm" class="term">
+    <h3>has legal form</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-org:hasLegalForm</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#hasLegalForm">https://w3id.org/constructx/organization#hasLegalForm</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">has legal form</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat Rechtsform</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Links a Legal Entity to a controlled legal-form concept.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Verknüpft eine Legal Entity mit einer kontrolliert beschriebenen Rechtsform.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/organization#LegalEntity">Legal Entity</a></td>
+  </tr>
+
+        <tr>
+    <th>Range</th>
+    <td><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></td>
+  </tr>
+
+      
+      
+    </table>
+  </article>
+  <article id="hasRepresentative" class="term">
+    <h3>has representative</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-org:hasRepresentative</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#hasRepresentative">https://w3id.org/constructx/organization#hasRepresentative</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">has representative</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat vertretende Person</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Identifies the Person who legally represents a Legal Entity.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt die Person, die eine Legal Entity rechtlich vertritt.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/organization#LegalRepresentation">Legal Representation</a></td>
+  </tr>
+
+        <tr>
+    <th>Range</th>
+    <td><a href="https://w3id.org/constructx/person#Person">conx-person:Person</a></td>
+  </tr>
+
+      
+      
+    </table>
+  </article>
+  <article id="hasRepresentedOrganization" class="term">
+    <h3>has represented organization</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-org:hasRepresentedOrganization</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#hasRepresentedOrganization">https://w3id.org/constructx/organization#hasRepresentedOrganization</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">has represented organization</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat vertretene Organisation</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Identifies the Legal Entity to which a legal representation relationship applies.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt die Legal Entity, auf die sich eine rechtliche Vertretungsbeziehung bezieht.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+      
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/organization#LegalRepresentation">Legal Representation</a></td>
+  </tr>
+
+        <tr>
+    <th>Range</th>
+    <td><a href="https://w3id.org/constructx/organization#LegalEntity">Legal Entity</a></td>
   </tr>
 
       
@@ -11622,51 +11729,17 @@ PERFORMANCE OF THIS SOFTWARE.
       
     </table>
   </article>
-  <article id="legalForm" class="term">
-    <h3>legal form</h3>
+  <article id="identifiesMember" class="term">
+    <h3>identifies member</h3>
     <div class="term-meta">
       <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-org:legalForm</span>
+      <span class="pill term-curie">conx-org:identifiesMember</span>
     </div>
     <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#legalForm">https://w3id.org/constructx/organization#legalForm</a></td></tr>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#identifiesMember">https://w3id.org/constructx/organization#identifiesMember</a></td></tr>
         <tr>
     <th>Labels</th>
-    <td><span class="term-label" lang="en">legal form</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Rechtsform</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Links a Legal Entity to a controlled legal-form concept.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Verknüpft eine Legal Entity mit einer kontrolliert beschriebenen Rechtsform.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/organization#LegalEntity">Legal Entity</a></td>
-  </tr>
-
-        <tr>
-    <th>Range</th>
-    <td><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
-  <article id="member" class="term">
-    <h3>member</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-org:member</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#member">https://w3id.org/constructx/organization#member</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">member</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Mitglied</span> <span class="lang">[de]</span></td>
+    <td><span class="term-label" lang="en">identifies member</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">benennt Mitglied</span> <span class="lang">[de]</span></td>
   </tr>
 
         <tr>
@@ -11694,17 +11767,17 @@ PERFORMANCE OF THIS SOFTWARE.
       
     </table>
   </article>
-  <article id="membershipOrganization" class="term">
-    <h3>membership organization</h3>
+  <article id="isMembershipIn" class="term">
+    <h3>is membership in</h3>
     <div class="term-meta">
       <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-org:membershipOrganization</span>
+      <span class="pill term-curie">conx-org:isMembershipIn</span>
     </div>
     <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#membershipOrganization">https://w3id.org/constructx/organization#membershipOrganization</a></td></tr>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#isMembershipIn">https://w3id.org/constructx/organization#isMembershipIn</a></td></tr>
         <tr>
     <th>Labels</th>
-    <td><span class="term-label" lang="en">membership organization</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Mitgliedschaftsorganisation</span> <span class="lang">[de]</span></td>
+    <td><span class="term-label" lang="en">is membership in</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">ist Mitgliedschaft in</span> <span class="lang">[de]</span></td>
   </tr>
 
         <tr>
@@ -11726,74 +11799,6 @@ PERFORMANCE OF THIS SOFTWARE.
         <tr>
     <th>Range</th>
     <td><a href="https://w3id.org/constructx/organization#Organization">Organization</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
-  <article id="representative" class="term">
-    <h3>representative</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-org:representative</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#representative">https://w3id.org/constructx/organization#representative</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">representative</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">vertretende Person</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Identifies the Person who legally represents a Legal Entity.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt die Person, die eine Legal Entity rechtlich vertritt.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/organization#LegalRepresentation">Legal Representation</a></td>
-  </tr>
-
-        <tr>
-    <th>Range</th>
-    <td><a href="https://w3id.org/constructx/person#Person">conx-person:Person</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
-  <article id="representedOrganization" class="term">
-    <h3>represented organization</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-org:representedOrganization</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/organization#representedOrganization">https://w3id.org/constructx/organization#representedOrganization</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">represented organization</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">vertretene Organisation</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Identifies the Legal Entity to which a legal representation relationship applies.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt die Legal Entity, auf die sich eine rechtliche Vertretungsbeziehung bezieht.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/organization#LegalRepresentation">Legal Representation</a></td>
-  </tr>
-
-        <tr>
-    <th>Range</th>
-    <td><a href="https://w3id.org/constructx/organization#LegalEntity">Legal Entity</a></td>
   </tr>
 
       
@@ -11917,7 +11922,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11955,7 +11960,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11993,7 +11998,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -12046,7 +12051,7 @@ PERFORMANCE OF THIS SOFTWARE.
     <div class="wrap">Generated by OntoLens.</div>
   </footer>
   <script>
-    window.ontolensVisualization = {"counts": {"edges": 15, "nodes": 10}, "elements": {"edges": [{"data": {"edgeKind": "subClassOf", "id": "subClassOf:https://w3id.org/constructx/organization#LegalEntity-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "", "source": "https://w3id.org/constructx/organization#LegalEntity", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "subClassOf", "id": "subClassOf:https://w3id.org/constructx/organization#OrganizationalUnit-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "", "source": "https://w3id.org/constructx/organization#OrganizationalUnit", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "object-property", "href": "#activity", "id": "object-property:#activity:https://w3id.org/constructx/organization#Organization-\u003ehttp://www.w3.org/2004/02/skos/core#Concept", "label": "activity", "source": "https://w3id.org/constructx/organization#Organization", "target": "http://www.w3.org/2004/02/skos/core#Concept"}}, {"data": {"edgeKind": "object-property", "href": "#hasSubOrganization", "id": "object-property:#hasSubOrganization:https://w3id.org/constructx/organization#Organization-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "has sub-organization", "source": "https://w3id.org/constructx/organization#Organization", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "object-property", "href": "#hasUnit", "id": "object-property:#hasUnit:https://w3id.org/constructx/organization#Organization-\u003ehttps://w3id.org/constructx/organization#OrganizationalUnit", "label": "has unit", "source": "https://w3id.org/constructx/organization#Organization", "target": "https://w3id.org/constructx/organization#OrganizationalUnit"}}, {"data": {"edgeKind": "object-property", "href": "#legalForm", "id": "object-property:#legalForm:https://w3id.org/constructx/organization#LegalEntity-\u003ehttp://www.w3.org/2004/02/skos/core#Concept", "label": "legal form", "source": "https://w3id.org/constructx/organization#LegalEntity", "target": "http://www.w3.org/2004/02/skos/core#Concept"}}, {"data": {"edgeKind": "object-property", "href": "#member", "id": "object-property:#member:https://w3id.org/constructx/organization#Membership-\u003ehttps://w3id.org/constructx/agent#Agent", "label": "member", "source": "https://w3id.org/constructx/organization#Membership", "target": "https://w3id.org/constructx/agent#Agent"}}, {"data": {"edgeKind": "object-property", "href": "#membershipOrganization", "id": "object-property:#membershipOrganization:https://w3id.org/constructx/organization#Membership-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "membership organization", "source": "https://w3id.org/constructx/organization#Membership", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "object-property", "href": "#representative", "id": "object-property:#representative:https://w3id.org/constructx/organization#LegalRepresentation-\u003ehttps://w3id.org/constructx/person#Person", "label": "representative", "source": "https://w3id.org/constructx/organization#LegalRepresentation", "target": "https://w3id.org/constructx/person#Person"}}, {"data": {"edgeKind": "object-property", "href": "#representedOrganization", "id": "object-property:#representedOrganization:https://w3id.org/constructx/organization#LegalRepresentation-\u003ehttps://w3id.org/constructx/organization#LegalEntity", "label": "represented organization", "source": "https://w3id.org/constructx/organization#LegalRepresentation", "target": "https://w3id.org/constructx/organization#LegalEntity"}}, {"data": {"edgeKind": "object-property", "href": "#subOrganizationOf", "id": "object-property:#subOrganizationOf:https://w3id.org/constructx/organization#Organization-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "sub-organization of", "source": "https://w3id.org/constructx/organization#Organization", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "object-property", "href": "#unitOf", "id": "object-property:#unitOf:https://w3id.org/constructx/organization#OrganizationalUnit-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "unit of", "source": "https://w3id.org/constructx/organization#OrganizationalUnit", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "datatype-property", "id": "2 datatype properties:https://w3id.org/constructx/organization#Organization-\u003eliteral:unionOf (xsd:string, rdf:langString)", "label": "2 datatype properties", "properties": [{"curie": "conx-org:alternativeName", "href": "#alternativeName", "title": "alternative name"}, {"curie": "conx-org:name", "href": "#name", "title": "name"}], "source": "https://w3id.org/constructx/organization#Organization", "target": "literal:unionOf (xsd:string, rdf:langString)"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/organization#LegalEntity-\u003eliteral:unionOf (xsd:string, rdf:langString)", "label": "1 datatype property", "properties": [{"curie": "conx-org:legalName", "href": "#legalName", "title": "legal name"}], "source": "https://w3id.org/constructx/organization#LegalEntity", "target": "literal:unionOf (xsd:string, rdf:langString)"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/organization#LegalEntity-\u003ehttp://www.w3.org/2001/XMLSchema#date", "label": "1 datatype property", "properties": [{"curie": "conx-org:registrationDate", "href": "#registrationDate", "title": "registration date"}], "source": "https://w3id.org/constructx/organization#LegalEntity", "target": "http://www.w3.org/2001/XMLSchema#date"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:LegalEntity", "href": "#LegalEntity", "id": "https://w3id.org/constructx/organization#LegalEntity", "kind": "class", "label": "Legal Entity", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:LegalRepresentation", "href": "#LegalRepresentation", "id": "https://w3id.org/constructx/organization#LegalRepresentation", "kind": "class", "label": "Legal Representation", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:Membership", "href": "#Membership", "id": "https://w3id.org/constructx/organization#Membership", "kind": "class", "label": "Membership", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:Organization", "href": "#Organization", "id": "https://w3id.org/constructx/organization#Organization", "kind": "class", "label": "Organization", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:OrganizationalUnit", "href": "#OrganizationalUnit", "id": "https://w3id.org/constructx/organization#OrganizationalUnit", "kind": "class", "label": "Organizational Unit", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#2b4864", "color": "#3c648c", "curie": "skos:Concept", "href": "http://www.w3.org/2004/02/skos/core#Concept", "id": "http://www.w3.org/2004/02/skos/core#Concept", "kind": "external-class", "label": "skos:Concept", "ontology": "http://www.w3.org/2004/02/skos/core#"}}, {"data": {"border": "#48542b", "color": "#65763c", "curie": "conx-agent:Agent", "href": "https://w3id.org/constructx/agent#Agent", "id": "https://w3id.org/constructx/agent#Agent", "kind": "external-class", "label": "conx-agent:Agent", "ontology": "https://w3id.org/constructx/agent#"}}, {"data": {"border": "#583b5a", "color": "#7b527e", "curie": "conx-person:Person", "href": "https://w3id.org/constructx/person#Person", "id": "https://w3id.org/constructx/person#Person", "kind": "external-class", "label": "conx-person:Person", "ontology": "https://w3id.org/constructx/person#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "unionOf (xsd:string, rdf:langString)", "href": null, "id": "literal:unionOf (xsd:string, rdf:langString)", "kind": "literal", "label": "unionOf (xsd:string, rdf:langString)", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:date", "href": null, "id": "http://www.w3.org/2001/XMLSchema#date", "kind": "literal", "label": "xsd:date", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-org", "uri": "https://w3id.org/constructx/organization#"}, {"border": "#2b4864", "color": "#3c648c", "label": "skos", "uri": "http://www.w3.org/2004/02/skos/core#"}, {"border": "#48542b", "color": "#65763c", "label": "conx-agent", "uri": "https://w3id.org/constructx/agent#"}, {"border": "#583b5a", "color": "#7b527e", "label": "conx-person", "uri": "https://w3id.org/constructx/person#"}]};
+    window.ontolensVisualization = {"counts": {"edges": 15, "nodes": 10}, "elements": {"edges": [{"data": {"edgeKind": "subClassOf", "id": "subClassOf:https://w3id.org/constructx/organization#LegalEntity-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "", "source": "https://w3id.org/constructx/organization#LegalEntity", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "subClassOf", "id": "subClassOf:https://w3id.org/constructx/organization#OrganizationalUnit-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "", "source": "https://w3id.org/constructx/organization#OrganizationalUnit", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "object-property", "href": "#hasActivityClassification", "id": "object-property:#hasActivityClassification:https://w3id.org/constructx/organization#Organization-\u003ehttp://www.w3.org/2004/02/skos/core#Concept", "label": "has activity classification", "source": "https://w3id.org/constructx/organization#Organization", "target": "http://www.w3.org/2004/02/skos/core#Concept"}}, {"data": {"edgeKind": "object-property", "href": "#hasLegalForm", "id": "object-property:#hasLegalForm:https://w3id.org/constructx/organization#LegalEntity-\u003ehttp://www.w3.org/2004/02/skos/core#Concept", "label": "has legal form", "source": "https://w3id.org/constructx/organization#LegalEntity", "target": "http://www.w3.org/2004/02/skos/core#Concept"}}, {"data": {"edgeKind": "object-property", "href": "#hasRepresentative", "id": "object-property:#hasRepresentative:https://w3id.org/constructx/organization#LegalRepresentation-\u003ehttps://w3id.org/constructx/person#Person", "label": "has representative", "source": "https://w3id.org/constructx/organization#LegalRepresentation", "target": "https://w3id.org/constructx/person#Person"}}, {"data": {"edgeKind": "object-property", "href": "#hasRepresentedOrganization", "id": "object-property:#hasRepresentedOrganization:https://w3id.org/constructx/organization#LegalRepresentation-\u003ehttps://w3id.org/constructx/organization#LegalEntity", "label": "has represented organization", "source": "https://w3id.org/constructx/organization#LegalRepresentation", "target": "https://w3id.org/constructx/organization#LegalEntity"}}, {"data": {"edgeKind": "object-property", "href": "#hasSubOrganization", "id": "object-property:#hasSubOrganization:https://w3id.org/constructx/organization#Organization-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "has sub-organization", "source": "https://w3id.org/constructx/organization#Organization", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "object-property", "href": "#hasUnit", "id": "object-property:#hasUnit:https://w3id.org/constructx/organization#Organization-\u003ehttps://w3id.org/constructx/organization#OrganizationalUnit", "label": "has unit", "source": "https://w3id.org/constructx/organization#Organization", "target": "https://w3id.org/constructx/organization#OrganizationalUnit"}}, {"data": {"edgeKind": "object-property", "href": "#identifiesMember", "id": "object-property:#identifiesMember:https://w3id.org/constructx/organization#Membership-\u003ehttps://w3id.org/constructx/agent#Agent", "label": "identifies member", "source": "https://w3id.org/constructx/organization#Membership", "target": "https://w3id.org/constructx/agent#Agent"}}, {"data": {"edgeKind": "object-property", "href": "#isMembershipIn", "id": "object-property:#isMembershipIn:https://w3id.org/constructx/organization#Membership-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "is membership in", "source": "https://w3id.org/constructx/organization#Membership", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "object-property", "href": "#subOrganizationOf", "id": "object-property:#subOrganizationOf:https://w3id.org/constructx/organization#Organization-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "sub-organization of", "source": "https://w3id.org/constructx/organization#Organization", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "object-property", "href": "#unitOf", "id": "object-property:#unitOf:https://w3id.org/constructx/organization#OrganizationalUnit-\u003ehttps://w3id.org/constructx/organization#Organization", "label": "unit of", "source": "https://w3id.org/constructx/organization#OrganizationalUnit", "target": "https://w3id.org/constructx/organization#Organization"}}, {"data": {"edgeKind": "datatype-property", "id": "2 datatype properties:https://w3id.org/constructx/organization#Organization-\u003eliteral:unionOf (xsd:string, rdf:langString)", "label": "2 datatype properties", "properties": [{"curie": "conx-org:alternativeName", "href": "#alternativeName", "title": "alternative name"}, {"curie": "conx-org:name", "href": "#name", "title": "name"}], "source": "https://w3id.org/constructx/organization#Organization", "target": "literal:unionOf (xsd:string, rdf:langString)"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/organization#LegalEntity-\u003eliteral:unionOf (xsd:string, rdf:langString)", "label": "1 datatype property", "properties": [{"curie": "conx-org:legalName", "href": "#legalName", "title": "legal name"}], "source": "https://w3id.org/constructx/organization#LegalEntity", "target": "literal:unionOf (xsd:string, rdf:langString)"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/organization#LegalEntity-\u003ehttp://www.w3.org/2001/XMLSchema#date", "label": "1 datatype property", "properties": [{"curie": "conx-org:registrationDate", "href": "#registrationDate", "title": "registration date"}], "source": "https://w3id.org/constructx/organization#LegalEntity", "target": "http://www.w3.org/2001/XMLSchema#date"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:LegalEntity", "href": "#LegalEntity", "id": "https://w3id.org/constructx/organization#LegalEntity", "kind": "class", "label": "Legal Entity", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:LegalRepresentation", "href": "#LegalRepresentation", "id": "https://w3id.org/constructx/organization#LegalRepresentation", "kind": "class", "label": "Legal Representation", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:Membership", "href": "#Membership", "id": "https://w3id.org/constructx/organization#Membership", "kind": "class", "label": "Membership", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:Organization", "href": "#Organization", "id": "https://w3id.org/constructx/organization#Organization", "kind": "class", "label": "Organization", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-org:OrganizationalUnit", "href": "#OrganizationalUnit", "id": "https://w3id.org/constructx/organization#OrganizationalUnit", "kind": "class", "label": "Organizational Unit", "ontology": "https://w3id.org/constructx/organization#"}}, {"data": {"border": "#2b4864", "color": "#3c648c", "curie": "skos:Concept", "href": "http://www.w3.org/2004/02/skos/core#Concept", "id": "http://www.w3.org/2004/02/skos/core#Concept", "kind": "external-class", "label": "skos:Concept", "ontology": "http://www.w3.org/2004/02/skos/core#"}}, {"data": {"border": "#583b5a", "color": "#7b527e", "curie": "conx-person:Person", "href": "https://w3id.org/constructx/person#Person", "id": "https://w3id.org/constructx/person#Person", "kind": "external-class", "label": "conx-person:Person", "ontology": "https://w3id.org/constructx/person#"}}, {"data": {"border": "#48542b", "color": "#65763c", "curie": "conx-agent:Agent", "href": "https://w3id.org/constructx/agent#Agent", "id": "https://w3id.org/constructx/agent#Agent", "kind": "external-class", "label": "conx-agent:Agent", "ontology": "https://w3id.org/constructx/agent#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "unionOf (xsd:string, rdf:langString)", "href": null, "id": "literal:unionOf (xsd:string, rdf:langString)", "kind": "literal", "label": "unionOf (xsd:string, rdf:langString)", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:date", "href": null, "id": "http://www.w3.org/2001/XMLSchema#date", "kind": "literal", "label": "xsd:date", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-org", "uri": "https://w3id.org/constructx/organization#"}, {"border": "#2b4864", "color": "#3c648c", "label": "skos", "uri": "http://www.w3.org/2004/02/skos/core#"}, {"border": "#48542b", "color": "#65763c", "label": "conx-agent", "uri": "https://w3id.org/constructx/agent#"}, {"border": "#583b5a", "color": "#7b527e", "label": "conx-person", "uri": "https://w3id.org/constructx/person#"}]};
     (function () {
       const fallback = document.getElementById("visualization-fallback");
       const container = document.getElementById("ontology-graph");

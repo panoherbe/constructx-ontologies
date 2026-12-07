@@ -30,16 +30,16 @@ EXPECTED_DATATYPE_PROPERTIES = {
     CONX_ORG.registrationDate,
 }
 EXPECTED_OBJECT_PROPERTIES = {
-    CONX_ORG.legalForm,
-    CONX_ORG.activity,
+    CONX_ORG.hasLegalForm,
+    CONX_ORG.hasActivityClassification,
     CONX_ORG.subOrganizationOf,
     CONX_ORG.hasSubOrganization,
     CONX_ORG.unitOf,
     CONX_ORG.hasUnit,
-    CONX_ORG.member,
-    CONX_ORG.membershipOrganization,
-    CONX_ORG.representedOrganization,
-    CONX_ORG.representative,
+    CONX_ORG.identifiesMember,
+    CONX_ORG.isMembershipIn,
+    CONX_ORG.hasRepresentedOrganization,
+    CONX_ORG.hasRepresentative,
 }
 
 
@@ -123,8 +123,8 @@ def test_organization_object_property_contracts_and_inverses_are_explicit() -> N
     graph = load_graph()
 
     expected_contracts = {
-        CONX_ORG.legalForm: (CONX_ORG.LegalEntity, SKOS.Concept),
-        CONX_ORG.activity: (CONX_ORG.Organization, SKOS.Concept),
+        CONX_ORG.hasLegalForm: (CONX_ORG.LegalEntity, SKOS.Concept),
+        CONX_ORG.hasActivityClassification: (CONX_ORG.Organization, SKOS.Concept),
         CONX_ORG.subOrganizationOf: (
             CONX_ORG.Organization,
             CONX_ORG.Organization,
@@ -135,16 +135,16 @@ def test_organization_object_property_contracts_and_inverses_are_explicit() -> N
         ),
         CONX_ORG.unitOf: (CONX_ORG.OrganizationalUnit, CONX_ORG.Organization),
         CONX_ORG.hasUnit: (CONX_ORG.Organization, CONX_ORG.OrganizationalUnit),
-        CONX_ORG.member: (CONX_ORG.Membership, CONX_AGENT.Agent),
-        CONX_ORG.membershipOrganization: (
+        CONX_ORG.identifiesMember: (CONX_ORG.Membership, CONX_AGENT.Agent),
+        CONX_ORG.isMembershipIn: (
             CONX_ORG.Membership,
             CONX_ORG.Organization,
         ),
-        CONX_ORG.representedOrganization: (
+        CONX_ORG.hasRepresentedOrganization: (
             CONX_ORG.LegalRepresentation,
             CONX_ORG.LegalEntity,
         ),
-        CONX_ORG.representative: (
+        CONX_ORG.hasRepresentative: (
             CONX_ORG.LegalRepresentation,
             CONX_PERSON.Person,
         ),
@@ -189,18 +189,18 @@ def test_organization_module_metadata_matches_the_implementation() -> None:
 
     assert metadata["id"] == "organization"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.1.0"
+    assert metadata["version"] == "0.2.0"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.1.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.0"
     assert metadata["namespace"] == str(CONX_ORG)
     assert metadata["artifacts"]["ontology"] == "ontology/conx-org.ttl"
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-org-core.shacl.ttl"
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/organization/core",
-        "version_iri": "https://w3id.org/constructx/shapes/organization/core/0.3.1",
+        "version_iri": "https://w3id.org/constructx/shapes/organization/core/0.4.0",
         "namespace": "https://w3id.org/constructx/shapes/organization/core#",
-        "version": "0.3.1",
+        "version": "0.4.0",
         "artifact": "shapes/conx-org-core.shacl.ttl",
     }
 

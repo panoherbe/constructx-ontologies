@@ -34,13 +34,13 @@
   dcterms:description "Validierungsregeln für die allgemeinen, anwendungsfallunabhängigen Verträge der Construct-X Organisationsontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Organization Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-03"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Organization Core Shapes"@de ;
   dcterms:title "Construct-X Organization Core Shapes"@en ;
   owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/organization/core/0.3.1> ;
-  owl:versionInfo "0.3.1" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/organization/core/0.4.0> ;
+  owl:versionInfo "0.4.0" ;
 .
 
 ## Reusable contracts
@@ -106,7 +106,7 @@ conx-org-sh:OrganizationShape
   sh:targetClass conx-org:Organization ;
   sh:targetSubjectsOf conx-org:name,
                       conx-org:alternativeName,
-                      conx-org:activity,
+                      conx-org:hasActivityClassification,
                       conx-org:subOrganizationOf,
                       conx-org:hasSubOrganization,
                       conx-org:hasUnit ;
@@ -151,7 +151,7 @@ conx-org-sh:AlternativeNamePropertyShape
 
 conx-org-sh:ActivityPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-org:activity ;
+  sh:path conx-org:hasActivityClassification ;
   sh:nodeKind sh:IRI ;
   sh:class skos:Concept ;
   sh:severity sh:Violation ;
@@ -228,9 +228,9 @@ conx-org-sh:LegalEntityShape
   sh:name "Legal Entity"@en ;
   sh:targetClass conx-org:LegalEntity ;
   sh:targetSubjectsOf conx-org:legalName,
-                      conx-org:legalForm,
+                      conx-org:hasLegalForm,
                       conx-org:registrationDate ;
-  sh:targetObjectsOf conx-org:representedOrganization ;
+  sh:targetObjectsOf conx-org:hasRepresentedOrganization ;
   sh:node conx-org-sh:LegalEntityIriShape ;
   sh:node conx-org-sh:ExplicitLegalEntityTypeShape ;
   sh:node conx-org-sh:LegalEntityOrganizationContractShape ;
@@ -264,7 +264,7 @@ conx-org-sh:RegistrationDatePropertyShape
 
 conx-org-sh:LegalFormPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-org:legalForm ;
+  sh:path conx-org:hasLegalForm ;
   sh:maxCount 1 ;
   sh:nodeKind sh:IRI ;
   sh:class skos:Concept ;
@@ -373,8 +373,8 @@ conx-org-sh:MembershipShape
   sh:name "Mitgliedschaft"@de ;
   sh:name "Membership"@en ;
   sh:targetClass conx-org:Membership ;
-  sh:targetSubjectsOf conx-org:member,
-                      conx-org:membershipOrganization ;
+  sh:targetSubjectsOf conx-org:identifiesMember,
+                      conx-org:isMembershipIn ;
   sh:node conx-org-sh:MembershipIriShape ;
   sh:node conx-org-sh:ExplicitMembershipTypeShape ;
   sh:property conx-org-sh:MemberPropertyShape ;
@@ -385,8 +385,8 @@ conx-org-sh:MembershipShape
       sh:select """
         SELECT $this
         WHERE {
-          $this <https://w3id.org/constructx/organization#member> ?same ;
-                <https://w3id.org/constructx/organization#membershipOrganization> ?same .
+          $this <https://w3id.org/constructx/organization#identifiesMember> ?same ;
+                <https://w3id.org/constructx/organization#isMembershipIn> ?same .
         }
       """ ;
       sh:message "[MEM-020] Eine Organisation darf nicht Mitglied ihrer selbst sein."@de ;
@@ -396,7 +396,7 @@ conx-org-sh:MembershipShape
 
 conx-org-sh:MemberPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-org:member ;
+  sh:path conx-org:identifiesMember ;
   sh:minCount 1 ;
   sh:maxCount 1 ;
   sh:nodeKind sh:IRI ;
@@ -408,7 +408,7 @@ conx-org-sh:MemberPropertyShape
 
 conx-org-sh:MembershipOrganizationPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-org:membershipOrganization ;
+  sh:path conx-org:isMembershipIn ;
   sh:minCount 1 ;
   sh:maxCount 1 ;
   sh:nodeKind sh:IRI ;
@@ -449,8 +449,8 @@ conx-org-sh:LegalRepresentationShape
   sh:name "Rechtliche Vertretung"@de ;
   sh:name "Legal Representation"@en ;
   sh:targetClass conx-org:LegalRepresentation ;
-  sh:targetSubjectsOf conx-org:representedOrganization,
-                      conx-org:representative ;
+  sh:targetSubjectsOf conx-org:hasRepresentedOrganization,
+                      conx-org:hasRepresentative ;
   sh:node conx-org-sh:LegalRepresentationIriShape ;
   sh:node conx-org-sh:ExplicitLegalRepresentationTypeShape ;
   sh:property conx-org-sh:RepresentedOrganizationPropertyShape ;
@@ -459,7 +459,7 @@ conx-org-sh:LegalRepresentationShape
 
 conx-org-sh:RepresentedOrganizationPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-org:representedOrganization ;
+  sh:path conx-org:hasRepresentedOrganization ;
   sh:minCount 1 ;
   sh:maxCount 1 ;
   sh:nodeKind sh:IRI ;
@@ -471,7 +471,7 @@ conx-org-sh:RepresentedOrganizationPropertyShape
 
 conx-org-sh:RepresentativePropertyShape
   a sh:PropertyShape ;
-  sh:path conx-org:representative ;
+  sh:path conx-org:hasRepresentative ;
   sh:minCount 1 ;
   sh:maxCount 1 ;
   sh:nodeKind sh:IRI ;

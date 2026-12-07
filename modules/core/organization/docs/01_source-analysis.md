@@ -1,8 +1,8 @@
 # Source Analysis for the Organization Ontology
 
 **Status:** Consolidated analysis baseline  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Research cutoff date:** 27 August 2026  
 **Scope:** `core/organization`  
 **Subject:** Organizations, legally registered entities, and organization-related self-descriptions

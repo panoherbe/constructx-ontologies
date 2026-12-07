@@ -2,22 +2,23 @@ id: organization
 title: Construct-X Organization Ontology
 type: core
 status: draft
-version: 0.1.0
+version: 0.2.0
 
 ontology_iri: https://w3id.org/constructx/organization
-version_iri: https://w3id.org/constructx/organization/0.1.0
+version_iri: https://w3id.org/constructx/organization/0.2.0
 namespace: https://w3id.org/constructx/organization#
 preferred_namespace_prefix: conx-org
 created: 2026-08-27
+modified: 2026-12-07
 license: https://creativecommons.org/licenses/by/4.0/
 publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 shape_sets:
   core:
     graph_iri: https://w3id.org/constructx/shapes/organization/core
-    version_iri: https://w3id.org/constructx/shapes/organization/core/0.3.1
+    version_iri: https://w3id.org/constructx/shapes/organization/core/0.4.0
     namespace: https://w3id.org/constructx/shapes/organization/core#
-    version: 0.3.1
+    version: 0.4.0
     artifact: shapes/conx-org-core.shacl.ttl
 
 dependencies:
