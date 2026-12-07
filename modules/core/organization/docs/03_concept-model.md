@@ -260,10 +260,10 @@ An organization uses the existing Contact model:
 An official homepage uses a contact point and method with:
 
 ```text
-contactUsage   = contact-usage:official
-contactPurpose = contact-purpose:general
-contactChannel = contact-channel:website
-contactURI     = official web IRI
+hasContactUsage   = contact-usage:official
+hasContactPurpose = contact-purpose:general
+usesContactChannel = contact-channel:website
+hasContactURI     = official web IRI
 ```
 
 No local `homepage` property is therefore required. Delivery, billing, or support contacts may be separate contact points of the same organization.

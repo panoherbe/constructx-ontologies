@@ -3,8 +3,8 @@
 # Construct-X Core-Modul Contact
 
 **Status:** Freigegebene Confluence-Kurzfassung<br>
-**Version:** 0.2.0<br>
-**Stand:** 19. November 2026<br>
+**Version:** 0.3.0<br>
+**Stand:** 7. Dezember 2026<br>
 **Geltungsbereich:** `core/contact`
 
 Dieses Dokument ist die Veröffentlichungsquelle für die kompakte
@@ -81,7 +81,7 @@ Postalische Kontaktmethoden verweisen auf `core/address`. Kanal, Nutzung, Zweck 
 | Eigenschaft | Wert |
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
-| Version | `0.2.0` |
+| Version | `0.3.0` |
 | Ontologie-IRI | `https://w3id.org/constructx/contact` |
 | Präfix | `conx-contact` |
 

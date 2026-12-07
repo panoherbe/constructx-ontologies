@@ -13,13 +13,13 @@ ex:bauverband
 
 ex:bauverband-official-contact
   a conx-contact:ContactPoint ;
-  conx-contact:contactUsage contact-usage:official ;
-  conx-contact:contactPurpose contact-purpose:general ;
+  conx-contact:hasContactUsage contact-usage:official ;
+  conx-contact:hasContactPurpose contact-purpose:general ;
   conx-contact:hasContactMethod ex:bauverband-website ;
 .
 
 ex:bauverband-website
   a conx-contact:ContactMethod ;
-  conx-contact:contactChannel contact-channel:website ;
-  conx-contact:contactURI <https://example.org/> ;
+  conx-contact:usesContactChannel contact-channel:website ;
+  conx-contact:hasContactURI <https://example.org/> ;
 .

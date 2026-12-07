@@ -183,11 +183,11 @@ The organization references existing contact points through `conx-contact:hasCon
 | Resource | Property | Value or Target |
 | --- | --- | --- |
 | `Organization` | `hasContactPoint` | `ContactPoint` |
-| `ContactPoint` | `contactUsage` | `official` |
-| `ContactPoint` | `contactPurpose` | `general` |
+| `ContactPoint` | `hasContactUsage` | `official` |
+| `ContactPoint` | `hasContactPurpose` | `general` |
 | `ContactPoint` | `hasContactMethod` | `ContactMethod` |
-| `ContactMethod` | `contactChannel` | `website` |
-| `ContactMethod` | `contactURI` | Official web IRI |
+| `ContactMethod` | `usesContactChannel` | `website` |
+| `ContactMethod` | `hasContactURI` | Official web IRI |
 
 Role-specific delivery, billing, support, or sales contacts may use additional contact points. Contact values are not copied into the organization.
 

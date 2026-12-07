@@ -433,14 +433,14 @@ ex:bau-gmbh
 
 ex:bau-gmbh-official-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:official ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:official ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:bau-gmbh-website .
 
 ex:bau-gmbh-website
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:website ;
-    conx-contact:contactURI <https://example.org/> .
+    conx-contact:usesContactChannel contact-channel:website ;
+    conx-contact:hasContactURI <https://example.org/> .
 ```
 
 No local `homepage` property is introduced.

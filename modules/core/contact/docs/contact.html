@@ -2,13 +2,14 @@
 
 
 
+
 <!doctype html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Construct-X Contact Ontology</title>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Contact Ontology", "termSet": "https://w3id.org/constructx/contact#", "url": "https://w3id.org/constructx/contact"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Contact Ontology, version 0.2.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-27", "dateModified": "2026-11-19", "description": "Defines a reusable model for contact points, contact methods, communication channels, usage contexts, purposes, and platforms in the Construction-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-contact.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "conx-addr", "url": "https://w3id.org/constructx/address#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}, {"@type": "CreativeWork", "name": "vcard", "url": "http://www.w3.org/2006/vcard/ns#"}], "name": "Construct-X Contact Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/contact", "version": "0.2.0"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Contact Ontology", "termSet": "https://w3id.org/constructx/contact#", "url": "https://w3id.org/constructx/contact"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Contact Ontology, version 0.3.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-27", "dateModified": "2026-12-07", "description": "Defines a reusable model for contact points, contact methods, communication channels, usage contexts, purposes, and platforms in the Construction-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-contact.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "conx-addr", "url": "https://w3id.org/constructx/address#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}, {"@type": "CreativeWork", "name": "vcard", "url": "http://www.w3.org/2006/vcard/ns#"}], "name": "Construct-X Contact Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/contact", "version": "0.3.0"}</script>
 <script data-ontolens-asset="cytoscape.min.js">/*!
 Copyright (c) 2016-2024, The Cytoscape Consortium.
 
@@ -10537,6 +10538,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     h3 { margin: 26px 0 10px; color: var(--brand-dark); font-size: 1.15rem; }
     a { color: #0b5cad; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .union-operator { color: var(--muted); }
     table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; }
     th, td { padding: 9px 10px; border: 1px solid var(--line); vertical-align: top; text-align: left; }
     th { width: 230px; background: var(--panel); font-weight: 650; }
@@ -11005,7 +11007,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
       <div class="hero-copy">
         <h1>Construct-X Contact Ontology</h1>
 <p class="subtitle">Defines a reusable model for contact points, contact methods, communication channels, usage contexts, purposes, and platforms in the Construction-X ontology network.</p>        <div class="hero-meta">
-<span class="version">Version 0.2.0</span><span class="hero-stat">Prefix conx-contact</span>          <span class="hero-stat">6 classes</span>
+<span class="version">Version 0.3.0</span><span class="hero-stat">Prefix conx-contact</span>          <span class="hero-stat">6 classes</span>
           <span class="hero-stat">15 properties</span>
         </div>
       </div>
@@ -11068,26 +11070,6 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <a class="toc-heading" href="#object-properties">Object Properties</a>
     <ul>
         <li>
-    <a href="#contactChannel">contact channel</a>
-        <span class="toc-alt">Kontaktkanal <span lang="de">[de]</span></span>
-  </li>
-        <li>
-    <a href="#contactPlatform">contact platform</a>
-        <span class="toc-alt">Kontaktplattform <span lang="de">[de]</span></span>
-  </li>
-        <li>
-    <a href="#contactPurpose">contact purpose</a>
-        <span class="toc-alt">Kontaktzweck <span lang="de">[de]</span></span>
-  </li>
-        <li>
-    <a href="#contactURI">contact URI</a>
-        <span class="toc-alt">Kontakt-URI <span lang="de">[de]</span></span>
-  </li>
-        <li>
-    <a href="#contactUsage">contact usage</a>
-        <span class="toc-alt">Kontaktnutzung <span lang="de">[de]</span></span>
-  </li>
-        <li>
     <a href="#hasContactMethod">has contact method</a>
         <span class="toc-alt">hat Kontaktmethode <span lang="de">[de]</span></span>
   </li>
@@ -11096,8 +11078,28 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         <span class="toc-alt">hat Kontaktpunkt <span lang="de">[de]</span></span>
   </li>
         <li>
+    <a href="#hasContactPurpose">has contact purpose</a>
+        <span class="toc-alt">hat Kontaktzweck <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#hasContactURI">has contact URI</a>
+        <span class="toc-alt">hat Kontakt-URI <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#hasContactUsage">has contact usage</a>
+        <span class="toc-alt">hat Nutzungskontext <span lang="de">[de]</span></span>
+  </li>
+        <li>
     <a href="#isContactPointFor">is contact point for</a>
         <span class="toc-alt">ist Kontaktpunkt fuer <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#usesContactChannel">uses contact channel</a>
+        <span class="toc-alt">nutzt Kontaktkanal <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#usesContactPlatform">uses contact platform</a>
+        <span class="toc-alt">nutzt Kontaktplattform <span lang="de">[de]</span></span>
   </li>
         <li>
     <a href="#usesLocationAssignment">uses location assignment</a>
@@ -11144,6 +11146,9 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <main>
     <section id="metadata">
       <h2>Ontology Metadata</h2>
+      <p class="muted">RDF languages in this document:
+de, en (primary).
+      </p>
       <table>
         <tr><th>URI</th><td><a href="https://w3id.org/constructx/contact">https://w3id.org/constructx/contact</a></td></tr>
         <tr class="">
@@ -11164,11 +11169,11 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Version info</th>
-          <td>0.2.0</td>
+          <td>0.3.0</td>
         </tr>
         <tr class="">
           <th>Version IRI</th>
-          <td><a href="https://w3id.org/constructx/contact/0.2.0">https://w3id.org/constructx/contact/0.2.0</a></td>
+          <td><a href="https://w3id.org/constructx/contact/0.3.0">https://w3id.org/constructx/contact/0.3.0</a></td>
         </tr>
         <tr class="">
           <th>Creation date</th>
@@ -11176,7 +11181,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Modification Date</th>
-          <td>2026-11-19</td>
+          <td>2026-12-07</td>
         </tr>
         <tr class="">
           <th>License</th>
@@ -11184,7 +11189,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Citation</th>
-          <td>Construct-X Contact Ontology, version 0.2.0 <span class="lang">[en]</span><br>Construct-X Kontaktontologie, Version 0.2.0 <span class="lang">[de]</span></td>
+          <td>Construct-X Contact Ontology, version 0.3.0 <span class="lang">[en]</span><br>Construct-X Kontaktontologie, Version 0.3.0 <span class="lang">[de]</span></td>
         </tr>
         <tr class="">
           <th>Publisher</th>
@@ -11542,172 +11547,6 @@ PERFORMANCE OF THIS SOFTWARE.
   </article>
 
         <h3 id="object-properties">Object Properties</h3>
-  <article id="contactChannel" class="term">
-    <h3>contact channel</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-contact:contactChannel</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#contactChannel">https://w3id.org/constructx/contact#contactChannel</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">contact channel</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Kontaktkanal</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Specifies the communication channel of a contact method.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt den Kommunikationskanal einer Kontaktmethode.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/contact#ContactMethod">Contact method</a></td>
-  </tr>
-
-        <tr>
-    <th>Range</th>
-    <td><a href="https://w3id.org/constructx/contact#ContactChannel">Contact channel</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
-  <article id="contactPlatform" class="term">
-    <h3>contact platform</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-contact:contactPlatform</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#contactPlatform">https://w3id.org/constructx/contact#contactPlatform</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">contact platform</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Kontaktplattform</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Specifies the platform of a social, messenger, or web contact method.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt die Plattform einer Social-, Messenger- oder Webkontaktmethode.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/contact#ContactMethod">Contact method</a></td>
-  </tr>
-
-        <tr>
-    <th>Range</th>
-    <td><a href="https://w3id.org/constructx/contact#ContactPlatform">Contact platform</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
-  <article id="contactPurpose" class="term">
-    <h3>contact purpose</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-contact:contactPurpose</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#contactPurpose">https://w3id.org/constructx/contact#contactPurpose</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">contact purpose</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Kontaktzweck</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Specifies a business purpose of a contact point.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt einen fachlichen Zweck eines Kontaktpunkts.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/contact#ContactPoint">Contact point</a></td>
-  </tr>
-
-        <tr>
-    <th>Range</th>
-    <td><a href="https://w3id.org/constructx/contact#ContactPurpose">Contact purpose</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
-  <article id="contactURI" class="term">
-    <h3>contact URI</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-contact:contactURI</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#contactURI">https://w3id.org/constructx/contact#contactURI</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">contact URI</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Kontakt-URI</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Links a contact method to a URI, such as a website or social profile.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Verknuepft eine Kontaktmethode mit einer URI, etwa einer Website oder einem Social Profile.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/contact#ContactMethod">Contact method</a></td>
-  </tr>
-
-      
-      
-      
-    </table>
-  </article>
-  <article id="contactUsage" class="term">
-    <h3>contact usage</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-contact:contactUsage</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#contactUsage">https://w3id.org/constructx/contact#contactUsage</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">contact usage</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Kontaktnutzung</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Specifies the usage context of a contact point.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt den Nutzungskontext eines Kontaktpunkts.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/contact#ContactPoint">Contact point</a></td>
-  </tr>
-
-        <tr>
-    <th>Range</th>
-    <td><a href="https://w3id.org/constructx/contact#ContactUsage">Contact usage</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
   <article id="hasContactMethod" class="term">
     <h3>has contact method</h3>
     <div class="term-meta">
@@ -11762,18 +11601,116 @@ PERFORMANCE OF THIS SOFTWARE.
 
 <tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
       
-      
+
         <tr>
     <th>Range</th>
     <td><a href="https://w3id.org/constructx/contact#ContactPoint">Contact point</a></td>
   </tr>
 
-      
+
         <tr>
     <th>Inverse of</th>
     <td><a href="https://w3id.org/constructx/contact#isContactPointFor">is contact point for</a></td>
   </tr>
 
+    </table>
+  </article>
+  <article id="hasContactPurpose" class="term">
+    <h3>has contact purpose</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-contact:hasContactPurpose</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#hasContactPurpose">https://w3id.org/constructx/contact#hasContactPurpose</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">has contact purpose</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat Kontaktzweck</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Specifies a business purpose of a contact point.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt einen fachlichen Zweck eines Kontaktpunkts.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+      
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/contact#ContactPoint">Contact point</a></td>
+  </tr>
+
+        <tr>
+    <th>Range</th>
+    <td><a href="https://w3id.org/constructx/contact#ContactPurpose">Contact purpose</a></td>
+  </tr>
+
+      
+      
+    </table>
+  </article>
+  <article id="hasContactURI" class="term">
+    <h3>has contact URI</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-contact:hasContactURI</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#hasContactURI">https://w3id.org/constructx/contact#hasContactURI</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">has contact URI</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat Kontakt-URI</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Links a contact method to a URI, such as a website or social profile.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Verknuepft eine Kontaktmethode mit einer URI, etwa einer Website oder einem Social Profile.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+      
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/contact#ContactMethod">Contact method</a></td>
+  </tr>
+
+      
+      
+      
+    </table>
+  </article>
+  <article id="hasContactUsage" class="term">
+    <h3>has contact usage</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-contact:hasContactUsage</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#hasContactUsage">https://w3id.org/constructx/contact#hasContactUsage</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">has contact usage</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat Nutzungskontext</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Specifies the usage context of a contact point.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt den Nutzungskontext eines Kontaktpunkts.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+      
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/contact#ContactPoint">Contact point</a></td>
+  </tr>
+
+        <tr>
+    <th>Range</th>
+    <td><a href="https://w3id.org/constructx/contact#ContactUsage">Contact usage</a></td>
+  </tr>
+
+      
+      
     </table>
   </article>
   <article id="isContactPointFor" class="term">
@@ -11801,12 +11738,80 @@ PERFORMANCE OF THIS SOFTWARE.
     <td><a href="https://w3id.org/constructx/contact#ContactPoint">Contact point</a></td>
   </tr>
 
-      
-      
+
+
         <tr>
     <th>Inverse of</th>
     <td><a href="https://w3id.org/constructx/contact#hasContactPoint">has contact point</a></td>
   </tr>
+
+    </table>
+  </article>
+  <article id="usesContactChannel" class="term">
+    <h3>uses contact channel</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-contact:usesContactChannel</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#usesContactChannel">https://w3id.org/constructx/contact#usesContactChannel</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">uses contact channel</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">nutzt Kontaktkanal</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Specifies the communication channel of a contact method.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt den Kommunikationskanal einer Kontaktmethode.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+      
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/contact#ContactMethod">Contact method</a></td>
+  </tr>
+
+        <tr>
+    <th>Range</th>
+    <td><a href="https://w3id.org/constructx/contact#ContactChannel">Contact channel</a></td>
+  </tr>
+
+
+
+    </table>
+  </article>
+  <article id="usesContactPlatform" class="term">
+    <h3>uses contact platform</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-contact:usesContactPlatform</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/contact#usesContactPlatform">https://w3id.org/constructx/contact#usesContactPlatform</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">uses contact platform</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">nutzt Kontaktplattform</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Specifies the platform of a social, messenger, or web contact method.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Bestimmt die Plattform einer Social-, Messenger- oder Webkontaktmethode.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+      
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/contact#ContactMethod">Contact method</a></td>
+  </tr>
+
+        <tr>
+    <th>Range</th>
+    <td><a href="https://w3id.org/constructx/contact#ContactPlatform">Contact platform</a></td>
+  </tr>
+
+
 
     </table>
   </article>
@@ -11873,7 +11878,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11941,7 +11946,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -12009,7 +12014,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -12043,7 +12048,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -12062,7 +12067,7 @@ PERFORMANCE OF THIS SOFTWARE.
     <div class="wrap">Generated by OntoLens.</div>
   </footer>
   <script>
-    window.ontolensVisualization = {"counts": {"edges": 12, "nodes": 12}, "elements": {"edges": [{"data": {"edgeKind": "object-property", "href": "#contactChannel", "id": "object-property:#contactChannel:https://w3id.org/constructx/contact#ContactMethod-\u003ehttps://w3id.org/constructx/contact#ContactChannel", "label": "contact channel", "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "https://w3id.org/constructx/contact#ContactChannel"}}, {"data": {"edgeKind": "object-property", "href": "#contactPlatform", "id": "object-property:#contactPlatform:https://w3id.org/constructx/contact#ContactMethod-\u003ehttps://w3id.org/constructx/contact#ContactPlatform", "label": "contact platform", "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "https://w3id.org/constructx/contact#ContactPlatform"}}, {"data": {"edgeKind": "object-property", "href": "#contactPurpose", "id": "object-property:#contactPurpose:https://w3id.org/constructx/contact#ContactPoint-\u003ehttps://w3id.org/constructx/contact#ContactPurpose", "label": "contact purpose", "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "https://w3id.org/constructx/contact#ContactPurpose"}}, {"data": {"edgeKind": "object-property", "href": "#contactURI", "id": "object-property:#contactURI:https://w3id.org/constructx/contact#ContactMethod-\u003emissing-range:https://w3id.org/constructx/contact#contactURI", "label": "contact URI", "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "missing-range:https://w3id.org/constructx/contact#contactURI"}}, {"data": {"edgeKind": "object-property", "href": "#contactUsage", "id": "object-property:#contactUsage:https://w3id.org/constructx/contact#ContactPoint-\u003ehttps://w3id.org/constructx/contact#ContactUsage", "label": "contact usage", "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "https://w3id.org/constructx/contact#ContactUsage"}}, {"data": {"edgeKind": "object-property", "href": "#hasContactMethod", "id": "object-property:#hasContactMethod:https://w3id.org/constructx/contact#ContactPoint-\u003ehttps://w3id.org/constructx/contact#ContactMethod", "label": "has contact method", "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "https://w3id.org/constructx/contact#ContactMethod"}}, {"data": {"edgeKind": "object-property", "href": "#hasContactPoint", "id": "object-property:#hasContactPoint:missing-domain:https://w3id.org/constructx/contact#hasContactPoint-\u003ehttps://w3id.org/constructx/contact#ContactPoint", "label": "has contact point", "source": "missing-domain:https://w3id.org/constructx/contact#hasContactPoint", "target": "https://w3id.org/constructx/contact#ContactPoint"}}, {"data": {"edgeKind": "object-property", "href": "#isContactPointFor", "id": "object-property:#isContactPointFor:https://w3id.org/constructx/contact#ContactPoint-\u003emissing-range:https://w3id.org/constructx/contact#isContactPointFor", "label": "is contact point for", "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "missing-range:https://w3id.org/constructx/contact#isContactPointFor"}}, {"data": {"edgeKind": "object-property", "href": "#usesLocationAssignment", "id": "object-property:#usesLocationAssignment:https://w3id.org/constructx/contact#ContactMethod-\u003ehttps://w3id.org/constructx/address#LocationAssignment", "label": "uses location assignment", "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "https://w3id.org/constructx/address#LocationAssignment"}}, {"data": {"edgeKind": "datatype-property", "id": "4 datatype properties:https://w3id.org/constructx/contact#ContactPoint-\u003eliteral:unionOf (xsd:string, rdf:langString)", "label": "4 datatype properties", "properties": [{"curie": "conx-contact:availabilityNote", "href": "#availabilityNote", "title": "availability note"}, {"curie": "conx-contact:contactName", "href": "#contactName", "title": "contact name"}, {"curie": "conx-contact:departmentName", "href": "#departmentName", "title": "department name"}, {"curie": "conx-contact:functionTitle", "href": "#functionTitle", "title": "function title"}], "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "literal:unionOf (xsd:string, rdf:langString)"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/contact#ContactPoint-\u003ehttp://www.w3.org/2001/XMLSchema#string", "label": "1 datatype property", "properties": [{"curie": "conx-contact:availableLanguage", "href": "#availableLanguage", "title": "available language"}], "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "http://www.w3.org/2001/XMLSchema#string"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/contact#ContactMethod-\u003ehttp://www.w3.org/2001/XMLSchema#string", "label": "1 datatype property", "properties": [{"curie": "conx-contact:contactValue", "href": "#contactValue", "title": "contact value"}], "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "http://www.w3.org/2001/XMLSchema#string"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactChannel", "href": "#ContactChannel", "id": "https://w3id.org/constructx/contact#ContactChannel", "kind": "class", "label": "Contact channel", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactMethod", "href": "#ContactMethod", "id": "https://w3id.org/constructx/contact#ContactMethod", "kind": "class", "label": "Contact method", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactPlatform", "href": "#ContactPlatform", "id": "https://w3id.org/constructx/contact#ContactPlatform", "kind": "class", "label": "Contact platform", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactPoint", "href": "#ContactPoint", "id": "https://w3id.org/constructx/contact#ContactPoint", "kind": "class", "label": "Contact point", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactPurpose", "href": "#ContactPurpose", "id": "https://w3id.org/constructx/contact#ContactPurpose", "kind": "class", "label": "Contact purpose", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactUsage", "href": "#ContactUsage", "id": "https://w3id.org/constructx/contact#ContactUsage", "kind": "class", "label": "Contact usage", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#contactURI", "id": "missing-range:https://w3id.org/constructx/contact#contactURI", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasContactPoint", "id": "missing-domain:https://w3id.org/constructx/contact#hasContactPoint", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#isContactPointFor", "id": "missing-range:https://w3id.org/constructx/contact#isContactPointFor", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#2b4864", "color": "#3c648c", "curie": "conx-addr:LocationAssignment", "href": "https://w3id.org/constructx/address#LocationAssignment", "id": "https://w3id.org/constructx/address#LocationAssignment", "kind": "external-class", "label": "conx-addr:LocationAssignment", "ontology": "https://w3id.org/constructx/address#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "unionOf (xsd:string, rdf:langString)", "href": null, "id": "literal:unionOf (xsd:string, rdf:langString)", "kind": "literal", "label": "unionOf (xsd:string, rdf:langString)", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:string", "href": null, "id": "http://www.w3.org/2001/XMLSchema#string", "kind": "literal", "label": "xsd:string", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-contact", "uri": "https://w3id.org/constructx/contact#"}, {"border": "#2b4864", "color": "#3c648c", "label": "conx-addr", "uri": "https://w3id.org/constructx/address#"}]};
+    window.ontolensVisualization = {"counts": {"edges": 12, "nodes": 12}, "elements": {"edges": [{"data": {"edgeKind": "object-property", "href": "#hasContactMethod", "id": "object-property:#hasContactMethod:https://w3id.org/constructx/contact#ContactPoint-\u003ehttps://w3id.org/constructx/contact#ContactMethod", "label": "has contact method", "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "https://w3id.org/constructx/contact#ContactMethod"}}, {"data": {"edgeKind": "object-property", "href": "#hasContactPoint", "id": "object-property:#hasContactPoint:missing-domain:https://w3id.org/constructx/contact#hasContactPoint-\u003ehttps://w3id.org/constructx/contact#ContactPoint", "label": "has contact point", "source": "missing-domain:https://w3id.org/constructx/contact#hasContactPoint", "target": "https://w3id.org/constructx/contact#ContactPoint"}}, {"data": {"edgeKind": "object-property", "href": "#hasContactPurpose", "id": "object-property:#hasContactPurpose:https://w3id.org/constructx/contact#ContactPoint-\u003ehttps://w3id.org/constructx/contact#ContactPurpose", "label": "has contact purpose", "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "https://w3id.org/constructx/contact#ContactPurpose"}}, {"data": {"edgeKind": "object-property", "href": "#hasContactURI", "id": "object-property:#hasContactURI:https://w3id.org/constructx/contact#ContactMethod-\u003emissing-range:https://w3id.org/constructx/contact#hasContactURI", "label": "has contact URI", "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "missing-range:https://w3id.org/constructx/contact#hasContactURI"}}, {"data": {"edgeKind": "object-property", "href": "#hasContactUsage", "id": "object-property:#hasContactUsage:https://w3id.org/constructx/contact#ContactPoint-\u003ehttps://w3id.org/constructx/contact#ContactUsage", "label": "has contact usage", "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "https://w3id.org/constructx/contact#ContactUsage"}}, {"data": {"edgeKind": "object-property", "href": "#isContactPointFor", "id": "object-property:#isContactPointFor:https://w3id.org/constructx/contact#ContactPoint-\u003emissing-range:https://w3id.org/constructx/contact#isContactPointFor", "label": "is contact point for", "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "missing-range:https://w3id.org/constructx/contact#isContactPointFor"}}, {"data": {"edgeKind": "object-property", "href": "#usesContactChannel", "id": "object-property:#usesContactChannel:https://w3id.org/constructx/contact#ContactMethod-\u003ehttps://w3id.org/constructx/contact#ContactChannel", "label": "uses contact channel", "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "https://w3id.org/constructx/contact#ContactChannel"}}, {"data": {"edgeKind": "object-property", "href": "#usesContactPlatform", "id": "object-property:#usesContactPlatform:https://w3id.org/constructx/contact#ContactMethod-\u003ehttps://w3id.org/constructx/contact#ContactPlatform", "label": "uses contact platform", "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "https://w3id.org/constructx/contact#ContactPlatform"}}, {"data": {"edgeKind": "object-property", "href": "#usesLocationAssignment", "id": "object-property:#usesLocationAssignment:https://w3id.org/constructx/contact#ContactMethod-\u003ehttps://w3id.org/constructx/address#LocationAssignment", "label": "uses location assignment", "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "https://w3id.org/constructx/address#LocationAssignment"}}, {"data": {"edgeKind": "datatype-property", "id": "4 datatype properties:https://w3id.org/constructx/contact#ContactPoint-\u003eliteral:unionOf (xsd:string, rdf:langString)", "label": "4 datatype properties", "properties": [{"curie": "conx-contact:availabilityNote", "href": "#availabilityNote", "title": "availability note"}, {"curie": "conx-contact:contactName", "href": "#contactName", "title": "contact name"}, {"curie": "conx-contact:departmentName", "href": "#departmentName", "title": "department name"}, {"curie": "conx-contact:functionTitle", "href": "#functionTitle", "title": "function title"}], "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "literal:unionOf (xsd:string, rdf:langString)"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/contact#ContactPoint-\u003ehttp://www.w3.org/2001/XMLSchema#string", "label": "1 datatype property", "properties": [{"curie": "conx-contact:availableLanguage", "href": "#availableLanguage", "title": "available language"}], "source": "https://w3id.org/constructx/contact#ContactPoint", "target": "http://www.w3.org/2001/XMLSchema#string"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/contact#ContactMethod-\u003ehttp://www.w3.org/2001/XMLSchema#string", "label": "1 datatype property", "properties": [{"curie": "conx-contact:contactValue", "href": "#contactValue", "title": "contact value"}], "source": "https://w3id.org/constructx/contact#ContactMethod", "target": "http://www.w3.org/2001/XMLSchema#string"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactChannel", "href": "#ContactChannel", "id": "https://w3id.org/constructx/contact#ContactChannel", "kind": "class", "label": "Contact channel", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactMethod", "href": "#ContactMethod", "id": "https://w3id.org/constructx/contact#ContactMethod", "kind": "class", "label": "Contact method", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactPlatform", "href": "#ContactPlatform", "id": "https://w3id.org/constructx/contact#ContactPlatform", "kind": "class", "label": "Contact platform", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactPoint", "href": "#ContactPoint", "id": "https://w3id.org/constructx/contact#ContactPoint", "kind": "class", "label": "Contact point", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactPurpose", "href": "#ContactPurpose", "id": "https://w3id.org/constructx/contact#ContactPurpose", "kind": "class", "label": "Contact purpose", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-contact:ContactUsage", "href": "#ContactUsage", "id": "https://w3id.org/constructx/contact#ContactUsage", "kind": "class", "label": "Contact usage", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasContactPoint", "id": "missing-domain:https://w3id.org/constructx/contact#hasContactPoint", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasContactURI", "id": "missing-range:https://w3id.org/constructx/contact#hasContactURI", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#isContactPointFor", "id": "missing-range:https://w3id.org/constructx/contact#isContactPointFor", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/contact#"}}, {"data": {"border": "#2b4864", "color": "#3c648c", "curie": "conx-addr:LocationAssignment", "href": "https://w3id.org/constructx/address#LocationAssignment", "id": "https://w3id.org/constructx/address#LocationAssignment", "kind": "external-class", "label": "conx-addr:LocationAssignment", "ontology": "https://w3id.org/constructx/address#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "unionOf (xsd:string, rdf:langString)", "href": null, "id": "literal:unionOf (xsd:string, rdf:langString)", "kind": "literal", "label": "unionOf (xsd:string, rdf:langString)", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:string", "href": null, "id": "http://www.w3.org/2001/XMLSchema#string", "kind": "literal", "label": "xsd:string", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-contact", "uri": "https://w3id.org/constructx/contact#"}, {"border": "#2b4864", "color": "#3c648c", "label": "conx-addr", "uri": "https://w3id.org/constructx/address#"}]};
     (function () {
       const fallback = document.getElementById("visualization-fallback");
       const container = document.getElementById("ontology-graph");

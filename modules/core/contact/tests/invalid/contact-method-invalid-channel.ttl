@@ -14,11 +14,11 @@ ex:missing-channel
 
 ex:multiple-channels
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email,
+    conx-contact:usesContactChannel contact-channel:email,
                                 contact-channel:phone ;
     conx-contact:contactValue "contact@example.org" .
 
 ex:unsupported-channel
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel ex:unsupported-channel ;
+    conx-contact:usesContactChannel ex:unsupported-channel ;
     conx-contact:contactValue "contact@example.org" .

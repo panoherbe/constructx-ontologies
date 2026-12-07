@@ -14,12 +14,12 @@ ex:invalid-contact
 
 ex:valid-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "contact@example.org" .
 
 ex:invalid-platform-method
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:socialProfile ;
-    conx-contact:contactPlatform ex:unsupported-platform,
+    conx-contact:usesContactChannel contact-channel:socialProfile ;
+    conx-contact:usesContactPlatform ex:unsupported-platform,
                                  ex:another-platform ;
-    conx-contact:contactURI <https://example.org/profile> .
+    conx-contact:hasContactURI <https://example.org/profile> .

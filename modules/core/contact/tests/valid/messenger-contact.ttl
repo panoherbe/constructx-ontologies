@@ -6,18 +6,18 @@
 
 ex:support-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactPurpose contact-purpose:support ;
+    conx-contact:hasContactPurpose contact-purpose:support ;
     conx-contact:hasContactMethod ex:support-chat-handle,
                                   ex:support-chat-uri .
 
 ex:support-chat-handle
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:messenger ;
-    conx-contact:contactPlatform contact-platform:signal ;
+    conx-contact:usesContactChannel contact-channel:messenger ;
+    conx-contact:usesContactPlatform contact-platform:signal ;
     conx-contact:contactValue "@support-desk" .
 
 ex:support-chat-uri
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:messenger ;
-    conx-contact:contactPlatform contact-platform:microsoftTeams ;
-    conx-contact:contactURI <https://teams.microsoft.com/l/chat/0/0?users=support@example.org> .
+    conx-contact:usesContactChannel contact-channel:messenger ;
+    conx-contact:usesContactPlatform contact-platform:microsoftTeams ;
+    conx-contact:hasContactURI <https://teams.microsoft.com/l/chat/0/0?users=support@example.org> .

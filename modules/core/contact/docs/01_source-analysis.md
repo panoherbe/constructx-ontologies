@@ -1,8 +1,8 @@
 # Source Analysis for the Contact Module
 
 **Status:** Consolidated analysis baseline  
-**Version:** 0.2.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.0\
+**As of:** 7 December 2026\
 **Research cutoff date:** 27 August 2026  
 **Scope:** `core/contact`
 
@@ -106,9 +106,9 @@ Its permissiveness is a concern: `contactType` is text and may conflate purpose,
 
 | Information Related to Schema.org | Construct-X Modeling |
 | --- | --- |
-| Contact purpose | `contactPurpose` |
-| Private, business, official | `contactUsage` |
-| Channel | `contactChannel` |
+| Contact purpose | `hasContactPurpose` |
+| Private, business, official | `hasContactUsage` |
+| Channel | `usesContactChannel` |
 | Accessibility, toll-free service, etc. | Future `contactOption` vocabulary |
 | Language | Optional `availableLanguage` |
 | Opening hours | Future temporal/availability profile |
@@ -158,8 +158,8 @@ The following implemented decisions result from the analysis:
 4. The preferred direction is from `Agent` to `ContactPoint` through `hasContactPoint`.
 5. An inverse property `isContactPointFor` is optional.
 6. Contact channels are modeled as an extensible SKOS vocabulary.
-7. Private, business, and official usage are modeled separately through `contactUsage`.
-8. Process purposes such as delivery, billing, support, and emergency are modeled separately through `contactPurpose`.
+7. Private, business, and official usage are modeled separately through `hasContactUsage`.
+8. Process purposes such as delivery, billing, support, and emergency are modeled separately through `hasContactPurpose`.
 9. Social profiles remain generic and may reference a platform resource from `contact-platform`.
 10. Postal addresses are referenced through `usesLocationAssignment` and remain in the Address module.
 11. `contactType` is not adopted as an ambiguous catch-all property.

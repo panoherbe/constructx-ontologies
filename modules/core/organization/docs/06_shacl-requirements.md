@@ -441,7 +441,7 @@ A valid official homepage uses:
 contact-usage:official
 contact-purpose:general
 contact-channel:website
-contactURI as an IRI
+hasContactURI as an IRI
 ```
 
 No new `conx-org:homepage` property is provided in either the shape or the T-Box.
@@ -674,14 +674,14 @@ ex:bau-gmbh
 
 ex:bau-gmbh-official-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:official ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:official ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:bau-gmbh-website .
 
 ex:bau-gmbh-website
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:website ;
-    conx-contact:contactURI <https://example.org/> .
+    conx-contact:usesContactChannel contact-channel:website ;
+    conx-contact:hasContactURI <https://example.org/> .
 ```
 
 Expected result: valid in the combined Organization, Contact, and Address validation run. The Organization Shape requires no dedicated homepage property.
@@ -916,7 +916,7 @@ ex:broken-contact
 
 ex:broken-website
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:website ;
+    conx-contact:usesContactChannel contact-channel:website ;
     conx-contact:contactValue "https://example.org/" .
 ```
 

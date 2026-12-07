@@ -33,12 +33,12 @@
   dcterms:description "Validierungsregeln fuer die allgemeinen, anwendungsfallunabhaengigen Vertraege der Construct-X Kontaktontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Contact Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-11-26"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Contact Core Shapes"@de ;
   dcterms:title "Construct-X Contact Core Shapes"@en ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/contact/core/0.3.0> ;
-  owl:versionInfo "0.3.0" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/contact/core/0.4.0> ;
+  owl:versionInfo "0.4.0" ;
 .
 
 ## Reusable literal contracts
@@ -108,8 +108,8 @@ conx-contact-sh:ContactPointShape
   sh:targetClass conx-contact:ContactPoint ;
   sh:targetObjectsOf conx-contact:hasContactPoint ;
   sh:targetSubjectsOf conx-contact:hasContactMethod,
-                      conx-contact:contactUsage,
-                      conx-contact:contactPurpose,
+                      conx-contact:hasContactUsage,
+                      conx-contact:hasContactPurpose,
                       conx-contact:contactName,
                       conx-contact:departmentName,
                       conx-contact:functionTitle,
@@ -135,11 +135,11 @@ conx-contact-sh:ContactMethodShape
   sh:name "Kontaktmethode"@de ;
   sh:targetClass conx-contact:ContactMethod ;
   sh:targetObjectsOf conx-contact:hasContactMethod ;
-  sh:targetSubjectsOf conx-contact:contactChannel,
+  sh:targetSubjectsOf conx-contact:usesContactChannel,
                       conx-contact:contactValue,
-                      conx-contact:contactURI,
+                      conx-contact:hasContactURI,
                       conx-contact:usesLocationAssignment,
-                      conx-contact:contactPlatform ;
+                      conx-contact:usesContactPlatform ;
   sh:node conx-contact-sh:ContactMethodResourceShape,
           conx-contact-sh:ExplicitContactMethodTypeShape ;
   sh:property conx-contact-sh:ContactChannelPropertyShape,
@@ -179,8 +179,8 @@ conx-contact-sh:ContactChannelConceptShape
       contact-channel:socialProfile
       contact-channel:postalAddress
     ) ;
-  sh:message "[CON-CM-010] contactChannel muss auf einen freigegebenen Kontaktkanal verweisen."@de ;
-  sh:message "[CON-CM-010] contactChannel must reference an approved contact channel."@en ;
+  sh:message "[CON-CM-010] usesContactChannel muss auf einen freigegebenen Kontaktkanal verweisen."@de ;
+  sh:message "[CON-CM-010] usesContactChannel must reference an approved contact channel."@en ;
 .
 
 conx-contact-sh:ContactUsageConceptShape
@@ -193,8 +193,8 @@ conx-contact-sh:ContactUsageConceptShape
       contact-usage:business
       contact-usage:official
     ) ;
-  sh:message "[CON-CP-020] contactUsage muss auf einen freigegebenen Usage-Wert verweisen."@de ;
-  sh:message "[CON-CP-020] contactUsage must reference an approved usage value."@en ;
+  sh:message "[CON-CP-020] hasContactUsage muss auf einen freigegebenen Usage-Wert verweisen."@de ;
+  sh:message "[CON-CP-020] hasContactUsage must reference an approved usage value."@en ;
 .
 
 conx-contact-sh:ContactPurposeConceptShape
@@ -211,8 +211,8 @@ conx-contact-sh:ContactPurposeConceptShape
       contact-purpose:technical
       contact-purpose:emergency
     ) ;
-  sh:message "[CON-CP-021] contactPurpose muss auf einen freigegebenen Purpose-Wert verweisen."@de ;
-  sh:message "[CON-CP-021] contactPurpose must reference an approved purpose value."@en ;
+  sh:message "[CON-CP-021] hasContactPurpose muss auf einen freigegebenen Purpose-Wert verweisen."@de ;
+  sh:message "[CON-CP-021] hasContactPurpose must reference an approved purpose value."@en ;
 .
 
 conx-contact-sh:ContactPlatformConceptShape
@@ -230,8 +230,8 @@ conx-contact-sh:ContactPlatformConceptShape
       contact-platform:signal
       contact-platform:microsoftTeams
     ) ;
-  sh:message "[CON-CM-033] contactPlatform muss auf eine freigegebene Plattform verweisen."@de ;
-  sh:message "[CON-CM-033] contactPlatform must reference an approved platform."@en ;
+  sh:message "[CON-CM-033] usesContactPlatform muss auf eine freigegebene Plattform verweisen."@de ;
+  sh:message "[CON-CM-033] usesContactPlatform must reference an approved platform."@en ;
 .
 
 ## ContactPoint property shapes
@@ -259,21 +259,21 @@ conx-contact-sh:HasContactMethodPropertyShape
 
 conx-contact-sh:ContactUsagePropertyShape
   a sh:PropertyShape ;
-  sh:path conx-contact:contactUsage ;
+  sh:path conx-contact:hasContactUsage ;
   sh:maxCount 1 ;
   sh:node conx-contact-sh:ContactUsageConceptShape ;
   sh:severity sh:Violation ;
-  sh:message "[CON-CP-020] contactUsage darf hoechstens einmal vorkommen und muss auf einen freigegebenen Usage-Wert verweisen."@de ;
-  sh:message "[CON-CP-020] contactUsage may occur at most once and must reference an approved usage value."@en ;
+  sh:message "[CON-CP-020] hasContactUsage darf hoechstens einmal vorkommen und muss auf einen freigegebenen Usage-Wert verweisen."@de ;
+  sh:message "[CON-CP-020] hasContactUsage may occur at most once and must reference an approved usage value."@en ;
 .
 
 conx-contact-sh:ContactPurposePropertyShape
   a sh:PropertyShape ;
-  sh:path conx-contact:contactPurpose ;
+  sh:path conx-contact:hasContactPurpose ;
   sh:node conx-contact-sh:ContactPurposeConceptShape ;
   sh:severity sh:Violation ;
-  sh:message "[CON-CP-021] Jeder contactPurpose-Wert muss auf einen freigegebenen Purpose-Wert verweisen."@de ;
-  sh:message "[CON-CP-021] Every contactPurpose value must reference an approved purpose value."@en ;
+  sh:message "[CON-CP-021] Jeder hasContactPurpose-Wert muss auf einen freigegebenen Purpose-Wert verweisen."@de ;
+  sh:message "[CON-CP-021] Every hasContactPurpose value must reference an approved purpose value."@en ;
 .
 
 conx-contact-sh:ContactNamePropertyShape
@@ -334,7 +334,7 @@ conx-contact-sh:IsContactPointForPropertyShape
 
 conx-contact-sh:ContactChannelPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-contact:contactChannel ;
+  sh:path conx-contact:usesContactChannel ;
   sh:minCount 1 ;
   sh:maxCount 1 ;
   sh:node conx-contact-sh:ContactChannelConceptShape ;
@@ -345,12 +345,12 @@ conx-contact-sh:ContactChannelPropertyShape
 
 conx-contact-sh:ContactPlatformPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-contact:contactPlatform ;
+  sh:path conx-contact:usesContactPlatform ;
   sh:maxCount 1 ;
   sh:node conx-contact-sh:ContactPlatformConceptShape ;
   sh:severity sh:Violation ;
-  sh:message "[CON-CM-033] contactPlatform darf hoechstens einmal vorkommen und muss auf eine freigegebene Plattform verweisen."@de ;
-  sh:message "[CON-CM-033] contactPlatform may occur at most once and must reference an approved platform."@en ;
+  sh:message "[CON-CM-033] usesContactPlatform darf hoechstens einmal vorkommen und muss auf eine freigegebene Plattform verweisen."@de ;
+  sh:message "[CON-CM-033] usesContactPlatform may occur at most once and must reference an approved platform."@en ;
 .
 
 conx-contact-sh:ContactValuePropertyShape
@@ -364,11 +364,11 @@ conx-contact-sh:ContactValuePropertyShape
 
 conx-contact-sh:ContactUriPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-contact:contactURI ;
+  sh:path conx-contact:hasContactURI ;
   sh:nodeKind sh:IRI ;
   sh:severity sh:Violation ;
-  sh:message "[CON-CM-031] contactURI muss eine IRI sein."@de ;
-  sh:message "[CON-CM-031] contactURI must be an IRI."@en ;
+  sh:message "[CON-CM-031] hasContactURI muss eine IRI sein."@de ;
+  sh:message "[CON-CM-031] hasContactURI must be an IRI."@en ;
 .
 
 conx-contact-sh:UsesLocationAssignmentPropertyShape
@@ -389,7 +389,7 @@ conx-contact-sh:UsesLocationAssignmentPropertyShape
 conx-contact-sh:EmailPayloadShape
   a sh:NodeShape ;
   sh:property [
-      sh:path conx-contact:contactChannel ;
+      sh:path conx-contact:usesContactChannel ;
       sh:hasValue contact-channel:email ;
     ] ;
   sh:property [
@@ -401,10 +401,10 @@ conx-contact-sh:EmailPayloadShape
       sh:message "[CON-CM-030] contactValue must be provided as a non-empty string when the channel requires a literal value."@en ;
     ] ;
   sh:property [
-      sh:path conx-contact:contactURI ;
+      sh:path conx-contact:hasContactURI ;
       sh:maxCount 0 ;
-      sh:message "[CON-CM-020] Eine E-Mail-Kontaktmethode darf keinen contactURI-Payload besitzen."@de ;
-      sh:message "[CON-CM-020] An email contact method must not have a contactURI payload."@en ;
+      sh:message "[CON-CM-020] Eine E-Mail-Kontaktmethode darf keinen hasContactURI-Payload besitzen."@de ;
+      sh:message "[CON-CM-020] An email contact method must not have a hasContactURI payload."@en ;
     ] ;
   sh:property [
       sh:path conx-contact:usesLocationAssignment ;
@@ -417,7 +417,7 @@ conx-contact-sh:EmailPayloadShape
 conx-contact-sh:PhonePayloadShape
   a sh:NodeShape ;
   sh:property [
-      sh:path conx-contact:contactChannel ;
+      sh:path conx-contact:usesContactChannel ;
       sh:hasValue contact-channel:phone ;
     ] ;
   sh:property [
@@ -429,10 +429,10 @@ conx-contact-sh:PhonePayloadShape
       sh:message "[CON-CM-030] contactValue must be provided as a non-empty string when the channel requires a literal value."@en ;
     ] ;
   sh:property [
-      sh:path conx-contact:contactURI ;
+      sh:path conx-contact:hasContactURI ;
       sh:maxCount 0 ;
-      sh:message "[CON-CM-020] Eine Telefon-Kontaktmethode darf keinen contactURI-Payload besitzen."@de ;
-      sh:message "[CON-CM-020] A phone contact method must not have a contactURI payload."@en ;
+      sh:message "[CON-CM-020] Eine Telefon-Kontaktmethode darf keinen hasContactURI-Payload besitzen."@de ;
+      sh:message "[CON-CM-020] A phone contact method must not have a hasContactURI payload."@en ;
     ] ;
   sh:property [
       sh:path conx-contact:usesLocationAssignment ;
@@ -445,7 +445,7 @@ conx-contact-sh:PhonePayloadShape
 conx-contact-sh:MobilePhonePayloadShape
   a sh:NodeShape ;
   sh:property [
-      sh:path conx-contact:contactChannel ;
+      sh:path conx-contact:usesContactChannel ;
       sh:hasValue contact-channel:mobilePhone ;
     ] ;
   sh:property [
@@ -457,10 +457,10 @@ conx-contact-sh:MobilePhonePayloadShape
       sh:message "[CON-CM-030] contactValue must be provided as a non-empty string when the channel requires a literal value."@en ;
     ] ;
   sh:property [
-      sh:path conx-contact:contactURI ;
+      sh:path conx-contact:hasContactURI ;
       sh:maxCount 0 ;
-      sh:message "[CON-CM-020] Eine Mobiltelefon-Kontaktmethode darf keinen contactURI-Payload besitzen."@de ;
-      sh:message "[CON-CM-020] A mobile phone contact method must not have a contactURI payload."@en ;
+      sh:message "[CON-CM-020] Eine Mobiltelefon-Kontaktmethode darf keinen hasContactURI-Payload besitzen."@de ;
+      sh:message "[CON-CM-020] A mobile phone contact method must not have a hasContactURI payload."@en ;
     ] ;
   sh:property [
       sh:path conx-contact:usesLocationAssignment ;
@@ -473,7 +473,7 @@ conx-contact-sh:MobilePhonePayloadShape
 conx-contact-sh:FaxPayloadShape
   a sh:NodeShape ;
   sh:property [
-      sh:path conx-contact:contactChannel ;
+      sh:path conx-contact:usesContactChannel ;
       sh:hasValue contact-channel:fax ;
     ] ;
   sh:property [
@@ -485,10 +485,10 @@ conx-contact-sh:FaxPayloadShape
       sh:message "[CON-CM-030] contactValue must be provided as a non-empty string when the channel requires a literal value."@en ;
     ] ;
   sh:property [
-      sh:path conx-contact:contactURI ;
+      sh:path conx-contact:hasContactURI ;
       sh:maxCount 0 ;
-      sh:message "[CON-CM-020] Eine Fax-Kontaktmethode darf keinen contactURI-Payload besitzen."@de ;
-      sh:message "[CON-CM-020] A fax contact method must not have a contactURI payload."@en ;
+      sh:message "[CON-CM-020] Eine Fax-Kontaktmethode darf keinen hasContactURI-Payload besitzen."@de ;
+      sh:message "[CON-CM-020] A fax contact method must not have a hasContactURI payload."@en ;
     ] ;
   sh:property [
       sh:path conx-contact:usesLocationAssignment ;
@@ -501,16 +501,16 @@ conx-contact-sh:FaxPayloadShape
 conx-contact-sh:WebsitePayloadShape
   a sh:NodeShape ;
   sh:property [
-      sh:path conx-contact:contactChannel ;
+      sh:path conx-contact:usesContactChannel ;
       sh:hasValue contact-channel:website ;
     ] ;
   sh:property [
-      sh:path conx-contact:contactURI ;
+      sh:path conx-contact:hasContactURI ;
       sh:minCount 1 ;
       sh:maxCount 1 ;
       sh:nodeKind sh:IRI ;
-      sh:message "[CON-CM-031] contactURI muss eine IRI sein, wenn der Kanal eine URI verlangt."@de ;
-      sh:message "[CON-CM-031] contactURI must be an IRI when the channel requires a URI."@en ;
+      sh:message "[CON-CM-031] hasContactURI muss eine IRI sein, wenn der Kanal eine URI verlangt."@de ;
+      sh:message "[CON-CM-031] hasContactURI must be an IRI when the channel requires a URI."@en ;
     ] ;
   sh:property [
       sh:path conx-contact:contactValue ;
@@ -529,16 +529,16 @@ conx-contact-sh:WebsitePayloadShape
 conx-contact-sh:SocialProfilePayloadShape
   a sh:NodeShape ;
   sh:property [
-      sh:path conx-contact:contactChannel ;
+      sh:path conx-contact:usesContactChannel ;
       sh:hasValue contact-channel:socialProfile ;
     ] ;
   sh:property [
-      sh:path conx-contact:contactURI ;
+      sh:path conx-contact:hasContactURI ;
       sh:minCount 1 ;
       sh:maxCount 1 ;
       sh:nodeKind sh:IRI ;
-      sh:message "[CON-CM-031] contactURI muss eine IRI sein, wenn der Kanal eine URI verlangt."@de ;
-      sh:message "[CON-CM-031] contactURI must be an IRI when the channel requires a URI."@en ;
+      sh:message "[CON-CM-031] hasContactURI muss eine IRI sein, wenn der Kanal eine URI verlangt."@de ;
+      sh:message "[CON-CM-031] hasContactURI must be an IRI when the channel requires a URI."@en ;
     ] ;
   sh:property [
       sh:path conx-contact:contactValue ;
@@ -557,7 +557,7 @@ conx-contact-sh:SocialProfilePayloadShape
 conx-contact-sh:MessengerValuePayloadShape
   a sh:NodeShape ;
   sh:property [
-      sh:path conx-contact:contactChannel ;
+      sh:path conx-contact:usesContactChannel ;
       sh:hasValue contact-channel:messenger ;
     ] ;
   sh:property [
@@ -569,10 +569,10 @@ conx-contact-sh:MessengerValuePayloadShape
       sh:message "[CON-CM-030] contactValue must be provided as a non-empty string when the channel requires a literal value."@en ;
     ] ;
   sh:property [
-      sh:path conx-contact:contactURI ;
+      sh:path conx-contact:hasContactURI ;
       sh:maxCount 0 ;
-      sh:message "[CON-CM-020] Eine Messenger-Kontaktmethode darf nicht gleichzeitig contactValue und contactURI besitzen."@de ;
-      sh:message "[CON-CM-020] A messenger contact method must not have both contactValue and contactURI."@en ;
+      sh:message "[CON-CM-020] Eine Messenger-Kontaktmethode darf nicht gleichzeitig contactValue und hasContactURI besitzen."@de ;
+      sh:message "[CON-CM-020] A messenger contact method must not have both contactValue and hasContactURI."@en ;
     ] ;
   sh:property [
       sh:path conx-contact:usesLocationAssignment ;
@@ -585,22 +585,22 @@ conx-contact-sh:MessengerValuePayloadShape
 conx-contact-sh:MessengerUriPayloadShape
   a sh:NodeShape ;
   sh:property [
-      sh:path conx-contact:contactChannel ;
+      sh:path conx-contact:usesContactChannel ;
       sh:hasValue contact-channel:messenger ;
     ] ;
   sh:property [
-      sh:path conx-contact:contactURI ;
+      sh:path conx-contact:hasContactURI ;
       sh:minCount 1 ;
       sh:maxCount 1 ;
       sh:nodeKind sh:IRI ;
-      sh:message "[CON-CM-031] contactURI muss eine IRI sein, wenn der Kanal eine URI verlangt."@de ;
-      sh:message "[CON-CM-031] contactURI must be an IRI when the channel requires a URI."@en ;
+      sh:message "[CON-CM-031] hasContactURI muss eine IRI sein, wenn der Kanal eine URI verlangt."@de ;
+      sh:message "[CON-CM-031] hasContactURI must be an IRI when the channel requires a URI."@en ;
     ] ;
   sh:property [
       sh:path conx-contact:contactValue ;
       sh:maxCount 0 ;
-      sh:message "[CON-CM-020] Eine Messenger-Kontaktmethode darf nicht gleichzeitig contactURI und contactValue besitzen."@de ;
-      sh:message "[CON-CM-020] A messenger contact method must not have both contactURI and contactValue."@en ;
+      sh:message "[CON-CM-020] Eine Messenger-Kontaktmethode darf nicht gleichzeitig hasContactURI und contactValue besitzen."@de ;
+      sh:message "[CON-CM-020] A messenger contact method must not have both hasContactURI and contactValue."@en ;
     ] ;
   sh:property [
       sh:path conx-contact:usesLocationAssignment ;
@@ -613,7 +613,7 @@ conx-contact-sh:MessengerUriPayloadShape
 conx-contact-sh:PostalAddressPayloadShape
   a sh:NodeShape ;
   sh:property [
-      sh:path conx-contact:contactChannel ;
+      sh:path conx-contact:usesContactChannel ;
       sh:hasValue contact-channel:postalAddress ;
     ] ;
   sh:property [
@@ -632,9 +632,9 @@ conx-contact-sh:PostalAddressPayloadShape
       sh:message "[CON-CM-020] A postal contact method must not have a contactValue payload."@en ;
     ] ;
   sh:property [
-      sh:path conx-contact:contactURI ;
+      sh:path conx-contact:hasContactURI ;
       sh:maxCount 0 ;
-      sh:message "[CON-CM-020] Eine postalische Kontaktmethode darf keinen contactURI-Payload besitzen."@de ;
-      sh:message "[CON-CM-020] A postal contact method must not have a contactURI payload."@en ;
+      sh:message "[CON-CM-020] Eine postalische Kontaktmethode darf keinen hasContactURI-Payload besitzen."@de ;
+      sh:message "[CON-CM-020] A postal contact method must not have a hasContactURI payload."@en ;
     ] ;
 .

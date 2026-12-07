@@ -11,5 +11,5 @@ ex:resource-1-contact
 
 ex:resource-1-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "contact@example.org" .

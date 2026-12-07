@@ -2,22 +2,23 @@ id: contact
 title: Construct-X Contact Ontology
 type: core
 status: draft
-version: 0.2.0
+version: 0.3.0
 
 ontology_iri: https://w3id.org/constructx/contact
-version_iri: https://w3id.org/constructx/contact/0.2.0
+version_iri: https://w3id.org/constructx/contact/0.3.0
 namespace: https://w3id.org/constructx/contact#
 preferred_namespace_prefix: conx-contact
 created: 2026-08-27
+modified: 2026-12-07
 license: https://creativecommons.org/licenses/by/4.0/
 publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 shape_sets:
   core:
     graph_iri: https://w3id.org/constructx/shapes/contact/core
-    version_iri: https://w3id.org/constructx/shapes/contact/core/0.3.0
+    version_iri: https://w3id.org/constructx/shapes/contact/core/0.4.0
     namespace: https://w3id.org/constructx/shapes/contact/core#
-    version: 0.3.0
+    version: 0.4.0
     artifact: shapes/conx-contact-core.shacl.ttl
 
 dependencies:

@@ -60,7 +60,7 @@ flowchart TB
 flowchart LR
     Person["Person"]
 
-    subgraph CONTACT["core/contact - T-Box 0.1.0"]
+    subgraph CONTACT["core/contact - T-Box 0.3.0"]
         direction LR
         Point["ContactPoint: contact block"]
         Method["ContactMethod: one channel"]
@@ -69,9 +69,9 @@ flowchart LR
         Channel["ContactChannel: email / telephone / website / postalAddress"]
 
         Point -->|"hasContactMethod 1..*"| Method
-        Point -->|"contactUsage 0..1"| Usage
-        Point -->|"contactPurpose 0..*"| Purpose
-        Method -->|"contactChannel 1"| Channel
+        Point -->|"hasContactUsage 0..1"| Usage
+        Point -->|"hasContactPurpose 0..*"| Purpose
+        Method -->|"usesContactChannel 1"| Channel
     end
 
     Person -->|"hasContactPoint 0..*"| Point
@@ -100,13 +100,13 @@ ex:person-123
 
 ex:private-contact-point
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:private ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:email-1 .
 
 ex:email-1
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "maria@example.org" .
 ```
 

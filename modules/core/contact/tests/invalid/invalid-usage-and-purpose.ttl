@@ -6,23 +6,23 @@
 
 ex:invalid-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private,
+    conx-contact:hasContactUsage contact-usage:private,
                               contact-usage:business ;
-    conx-contact:contactPurpose contact-purpose:general,
+    conx-contact:hasContactPurpose contact-purpose:general,
                                 ex:unsupported-purpose ;
     conx-contact:hasContactMethod ex:valid-email .
 
 ex:valid-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "contact@example.org" .
 
 ex:literal-usage-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage "private" ;
+    conx-contact:hasContactUsage "private" ;
     conx-contact:hasContactMethod ex:valid-phone .
 
 ex:valid-phone
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:phone ;
+    conx-contact:usesContactChannel contact-channel:phone ;
     conx-contact:contactValue "+49 234 123456" .

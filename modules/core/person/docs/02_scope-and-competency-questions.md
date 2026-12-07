@@ -127,7 +127,7 @@ Detailed models for document numbers, validity, status, revocation, cryptographi
 
 Contact information is assigned through a separate Contact module. The described resource references a contact point through `hasContactPoint`; this contact point groups concrete `ContactMethod` resources such as email, telephone, website, or postal location assignment. `hasContactPoint` has no fixed OWL domain in the open core and therefore remains usable for organizations, projects, or positions.
 
-Private, business, or official use is modeled through `contactUsage` on the contact point. A separate `contactPurpose` can express purposes such as general contact, delivery, billing, support, or emergency. Telephone numbers and email addresses are therefore not treated as fixed Person properties. Functional contacts such as “Site management” or “Billing office” remain possible without being mistaken for personal names. The usage value `private` is not an access rule; authorization remains outside the contact model.
+Private, business, or official use is modeled through `hasContactUsage` on the contact point. A separate `hasContactPurpose` can express purposes such as general contact, delivery, billing, support, or emergency. Telephone numbers and email addresses are therefore not treated as fixed Person properties. Functional contacts such as “Site management” or “Billing office” remain possible without being mistaken for personal names. The usage value `private` is not an access rule; authorization remains outside the contact model.
 
 ### CQ-09: Which Addresses May Be Assigned to a Person?
 

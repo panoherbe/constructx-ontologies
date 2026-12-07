@@ -12,26 +12,26 @@ ex:invalid-contact
 
 ex:website-as-string
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:website ;
+    conx-contact:usesContactChannel contact-channel:website ;
     conx-contact:contactValue "https://example.org/contact" .
 
 ex:email-as-uri
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
-    conx-contact:contactURI <mailto:contact@example.org> .
+    conx-contact:usesContactChannel contact-channel:email ;
+    conx-contact:hasContactURI <mailto:contact@example.org> .
 
 ex:messenger-two-payloads
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:messenger ;
+    conx-contact:usesContactChannel contact-channel:messenger ;
     conx-contact:contactValue "@support" ;
-    conx-contact:contactURI <https://example.org/support-chat> .
+    conx-contact:hasContactURI <https://example.org/support-chat> .
 
 ex:website-uri-literal
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:website ;
-    conx-contact:contactURI "https://example.org/contact" .
+    conx-contact:usesContactChannel contact-channel:website ;
+    conx-contact:hasContactURI "https://example.org/contact" .
 
 ex:blank-phone
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:phone ;
+    conx-contact:usesContactChannel contact-channel:phone ;
     conx-contact:contactValue "   " .

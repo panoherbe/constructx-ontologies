@@ -10,18 +10,18 @@ ex:organization-1
 
 ex:organization-1-public-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:official ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:official ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:organization-1-website,
                                   ex:organization-1-linkedin .
 
 ex:organization-1-website
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:website ;
-    conx-contact:contactURI <https://example.org/contact> .
+    conx-contact:usesContactChannel contact-channel:website ;
+    conx-contact:hasContactURI <https://example.org/contact> .
 
 ex:organization-1-linkedin
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:socialProfile ;
-    conx-contact:contactPlatform contact-platform:linkedin ;
-    conx-contact:contactURI <https://www.linkedin.com/company/example> .
+    conx-contact:usesContactChannel contact-channel:socialProfile ;
+    conx-contact:usesContactPlatform contact-platform:linkedin ;
+    conx-contact:hasContactURI <https://www.linkedin.com/company/example> .

@@ -1,5 +1,20 @@
 # Changelog
 
+## Ontology 0.3.0 and Core shapes 0.4.0 - 2026-12-07
+
+[Ontology 0.3.0](versions/0.3.0/ontology.ttl) and [Core shapes 0.4.0](versions/0.4.0/shapes/core.ttl).
+
+Use the new predicate IRIs in Turtle data, SPARQL queries and SHACL paths. Each relationship keeps its direction and meaning.
+
+| Previous name | New name |
+| --- | --- |
+| `conx-contact:contactChannel` | `conx-contact:usesContactChannel` |
+| `conx-contact:contactPlatform` | `conx-contact:usesContactPlatform` |
+| `conx-contact:contactPurpose` | `conx-contact:hasContactPurpose` |
+| `conx-contact:contactUsage` | `conx-contact:hasContactUsage` |
+| `conx-contact:contactURI` | `conx-contact:hasContactURI` |
+
+
 ## Unreleased
 
 - Adopt `https://w3id.org/constructx/contact#` for Contact terms and

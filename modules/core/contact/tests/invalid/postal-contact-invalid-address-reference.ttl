@@ -11,17 +11,17 @@ ex:invalid-contact
 
 ex:postal-literal
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:postalAddress ;
+    conx-contact:usesContactChannel contact-channel:postalAddress ;
     conx-contact:contactValue "Musterstrasse 1, 12345 Berlin" .
 
 ex:postal-direct-address
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:postalAddress ;
+    conx-contact:usesContactChannel contact-channel:postalAddress ;
     conx-contact:usesAddress ex:address-1 .
 
 ex:postal-wrong-resource
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:postalAddress ;
+    conx-contact:usesContactChannel contact-channel:postalAddress ;
     conx-contact:usesLocationAssignment ex:address-1 .
 
 ex:address-1

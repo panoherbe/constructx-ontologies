@@ -1,8 +1,8 @@
 # Contact Core Shapes
 
 **Status:** Implemented  
-**Version:** 0.3.0  
-**As of:** 26 November 2026  
+**Version:** 0.4.0\
+**As of:** 7 December 2026\
 **Scope:** Contact Core Shapes
 
 The Contact Core Shapes validate the general, use-case-independent data contracts of the Construct-X Contact Ontology. The T-Box remains semantically open under the open-world assumption; the core profile, by contrast, checks concrete data submissions.
@@ -10,9 +10,9 @@ The Contact Core Shapes validate the general, use-case-independent data contract
 ```text
 Shape graph: modules/core/contact/shapes/conx-contact-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/contact/core
-Version IRI: https://w3id.org/constructx/shapes/contact/core/0.3.0
+Version IRI: https://w3id.org/constructx/shapes/contact/core/0.4.0
 Namespace:   https://w3id.org/constructx/shapes/contact/core#
-Version:     0.3.0
+Version:     0.4.0
 ```
 
 ## 1. Validated Contracts
@@ -20,15 +20,15 @@ Version:     0.3.0
 - Values of `hasContactPoint` must be typed as `conx-contact:ContactPoint`.
 - `hasContactPoint` does not impose the type `conx-agent:Agent` on its subject.
 - Every `ContactPoint` must be a blank node or IRI, be explicitly typed as `conx-contact:ContactPoint`, and have at least one `ContactMethod`.
-- `contactUsage` may occur at most once and must reference the approved `contact-usage` vocabulary.
-- `contactPurpose` references the approved `contact-purpose` vocabulary.
+- `hasContactUsage` may occur at most once and must reference the approved `contact-usage` vocabulary.
+- `hasContactPurpose` references the approved `contact-purpose` vocabulary.
 - Descriptive text values such as `contactName`, `departmentName`, `functionTitle`, and `availabilityNote` must not be empty.
-- Every `ContactMethod` must be a blank node or IRI, be explicitly typed as `conx-contact:ContactMethod`, and have exactly one approved `contactChannel`.
+- Every `ContactMethod` must be a blank node or IRI, be explicitly typed as `conx-contact:ContactMethod`, and have exactly one approved `usesContactChannel`.
 - Email, telephone, mobile telephone, and fax use exactly one non-empty `contactValue` of datatype `xsd:string`.
-- Websites and social profiles use exactly one IRI through `contactURI`.
-- Messenger uses exactly one non-empty `contactValue` or exactly one IRI through `contactURI`.
+- Websites and social profiles use exactly one IRI through `hasContactURI`.
+- Messenger uses exactly one non-empty `contactValue` or exactly one IRI through `hasContactURI`.
 - Postal contact methods use exactly one `usesLocationAssignment` referencing a `conx-addr:LocationAssignment`.
-- `contactPlatform` may occur at most once and must reference the approved `contact-platform` vocabulary.
+- `usesContactPlatform` may occur at most once and must reference the approved `contact-platform` vocabulary.
 
 Additional properties remain permitted. The profile does not use `sh:closed true` and requires no RDFS or OWL inference.
 

@@ -97,7 +97,7 @@ flowchart LR
     subgraph CONTACT["core/contact"]
         direction TB
         ContactPoint["ContactPoint: usage official; purpose general"]
-        Website["ContactMethod: channel website; contactURI web IRI"]
+        Website["ContactMethod: channel website; hasContactURI web IRI"]
         ContactPoint -->|"hasContactMethod"| Website
     end
 
@@ -128,11 +128,11 @@ flowchart LR
 | Resource | Property | Value or Target |
 | --- | --- | --- |
 | `LegalEntity` | `hasContactPoint` | `ContactPoint` |
-| `ContactPoint` | `contactUsage` | `official` |
-| `ContactPoint` | `contactPurpose` | `general` |
+| `ContactPoint` | `hasContactUsage` | `official` |
+| `ContactPoint` | `hasContactPurpose` | `general` |
 | `ContactPoint` | `hasContactMethod` | `ContactMethod` |
-| `ContactMethod` | `contactChannel` | `website` |
-| `ContactMethod` | `contactURI` | `https://example.org/` |
+| `ContactMethod` | `usesContactChannel` | `website` |
+| `ContactMethod` | `hasContactURI` | `https://example.org/` |
 
 The homepage is therefore represented entirely within the existing Contact model.
 

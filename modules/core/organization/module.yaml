@@ -56,7 +56,7 @@ dependencies:
   - id: contact
     relation: referenced-not-imported
     ontology_iri: https://w3id.org/constructx/contact
-    version_iri: https://w3id.org/constructx/contact/0.2.0
+    version_iri: https://w3id.org/constructx/contact/0.3.0
     namespace: https://w3id.org/constructx/contact#
     used_terms:
       - conx-contact:hasContactPoint

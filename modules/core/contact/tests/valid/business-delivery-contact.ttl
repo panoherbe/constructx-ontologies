@@ -11,8 +11,8 @@ ex:company-1
 
 ex:company-1-delivery-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:business ;
-    conx-contact:contactPurpose contact-purpose:delivery ;
+    conx-contact:hasContactUsage contact-usage:business ;
+    conx-contact:hasContactPurpose contact-purpose:delivery ;
     conx-contact:contactName "Wareneingang Tor 4"@de ;
     conx-contact:departmentName "Logistik"@de ;
     conx-contact:functionTitle "Schichtleitung"@de ;
@@ -24,17 +24,17 @@ ex:company-1-delivery-contact
 
 ex:company-1-delivery-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "wareneingang@example.org" .
 
 ex:company-1-delivery-phone
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:phone ;
+    conx-contact:usesContactChannel contact-channel:phone ;
     conx-contact:contactValue "+49 234 123456" .
 
 ex:company-1-delivery-postal
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:postalAddress ;
+    conx-contact:usesContactChannel contact-channel:postalAddress ;
     conx-contact:usesLocationAssignment ex:company-1-delivery-address-assignment .
 
 ex:company-1-delivery-address-assignment

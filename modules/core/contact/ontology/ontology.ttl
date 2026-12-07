@@ -15,8 +15,8 @@
 
 <https://w3id.org/constructx/contact>
   a owl:Ontology ;
-  dcterms:bibliographicCitation "Construct-X Contact Ontology, version 0.2.0"@en ;
-  dcterms:bibliographicCitation "Construct-X Kontaktontologie, Version 0.2.0"@de ;
+  dcterms:bibliographicCitation "Construct-X Contact Ontology, version 0.3.0"@en ;
+  dcterms:bibliographicCitation "Construct-X Kontaktontologie, Version 0.3.0"@de ;
   dcterms:contributor "Construction-X Arbeitspaket 3.4"@de ;
   dcterms:created "2026-08-27"^^xsd:date ;
   dcterms:creator [
@@ -32,7 +32,7 @@
   dcterms:description "Definiert ein wiederverwendbares Modell fuer Kontaktpunkte, Kontaktmethoden, Kommunikationskanaele, Nutzungskontexte, Zwecke und Plattformen im Construction-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines a reusable model for contact points, contact methods, communication channels, usage contexts, purposes, and platforms in the Construction-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-11-19"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://docs.oasis-open.org/ubl/cs01-UBL-2.5/xsd/common/UBL-CommonAggregateComponents-2.5.xsd> ;
   dcterms:source <https://schema.org/ContactPoint> ;
@@ -41,8 +41,8 @@
   dcterms:title "Construct-X Kontaktontologie"@de ;
   vann:preferredNamespacePrefix "conx-contact" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/contact#" ;
-  owl:versionIRI <https://w3id.org/constructx/contact/0.2.0> ;
-  owl:versionInfo "0.2.0" ;
+  owl:versionIRI <https://w3id.org/constructx/contact/0.3.0> ;
+  owl:versionInfo "0.3.0" ;
 .
 
 ## Classes
@@ -134,53 +134,53 @@ conx-contact:hasContactMethod
   rdfs:range conx-contact:ContactMethod ;
 .
 
-conx-contact:contactChannel
+conx-contact:usesContactChannel
   a owl:ObjectProperty ;
   rdfs:comment "Bestimmt den Kommunikationskanal einer Kontaktmethode."@de ;
   rdfs:comment "Specifies the communication channel of a contact method."@en ;
   rdfs:domain conx-contact:ContactMethod ;
-  rdfs:label "contact channel"@en ;
-  rdfs:label "Kontaktkanal"@de ;
+  rdfs:label "uses contact channel"@en ;
+  rdfs:label "nutzt Kontaktkanal"@de ;
   rdfs:range conx-contact:ContactChannel ;
 .
 
-conx-contact:contactUsage
+conx-contact:hasContactUsage
   a owl:ObjectProperty ;
   rdfs:comment "Bestimmt den Nutzungskontext eines Kontaktpunkts."@de ;
   rdfs:comment "Specifies the usage context of a contact point."@en ;
   rdfs:domain conx-contact:ContactPoint ;
-  rdfs:label "contact usage"@en ;
-  rdfs:label "Kontaktnutzung"@de ;
+  rdfs:label "has contact usage"@en ;
+  rdfs:label "hat Nutzungskontext"@de ;
   rdfs:range conx-contact:ContactUsage ;
 .
 
-conx-contact:contactPurpose
+conx-contact:hasContactPurpose
   a owl:ObjectProperty ;
   rdfs:comment "Bestimmt einen fachlichen Zweck eines Kontaktpunkts."@de ;
   rdfs:comment "Specifies a business purpose of a contact point."@en ;
   rdfs:domain conx-contact:ContactPoint ;
-  rdfs:label "contact purpose"@en ;
-  rdfs:label "Kontaktzweck"@de ;
+  rdfs:label "has contact purpose"@en ;
+  rdfs:label "hat Kontaktzweck"@de ;
   rdfs:range conx-contact:ContactPurpose ;
 .
 
-conx-contact:contactPlatform
+conx-contact:usesContactPlatform
   a owl:ObjectProperty ;
   rdfs:comment "Bestimmt die Plattform einer Social-, Messenger- oder Webkontaktmethode."@de ;
   rdfs:comment "Specifies the platform of a social, messenger, or web contact method."@en ;
   rdfs:domain conx-contact:ContactMethod ;
-  rdfs:label "contact platform"@en ;
-  rdfs:label "Kontaktplattform"@de ;
+  rdfs:label "uses contact platform"@en ;
+  rdfs:label "nutzt Kontaktplattform"@de ;
   rdfs:range conx-contact:ContactPlatform ;
 .
 
-conx-contact:contactURI
+conx-contact:hasContactURI
   a owl:ObjectProperty ;
   rdfs:comment "Verknuepft eine Kontaktmethode mit einer URI, etwa einer Website oder einem Social Profile."@de ;
   rdfs:comment "Links a contact method to a URI, such as a website or social profile."@en ;
   rdfs:domain conx-contact:ContactMethod ;
-  rdfs:label "contact URI"@en ;
-  rdfs:label "Kontakt-URI"@de ;
+  rdfs:label "has contact URI"@en ;
+  rdfs:label "hat Kontakt-URI"@de ;
   rdfs:seeAlso vcard:hasURL ;
 .
 

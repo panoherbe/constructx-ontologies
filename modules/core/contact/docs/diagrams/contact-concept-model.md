@@ -1,7 +1,7 @@
 # Domain Concept Diagram for Contact
 
-**Status:** Domain model of T-Box 0.2.0 and Core Shapes 0.3.0  
-**As of:** 27 August 2026
+**Status:** Domain model of T-Box 0.3.0 and Core Shapes 0.4.0\
+**As of:** 7 December 2026
 
 The diagrams show the implemented contact model from five perspectives: core model, private/business contacts, postal address, reference vocabularies, and source mappings.
 
@@ -24,11 +24,11 @@ flowchart LR
     Carrier -->|"hasContactPoint 0..*"| Point
     Point -.->|"isContactPointFor optional"| Carrier
     Point -->|"hasContactMethod 1..*"| Method
-    Point -->|"contactUsage 0..1"| Usage
-    Point -->|"contactPurpose 0..*"| Purpose
-    Method -->|"contactChannel 1"| Channel
-    Method -->|"contactPlatform 0..1"| Platform
-    Method -->|"contactValue / contactURI / usesLocationAssignment"| Value["Value or reference"]
+    Point -->|"hasContactUsage 0..1"| Usage
+    Point -->|"hasContactPurpose 0..*"| Purpose
+    Method -->|"usesContactChannel 1"| Channel
+    Method -->|"usesContactPlatform 0..1"| Platform
+    Method -->|"contactValue / hasContactURI / usesLocationAssignment"| Value["Value or reference"]
 
     classDef carrier fill:#e7f0f7,stroke:#315b7d,color:#172b3a,stroke-width:2px;
     classDef core fill:#edf6e9,stroke:#466b3c,color:#1d2d19,stroke-width:2px;
@@ -160,10 +160,10 @@ flowchart TB
         Teams["microsoftTeams"]
     end
 
-    Point -->|"contactUsage"| USAGE
-    Point -->|"contactPurpose"| PURPOSE
-    Method -->|"contactChannel"| CHANNEL
-    Method -->|"contactPlatform"| PLATFORM
+    Point -->|"hasContactUsage"| USAGE
+    Point -->|"hasContactPurpose"| PURPOSE
+    Method -->|"usesContactChannel"| CHANNEL
+    Method -->|"usesContactPlatform"| PLATFORM
 
     classDef core fill:#edf6e9,stroke:#466b3c,color:#1d2d19,stroke-width:2px;
     classDef vocab fill:#fff4d6,stroke:#8c6d1f,color:#392d0e;

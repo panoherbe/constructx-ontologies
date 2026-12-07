@@ -1,8 +1,8 @@
 # Module Boundaries of the Contact Module
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.2.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.0\
+**As of:** 7 December 2026\
 **Scope:** `core/contact`
 
 ## 1. Purpose
@@ -87,14 +87,14 @@ This asserts no membership, post, or organizational hierarchy. Once actual roles
 A person's private contact information is not modeled as properties of `Person`. Instead:
 
 - `Person` references a `ContactPoint` through `hasContactPoint`.
-- The `ContactPoint` has `contactUsage` set to `private`.
+- The `ContactPoint` has `hasContactUsage` set to `private`.
 - The `ContactPoint` references a `ContactMethod` through `hasContactMethod`.
 
 This keeps `core/person` restricted to intrinsic personal data. Contact values can be validated, hidden, replaced, or deleted separately.
 
 ## 8. Boundary with Delivery Note and Other Domain Modules
 
-The Contact module provides generic concepts such as `contactPurpose:delivery`. A delivery note profile may use them more narrowly, for example:
+The Contact module provides generic concepts such as `contact-purpose:delivery`. A delivery note profile may use them more narrowly, for example:
 
 > A delivery party may or must have a delivery contact, depending on the profile.
 
@@ -109,12 +109,12 @@ The requirement itself belongs in a domain shape of the Delivery Note module, ra
 - `hasContactPoint`
 - `isContactPointFor`
 - `hasContactMethod`
-- `contactChannel`
-- `contactUsage`
-- `contactPurpose`
-- `contactPlatform`
+- `usesContactChannel`
+- `hasContactUsage`
+- `hasContactPurpose`
+- `usesContactPlatform`
 - `contactValue`
-- `contactURI`
+- `hasContactURI`
 - `usesLocationAssignment`
 - Optional descriptive text properties such as `contactName`, `departmentName`, `functionTitle`, and `availabilityNote`
 

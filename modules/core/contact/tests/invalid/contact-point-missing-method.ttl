@@ -7,4 +7,4 @@ ex:resource-1
 
 ex:invalid-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private .
+    conx-contact:hasContactUsage contact-usage:private .

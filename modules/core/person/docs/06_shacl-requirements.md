@@ -284,10 +284,10 @@ The following requirements are not implemented in the Person shape; they are des
 | ID | Property | Minimum | Maximum | Value requirement |
 | --- | --- | ---: | ---: | --- |
 | `CON-CP-010` | `hasContactMethod` | 1 | Unbounded | Resource of type `ContactMethod` |
-| `CON-CP-020` | `contactUsage` | 0 | 1 | IRI from the approved Contact Usage scheme |
-| `CON-CP-021` | `contactPurpose` | 0 | Unbounded | IRI from the approved Contact Purpose scheme |
+| `CON-CP-020` | `hasContactUsage` | 0 | 1 | IRI from the approved Contact Usage scheme |
+| `CON-CP-021` | `hasContactPurpose` | 0 | Unbounded | IRI from the approved Contact Purpose scheme |
 
-`contactUsage` describes the private, business, or official usage context. Separately, `contactPurpose` describes the domain function, such as general contact, delivery, billing, support, or emergency. `contact-usage:private` is not an access or confidentiality rule.
+`hasContactUsage` describes the private, business, or official usage context. Separately, `hasContactPurpose` describes the domain function, such as general contact, delivery, billing, support, or emergency. `contact-usage:private` is not an access or confidentiality rule.
 
 ### 13.3 `ContactMethodShape`
 
@@ -295,8 +295,8 @@ The minimal shape requires:
 
 - blank node or IRI,
 - explicit type `conx-contact:ContactMethod`,
-- exactly one approved `contactChannel`,
-- exactly one payload matching the channel: `contactValue`, `contactURI`, or `usesLocationAssignment`.
+- exactly one approved `usesContactChannel`,
+- exactly one payload matching the channel: `contactValue`, `hasContactURI`, or `usesLocationAssignment`.
 
 Postal contact methods reference `conx-addr:LocationAssignment` exclusively through `usesLocationAssignment`. A direct reference to `conx-addr:Address` is not intended in the Contact MVP.
 
@@ -335,8 +335,8 @@ Postal contact methods reference `conx-addr:LocationAssignment` exclusively thro
 | --- | --- | --- |
 | `CON-CAR-001` | Jeder Wert von hasContactPoint muss eine ContactPoint-Ressource sein. | Every hasContactPoint value must be a ContactPoint resource. |
 | `CON-CP-010` | Ein ContactPoint muss mindestens eine ContactMethod besitzen. | A ContactPoint must have at least one ContactMethod. |
-| `CON-CP-020` | contactUsage darf höchstens einmal vorkommen und muss auf einen freigegebenen Usage-Wert verweisen. | contactUsage may occur at most once and must reference an approved usage value. |
-| `CON-CP-021` | Jeder contactPurpose-Wert muss auf einen freigegebenen Purpose-Wert verweisen. | Every contactPurpose value must reference an approved purpose value. |
+| `CON-CP-020` | hasContactUsage darf höchstens einmal vorkommen und muss auf einen freigegebenen Usage-Wert verweisen. | hasContactUsage may occur at most once and must reference an approved usage value. |
+| `CON-CP-021` | Jeder hasContactPurpose-Wert muss auf einen freigegebenen Purpose-Wert verweisen. | Every hasContactPurpose value must reference an approved purpose value. |
 | `CON-CM-010` | Eine ContactMethod muss genau einen freigegebenen Kontaktkanal besitzen. | A ContactMethod must have exactly one approved contact channel. |
 | `CON-CM-020` | Eine ContactMethod muss genau einen zum Kanal passenden Payload besitzen. | A ContactMethod must have exactly one payload matching its channel. |
 | `CON-CM-032` | Eine postalische Kontaktmethode muss genau eine conx-addr:LocationAssignment referenzieren. | A postal contact method must reference exactly one conx-addr:LocationAssignment. |
@@ -392,13 +392,13 @@ ex:person-4 a conx-person:Person ;
 
 ex:person-4-private-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:private ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:email-1 .
 
 ex:email-1
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "sam@example.org" .
 ```
 
@@ -562,7 +562,7 @@ ex:person-13 a conx-person:Person ;
 
 ex:invalid-contact-point
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private .
+    conx-contact:hasContactUsage contact-usage:private .
 ```
 
 Expected violation in the Contact shape: `CON-CP-010`.
@@ -572,7 +572,7 @@ Expected violation in the Contact shape: `CON-CP-010`.
 ```turtle
 ex:invalid-contact-point-2
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private,
+    conx-contact:hasContactUsage contact-usage:private,
                               contact-usage:business ;
     conx-contact:hasContactMethod ex:email-2 .
 ```

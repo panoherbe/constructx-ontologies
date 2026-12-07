@@ -1,8 +1,8 @@
 # Scope and Competency Questions of the Contact Module
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.2.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.0\
+**As of:** 7 December 2026\
 **Scope:** `core/contact`
 
 ## 1. Purpose
@@ -48,8 +48,8 @@ ex:person-123
 
 ex:person-123-private-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:private ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:person-123-private-email,
                                   ex:person-123-private-mobile .
 ```
@@ -70,7 +70,7 @@ ex:person-123 conx-contact:hasContactPoint ex:person-123-private-contact .
 
 ### CQ-02: How are private, business, and official contact contexts distinguished?
 
-The usage context is described on the `ContactPoint` through `contactUsage`. The implemented initial values are:
+The usage context is described on the `ContactPoint` through `hasContactUsage`. The implemented initial values are:
 
 | Value | Meaning |
 | --- | --- |
@@ -82,7 +82,7 @@ The usage context is described on the `ContactPoint` through `contactUsage`. The
 
 ### CQ-03: How is the purpose of a contact point described?
 
-Purpose is modeled separately from usage context through `contactPurpose`. This is important for delivery note and procurement processes because a business contact point may, for example, be used for delivery, billing, or support.
+Purpose is modeled separately from usage context through `hasContactPurpose`. This is important for delivery note and procurement processes because a business contact point may, for example, be used for delivery, billing, or support.
 
 Implemented initial values:
 
@@ -103,14 +103,14 @@ A `ContactPoint` has multiple `ContactMethod` resources. Each `ContactMethod` ha
 ```turtle
 ex:delivery-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:business ;
-    conx-contact:contactPurpose contact-purpose:delivery ;
+    conx-contact:hasContactUsage contact-usage:business ;
+    conx-contact:hasContactPurpose contact-purpose:delivery ;
     conx-contact:hasContactMethod ex:delivery-email,
                                   ex:delivery-phone .
 
 ex:delivery-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "wareneingang@example.org" .
 ```
 
@@ -123,7 +123,7 @@ Implemented pattern:
 ```turtle
 ex:private-postal-method
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:postalAddress ;
+    conx-contact:usesContactChannel contact-channel:postalAddress ;
     conx-contact:usesLocationAssignment ex:private-postal-address-assignment .
 ```
 
@@ -136,9 +136,9 @@ Social profiles are not modeled through separate properties for each platform. I
 ```turtle
 ex:max-linkedin
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:socialProfile ;
-    conx-contact:contactPlatform contact-platform:linkedin ;
-    conx-contact:contactURI <https://www.linkedin.com/in/example> .
+    conx-contact:usesContactChannel contact-channel:socialProfile ;
+    conx-contact:usesContactPlatform contact-platform:linkedin ;
+    conx-contact:hasContactURI <https://www.linkedin.com/in/example> .
 ```
 
 This is more stable than `hasLinkedInProfile`, `hasInstagramProfile`, or `hasTwitterProfile`.
@@ -153,7 +153,7 @@ Example:
 ex:delivery-contact
     a conx-contact:ContactPoint ;
     conx-contact:contactName "Wareneingang Tor 4"@de ;
-    conx-contact:contactPurpose contact-purpose:delivery .
+    conx-contact:hasContactPurpose contact-purpose:delivery .
 ```
 
 This does not assert a personal name.
@@ -168,8 +168,8 @@ For the MVP, the Core SHACL Profile specifies:
 
 - `ContactPoint` and `ContactMethod` may be IRIs or blank nodes, but must be explicitly typed.
 - A `ContactPoint` must have at least one `ContactMethod`.
-- `contactUsage` may occur at most once.
-- A `ContactMethod` must have exactly one `contactChannel`.
+- `hasContactUsage` may occur at most once.
+- A `ContactMethod` must have exactly one `usesContactChannel`.
 - The permitted value form depends on the channel: string, IRI, or `LocationAssignment`.
 - Usage, Purpose, Channel, and Platform are checked against the approved Construct-X reference vocabularies.
 - Email, telephone, mobile telephone, and fax values are checked only as non-empty strings.

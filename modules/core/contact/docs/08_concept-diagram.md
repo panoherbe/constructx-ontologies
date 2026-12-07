@@ -1,8 +1,8 @@
 # Concept Diagram of the Contact Module
 
 **Status:** Implemented Documentation View  
-**Version:** 0.2.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.0\
+**As of:** 7 December 2026\
 **Scope:** `core/contact`
 
 ## 1. Core Model
@@ -12,8 +12,8 @@ flowchart LR
     Holder["Entity holding contact information"] -->|hasContactPoint| Point[ContactPoint]
     Point -->|hasContactMethod| Email[Email method]
     Point -->|hasContactMethod| Phone[Telephone method]
-    Point -->|contactUsage| Usage[Business]
-    Point -->|contactPurpose| Purpose[Billing]
+    Point -->|hasContactUsage| Usage[Business]
+    Point -->|hasContactPurpose| Purpose[Billing]
 ```
 
 ## 2. Illustrative Example

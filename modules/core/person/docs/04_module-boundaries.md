@@ -102,13 +102,13 @@ ex:person-123
 
 ex:private-contact-point
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:private ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:private-email .
 
 ex:private-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "person@example.org" .
 ```
 

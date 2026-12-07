@@ -1,13 +1,13 @@
 # Term Catalog for the Contact Module
 
 **Status:** Implemented  
-**Version:** 0.2.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.0\
+**As of:** 7 December 2026\
 **Scope:** `core/contact`
 
 ## 1. Purpose
 
-This catalog describes the local terms of Contact T-Box 0.2.0 and the associated reference vocabularies. The SHACL cardinalities refer to the core profile, rather than strict OWL restrictions.
+This catalog describes the local terms of Contact T-Box 0.3.0 and the associated reference vocabularies. The SHACL cardinalities refer to the core profile, rather than strict OWL restrictions.
 
 ## 2. Namespaces
 
@@ -15,7 +15,7 @@ This catalog describes the local terms of Contact T-Box 0.2.0 and the associated
 
 ```text
 Ontology IRI: https://w3id.org/constructx/contact
-Version IRI:  https://w3id.org/constructx/contact/0.2.0
+Version IRI:  https://w3id.org/constructx/contact/0.3.0
 Namespace:    https://w3id.org/constructx/contact#
 Prefix:       conx-contact
 ```
@@ -73,8 +73,8 @@ Example:
 ```turtle
 ex:private-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:private ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:private-email,
                                   ex:private-mobile .
 ```
@@ -94,7 +94,7 @@ Example:
 ```turtle
 ex:private-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "max@example.org" .
 ```
 
@@ -166,7 +166,7 @@ ex:private-email
 | Range | `conx-contact:ContactMethod` |
 | Cardinality | Core Shape `1..n` |
 
-### 4.4 `conx-contact:contactChannel`
+### 4.4 `conx-contact:usesContactChannel`
 
 | Item | Specification |
 | --- | --- |
@@ -175,7 +175,7 @@ ex:private-email
 | Range | `conx-contact:ContactChannel` |
 | Cardinality | Core Shape: exactly `1` |
 
-### 4.5 `conx-contact:contactUsage`
+### 4.5 `conx-contact:hasContactUsage`
 
 | Item | Specification |
 | --- | --- |
@@ -184,7 +184,7 @@ ex:private-email
 | Range | `conx-contact:ContactUsage` |
 | Cardinality | Core Shape `0..1` |
 
-### 4.6 `conx-contact:contactPurpose`
+### 4.6 `conx-contact:hasContactPurpose`
 
 | Item | Specification |
 | --- | --- |
@@ -193,7 +193,7 @@ ex:private-email
 | Range | `conx-contact:ContactPurpose` |
 | Cardinality | `0..n` |
 
-### 4.7 `conx-contact:contactPlatform`
+### 4.7 `conx-contact:usesContactPlatform`
 
 | Item | Specification |
 | --- | --- |
@@ -222,7 +222,7 @@ ex:private-email
 | Range | `xsd:string`; for email, telephone, mobile telephone, and fax, the core profile checks only that the value is non-empty |
 | Examples | Email address, telephone number, messenger handle |
 
-### 5.2 `conx-contact:contactURI`
+### 5.2 `conx-contact:hasContactURI`
 
 | Item | Specification |
 | --- | --- |
@@ -340,19 +340,19 @@ ex:person-123
 
 ex:person-123-private-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:private ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:person-123-private-email,
                                   ex:person-123-private-mobile .
 
 ex:person-123-private-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "max@example.org" .
 
 ex:person-123-private-mobile
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:mobilePhone ;
+    conx-contact:usesContactChannel contact-channel:mobilePhone ;
     conx-contact:contactValue "+49 171 1234567" .
 ```
 

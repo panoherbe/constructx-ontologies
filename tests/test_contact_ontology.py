@@ -25,11 +25,11 @@ EXPECTED_OBJECT_PROPERTIES = {
     CONX_CONTACT.hasContactPoint,
     CONX_CONTACT.isContactPointFor,
     CONX_CONTACT.hasContactMethod,
-    CONX_CONTACT.contactChannel,
-    CONX_CONTACT.contactUsage,
-    CONX_CONTACT.contactPurpose,
-    CONX_CONTACT.contactPlatform,
-    CONX_CONTACT.contactURI,
+    CONX_CONTACT.usesContactChannel,
+    CONX_CONTACT.hasContactUsage,
+    CONX_CONTACT.hasContactPurpose,
+    CONX_CONTACT.usesContactPlatform,
+    CONX_CONTACT.hasContactURI,
     CONX_CONTACT.usesLocationAssignment,
 }
 EXPECTED_DATATYPE_PROPERTIES = {
@@ -101,16 +101,16 @@ def test_contact_object_property_contracts_are_explicit() -> None:
 
     assert (CONX_CONTACT.hasContactMethod, RDFS.domain, CONX_CONTACT.ContactPoint) in graph
     assert (CONX_CONTACT.hasContactMethod, RDFS.range, CONX_CONTACT.ContactMethod) in graph
-    assert (CONX_CONTACT.contactChannel, RDFS.range, CONX_CONTACT.ContactChannel) in graph
-    assert (CONX_CONTACT.contactUsage, RDFS.range, CONX_CONTACT.ContactUsage) in graph
-    assert (CONX_CONTACT.contactPurpose, RDFS.range, CONX_CONTACT.ContactPurpose) in graph
-    assert (CONX_CONTACT.contactPlatform, RDFS.range, CONX_CONTACT.ContactPlatform) in graph
+    assert (CONX_CONTACT.usesContactChannel, RDFS.range, CONX_CONTACT.ContactChannel) in graph
+    assert (CONX_CONTACT.hasContactUsage, RDFS.range, CONX_CONTACT.ContactUsage) in graph
+    assert (CONX_CONTACT.hasContactPurpose, RDFS.range, CONX_CONTACT.ContactPurpose) in graph
+    assert (CONX_CONTACT.usesContactPlatform, RDFS.range, CONX_CONTACT.ContactPlatform) in graph
     assert (
         CONX_CONTACT.usesLocationAssignment,
         RDFS.range,
         CONX_ADDR.LocationAssignment,
     ) in graph
-    assert (CONX_CONTACT.contactURI, RDF.type, OWL.ObjectProperty) in graph
+    assert (CONX_CONTACT.hasContactURI, RDF.type, OWL.ObjectProperty) in graph
 
 
 def test_contact_literal_properties_have_the_approved_ranges() -> None:
@@ -134,18 +134,18 @@ def test_contact_module_metadata_registers_core_shapes_and_dependencies() -> Non
 
     assert metadata["id"] == "contact"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.2.0"
+    assert metadata["version"] == "0.3.0"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.3.0"
     assert metadata["namespace"] == str(CONX_CONTACT)
     assert metadata["artifacts"]["ontology"] == "ontology/conx-contact.ttl"
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-contact-core.shacl.ttl"
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/contact/core",
-        "version_iri": "https://w3id.org/constructx/shapes/contact/core/0.3.0",
+        "version_iri": "https://w3id.org/constructx/shapes/contact/core/0.4.0",
         "namespace": "https://w3id.org/constructx/shapes/contact/core#",
-        "version": "0.3.0",
+        "version": "0.4.0",
         "artifact": "shapes/conx-contact-core.shacl.ttl",
     }
 

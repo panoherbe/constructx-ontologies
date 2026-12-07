@@ -70,10 +70,10 @@ def test_contact_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://w3id.org/constructx/shapes/contact/core/0.3.0")
+        URIRef("https://w3id.org/constructx/shapes/contact/core/0.4.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
-        Literal("0.3.0")
+        Literal("0.4.0")
     ]
 
 
@@ -84,8 +84,8 @@ def test_contact_shape_targets_contact_terms() -> None:
     method_targets = set(graph.objects(CONX_CONTACT_SH.ContactMethodShape, SH.targetSubjectsOf))
 
     assert CONX_CONTACT.hasContactMethod in point_targets
-    assert CONX_CONTACT.contactUsage in point_targets
-    assert CONX_CONTACT.contactPlatform in method_targets
+    assert CONX_CONTACT.hasContactUsage in point_targets
+    assert CONX_CONTACT.usesContactPlatform in method_targets
     assert CONX_CONTACT.usesLocationAssignment in method_targets
 
 

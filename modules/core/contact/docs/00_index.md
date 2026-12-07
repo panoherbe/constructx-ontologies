@@ -1,8 +1,8 @@
 # Contact Core Module Documentation
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.2.0  
-**As of:** 1 December 2026\
+**Version:** 0.3.0\
+**As of:** 7 December 2026\
 **Scope:** `core/contact`
 
 ## 1. Overview

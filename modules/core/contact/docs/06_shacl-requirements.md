@@ -1,8 +1,8 @@
 # Domain-Specific SHACL Requirements for the Contact Module
 
 **Status:** Implemented  
-**Version:** 0.3.0  
-**As of:** 26 November 2026  
+**Version:** 0.4.0\
+**As of:** 7 December 2026\
 **Scope:** Contact Core Shapes
 
 ## 1. Purpose
@@ -14,10 +14,10 @@ This document specifies the data quality requirements for the Contact module. It
 ```text
 Shape graph: modules/core/contact/shapes/conx-contact-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/contact/core
-Version IRI: https://w3id.org/constructx/shapes/contact/core/0.3.0
+Version IRI: https://w3id.org/constructx/shapes/contact/core/0.4.0
 Namespace:   https://w3id.org/constructx/shapes/contact/core#
 Prefix:      conx-contact-sh
-Version:     0.3.0
+Version:     0.4.0
 ```
 
 ## 3. Validation Principles
@@ -32,7 +32,7 @@ Version:     0.3.0
 
 ### 3.2 Severity Levels
 
-All core violations use `sh:Violation`. Recommendations such as specifying `contactPlatform` for social profiles or `availableLanguage` for support contacts produce no warning in the core.
+All core violations use `sh:Violation`. Recommendations such as specifying `usesContactPlatform` for social profiles or `availableLanguage` for support contacts produce no warning in the core.
 
 Application profiles may later add stricter rules using `sh:Warning` or `sh:Info`.
 
@@ -79,10 +79,10 @@ The small sets of initial values can be included as closed `sh:in` lists in the 
 | `conx-contact-sh:ContactCarrierShape` | Node Shape | Subjects of `conx-contact:hasContactPoint` | Checks values of `hasContactPoint` without imposing Agent typing on the subject |
 | `conx-contact-sh:ContactPointShape` | Node Shape | `conx-contact:ContactPoint` and objects of `hasContactPoint` | Checks the contact information block, usage, purpose, and methods |
 | `conx-contact-sh:ContactMethodShape` | Node Shape | `conx-contact:ContactMethod` and objects of `hasContactMethod` | Checks the channel and channel-specific payload |
-| `conx-contact-sh:ContactChannelConceptShape` | Node Shape | Values of `contactChannel` | Checks approved channel values |
-| `conx-contact-sh:ContactUsageConceptShape` | Node Shape | Values of `contactUsage` | Checks approved usage values |
-| `conx-contact-sh:ContactPurposeConceptShape` | Node Shape | Values of `contactPurpose` | Checks approved purpose values |
-| `conx-contact-sh:ContactPlatformConceptShape` | Node Shape | Values of `contactPlatform` | Checks approved platform values |
+| `conx-contact-sh:ContactChannelConceptShape` | Node Shape | Values of `usesContactChannel` | Checks approved channel values |
+| `conx-contact-sh:ContactUsageConceptShape` | Node Shape | Values of `hasContactUsage` | Checks approved usage values |
+| `conx-contact-sh:ContactPurposeConceptShape` | Node Shape | Values of `hasContactPurpose` | Checks approved purpose values |
+| `conx-contact-sh:ContactPlatformConceptShape` | Node Shape | Values of `usesContactPlatform` | Checks approved platform values |
 | `conx-contact-sh:PostalLocationAssignmentReferenceShape` | Node Shape | Values of `usesLocationAssignment` | Checks the reference to `conx-addr:LocationAssignment` |
 
 ## 6. Targets
@@ -102,8 +102,8 @@ Targets:
 - `sh:targetClass conx-contact:ContactPoint`,
 - `sh:targetObjectsOf conx-contact:hasContactPoint`,
 - `sh:targetSubjectsOf conx-contact:hasContactMethod`,
-- `sh:targetSubjectsOf conx-contact:contactUsage`,
-- `sh:targetSubjectsOf conx-contact:contactPurpose`,
+- `sh:targetSubjectsOf conx-contact:hasContactUsage`,
+- `sh:targetSubjectsOf conx-contact:hasContactPurpose`,
 - `sh:targetSubjectsOf conx-contact:contactName`,
 - `sh:targetSubjectsOf conx-contact:departmentName`,
 - `sh:targetSubjectsOf conx-contact:functionTitle`,
@@ -119,11 +119,11 @@ Targets:
 
 - `sh:targetClass conx-contact:ContactMethod`,
 - `sh:targetObjectsOf conx-contact:hasContactMethod`,
-- `sh:targetSubjectsOf conx-contact:contactChannel`,
+- `sh:targetSubjectsOf conx-contact:usesContactChannel`,
 - `sh:targetSubjectsOf conx-contact:contactValue`,
-- `sh:targetSubjectsOf conx-contact:contactURI`,
+- `sh:targetSubjectsOf conx-contact:hasContactURI`,
 - `sh:targetSubjectsOf conx-contact:usesLocationAssignment`,
-- `sh:targetSubjectsOf conx-contact:contactPlatform`.
+- `sh:targetSubjectsOf conx-contact:usesContactPlatform`.
 
 Resources carrying channel values must therefore be explicitly typed as `conx-contact:ContactMethod`.
 
@@ -144,8 +144,8 @@ Contact points and contact methods may be modeled as blank nodes in the core. IR
 | ID | Property | Minimum | Maximum | Value Requirement |
 | --- | --- | ---: | ---: | --- |
 | `CON-CP-010` | `hasContactMethod` | 1 | Unbounded | Blank node or IRI, explicitly typed as `conx-contact:ContactMethod` |
-| `CON-CP-020` | `contactUsage` | 0 | 1 | IRI from `contact-usage` |
-| `CON-CP-021` | `contactPurpose` | 0 | Unbounded | IRI from `contact-purpose` |
+| `CON-CP-020` | `hasContactUsage` | 0 | 1 | IRI from `contact-usage` |
+| `CON-CP-021` | `hasContactPurpose` | 0 | Unbounded | IRI from `contact-purpose` |
 | `CON-CP-030` | `contactName` | 0 | Unbounded | Non-empty `xsd:string` or `rdf:langString` |
 | `CON-CP-031` | `departmentName` | 0 | Unbounded | Non-empty `xsd:string` or `rdf:langString` |
 | `CON-CP-032` | `functionTitle` | 0 | Unbounded | Non-empty `xsd:string` or `rdf:langString` |
@@ -153,23 +153,23 @@ Contact points and contact methods may be modeled as blank nodes in the core. IR
 | `CON-CP-034` | `availabilityNote` | 0 | Unbounded | Non-empty `xsd:string` or `rdf:langString` |
 | `CON-CP-040` | `isContactPointFor` | 0 | Unbounded | Blank node or IRI; maintaining the inverse is not mandatory |
 
-`contactUsage` describes the usage context. `contactPurpose` describes the domain-specific function. They must not be combined into an ambiguous `contactType` property.
+`hasContactUsage` describes the usage context. `hasContactPurpose` describes the domain-specific function. They must not be combined into an ambiguous `contactType` property.
 
 ## 9. Property Constraints for `ContactMethod`
 
 | ID | Property | Minimum | Maximum | Value Requirement |
 | --- | --- | --- | --- | --- |
-| `CON-CM-010` | `contactChannel` | 1 | 1 | IRI from `contact-channel` |
+| `CON-CM-010` | `usesContactChannel` | 1 | 1 | IRI from `contact-channel` |
 | `CON-CM-020` | Payload | 1 | 1 | Exactly one permitted value form according to the channel |
 | `CON-CM-030` | `contactValue` | Channel-dependent | Channel-dependent | Non-empty `xsd:string` |
-| `CON-CM-031` | `contactURI` | Channel-dependent | Channel-dependent | IRI |
+| `CON-CM-031` | `hasContactURI` | Channel-dependent | Channel-dependent | IRI |
 | `CON-CM-032` | `usesLocationAssignment` | Channel-dependent | Channel-dependent | IRI or blank node of type `conx-addr:LocationAssignment` |
-| `CON-CM-033` | `contactPlatform` | 0 | 1 | IRI from `contact-platform` |
+| `CON-CM-033` | `usesContactPlatform` | 0 | 1 | IRI from `contact-platform` |
 
 Here, payload means the specific contact value. Exactly one payload type is permitted per method:
 
 - `contactValue`,
-- `contactURI`,
+- `hasContactURI`,
 - `usesLocationAssignment`.
 
 A method must not simultaneously carry a telephone number, a URL, and a location assignment.
@@ -178,14 +178,14 @@ A method must not simultaneously carry a telephone number, a URL, and a location
 
 | Channel | Required Payload | Not Permitted in the Core | Note |
 | --- | --- | --- | --- |
-| `contact-channel:email` | Exactly one `contactValue` as a non-empty string | `contactURI`, `usesLocationAssignment` | Strict email syntax reserved for a later profile |
-| `contact-channel:phone` | Exactly one `contactValue` as a non-empty string | `contactURI`, `usesLocationAssignment` | Do not enforce international formatting in the core |
-| `contact-channel:mobilePhone` | Exactly one `contactValue` as a non-empty string | `contactURI`, `usesLocationAssignment` | Dedicated mobile telephone channel |
-| `contact-channel:fax` | Exactly one `contactValue` as a non-empty string | `contactURI`, `usesLocationAssignment` | UBL `Telefax`, Schema.org `faxNumber` |
-| `contact-channel:website` | Exactly one `contactURI` | `contactValue`, `usesLocationAssignment` | IRI rather than a free-text string |
-| `contact-channel:socialProfile` | Exactly one `contactURI` | `contactValue`, `usesLocationAssignment` | Optional platform value from `contact-platform` |
-| `contact-channel:messenger` | Exactly one `contactValue` or exactly one `contactURI` | `usesLocationAssignment` | Handle or URI depending on the platform |
-| `contact-channel:postalAddress` | Exactly one `usesLocationAssignment` | `contactValue`, `contactURI` | References `conx-addr:LocationAssignment` |
+| `contact-channel:email` | Exactly one `contactValue` as a non-empty string | `hasContactURI`, `usesLocationAssignment` | Strict email syntax reserved for a later profile |
+| `contact-channel:phone` | Exactly one `contactValue` as a non-empty string | `hasContactURI`, `usesLocationAssignment` | Do not enforce international formatting in the core |
+| `contact-channel:mobilePhone` | Exactly one `contactValue` as a non-empty string | `hasContactURI`, `usesLocationAssignment` | Dedicated mobile telephone channel |
+| `contact-channel:fax` | Exactly one `contactValue` as a non-empty string | `hasContactURI`, `usesLocationAssignment` | UBL `Telefax`, Schema.org `faxNumber` |
+| `contact-channel:website` | Exactly one `hasContactURI` | `contactValue`, `usesLocationAssignment` | IRI rather than a free-text string |
+| `contact-channel:socialProfile` | Exactly one `hasContactURI` | `contactValue`, `usesLocationAssignment` | Optional platform value from `contact-platform` |
+| `contact-channel:messenger` | Exactly one `contactValue` or exactly one `hasContactURI` | `usesLocationAssignment` | Handle or URI depending on the platform |
+| `contact-channel:postalAddress` | Exactly one `usesLocationAssignment` | `contactValue`, `hasContactURI` | References `conx-addr:LocationAssignment` |
 
 Syntax validation for email and telephone numbers deliberately remains pragmatic. An overly strict regular expression in the core would reject legitimate international or source-specific values. Stricter profiles may require E.164, `mailto:`, or organization-specific rules.
 
@@ -278,8 +278,8 @@ The Address Core Shape checks the internal address structure, `hasAssignedAddres
 | `CON-CP-001` | Ein ContactPoint muss eine Ressource sein und darf kein Literal sein. | A ContactPoint must be a resource and must not be a literal. |
 | `CON-CP-002` | Eine als Kontaktpunkt verwendete Ressource muss explizit als conx-contact:ContactPoint typisiert sein. | A resource used as contact point must be explicitly typed as conx-contact:ContactPoint. |
 | `CON-CP-010` | Ein ContactPoint muss mindestens eine ContactMethod besitzen. | A ContactPoint must have at least one ContactMethod. |
-| `CON-CP-020` | contactUsage darf höchstens einmal vorkommen und muss auf einen freigegebenen Usage-Wert verweisen. | contactUsage may occur at most once and must reference an approved usage value. |
-| `CON-CP-021` | Jeder contactPurpose-Wert muss auf einen freigegebenen Purpose-Wert verweisen. | Every contactPurpose value must reference an approved purpose value. |
+| `CON-CP-020` | hasContactUsage darf höchstens einmal vorkommen und muss auf einen freigegebenen Usage-Wert verweisen. | hasContactUsage may occur at most once and must reference an approved usage value. |
+| `CON-CP-021` | Jeder hasContactPurpose-Wert muss auf einen freigegebenen Purpose-Wert verweisen. | Every hasContactPurpose value must reference an approved purpose value. |
 | `CON-CP-030` | contactName muss ein nicht leerer String oder sprachmarkierter String sein. | contactName must be a non-empty string or language-tagged string. |
 | `CON-CP-031` | departmentName muss ein nicht leerer String oder sprachmarkierter String sein. | departmentName must be a non-empty string or language-tagged string. |
 | `CON-CP-032` | functionTitle muss ein nicht leerer String oder sprachmarkierter String sein. | functionTitle must be a non-empty string or language-tagged string. |
@@ -296,9 +296,9 @@ The Address Core Shape checks the internal address structure, `hasAssignedAddres
 | `CON-CM-010` | Eine ContactMethod muss genau einen freigegebenen Kontaktkanal besitzen. | A ContactMethod must have exactly one approved contact channel. |
 | `CON-CM-020` | Eine ContactMethod muss genau einen zum Kanal passenden Payload besitzen. | A ContactMethod must have exactly one payload matching its channel. |
 | `CON-CM-030` | contactValue muss als nicht leerer String angegeben werden, wenn der Kanal einen Literalwert verlangt. | contactValue must be provided as a non-empty string when the channel requires a literal value. |
-| `CON-CM-031` | contactURI muss eine IRI sein, wenn der Kanal eine URI verlangt. | contactURI must be an IRI when the channel requires a URI. |
+| `CON-CM-031` | hasContactURI muss eine IRI sein, wenn der Kanal eine URI verlangt. | hasContactURI must be an IRI when the channel requires a URI. |
 | `CON-CM-032` | Eine postalische Kontaktmethode muss genau eine conx-addr:LocationAssignment referenzieren. | A postal contact method must reference exactly one conx-addr:LocationAssignment. |
-| `CON-CM-033` | contactPlatform darf höchstens einmal vorkommen und muss auf eine freigegebene Plattform verweisen. | contactPlatform may occur at most once and must reference an approved platform. |
+| `CON-CM-033` | usesContactPlatform darf höchstens einmal vorkommen und muss auf eine freigegebene Plattform verweisen. | usesContactPlatform may occur at most once and must reference an approved platform. |
 
 ## 14. Valid Scenarios
 
@@ -310,19 +310,19 @@ ex:person-1
 
 ex:person-1-private-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:private ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:person-1-private-email,
                                   ex:person-1-private-mobile .
 
 ex:person-1-private-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "max@example.org" .
 
 ex:person-1-private-mobile
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:mobilePhone ;
+    conx-contact:usesContactChannel contact-channel:mobilePhone ;
     conx-contact:contactValue "+49 171 1234567" .
 ```
 
@@ -336,20 +336,20 @@ ex:company-1
 
 ex:company-1-delivery-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:business ;
-    conx-contact:contactPurpose contact-purpose:delivery ;
+    conx-contact:hasContactUsage contact-usage:business ;
+    conx-contact:hasContactPurpose contact-purpose:delivery ;
     conx-contact:contactName "Wareneingang Tor 4"@de ;
     conx-contact:hasContactMethod ex:company-1-delivery-email,
                                   ex:company-1-delivery-postal .
 
 ex:company-1-delivery-email
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
+    conx-contact:usesContactChannel contact-channel:email ;
     conx-contact:contactValue "wareneingang@example.org" .
 
 ex:company-1-delivery-postal
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:postalAddress ;
+    conx-contact:usesContactChannel contact-channel:postalAddress ;
     conx-contact:usesLocationAssignment ex:company-1-delivery-address-assignment .
 
 ex:company-1-delivery-address-assignment
@@ -371,14 +371,14 @@ ex:agent-1
 
 ex:agent-1-official-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:official ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:official ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:agent-1-website .
 
 ex:agent-1-website
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:website ;
-    conx-contact:contactURI <https://example.org/contact> .
+    conx-contact:usesContactChannel contact-channel:website ;
+    conx-contact:hasContactURI <https://example.org/contact> .
 ```
 
 Expected result: valid.
@@ -391,15 +391,15 @@ ex:person-2
 
 ex:person-2-business-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:business ;
-    conx-contact:contactPurpose contact-purpose:general ;
+    conx-contact:hasContactUsage contact-usage:business ;
+    conx-contact:hasContactPurpose contact-purpose:general ;
     conx-contact:hasContactMethod ex:person-2-linkedin .
 
 ex:person-2-linkedin
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:socialProfile ;
-    conx-contact:contactPlatform contact-platform:linkedin ;
-    conx-contact:contactURI <https://www.linkedin.com/in/example> .
+    conx-contact:usesContactChannel contact-channel:socialProfile ;
+    conx-contact:usesContactPlatform contact-platform:linkedin ;
+    conx-contact:hasContactURI <https://www.linkedin.com/in/example> .
 ```
 
 Expected result: valid.
@@ -409,12 +409,12 @@ Expected result: valid.
 ```turtle
 ex:support-contact
     a conx-contact:ContactPoint ;
-    conx-contact:contactPurpose contact-purpose:support ;
+    conx-contact:hasContactPurpose contact-purpose:support ;
     conx-contact:hasContactMethod ex:support-chat .
 
 ex:support-chat
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:messenger ;
+    conx-contact:usesContactChannel contact-channel:messenger ;
     conx-contact:contactValue "@support-desk" .
 ```
 
@@ -436,7 +436,7 @@ Expected violation: `CON-CAR-001`.
 ```turtle
 ex:contact-1
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private .
+    conx-contact:hasContactUsage contact-usage:private .
 ```
 
 Expected violation: `CON-CP-010`.
@@ -456,7 +456,7 @@ Expected violation: `CON-CM-010`.
 ```turtle
 ex:method-2
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email,
+    conx-contact:usesContactChannel contact-channel:email,
                                 contact-channel:phone ;
     conx-contact:contactValue "max@example.org" .
 ```
@@ -468,7 +468,7 @@ Expected violation: `CON-CM-010`.
 ```turtle
 ex:method-3
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel ex:unsupported-channel ;
+    conx-contact:usesContactChannel ex:unsupported-channel ;
     conx-contact:contactValue "max@example.org" .
 ```
 
@@ -479,7 +479,7 @@ Expected violation: `CON-CM-010`.
 ```turtle
 ex:method-4
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:website ;
+    conx-contact:usesContactChannel contact-channel:website ;
     conx-contact:contactValue "https://example.org/contact" .
 ```
 
@@ -490,8 +490,8 @@ Expected violation: `CON-CM-020` or `CON-CM-031`.
 ```turtle
 ex:method-5
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:email ;
-    conx-contact:contactURI <mailto:max@example.org> .
+    conx-contact:usesContactChannel contact-channel:email ;
+    conx-contact:hasContactURI <mailto:max@example.org> .
 ```
 
 Expected violation: `CON-CM-020` or `CON-CM-030`.
@@ -501,7 +501,7 @@ Expected violation: `CON-CM-020` or `CON-CM-030`.
 ```turtle
 ex:method-6
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:postalAddress ;
+    conx-contact:usesContactChannel contact-channel:postalAddress ;
     conx-contact:usesAddress ex:address-1 .
 ```
 
@@ -512,7 +512,7 @@ Expected violation: `CON-CM-020` or `CON-CM-032`. The property `usesAddress` is 
 ```turtle
 ex:method-7
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:postalAddress ;
+    conx-contact:usesContactChannel contact-channel:postalAddress ;
     conx-contact:contactValue "Musterstrasse 1, 12345 Berlin" .
 ```
 
@@ -523,7 +523,7 @@ Expected violation: `CON-CM-020` or `CON-CM-032`.
 ```turtle
 ex:contact-2
     a conx-contact:ContactPoint ;
-    conx-contact:contactUsage contact-usage:private,
+    conx-contact:hasContactUsage contact-usage:private,
                               contact-usage:business ;
     conx-contact:hasContactMethod ex:method-8 .
 ```
@@ -535,7 +535,7 @@ Expected violation: `CON-CP-020`.
 ```turtle
 ex:contact-3
     a conx-contact:ContactPoint ;
-    conx-contact:contactPurpose ex:dispatch ;
+    conx-contact:hasContactPurpose ex:dispatch ;
     conx-contact:hasContactMethod ex:method-9 .
 ```
 
@@ -557,10 +557,10 @@ Expected violation: `CON-CP-030`.
 ```turtle
 ex:method-11
     a conx-contact:ContactMethod ;
-    conx-contact:contactChannel contact-channel:socialProfile ;
-    conx-contact:contactPlatform contact-platform:linkedin,
+    conx-contact:usesContactChannel contact-channel:socialProfile ;
+    conx-contact:usesContactPlatform contact-platform:linkedin,
                                  contact-platform:instagram ;
-    conx-contact:contactURI <https://example.org/profile> .
+    conx-contact:hasContactURI <https://example.org/profile> .
 ```
 
 Expected violation: `CON-CM-033`.
