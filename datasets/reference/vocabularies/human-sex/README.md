@@ -26,6 +26,6 @@ Prefix:         human-sex
 | `female` | `2` | Weiblich | Female |
 | `notApplicable` | `9` | Nicht anwendbar | Not applicable |
 
-The absence of a `sex` statement is not equivalent to `notKnown`. `notApplicable` is not a gender category.
+The absence of a `hasSexClassification` statement is not equivalent to `notKnown`. `notApplicable` is not a gender category.
 
 Source: [ISO/IEC 5218:2022](https://www.iso.org/standard/81682.html).

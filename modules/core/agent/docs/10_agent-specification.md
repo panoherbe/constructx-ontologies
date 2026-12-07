@@ -71,7 +71,7 @@ Initially, the Agent core contains no properties of its own. This keeps it stabl
 ## 6. Explicitly Outside the Agent Core
 
 - Names and dates of birth,
-- `sex`, `gender`, and citizenship,
+- `hasSexClassification`, `hasGenderClassification`, and citizenship,
 - organization names and organizational structure,
 - contact point values and contact roles,
 - addresses and address roles,

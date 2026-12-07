@@ -1,15 +1,15 @@
 # Module Boundaries of the Person Ontology
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/person`
 
 ## 1. Objective
 
 This document assigns classes and relationships to the responsible Construct-X modules. It prevents the Person ontology from becoming an aggregate model for organization, contact, address, project, and digital identity.
 
-The described Core modules are implemented in version `0.1.0`. A cross-module reference still does not imply an automatic OWL import.
+The Person ontology is at version `0.2.0`. Its [module manifest](../module.yaml) lists the versions of the Core modules it references.
 
 ## 2. Guiding Principles
 
@@ -61,7 +61,7 @@ The specific proposal provides no Agent-specific properties and no mandatory sha
 | Module | Owns | Explicitly does not own |
 | --- | --- | --- |
 | `core/agent` | Minimal `Agent` superclass; at most genuinely generic Agent relationships | Person attributes, organizational structure, contact values |
-| `core/person` | `Person`, names, birth details, `sex`, `gender`, citizenship, and evidence links | Memberships, roles, addresses, contact point details, credential and key details |
+| `core/person` | `Person`, names, birth details, `hasSexClassification`, `hasGenderClassification`, citizenship, and evidence links | Memberships, roles, addresses, contact point details, credential and key details |
 | `core/identifier` | Shared ADMS/SKOS contract and `ADMSIdentifierShape` | Domain-specific mandatory identifiers and concrete identification schemes |
 | `core/contact` | `ContactPoint`, `ContactMethod`, contact channel, usage context, contact purpose, email, telephone, and other channels | Person names, organizational structure, postal address components |
 | `core/address` | `Address`, `LocationAssignment`, address roles, and postal structure | Person and Organization themselves |

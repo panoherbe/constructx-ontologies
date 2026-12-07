@@ -1,8 +1,8 @@
 # Scope and Competency Questions of the Person Ontology
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/person`
 
 ## 1. Purpose
@@ -19,7 +19,7 @@ This document defines the domain scope and competency questions. Classes, proper
 | Referencing | Each Person is referenced by an IRI controlled by the respective data holder |
 | Names | `fullName` and `givenName` are mandatory; `familyName`, `additionalName`, and `birthName` are optional in the core |
 | Birth | Complete birth date as `xsd:date`; birthplace as a simple text value |
-| Sex and gender | `sex` and `gender` as two separate optional entries; `sex` according to ISO/IEC 5218:2022 and four initial Gender values |
+| Sex and gender | `hasSexClassification` and `hasGenderClassification` as two separate optional entries; `hasSexClassification` according to ISO/IEC 5218:2022 and four initial Gender values |
 | Citizenship | Links to existing ISO 3166-1 country resources; multiple values are possible |
 | Identifiers | Generic structured identifiers according to the Construct-X ADMS profile |
 | Identity evidence | Generic links to externally modeled documents, credentials, or verification methods |
@@ -30,7 +30,7 @@ This document defines the domain scope and competency questions. Classes, proper
 
 ## 3. Domain Target Model
 
-`Person` is a subclass of `Agent` and contains names, birth details, `sex`/`gender`, citizenships, identifiers, and references to external identity evidence.
+`Person` is a subclass of `Agent` and contains names, birth details, `hasSexClassification`/`hasGenderClassification`, citizenships, identifiers, and references to external identity evidence.
 
 | Starting resource | Domain connection | Target | Responsible module |
 | --- | --- | --- | --- |
@@ -67,14 +67,14 @@ The MVP includes:
 
 `familyName` remains optional so that persons without family names are not excluded from the model. `additionalName` is preferred over the culturally narrower term `middleName`, but can be mapped to `schema:additionalName` and UBL `MiddleName`. General tracking of arbitrary name changes is outside the MVP. The birth name covers only the explicitly requested initial case.
 
-### CQ-03: How Are `sex` and `gender` Distinguished?
+### CQ-03: How Are `hasSexClassification` and `hasGenderClassification` Distinguished?
 
 Both entries are optional and are not treated as synonyms:
 
-- `sex` describes biological sex or a sex classification recorded in official contexts.
-- `gender` describes gender identity, expression, or a social or legal classification in the applicable context.
+- `hasSexClassification` describes biological sex or a sex classification recorded in official contexts.
+- `hasGenderClassification` describes gender identity, expression, or a social or legal classification in the applicable context.
 
-Both entries reference controlled concepts. A separately versioned reference vocabulary based on [ISO/IEC 5218:2022](https://www.iso.org/standard/81682.html) is used for `sex`:
+Both entries reference controlled concepts. A separately versioned reference vocabulary based on [ISO/IEC 5218:2022](https://www.iso.org/standard/81682.html) is used for `hasSexClassification`:
 
 | Code | Meaning | Modeling note |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ Both entries reference controlled concepts. A separately versioned reference voc
 
 Complete absence of the property means “no statement present” and is not equivalent to code `0`. ISO/IEC 5218 explicitly describes human sex for information interchange, rather than gender identities.
 
-A separate Construct-X reference vocabulary with four initial values is used for `gender`:
+A separate Construct-X reference vocabulary with four initial values is used for `hasGenderClassification`:
 
 - `gender:man` for Man,
 - `gender:woman` for Woman,
@@ -104,7 +104,7 @@ Birthplace is intentionally modeled as a simple text value. A link to a place re
 
 A Person can be linked to zero, one, or multiple country resources from the existing Construct-X country vocabulary. This vocabulary is based on ISO 3166-1.
 
-NUTS-2 and ISO 3166-2 are unsuitable for this purpose: they classify regions or administrative subdivisions rather than citizenships. Statelessness is not modeled separately in the MVP. The absence of `citizenship` therefore remains merely the absence of a statement and must not automatically be interpreted as statelessness.
+NUTS-2 and ISO 3166-2 are unsuitable for this purpose: they classify regions or administrative subdivisions rather than citizenships. Statelessness is not modeled separately in the MVP. The absence of `isCitizenOf` therefore remains merely the absence of a statement and must not automatically be interpreted as statelessness.
 
 ### CQ-06: How Are Identifiers and Their Issuers Described?
 
@@ -158,9 +158,9 @@ The implemented Core profile checks:
 
 - that `fullName` and `givenName` each occur at least once,
 - that birth dates are complete `xsd:date` values,
-- that `sex` and `gender` each have at most one value,
-- that `sex` uses only values from the approved ISO/IEC 5218 vocabulary,
-- that `gender` uses only one of the four approved initial values,
+- that `hasSexClassification` and `hasGenderClassification` each have at most one value,
+- that `hasSexClassification` uses only values from the approved ISO/IEC 5218 vocabulary,
+- that `hasGenderClassification` uses only one of the four approved initial values,
 - whether citizenship values come exclusively from the approved country vocabulary,
 - the minimum information required for an identifier and an identity evidence reference.
 

@@ -1,8 +1,8 @@
 # Source Analysis for the Person Ontology
 
 **Status:** Consolidated analytical baseline  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Research cutoff date:** 20 August 2026  
 **Scope:** `core/person`
 
@@ -18,7 +18,7 @@ This analysis evaluates existing person, contact, organization, and identity mod
 - contact, address, organization, and project relationships,
 - risks arising from overly broad domains, unclear ranges, or sensitive identifiers.
 
-The analysis served as the basis for the local IRIs, references, and axioms of T-Box 0.1.0 and the Person Core Shapes.
+The analysis served as the basis for the local IRIs, references, and axioms of T-Box 0.2.0 and the Person Core Shapes.
 
 ## 2. Key Findings
 
@@ -41,8 +41,8 @@ The [SEMIC Core Person Vocabulary 2.1.2](https://semiceu.github.io/Core-Person-V
 | [ADMS](https://semiceu.github.io/ADMS/releases/2.00/) | 2.0 | Structured identifiers | Reuse according to the Construct-X architecture |
 | [W3C Controlled Identifiers](https://www.w3.org/TR/cid/) | W3C Recommendation | Keys and verification methods | Basis for an external identity model |
 | [W3C Verifiable Credentials Data Model](https://www.w3.org/TR/vc-data-model-2.1/) | 2.1 | Issuer, subject, evidence, status, and validity | Basis for external evidence |
-| [ISO/IEC 5218](https://www.iso.org/standard/81682.html) | 2022, Edition 2 | Language-independent codes for human sex in information interchange | Normative basis for the `sex` vocabulary |
-| [EU Authority Table Human Sex](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http%3A%2F%2Fpublications.europa.eu%2Fresource%2Fdataset%2Fhuman-sex) | Displayed version 20241211-0 | Existing controlled values for `sex` | Alignment and reuse candidate |
+| [ISO/IEC 5218](https://www.iso.org/standard/81682.html) | 2022, Edition 2 | Language-independent codes for human sex in information interchange | Normative basis for the `human-sex` vocabulary |
+| [EU Authority Table Human Sex](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http%3A%2F%2Fpublications.europa.eu%2Fresource%2Fdataset%2Fhuman-sex) | Displayed version 20241211-0 | Existing controlled values for `hasSexClassification` | Alignment and reuse candidate |
 | [ISO 3166](https://www.iso.org/iso-3166-country-codes.html) and [EU Country Authority Table](https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/country) | Continuously maintained | Country references | Reuse through the existing Construct-X vocabulary |
 | [Data Privacy Vocabulary](https://www.w3.org/community/reports/dpvcg/CG-FINAL-dpv-20240801/) | 2.0 Final Community Group Report | Data protection and processing purposes | Future governance layer, outside the Person T-Box |
 
@@ -119,24 +119,24 @@ The order of multiple given names can be preserved in a single literal value. A 
 
 A textual birthplace value intentionally provides less semantic structure than a place resource but keeps the core small. An additional object relationship can be introduced later without invalidating the MVP value.
 
-## 7. `sex` and `gender`
+## 7. `hasSexClassification` and `hasGenderClassification`
 
 SEMIC explicitly distinguishes the two terms:
 
-- `sex` refers to biological sex characteristics or their official registration.
-- `gender` includes identities, expressions, and social roles and should use controlled values appropriate to the context.
+- SEMIC `sex` refers to biological sex characteristics or their official registration.
+- SEMIC `gender` includes identities, expressions, and social roles and should use controlled values appropriate to the context.
 
 UBL provides `GenderCode` but names different code systems, such as ISO/IEC 5218 or ICAO 9303, depending on the business context. Schema.org permits both `GenderType` and free text for `gender` and does not distinguish a separate `sex` core field. vCard has a combined structured sex/gender entry but does not provide a sufficiently precise target model here.
 
 ### Recommendation
 
-1. Model `sex` and `gender` as separate optional object relationships.
+1. Model `hasSexClassification` and `hasGenderClassification` as separate optional object relationships.
 2. Values should be SKOS concepts or equivalent controlled resources rather than uncontrolled free text.
-3. Use a separately versioned SKOS vocabulary for `sex`, based on ISO/IEC 5218:2022, with codes `0`, `1`, `2`, and `9`.
-4. The absence of `sex` means “no statement.” Code `0`, by contrast, explicitly states “not known.”
+3. Use a separately versioned SKOS vocabulary for `hasSexClassification`, based on ISO/IEC 5218:2022, with codes `0`, `1`, `2`, and `9`.
+4. The absence of `hasSexClassification` means “no statement.” Code `0`, by contrast, explicitly states “not known.”
 5. Code `9` means “not applicable” and must not be interpreted as an umbrella value for other gender identities. In the Person context, its use is meaningful only when justified and faithful to the source.
 6. An alignment with the EU Authority Table `human-sex` remains subject to a later individual assessment; version 0.1.0 initially uses stable Construct-X IRIs.
-7. Use a separately versioned initial Construct-X vocabulary for `gender`, containing `man`, `woman`, `nonBinaryOrDiverse`, and `notDisclosed`.
+7. Use a separately versioned initial Construct-X vocabulary for `hasGenderClassification`, containing `man`, `woman`, `nonBinaryOrDiverse`, and `notDisclosed`.
 8. `nonBinaryOrDiverse` is a provisional broad concept that can later be extended with more precise narrower concepts.
 9. `notDisclosed` denotes explicit non-disclosure rather than a gender identity; an absent property still means that no statement is present.
 10. The EU Authority Table `grammatical-gender` is linguistic and must not be used for persons’ sex or gender data.
@@ -163,7 +163,7 @@ The country resources have alpha-2, alpha-3, and numeric ADMS identifiers. Citiz
 
 The current typing of countries as `conx-addr:Country` can be reused but reveals a module boundary: `Country` is not exclusively an address concept. Moving it to a geographic core module would be architecturally plausible in the future but is not required for the Person MVP.
 
-Statelessness is not modeled separately in the MVP. It must not be inferred solely from the absence of `citizenship`, since unknown or undisclosed data may also be absent.
+Statelessness is not modeled separately in the MVP. It must not be inferred solely from the absence of `isCitizenOf`, since unknown or undisclosed data may also be absent.
 
 ## 9. Identifiers
 
@@ -307,7 +307,7 @@ The complete UBL 2.5 Person component was classified against the confirmed scope
 | `NationalityID` | `0..1` | Deprecated; do not adopt |
 | `NationalID` | `0..n` | Structured identifier |
 | `NationalityCode` | `0..1` | Replace with a country resource rather than a literal code |
-| `GenderCode` | `0..1` | Source input for the separate `sex`/`gender` decision |
+| `GenderCode` | `0..1` | Source input for the separate `hasSexClassification`/`hasGenderClassification` decision |
 | `BirthDate` | `0..1` | `birthDate` |
 | `BirthplaceName` | `0..1` | `birthPlaceName` as a string |
 | `OrganizationDepartment` | `0..1` | Organization module |
@@ -323,7 +323,7 @@ UBL therefore supports almost all required data groups, but not their intended m
 
 ## 15. Implemented Construct-X Target Profile
 
-The following table documents the target profile derived from the analysis and implemented in version `0.1.0`.
+The following table maps the findings to the terms in version `0.2.0`.
 
 | Term | Kind | Proposed range | MVP profile | Source/rationale |
 | --- | --- | --- | --- | --- |
@@ -336,9 +336,9 @@ The following table documents the target profile derived from the analysis and i
 | `birthName` | Datatype property | Language-tagged literal or string | Optional | SEMIC |
 | `birthDate` | Datatype property | Initially `xsd:date` | Optional, at most one value | SEMIC, UBL, Schema.org |
 | `birthPlaceName` | Datatype property | `xsd:string` | Optional, at most one value | UBL and user decision |
-| `sex` | Object property | ISO/IEC 5218 concept | Optional, at most one value | SEMIC and ISO/IEC 5218:2022 |
-| `gender` | Object property | Concept from the Construct-X Gender vocabulary | Optional, at most one value | SEMIC and confirmed initial vocabulary |
-| `citizenship` | Object property | Existing country resource | Optional, multiple values | SEMIC, UBL, ISO 3166-1 |
+| `hasSexClassification` | Object property | ISO/IEC 5218 concept | Optional, at most one value | SEMIC and ISO/IEC 5218:2022 |
+| `hasGenderClassification` | Object property | Concept from the Construct-X Gender vocabulary | Optional, at most one value | SEMIC and confirmed initial vocabulary |
+| `isCitizenOf` | Object property | Existing country resource | Optional, multiple values | SEMIC, UBL, ISO 3166-1 |
 | Person–identifier relationship | Object property | `adms:Identifier` | Optional, multiple values | ADMS and Construct-X profile |
 | `hasIdentityEvidence` | Object property | External evidence resource | Optional, multiple values | UBL, Controlled Identifiers, VC |
 
@@ -358,7 +358,7 @@ The implementation separates the following artifact types:
 ### A-Box or Reference Vocabularies
 
 - specific countries such as `country:DEU`,
-- controlled values for `sex` and `gender`,
+- controlled values for `hasSexClassification` and `hasGenderClassification`,
 - specific identifier schemes,
 - contact and address roles,
 - specific persons, identifiers, and evidence in data holder namespaces.
@@ -389,7 +389,7 @@ The source analysis provides the following sound decisions for the modeling phas
 4. The name core consists of `fullName`, `givenName`, `additionalName`, `familyName`, and `birthName`.
 5. `fullName` and `givenName` are mandatory in the Core SHACL profile.
 6. Birth dates are accepted only as complete `xsd:date` values; birthplace remains a text value.
-7. `sex` and `gender` are modeled separately and optionally; `sex` is based on ISO/IEC 5218:2022, and `gender` initially contains four Construct-X concepts.
+7. Both relationships are optional. `hasSexClassification` draws its values from the ISO/IEC 5218:2022-based Human Sex vocabulary. `hasGenderClassification` draws its values from the four initial concepts in the Gender vocabulary.
 8. Citizenship references ISO 3166-1-based Construct-X country resources; NUTS-2 is excluded.
 9. Identifiers use the existing ADMS profile.
 10. `hasIdentityEvidence` generically links persons to external evidence resources.
@@ -408,7 +408,7 @@ The source analysis provides the following sound decisions for the modeling phas
 - long-term ownership of the `Country` class,
 - precise import, reference, and alignment decisions for each external source.
 
-These issues do not block T-Box 0.1.0. They form a focused decision list for alignments and subsequent modules. The individual local terms are described in the [Term Catalog](05_term-catalog.md), and their implemented validation contracts are described in the [SHACL Requirements Profile](06_shacl-requirements.md).
+These issues do not block T-Box 0.2.0. They form a focused decision list for alignments and subsequent modules. The individual local terms are described in the [Term Catalog](05_term-catalog.md), and their implemented validation contracts are described in the [SHACL Requirements Profile](06_shacl-requirements.md).
 
 ## 20. Illustrative Mapping Example
 

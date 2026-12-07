@@ -1,8 +1,8 @@
 # Term Catalog for the Person MVP
 
 **Status:** Implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/person`
 
 ## 1. Purpose
@@ -17,7 +17,7 @@ The specifications form the domain basis of the implemented T-Box and Core Shape
 
 ```text
 Ontology IRI: https://w3id.org/constructx/person
-Version IRI:  https://w3id.org/constructx/person/0.1.0
+Version IRI:  https://w3id.org/constructx/person/0.2.0
 Namespace:    https://w3id.org/constructx/person#
 Prefix:       conx-person
 ```
@@ -49,7 +49,7 @@ Namespace:      https://www.construct-x.org/vocab/gender#
 Prefix:         gender
 ```
 
-Version `0.1.0` is specified in the module and vocabulary metadata.
+The Person ontology is at `0.2.0`. Both reference vocabularies are at `0.1.0`.
 
 ## 3. Modeling Rules
 
@@ -254,7 +254,7 @@ ex:person-123 conx-person:birthPlaceName "Bochum"@de .
 
 ## 7. Sex and Gender Information
 
-### 7.1 `conx-person:sex`
+### 7.1 `conx-person:hasSexClassification`
 
 | Item | Specification |
 | --- | --- |
@@ -271,10 +271,10 @@ ex:person-123 conx-person:birthPlaceName "Bochum"@de .
 Example:
 
 ```turtle
-ex:person-123 conx-person:sex human-sex:female .
+ex:person-123 conx-person:hasSexClassification human-sex:female .
 ```
 
-### 7.2 `conx-person:gender`
+### 7.2 `conx-person:hasGenderClassification`
 
 | Item | Specification |
 | --- | --- |
@@ -291,7 +291,7 @@ ex:person-123 conx-person:sex human-sex:female .
 Example:
 
 ```turtle
-ex:person-123 conx-person:gender gender:woman .
+ex:person-123 conx-person:hasGenderClassification gender:woman .
 ```
 
 ## 8. `human-sex` Reference Vocabulary
@@ -312,7 +312,7 @@ Implemented RDF pattern:
 - `skos:exactMatch` or `skos:closeMatch` to EU resources only after individual assessment,
 - versioning independent of the Person T-Box.
 
-Code `0` and the absence of `conx-person:sex` have different meanings:
+Code `0` and the absence of `conx-person:hasSexClassification` have different meanings:
 
 | Representation | Meaning |
 | --- | --- |
@@ -339,7 +339,7 @@ Code `0` and the absence of `conx-person:sex` have different meanings:
 
 ## 10. Citizenship
 
-### 10.1 `conx-person:citizenship`
+### 10.1 `conx-person:isCitizenOf`
 
 | Item | Specification |
 | --- | --- |
@@ -357,7 +357,7 @@ Example:
 
 ```turtle
 ex:person-123
-    conx-person:citizenship <https://www.construct-x.org/vocab/country#DEU> .
+    conx-person:isCitizenOf <https://www.construct-x.org/vocab/country#DEU> .
 ```
 
 Statelessness is not modeled in the MVP. It must not be inferred from the absence of the property.
@@ -448,9 +448,9 @@ The following required relationships are not defined in the Person module:
 | `birthName` | 0 | Unbounded | Non-empty literal |
 | `birthDate` | 0 | 1 | Exclusively `xsd:date` |
 | `birthPlaceName` | 0 | 1 | Non-empty literal |
-| `sex` | 0 | 1 | Value from the approved `human-sex` scheme |
-| `gender` | 0 | 1 | Value from the approved Gender scheme |
-| `citizenship` | 0 | Unbounded | Value from the approved country vocabulary |
+| `hasSexClassification` | 0 | 1 | Value from the approved `human-sex` scheme |
+| `hasGenderClassification` | 0 | 1 | Value from the approved Gender scheme |
+| `isCitizenOf` | 0 | Unbounded | Value from the approved country vocabulary |
 | `adms:identifier` | 0 | Unbounded | Each value is an `adms:Identifier` resource with exactly one `skos:notation`; `adms:schemaAgency` is optional |
 | `hasIdentityEvidence` | 0 | Unbounded | IRI; stricter rules in the target module |
 
@@ -473,9 +473,9 @@ ex:person-123 a conx-person:Person ;
     conx-person:familyName "Beispiel" ;
     conx-person:birthDate "1985-04-23"^^xsd:date ;
     conx-person:birthPlaceName "Bochum" ;
-    conx-person:sex human-sex:female ;
-    conx-person:gender gender:woman ;
-    conx-person:citizenship country:DEU ;
+    conx-person:hasSexClassification human-sex:female ;
+    conx-person:hasGenderClassification gender:woman ;
+    conx-person:isCitizenOf country:DEU ;
     conx-person:hasIdentityEvidence ex:credential-789 .
 ```
 

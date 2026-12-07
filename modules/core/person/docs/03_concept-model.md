@@ -1,8 +1,8 @@
 # Conceptual Model of the Person Module
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/person`
 
 ## 1. Purpose
@@ -15,7 +15,7 @@ A Person has names and may have information about birth, citizenship, human sex,
 
 ## 3. Terms
 
-The central term is `Person`. Controlled values for `sex` and `gender` are maintained in separate reference vocabularies.
+The central term is `Person`. Controlled values for `hasSexClassification` and `hasGenderClassification` are maintained in separate reference vocabularies.
 
 ## 4. Relationships
 
@@ -37,6 +37,6 @@ The module describes neither organizations nor the internal structure of credent
 
 ## 7. Decisions
 
-`sex` and `gender` remain separate. Person identifiers use the shared Identifier contract.
+`hasSexClassification` and `hasGenderClassification` remain separate. Person identifiers use the shared Identifier contract.
 
 The detailed diagram is available at [person-concept-model.md](diagrams/person-concept-model.md).

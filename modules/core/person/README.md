@@ -1,8 +1,8 @@
 # Construct-X Person Core Module
 
 **Status:** Draft, domain-reviewed, and implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026
+**Version:** 0.2.0\
+**As of:** 7 December 2026
 
 ## 1. Summary
 
@@ -22,7 +22,7 @@ Person -> ContactPoint
 
 ## 3. Model Scope
 
-The Core contains names, birth information, `sex`, `gender`, nationality,
+The Core contains names, birth information, `hasSexClassification`, `hasGenderClassification`, nationality,
 identifiers, and an open link to identity evidence.
 
 ## 4. Documentation

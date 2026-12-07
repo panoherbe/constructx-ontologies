@@ -27,9 +27,9 @@ EXPECTED_DATATYPE_PROPERTIES = {
     CONX_PERSON.birthPlaceName,
 }
 EXPECTED_OBJECT_PROPERTIES = {
-    CONX_PERSON.sex,
-    CONX_PERSON.gender,
-    CONX_PERSON.citizenship,
+    CONX_PERSON.hasSexClassification,
+    CONX_PERSON.hasGenderClassification,
+    CONX_PERSON.isCitizenOf,
     CONX_PERSON.hasIdentityEvidence,
 }
 LANGUAGE_AWARE_PROPERTIES = EXPECTED_DATATYPE_PROPERTIES - {CONX_PERSON.birthDate}
@@ -86,9 +86,9 @@ def test_person_object_property_contracts_are_explicit_but_open() -> None:
     for property_iri in EXPECTED_OBJECT_PROPERTIES:
         assert (property_iri, RDFS.domain, CONX_PERSON.Person) in graph
 
-    assert (CONX_PERSON.sex, RDFS.range, SKOS.Concept) in graph
-    assert (CONX_PERSON.gender, RDFS.range, SKOS.Concept) in graph
-    assert (CONX_PERSON.citizenship, RDFS.range, CONX_ADDR.Country) in graph
+    assert (CONX_PERSON.hasSexClassification, RDFS.range, SKOS.Concept) in graph
+    assert (CONX_PERSON.hasGenderClassification, RDFS.range, SKOS.Concept) in graph
+    assert (CONX_PERSON.isCitizenOf, RDFS.range, CONX_ADDR.Country) in graph
     assert not list(graph.objects(CONX_PERSON.hasIdentityEvidence, RDFS.range))
 
 
@@ -114,9 +114,9 @@ def test_person_module_metadata_records_referenced_dependencies() -> None:
 
     assert metadata["id"] == "person"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.1.0"
+    assert metadata["version"] == "0.2.0"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.1.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.0"
     assert metadata["namespace"] == str(CONX_PERSON)
     assert metadata["artifacts"]["ontology"] == "ontology/conx-person.ttl"
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-person-core.shacl.ttl"

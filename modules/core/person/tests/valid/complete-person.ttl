@@ -17,9 +17,9 @@ ex:complete-person
   conx-person:birthName "Maria Anna Altname" ;
   conx-person:birthDate "1985-04-23"^^xsd:date ;
   conx-person:birthPlaceName "Bochum"@de ;
-  conx-person:sex human-sex:female ;
-  conx-person:gender gender:woman ;
-  conx-person:citizenship country:DEU,
+  conx-person:hasSexClassification human-sex:female ;
+  conx-person:hasGenderClassification gender:woman ;
+  conx-person:isCitizenOf country:DEU,
                           country:FRA ;
   conx-person:hasIdentityEvidence ex:credential-789 ;
   adms:identifier [

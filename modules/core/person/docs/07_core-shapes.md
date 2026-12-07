@@ -1,8 +1,8 @@
 # Person Core Shapes
 
 **Status:** Implemented  
-**Version:** 0.1.1\
-**As of:** 3 December 2026\
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** Person Core Shapes
 
 The Person Core Shapes validate the general, use-case-independent data contracts of the Construct-X Person ontology. The T-Box remains semantically open under the open-world assumption; the Core profile, by contrast, checks specific data submissions.
@@ -10,9 +10,9 @@ The Person Core Shapes validate the general, use-case-independent data contracts
 ```text
 Shape graph: modules/core/person/shapes/conx-person-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/person/core
-Version IRI: https://w3id.org/constructx/shapes/person/core/0.1.1
+Version IRI: https://w3id.org/constructx/shapes/person/core/0.2.0
 Namespace:   https://w3id.org/constructx/shapes/person/core#
-Version:     0.1.1
+Version:     0.2.0
 ```
 
 ## 1. Validated Contracts
@@ -21,8 +21,8 @@ Version:     0.1.1
 - `fullName` and `givenName` are mandatory and must not be empty.
 - Additional name values and `birthPlaceName` are strings or language-tagged strings and must not be empty.
 - `birthDate` may occur at most once as a complete `xsd:date`.
-- `sex` and `gender` may each occur at most once and use the four approved values from their reference vocabularies.
-- `citizenship` references a `conx-addr:Country` IRI from the Construct-X country vocabulary.
+- `hasSexClassification` and `hasGenderClassification` may each occur at most once and use the four approved values from their reference vocabularies.
+- `isCitizenOf` references a `conx-addr:Country` IRI from the Construct-X country vocabulary.
 - `adms:identifier` remains optional; its values are checked by the imported `identifier/core` shape for the Identifier type, exactly one literal `skos:notation`, and an optional textual `adms:schemaAgency`.
 - `hasIdentityEvidence` references an IRI; the evidence’s content, validity, and trust status remain outside the Person profile.
 

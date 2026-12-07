@@ -1,6 +1,6 @@
 # Construct-X Gender
 
-This reference vocabulary provides four agreed initial values for the optional property `conx-person:gender`.
+This reference vocabulary provides four agreed initial values for the optional property `conx-person:hasGenderClassification`.
 
 <a id="öffentliche-iris"></a>
 

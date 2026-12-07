@@ -17,8 +17,8 @@
 
 <https://w3id.org/constructx/person>
   a owl:Ontology ;
-  dcterms:bibliographicCitation "Construct-X Person Ontology, version 0.1.0"@en ;
-  dcterms:bibliographicCitation "Construct-X Personenontologie, Version 0.1.0"@de ;
+  dcterms:bibliographicCitation "Construct-X Person Ontology, version 0.2.0"@en ;
+  dcterms:bibliographicCitation "Construct-X Personenontologie, Version 0.2.0"@de ;
   dcterms:contributor "Construction-X Arbeitspaket 3.4"@de ;
   dcterms:created "2026-08-25"^^xsd:date ;
   dcterms:creator [
@@ -34,7 +34,7 @@
   dcterms:description "Definiert den fachlichen Kern für reale natürliche Personen, ihre Namen, Geburtsdaten, Geschlechtsangaben, Staatsangehörigkeiten und Verweise auf Identitätsnachweise im Construction-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines the domain core for real natural persons, their names, birth data, sex and gender information, citizenships, and links to identity evidence in the Construction-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-08-25"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <http://www.w3.org/ns/person> ;
   dcterms:source <https://docs.oasis-open.org/ubl/cs01-UBL-2.5/xsd/common/UBL-CommonAggregateComponents-2.5.xsd> ;
@@ -44,8 +44,8 @@
   dcterms:title "Construct-X Personenontologie"@de ;
   vann:preferredNamespacePrefix "conx-person" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/person#" ;
-  owl:versionIRI <https://w3id.org/constructx/person/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:versionIRI <https://w3id.org/constructx/person/0.2.0> ;
+  owl:versionInfo "0.2.0" ;
 .
 
 ## Classes
@@ -145,35 +145,35 @@ conx-person:birthPlaceName
 
 ## Object properties
 
-conx-person:sex
+conx-person:hasSexClassification
   a owl:ObjectProperty ;
   rdfs:comment "Verknüpft eine Person mit einer für den Informationsaustausch geführten Klassifikation des menschlichen Geschlechts. Die freigegebenen Werte werden im Human-Sex-Referenzvokabular gepflegt."@de ;
   rdfs:comment "Links a person to a human-sex classification used for information interchange. Approved values are maintained in the Human Sex reference vocabulary."@en ;
   rdfs:domain conx-person:Person ;
-  rdfs:label "sex"@en ;
-  rdfs:label "menschliches Geschlecht"@de ;
+  rdfs:label "has sex classification"@en ;
+  rdfs:label "hat Geschlechtsklassifikation"@de ;
   rdfs:range skos:Concept ;
   rdfs:seeAlso <http://www.w3.org/ns/person#sex> ;
 .
 
-conx-person:gender
+conx-person:hasGenderClassification
   a owl:ObjectProperty ;
   rdfs:comment "Verknüpft eine Person mit einer Angabe zu ihrer Geschlechtsidentität oder sozialen beziehungsweise rechtlichen Einordnung im Anwendungskontext. Die freigegebenen Werte werden im Gender-Referenzvokabular gepflegt."@de ;
   rdfs:comment "Links a person to information about their gender identity or social or legal classification in the application context. Approved values are maintained in the Gender reference vocabulary."@en ;
   rdfs:domain conx-person:Person ;
-  rdfs:label "gender"@en ;
-  rdfs:label "Gender"@de ;
+  rdfs:label "has gender classification"@en ;
+  rdfs:label "hat Gender-Klassifikation"@de ;
   rdfs:range skos:Concept ;
   rdfs:seeAlso <http://www.w3.org/ns/person#gender> ;
 .
 
-conx-person:citizenship
+conx-person:isCitizenOf
   a owl:ObjectProperty ;
   rdfs:comment "Verknüpft eine Person mit einem Staat, dessen Staatsangehörigkeit sie besitzt."@de ;
   rdfs:comment "Links a person to a state of which they are a citizen."@en ;
   rdfs:domain conx-person:Person ;
-  rdfs:label "citizenship"@en ;
-  rdfs:label "Staatsangehörigkeit"@de ;
+  rdfs:label "is citizen of"@en ;
+  rdfs:label "ist Staatsangehörige oder Staatsangehöriger von"@de ;
   rdfs:range conx-addr:Country ;
   rdfs:seeAlso <http://www.w3.org/ns/person#citizenship> ;
   rdfs:seeAlso schema:nationality ;
@@ -187,4 +187,3 @@ conx-person:hasIdentityEvidence
   rdfs:label "has identity evidence"@en ;
   rdfs:label "hat Identitätsnachweis"@de ;
 .
-

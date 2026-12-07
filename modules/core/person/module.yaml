@@ -2,22 +2,23 @@ id: person
 title: Construct-X Person Ontology
 type: core
 status: draft
-version: 0.1.0
+version: 0.2.0
 
 ontology_iri: https://w3id.org/constructx/person
-version_iri: https://w3id.org/constructx/person/0.1.0
+version_iri: https://w3id.org/constructx/person/0.2.0
 namespace: https://w3id.org/constructx/person#
 preferred_namespace_prefix: conx-person
 created: 2026-08-25
+modified: 2026-12-07
 license: https://creativecommons.org/licenses/by/4.0/
 publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 shape_sets:
   core:
     graph_iri: https://w3id.org/constructx/shapes/person/core
-    version_iri: https://w3id.org/constructx/shapes/person/core/0.1.1
+    version_iri: https://w3id.org/constructx/shapes/person/core/0.2.0
     namespace: https://w3id.org/constructx/shapes/person/core#
-    version: 0.1.1
+    version: 0.2.0
     artifact: shapes/conx-person-core.shacl.ttl
 
 dependencies:

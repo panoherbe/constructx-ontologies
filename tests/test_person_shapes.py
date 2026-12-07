@@ -74,9 +74,9 @@ def test_person_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://w3id.org/constructx/shapes/person/core/0.1.1")
+        URIRef("https://w3id.org/constructx/shapes/person/core/0.2.0")
     ]
-    assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [Literal("0.1.1")]
+    assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [Literal("0.2.0")]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.imports)) == [
         URIRef("https://w3id.org/constructx/shapes/identifier/core/0.1.0")
     ]
@@ -111,9 +111,9 @@ def test_person_module_metadata_registers_the_core_shape_set() -> None:
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-person-core.shacl.ttl"
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/person/core",
-        "version_iri": "https://w3id.org/constructx/shapes/person/core/0.1.1",
+        "version_iri": "https://w3id.org/constructx/shapes/person/core/0.2.0",
         "namespace": "https://w3id.org/constructx/shapes/person/core#",
-        "version": "0.1.1",
+        "version": "0.2.0",
         "artifact": "shapes/conx-person-core.shacl.ttl",
     }
 
@@ -158,7 +158,7 @@ def test_valid_person_fixtures_conform(fixture_name: str) -> None:
         ),
         (
             "invalid-controlled-values.ttl",
-            {CONX_PERSON.sex, CONX_PERSON.gender, CONX_PERSON.citizenship},
+            {CONX_PERSON.hasSexClassification, CONX_PERSON.hasGenderClassification, CONX_PERSON.isCitizenOf},
             {"PER-030", "PER-031", "PER-040"},
         ),
         (

@@ -3,8 +3,8 @@
 # Construct-X Core-Modul Person
 
 **Status:** Freigegebene Confluence-Kurzfassung<br>
-**Version:** 0.1.0<br>
-**Stand:** 3. September 2026<br>
+**Version:** 0.2.0<br>
+**Stand:** 7. Dezember 2026<br>
 **Geltungsbereich:** `core/person`
 
 Dieses Dokument ist die Veröffentlichungsquelle für die kompakte
@@ -29,7 +29,7 @@ Eine Telefonnummer kann sich ändern, ohne die Personenkerndaten oder eine Mitgl
 
 ## 3. Umfang und Abgrenzung
 
-Das Modul umfasst vollständige Namen und Namensbestandteile, Geburtsangaben, `sex`, `gender`, Staatsangehörigkeit, strukturierte Kennungen und einen offenen Verweis auf Identitätsnachweise. Es umfasst keine E-Mail-Adressen, Telefonnummern, Adressbestandteile, Mitgliedschaften, Beschäftigungsverhältnisse, Projektrollen, internen Nachweisstrukturen oder ein Ortsmodell.
+Das Modul umfasst vollständige Namen und Namensbestandteile, Geburtsangaben, `hasSexClassification`, `hasGenderClassification`, Staatsangehörigkeit, strukturierte Kennungen und einen offenen Verweis auf Identitätsnachweise. Es umfasst keine E-Mail-Adressen, Telefonnummern, Adressbestandteile, Mitgliedschaften, Beschäftigungsverhältnisse, Projektrollen, internen Nachweisstrukturen oder ein Ortsmodell.
 
 <a id="4-model-overview"></a>
 
@@ -57,16 +57,16 @@ Contact, Address und Organization können auf eine Person verweisen, bleiben abe
 | `fullName` | Vollständiger Anzeigename |
 | `givenName` / `familyName` | Vor- und Familienname |
 | `birthDate` / `birthPlaceName` | Geburtsdatum und Geburtsort als Text |
-| `sex` | Für den Datenaustausch verwendete Klassifikation |
-| `gender` | Geschlechtsidentität oder entsprechende Klassifikation |
-| `citizenship` | Rechtliche Zugehörigkeit zu einem Staat |
+| `hasSexClassification` | Für den Datenaustausch verwendete Klassifikation |
+| `hasGenderClassification` | Geschlechtsidentität oder entsprechende Klassifikation |
+| `isCitizenOf` | Rechtliche Zugehörigkeit zu einem Staat |
 | `hasIdentityEvidence` | Offener Verweis auf eine Nachweisressource |
 
 <a id="6-validation-in-plain-language"></a>
 
 ## 6. Validierung in Alltagssprache
 
-Jede Person benötigt mindestens einen vollständigen Namen und einen Vornamen. Textwerte dürfen nicht leer sein. Ein Geburtsdatum muss ein vollständiges Kalenderdatum sein; `sex` und `gender` verwenden die freigegebenen Vokabulare. Die Staatsangehörigkeit verweist auf Länderressourcen, und Kennungen folgen den gemeinsamen Identifier-Anforderungen.
+Jede Person benötigt mindestens einen vollständigen Namen und einen Vornamen. Textwerte dürfen nicht leer sein. Ein Geburtsdatum muss ein vollständiges Kalenderdatum sein; `hasSexClassification` und `hasGenderClassification` verwenden die freigegebenen Vokabulare. Die Staatsangehörigkeit verweist auf Länderressourcen, und Kennungen folgen den gemeinsamen Identifier-Anforderungen.
 
 > Der Geburtswert „1985“ ist ungültig, weil ein vollständiges Datum erwartet wird. Das Geburtsdatum kann fehlen, wenn der Anwendungsfall es nicht verlangt.
 
@@ -74,7 +74,7 @@ Jede Person benötigt mindestens einen vollständigen Namen und einen Vornamen. 
 
 ## 7. Abhängigkeiten
 
-`Person` spezialisiert `Agent` aus `core/agent`. Kennungen werden durch das importierte Shape aus `core/identifier` geprüft. Die Staatsangehörigkeit verwendet Länderreferenzdaten; für `sex` und `gender` bestehen separat versionierte Vokabulare. FOAF und SEMIC dienen als externe Referenz- und Alignment-Quellen.
+`Person` spezialisiert `Agent` aus `core/agent`. Kennungen werden durch das importierte Shape aus `core/identifier` geprüft. Die Staatsangehörigkeit verwendet Länderreferenzdaten; für `hasSexClassification` und `hasGenderClassification` bestehen separat versionierte Vokabulare. FOAF und SEMIC dienen als externe Referenz- und Alignment-Quellen.
 
 <a id="8-version-status-and-artifacts"></a>
 
@@ -83,7 +83,7 @@ Jede Person benötigt mindestens einen vollständigen Namen und einen Vornamen. 
 | Eigenschaft | Wert |
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
-| Version | `0.1.0` |
+| Version | `0.2.0` |
 | Ontologie-IRI | `https://w3id.org/constructx/person` |
 | Präfix | `conx-person` |
 

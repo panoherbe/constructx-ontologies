@@ -38,7 +38,7 @@ dependencies:
   - id: person
     relation: referenced-not-imported
     ontology_iri: https://w3id.org/constructx/person
-    version_iri: https://w3id.org/constructx/person/0.1.0
+    version_iri: https://w3id.org/constructx/person/0.2.0
     namespace: https://w3id.org/constructx/person#
     used_terms:
       - conx-person:Person

@@ -1,8 +1,8 @@
 # Conceptual Diagram of the Person Module
 
 **Status:** Implemented documentation view  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/person`
 
 ## 1. Core Model
@@ -12,7 +12,7 @@ flowchart TB
     Person[Person] -->|is a| Agent[Agent]
     Person -->|identifier| Identifier[Identifier]
     Person -->|hasContactPoint| Contact[ContactPoint]
-    Person -->|citizenship| Country[Country]
+    Person -->|isCitizenOf| Country[Country]
     Person -->|identityEvidence| Evidence["External evidence"]
 ```
 

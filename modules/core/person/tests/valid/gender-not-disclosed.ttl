@@ -6,6 +6,6 @@ ex:person-without-disclosed-gender
   a conx-person:Person ;
   conx-person:fullName "Robin Beispiel" ;
   conx-person:givenName "Robin" ;
-  conx-person:gender gender:notDisclosed ;
+  conx-person:hasGenderClassification gender:notDisclosed ;
 .
 

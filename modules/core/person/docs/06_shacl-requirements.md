@@ -1,8 +1,8 @@
 # Domain SHACL Requirements for the Person MVP
 
 **Status:** Implemented  
-**Version:** 0.1.1\
-**As of:** 3 December 2026\
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** Person Core Shapes
 
 ## 1. Purpose
@@ -16,10 +16,10 @@ The executable shape graph is located at `shapes/conx-person-core.shacl.ttl`. Co
 ```text
 Shape graph: modules/core/person/shapes/conx-person-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/person/core
-Version IRI: https://w3id.org/constructx/shapes/person/core/0.1.1
+Version IRI: https://w3id.org/constructx/shapes/person/core/0.2.0
 Namespace:   https://w3id.org/constructx/shapes/person/core#
 Prefix:      conx-person-sh
-Version:     0.1.1
+Version:     0.2.0
 ```
 
 The IRIs and version are specified in `module.yaml` and the shape graph.
@@ -57,7 +57,7 @@ Validation must be performed together with the approved reference graphs:
 - Construct-X Gender vocabulary,
 - Construct-X ISO 3166-1 country vocabulary.
 
-The small `sex` and Gender value sets may additionally be included as closed `sh:in` lists in the Person shape. The 249 countries are not copied into the shape; they are checked through type and `skos:inScheme`.
+The small `hasSexClassification` and Gender value sets may additionally be included as closed `sh:in` lists in the Person shape. The 249 countries are not copied into the shape; they are checked through type and `skos:inScheme`.
 
 ## 4. Responsibility Boundaries of the Shape Sets
 
@@ -81,9 +81,9 @@ The small `sex` and Gender value sets may additionally be included as closed `sh
 | `conx-person-sh:StringOrLangStringShape` | Reusable Node Shape | Referenced by Property Shapes | Permits `xsd:string` or `rdf:langString` |
 | `conx-person-sh:NonEmptyStringOrLangStringShape` | Reusable Node Shape | Referenced by name and place values | Permits String/LangString containing at least one non-whitespace character |
 | `conx-person-sh:PersonShape` | Node Shape | `conx-person:Person` and subjects of Person properties | Groups all Person constraints |
-| `conx-person-sh:HumanSexConceptShape` | Node Shape | Objects of `conx-person:sex` | Checks IRI and the four permitted ISO/IEC 5218 concepts |
-| `conx-person-sh:GenderConceptShape` | Node Shape | Objects of `conx-person:gender` | Checks IRI and the four approved Gender values |
-| `conx-person-sh:CitizenshipCountryShape` | Node Shape | Objects of `conx-person:citizenship` | Checks the Country class and Country Concept Scheme |
+| `conx-person-sh:HumanSexConceptShape` | Node Shape | Objects of `conx-person:hasSexClassification` | Checks IRI and the four permitted ISO/IEC 5218 concepts |
+| `conx-person-sh:GenderConceptShape` | Node Shape | Objects of `conx-person:hasGenderClassification` | Checks IRI and the four approved Gender values |
+| `conx-person-sh:CitizenshipCountryShape` | Node Shape | Objects of `conx-person:isCitizenOf` | Checks the Country class and Country Concept Scheme |
 | `conx-person-sh:IdentityEvidenceReferenceShape` | Node Shape | Objects of `conx-person:hasIdentityEvidence` | Checks an external IRI without validating evidence details |
 
 ### 5.2 Reused Shapes from Other Core Modules
@@ -103,7 +103,7 @@ The implemented `PersonShape` combines the following targets:
 1. `sh:targetClass conx-person:Person`,
 2. `sh:targetSubjectsOf` for each property of the Person core.
 
-The second target group detects resources that use, for example, `birthDate` or `gender` without being typed as `conx-person:Person`. The shape then requires an explicit Person type. RDFS domain inference alone is insufficient for the data quality check.
+The second target group detects resources that use, for example, `birthDate` or `hasGenderClassification` without being typed as `conx-person:Person`. The shape then requires an explicit Person type. RDFS domain inference alone is insufficient for the data quality check.
 
 The following properties trigger the target:
 
@@ -114,9 +114,9 @@ The following properties trigger the target:
 - `birthName`,
 - `birthDate`,
 - `birthPlaceName`,
-- `sex`,
-- `gender`,
-- `citizenship`,
+- `hasSexClassification`,
+- `hasGenderClassification`,
+- `isCitizenOf`,
 - `hasIdentityEvidence`.
 
 `adms:identifier` is a generic property and must not automatically make every subject a Person target. It is checked only within resources already identified as persons.
@@ -141,9 +141,9 @@ Persons are therefore not supplied as blank nodes. The stable IRI remains indepe
 | `PER-014` | `birthName` | 0 | Unbounded | If present: non-empty String/LangString |
 | `PER-020` | `birthDate` | 0 | 1 | Exclusively lexically valid `xsd:date` |
 | `PER-021` | `birthPlaceName` | 0 | 1 | Non-empty String/LangString |
-| `PER-030` | `sex` | 0 | 1 | IRI from the closed Human Sex value set |
-| `PER-031` | `gender` | 0 | 1 | IRI from the closed initial Gender value set |
-| `PER-040` | `citizenship` | 0 | Unbounded | IRI, instance of `conx-addr:Country`, in the Country Concept Scheme |
+| `PER-030` | `hasSexClassification` | 0 | 1 | IRI from the closed Human Sex value set |
+| `PER-031` | `hasGenderClassification` | 0 | 1 | IRI from the closed initial Gender value set |
+| `PER-040` | `isCitizenOf` | 0 | Unbounded | IRI, instance of `conx-addr:Country`, in the Country Concept Scheme |
 | `PER-050` | `adms:identifier` | 0 | Unbounded | Blank node or IRI, instance of `adms:Identifier`, exactly one literal `skos:notation`, optionally at most one `adms:schemaAgency` string |
 | `PER-060` | `hasIdentityEvidence` | 0 | Unbounded | External IRI; no class restriction in the Person core |
 
@@ -177,7 +177,7 @@ The Core does not include a “birth date must not be in the future” check. Su
 
 ## 10. Controlled Values
 
-### 10.1 `sex`
+### 10.1 `hasSexClassification`
 
 The permitted `sh:in` list contains exactly:
 
@@ -194,7 +194,7 @@ The absence of the property means that no statement is present in the dataset. `
 
 `human-sex:notApplicable` must not be used as a substitute for gender diversity. SHACL cannot determine the domain rationale for its use; this remains a governance requirement.
 
-### 10.2 `gender`
+### 10.2 `hasGenderClassification`
 
 The permitted `sh:in` list initially contains exactly:
 
@@ -212,13 +212,13 @@ Semantic notes:
 - `man` and `woman` are gender identities; the English labels are intentionally `Man` and `Woman`, rather than `Male` and `Female`.
 - `nonBinaryOrDiverse` is an extensible umbrella concept. More precise concepts may be added in later vocabulary versions.
 - `notDisclosed` is not an identity; it represents explicit non-disclosure.
-- An absent `gender` property means only that no statement is present in the dataset.
+- An absent `hasGenderClassification` property means only that no statement is present in the dataset.
 
 Extending the closed list requires a new version of the shape set. This prevents an older profile from silently accepting unknown new Gender values.
 
 ### 10.3 Citizenship
 
-Every `citizenship` value must:
+Every `isCitizenOf` value must:
 
 1. be an IRI,
 2. be typed as `conx-addr:Country`,
@@ -363,9 +363,9 @@ ex:person-2 a conx-person:Person ;
     conx-person:familyName "Beispiel" ;
     conx-person:birthDate "1985-04-23"^^xsd:date ;
     conx-person:birthPlaceName "Bochum"@de ;
-    conx-person:sex human-sex:female ;
-    conx-person:gender gender:woman ;
-    conx-person:citizenship country:DEU ;
+    conx-person:hasSexClassification human-sex:female ;
+    conx-person:hasGenderClassification gender:woman ;
+    conx-person:isCitizenOf country:DEU ;
     conx-person:hasIdentityEvidence ex:credential-789 .
 ```
 
@@ -377,7 +377,7 @@ Expected result: valid if the referenced vocabularies are loaded into the valida
 ex:person-3 a conx-person:Person ;
     conx-person:fullName "Alex Beispiel" ;
     conx-person:givenName "Alex" ;
-    conx-person:gender gender:notDisclosed .
+    conx-person:hasGenderClassification gender:notDisclosed .
 ```
 
 Expected result: valid. The Person has explicitly chosen not to disclose gender information.
@@ -410,7 +410,7 @@ Expected result: valid for Person and Contact once the Contact Core Shape and ch
 ex:person-5 a conx-person:Person ;
     conx-person:fullName "Robin Beispiel" ;
     conx-person:givenName "Robin" ;
-    conx-person:citizenship country:DEU,
+    conx-person:isCitizenOf country:DEU,
                                 country:FRA ;
     adms:identifier [
         a adms:Identifier ;
@@ -474,13 +474,13 @@ ex:invalid-5 a conx-person:Person ;
 
 Expected violation: `PER-020`.
 
-### I-06: `sex` as a Literal
+### I-06: `hasSexClassification` as a Literal
 
 ```turtle
 ex:invalid-6 a conx-person:Person ;
     conx-person:fullName "Kim Beispiel" ;
     conx-person:givenName "Kim" ;
-    conx-person:sex "female" .
+    conx-person:hasSexClassification "female" .
 ```
 
 Expected violation: `PER-030`.
@@ -491,7 +491,7 @@ Expected violation: `PER-030`.
 ex:invalid-7 a conx-person:Person ;
     conx-person:fullName "Kim Beispiel" ;
     conx-person:givenName "Kim" ;
-    conx-person:gender ex:unsupported-gender-value .
+    conx-person:hasGenderClassification ex:unsupported-gender-value .
 ```
 
 Expected violation: `PER-031`.
@@ -502,7 +502,7 @@ Expected violation: `PER-031`.
 ex:invalid-8 a conx-person:Person ;
     conx-person:fullName "Kim Beispiel" ;
     conx-person:givenName "Kim" ;
-    conx-person:gender gender:nonBinaryOrDiverse,
+    conx-person:hasGenderClassification gender:nonBinaryOrDiverse,
                        gender:notDisclosed .
 ```
 
@@ -514,7 +514,7 @@ Expected violation: `PER-031`.
 ex:invalid-9 a conx-person:Person ;
     conx-person:fullName "Kim Beispiel" ;
     conx-person:givenName "Kim" ;
-    conx-person:citizenship "DE" .
+    conx-person:isCitizenOf "DE" .
 ```
 
 Expected violation: `PER-040`.
@@ -525,7 +525,7 @@ Expected violation: `PER-040`.
 ex:invalid-10 a conx-person:Person ;
     conx-person:fullName "Kim Beispiel" ;
     conx-person:givenName "Kim" ;
-    conx-person:citizenship ex:nuts-region-DEA1 .
+    conx-person:isCitizenOf ex:nuts-region-DEA1 .
 ```
 
 Expected violation: `PER-040`.
@@ -596,7 +596,7 @@ The Core Shape does not check:
 - whether `fullName` can be assembled from given, additional, and family names,
 - whether a Person has a family name,
 - whether the birth date is in the past,
-- whether `sex` and `gender` supposedly correspond,
+- whether `hasSexClassification` and `hasGenderClassification` supposedly correspond,
 - whether citizenship is supported by domain or legal evidence,
 - whether a Person is stateless,
 - whether identity evidence is trustworthy, valid, or revoked,

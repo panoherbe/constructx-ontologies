@@ -2,13 +2,14 @@
 
 
 
+
 <!doctype html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Construct-X Person Ontology</title>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Person Ontology", "termSet": "https://w3id.org/constructx/person#", "url": "https://w3id.org/constructx/person"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Person Ontology, version 0.1.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-25", "dateModified": "2026-08-25", "description": "Defines the domain core for real natural persons, their names, birth data, sex and gender information, citizenships, and links to identity evidence in the Construction-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-person.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "conx-addr", "url": "https://w3id.org/constructx/address#"}, {"@type": "CreativeWork", "name": "conx-agent", "url": "https://w3id.org/constructx/agent#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "foaf", "url": "http://xmlns.com/foaf/0.1/"}, {"@type": "CreativeWork", "name": "person", "url": "http://www.w3.org/ns/person#"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Person Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/person", "version": "0.1.0"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Person Ontology", "termSet": "https://w3id.org/constructx/person#", "url": "https://w3id.org/constructx/person"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Person Ontology, version 0.2.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-25", "dateModified": "2026-12-07", "description": "Defines the domain core for real natural persons, their names, birth data, sex and gender information, citizenships, and links to identity evidence in the Construction-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-person.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "conx-addr", "url": "https://w3id.org/constructx/address#"}, {"@type": "CreativeWork", "name": "conx-agent", "url": "https://w3id.org/constructx/agent#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "foaf", "url": "http://xmlns.com/foaf/0.1/"}, {"@type": "CreativeWork", "name": "person", "url": "http://www.w3.org/ns/person#"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Person Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/person", "version": "0.2.0"}</script>
 <script data-ontolens-asset="cytoscape.min.js">/*!
 Copyright (c) 2016-2024, The Cytoscape Consortium.
 
@@ -10537,6 +10538,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     h3 { margin: 26px 0 10px; color: var(--brand-dark); font-size: 1.15rem; }
     a { color: #0b5cad; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .union-operator { color: var(--muted); }
     table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; }
     th, td { padding: 9px 10px; border: 1px solid var(--line); vertical-align: top; text-align: left; }
     th { width: 230px; background: var(--panel); font-weight: 650; }
@@ -11005,7 +11007,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
       <div class="hero-copy">
         <h1>Construct-X Person Ontology</h1>
 <p class="subtitle">Defines the domain core for real natural persons, their names, birth data, sex and gender information, citizenships, and links to identity evidence in the Construction-X ontology network.</p>        <div class="hero-meta">
-<span class="version">Version 0.1.0</span><span class="hero-stat">Prefix conx-person</span>          <span class="hero-stat">1 classes</span>
+<span class="version">Version 0.2.0</span><span class="hero-stat">Prefix conx-person</span>          <span class="hero-stat">1 classes</span>
           <span class="hero-stat">11 properties</span>
         </div>
       </div>
@@ -11047,20 +11049,20 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <a class="toc-heading" href="#object-properties">Object Properties</a>
     <ul>
         <li>
-    <a href="#citizenship">citizenship</a>
-        <span class="toc-alt">Staatsangehörigkeit <span lang="de">[de]</span></span>
-  </li>
-        <li>
-    <a href="#gender">gender</a>
-        <span class="toc-alt">Gender <span lang="de">[de]</span></span>
+    <a href="#hasGenderClassification">has gender classification</a>
+        <span class="toc-alt">hat Gender-Klassifikation <span lang="de">[de]</span></span>
   </li>
         <li>
     <a href="#hasIdentityEvidence">has identity evidence</a>
         <span class="toc-alt">hat Identitätsnachweis <span lang="de">[de]</span></span>
   </li>
         <li>
-    <a href="#sex">sex</a>
-        <span class="toc-alt">menschliches Geschlecht <span lang="de">[de]</span></span>
+    <a href="#hasSexClassification">has sex classification</a>
+        <span class="toc-alt">hat Geschlechtsklassifikation <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#isCitizenOf">is citizen of</a>
+        <span class="toc-alt">ist Staatsangehörige oder Staatsangehöriger von <span lang="de">[de]</span></span>
   </li>
     </ul>
   </li>
@@ -11107,6 +11109,9 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <main>
     <section id="metadata">
       <h2>Ontology Metadata</h2>
+      <p class="muted">RDF languages in this document:
+de, en (primary).
+      </p>
       <table>
         <tr><th>URI</th><td><a href="https://w3id.org/constructx/person">https://w3id.org/constructx/person</a></td></tr>
         <tr class="">
@@ -11127,11 +11132,11 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Version info</th>
-          <td>0.1.0</td>
+          <td>0.2.0</td>
         </tr>
         <tr class="">
           <th>Version IRI</th>
-          <td><a href="https://w3id.org/constructx/person/0.1.0">https://w3id.org/constructx/person/0.1.0</a></td>
+          <td><a href="https://w3id.org/constructx/person/0.2.0">https://w3id.org/constructx/person/0.2.0</a></td>
         </tr>
         <tr class="">
           <th>Creation date</th>
@@ -11139,7 +11144,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Modification Date</th>
-          <td>2026-08-25</td>
+          <td>2026-12-07</td>
         </tr>
         <tr class="">
           <th>License</th>
@@ -11147,7 +11152,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Citation</th>
-          <td>Construct-X Person Ontology, version 0.1.0 <span class="lang">[en]</span><br>Construct-X Personenontologie, Version 0.1.0 <span class="lang">[de]</span></td>
+          <td>Construct-X Person Ontology, version 0.2.0 <span class="lang">[en]</span><br>Construct-X Personenontologie, Version 0.2.0 <span class="lang">[de]</span></td>
         </tr>
         <tr class="">
           <th>Publisher</th>
@@ -11368,51 +11373,17 @@ PERFORMANCE OF THIS SOFTWARE.
   </article>
 
         <h3 id="object-properties">Object Properties</h3>
-  <article id="citizenship" class="term">
-    <h3>citizenship</h3>
+  <article id="hasGenderClassification" class="term">
+    <h3>has gender classification</h3>
     <div class="term-meta">
       <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-person:citizenship</span>
+      <span class="pill term-curie">conx-person:hasGenderClassification</span>
     </div>
     <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/person#citizenship">https://w3id.org/constructx/person#citizenship</a></td></tr>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/person#hasGenderClassification">https://w3id.org/constructx/person#hasGenderClassification</a></td></tr>
         <tr>
     <th>Labels</th>
-    <td><span class="term-label" lang="en">citizenship</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Staatsangehörigkeit</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Links a person to a state of which they are a citizen.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Verknüpft eine Person mit einem Staat, dessen Staatsangehörigkeit sie besitzt.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/person#Person">Person</a></td>
-  </tr>
-
-        <tr>
-    <th>Range</th>
-    <td><a href="https://w3id.org/constructx/address#Country">conx-addr:Country</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
-  <article id="gender" class="term">
-    <h3>gender</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-person:gender</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/person#gender">https://w3id.org/constructx/person#gender</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">gender</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Gender</span> <span class="lang">[de]</span></td>
+    <td><span class="term-label" lang="en">has gender classification</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat Gender-Klassifikation</span> <span class="lang">[de]</span></td>
   </tr>
 
         <tr>
@@ -11461,22 +11432,22 @@ PERFORMANCE OF THIS SOFTWARE.
     <td><a href="https://w3id.org/constructx/person#Person">Person</a></td>
   </tr>
 
-      
+
       
       
     </table>
   </article>
-  <article id="sex" class="term">
-    <h3>sex</h3>
+  <article id="hasSexClassification" class="term">
+    <h3>has sex classification</h3>
     <div class="term-meta">
       <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-person:sex</span>
+      <span class="pill term-curie">conx-person:hasSexClassification</span>
     </div>
     <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/person#sex">https://w3id.org/constructx/person#sex</a></td></tr>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/person#hasSexClassification">https://w3id.org/constructx/person#hasSexClassification</a></td></tr>
         <tr>
     <th>Labels</th>
-    <td><span class="term-label" lang="en">sex</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">menschliches Geschlecht</span> <span class="lang">[de]</span></td>
+    <td><span class="term-label" lang="en">has sex classification</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat Geschlechtsklassifikation</span> <span class="lang">[de]</span></td>
   </tr>
 
         <tr>
@@ -11494,6 +11465,40 @@ PERFORMANCE OF THIS SOFTWARE.
         <tr>
     <th>Range</th>
     <td><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></td>
+  </tr>
+
+      
+      
+    </table>
+  </article>
+  <article id="isCitizenOf" class="term">
+    <h3>is citizen of</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-person:isCitizenOf</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/person#isCitizenOf">https://w3id.org/constructx/person#isCitizenOf</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">is citizen of</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">ist Staatsangehörige oder Staatsangehöriger von</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Links a person to a state of which they are a citizen.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Verknüpft eine Person mit einem Staat, dessen Staatsangehörigkeit sie besitzt.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+      
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/person#Person">Person</a></td>
+  </tr>
+
+        <tr>
+    <th>Range</th>
+    <td><a href="https://w3id.org/constructx/address#Country">conx-addr:Country</a></td>
   </tr>
 
       
@@ -11529,7 +11534,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11597,7 +11602,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11631,7 +11636,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11665,7 +11670,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11699,7 +11704,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11733,7 +11738,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11752,7 +11757,7 @@ PERFORMANCE OF THIS SOFTWARE.
     <div class="wrap">Generated by OntoLens.</div>
   </footer>
   <script>
-    window.ontolensVisualization = {"counts": {"edges": 6, "nodes": 6}, "elements": {"edges": [{"data": {"edgeKind": "object-property", "href": "#citizenship", "id": "object-property:#citizenship:https://w3id.org/constructx/person#Person-\u003ehttps://w3id.org/constructx/address#Country", "label": "citizenship", "source": "https://w3id.org/constructx/person#Person", "target": "https://w3id.org/constructx/address#Country"}}, {"data": {"edgeKind": "object-property", "href": "#gender", "id": "object-property:#gender:https://w3id.org/constructx/person#Person-\u003ehttp://www.w3.org/2004/02/skos/core#Concept", "label": "gender", "source": "https://w3id.org/constructx/person#Person", "target": "http://www.w3.org/2004/02/skos/core#Concept"}}, {"data": {"edgeKind": "object-property", "href": "#hasIdentityEvidence", "id": "object-property:#hasIdentityEvidence:https://w3id.org/constructx/person#Person-\u003emissing-range:https://w3id.org/constructx/person#hasIdentityEvidence", "label": "has identity evidence", "source": "https://w3id.org/constructx/person#Person", "target": "missing-range:https://w3id.org/constructx/person#hasIdentityEvidence"}}, {"data": {"edgeKind": "object-property", "href": "#sex", "id": "object-property:#sex:https://w3id.org/constructx/person#Person-\u003ehttp://www.w3.org/2004/02/skos/core#Concept", "label": "sex", "source": "https://w3id.org/constructx/person#Person", "target": "http://www.w3.org/2004/02/skos/core#Concept"}}, {"data": {"edgeKind": "datatype-property", "id": "6 datatype properties:https://w3id.org/constructx/person#Person-\u003eliteral:unionOf (xsd:string, rdf:langString)", "label": "6 datatype properties", "properties": [{"curie": "conx-person:additionalName", "href": "#additionalName", "title": "additional name"}, {"curie": "conx-person:birthName", "href": "#birthName", "title": "birth name"}, {"curie": "conx-person:birthPlaceName", "href": "#birthPlaceName", "title": "birth place name"}, {"curie": "conx-person:familyName", "href": "#familyName", "title": "family name"}, {"curie": "conx-person:fullName", "href": "#fullName", "title": "full name"}, {"curie": "conx-person:givenName", "href": "#givenName", "title": "given name"}], "source": "https://w3id.org/constructx/person#Person", "target": "literal:unionOf (xsd:string, rdf:langString)"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/person#Person-\u003ehttp://www.w3.org/2001/XMLSchema#date", "label": "1 datatype property", "properties": [{"curie": "conx-person:birthDate", "href": "#birthDate", "title": "birth date"}], "source": "https://w3id.org/constructx/person#Person", "target": "http://www.w3.org/2001/XMLSchema#date"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-person:Person", "href": "#Person", "id": "https://w3id.org/constructx/person#Person", "kind": "class", "label": "Person", "ontology": "https://w3id.org/constructx/person#"}}, {"data": {"border": "#48542b", "color": "#65763c", "curie": "conx-addr:Country", "href": "https://w3id.org/constructx/address#Country", "id": "https://w3id.org/constructx/address#Country", "kind": "external-class", "label": "conx-addr:Country", "ontology": "https://w3id.org/constructx/address#"}}, {"data": {"border": "#2b4864", "color": "#3c648c", "curie": "skos:Concept", "href": "http://www.w3.org/2004/02/skos/core#Concept", "id": "http://www.w3.org/2004/02/skos/core#Concept", "kind": "external-class", "label": "skos:Concept", "ontology": "http://www.w3.org/2004/02/skos/core#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasIdentityEvidence", "id": "missing-range:https://w3id.org/constructx/person#hasIdentityEvidence", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/person#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "unionOf (xsd:string, rdf:langString)", "href": null, "id": "literal:unionOf (xsd:string, rdf:langString)", "kind": "literal", "label": "unionOf (xsd:string, rdf:langString)", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:date", "href": null, "id": "http://www.w3.org/2001/XMLSchema#date", "kind": "literal", "label": "xsd:date", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-person", "uri": "https://w3id.org/constructx/person#"}, {"border": "#2b4864", "color": "#3c648c", "label": "skos", "uri": "http://www.w3.org/2004/02/skos/core#"}, {"border": "#48542b", "color": "#65763c", "label": "conx-addr", "uri": "https://w3id.org/constructx/address#"}]};
+    window.ontolensVisualization = {"counts": {"edges": 6, "nodes": 6}, "elements": {"edges": [{"data": {"edgeKind": "object-property", "href": "#hasGenderClassification", "id": "object-property:#hasGenderClassification:https://w3id.org/constructx/person#Person-\u003ehttp://www.w3.org/2004/02/skos/core#Concept", "label": "has gender classification", "source": "https://w3id.org/constructx/person#Person", "target": "http://www.w3.org/2004/02/skos/core#Concept"}}, {"data": {"edgeKind": "object-property", "href": "#hasIdentityEvidence", "id": "object-property:#hasIdentityEvidence:https://w3id.org/constructx/person#Person-\u003emissing-range:https://w3id.org/constructx/person#hasIdentityEvidence", "label": "has identity evidence", "source": "https://w3id.org/constructx/person#Person", "target": "missing-range:https://w3id.org/constructx/person#hasIdentityEvidence"}}, {"data": {"edgeKind": "object-property", "href": "#hasSexClassification", "id": "object-property:#hasSexClassification:https://w3id.org/constructx/person#Person-\u003ehttp://www.w3.org/2004/02/skos/core#Concept", "label": "has sex classification", "source": "https://w3id.org/constructx/person#Person", "target": "http://www.w3.org/2004/02/skos/core#Concept"}}, {"data": {"edgeKind": "object-property", "href": "#isCitizenOf", "id": "object-property:#isCitizenOf:https://w3id.org/constructx/person#Person-\u003ehttps://w3id.org/constructx/address#Country", "label": "is citizen of", "source": "https://w3id.org/constructx/person#Person", "target": "https://w3id.org/constructx/address#Country"}}, {"data": {"edgeKind": "datatype-property", "id": "6 datatype properties:https://w3id.org/constructx/person#Person-\u003eliteral:unionOf (xsd:string, rdf:langString)", "label": "6 datatype properties", "properties": [{"curie": "conx-person:additionalName", "href": "#additionalName", "title": "additional name"}, {"curie": "conx-person:birthName", "href": "#birthName", "title": "birth name"}, {"curie": "conx-person:birthPlaceName", "href": "#birthPlaceName", "title": "birth place name"}, {"curie": "conx-person:familyName", "href": "#familyName", "title": "family name"}, {"curie": "conx-person:fullName", "href": "#fullName", "title": "full name"}, {"curie": "conx-person:givenName", "href": "#givenName", "title": "given name"}], "source": "https://w3id.org/constructx/person#Person", "target": "literal:unionOf (xsd:string, rdf:langString)"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/person#Person-\u003ehttp://www.w3.org/2001/XMLSchema#date", "label": "1 datatype property", "properties": [{"curie": "conx-person:birthDate", "href": "#birthDate", "title": "birth date"}], "source": "https://w3id.org/constructx/person#Person", "target": "http://www.w3.org/2001/XMLSchema#date"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-person:Person", "href": "#Person", "id": "https://w3id.org/constructx/person#Person", "kind": "class", "label": "Person", "ontology": "https://w3id.org/constructx/person#"}}, {"data": {"border": "#2b4864", "color": "#3c648c", "curie": "skos:Concept", "href": "http://www.w3.org/2004/02/skos/core#Concept", "id": "http://www.w3.org/2004/02/skos/core#Concept", "kind": "external-class", "label": "skos:Concept", "ontology": "http://www.w3.org/2004/02/skos/core#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasIdentityEvidence", "id": "missing-range:https://w3id.org/constructx/person#hasIdentityEvidence", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/person#"}}, {"data": {"border": "#48542b", "color": "#65763c", "curie": "conx-addr:Country", "href": "https://w3id.org/constructx/address#Country", "id": "https://w3id.org/constructx/address#Country", "kind": "external-class", "label": "conx-addr:Country", "ontology": "https://w3id.org/constructx/address#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "unionOf (xsd:string, rdf:langString)", "href": null, "id": "literal:unionOf (xsd:string, rdf:langString)", "kind": "literal", "label": "unionOf (xsd:string, rdf:langString)", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:date", "href": null, "id": "http://www.w3.org/2001/XMLSchema#date", "kind": "literal", "label": "xsd:date", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-person", "uri": "https://w3id.org/constructx/person#"}, {"border": "#2b4864", "color": "#3c648c", "label": "skos", "uri": "http://www.w3.org/2004/02/skos/core#"}, {"border": "#48542b", "color": "#65763c", "label": "conx-addr", "uri": "https://w3id.org/constructx/address#"}]};
     (function () {
       const fallback = document.getElementById("visualization-fallback");
       const container = document.getElementById("ontology-graph");

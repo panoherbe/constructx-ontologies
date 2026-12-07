@@ -33,13 +33,13 @@
   dcterms:description "Validierungsregeln für die allgemeinen, anwendungsfallunabhängigen Verträge der Construct-X Personenontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Person Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-03"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Person Core Shapes"@de ;
   dcterms:title "Construct-X Person Core Shapes"@en ;
   owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/person/core/0.1.1> ;
-  owl:versionInfo "0.1.1" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/person/core/0.2.0> ;
+  owl:versionInfo "0.2.0" ;
 .
 
 ## Reusable literal contracts
@@ -86,9 +86,9 @@ conx-person-sh:PersonShape
                       conx-person:birthName,
                       conx-person:birthDate,
                       conx-person:birthPlaceName,
-                      conx-person:sex,
-                      conx-person:gender,
-                      conx-person:citizenship,
+                      conx-person:hasSexClassification,
+                      conx-person:hasGenderClassification,
+                      conx-person:isCitizenOf,
                       conx-person:hasIdentityEvidence ;
   sh:node conx-person-sh:PersonIriShape,
           conx-person-sh:ExplicitPersonTypeShape ;
@@ -221,7 +221,7 @@ conx-person-sh:CitizenshipCountryShape
 
 conx-person-sh:SexPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-person:sex ;
+  sh:path conx-person:hasSexClassification ;
   sh:maxCount 1 ;
   sh:node conx-person-sh:HumanSexConceptShape ;
   sh:severity sh:Violation ;
@@ -231,7 +231,7 @@ conx-person-sh:SexPropertyShape
 
 conx-person-sh:GenderPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-person:gender ;
+  sh:path conx-person:hasGenderClassification ;
   sh:maxCount 1 ;
   sh:node conx-person-sh:GenderConceptShape ;
   sh:severity sh:Violation ;
@@ -241,7 +241,7 @@ conx-person-sh:GenderPropertyShape
 
 conx-person-sh:CitizenshipPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-person:citizenship ;
+  sh:path conx-person:isCitizenOf ;
   sh:node conx-person-sh:CitizenshipCountryShape ;
   sh:severity sh:Violation ;
   sh:message "[PER-040] Jede Staatsangehörigkeit muss auf ein Land des freigegebenen Construct-X-Ländervokabulars verweisen."@de ;

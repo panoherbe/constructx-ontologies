@@ -8,14 +8,14 @@ ex:sex-as-literal
   a conx-person:Person ;
   conx-person:fullName "Alex Beispiel" ;
   conx-person:givenName "Alex" ;
-  conx-person:sex "female" ;
+  conx-person:hasSexClassification "female" ;
 .
 
 ex:unknown-gender
   a conx-person:Person ;
   conx-person:fullName "Sam Beispiel" ;
   conx-person:givenName "Sam" ;
-  conx-person:gender ex:unknown-gender-value ;
+  conx-person:hasGenderClassification ex:unknown-gender-value ;
 .
 
 ex:unknown-gender-value a skos:Concept .
@@ -24,7 +24,7 @@ ex:multiple-gender-values
   a conx-person:Person ;
   conx-person:fullName "Robin Beispiel" ;
   conx-person:givenName "Robin" ;
-  conx-person:gender gender:man,
+  conx-person:hasGenderClassification gender:man,
                      gender:nonBinaryOrDiverse ;
 .
 
@@ -32,14 +32,14 @@ ex:country-code-as-literal
   a conx-person:Person ;
   conx-person:fullName "Kim Beispiel" ;
   conx-person:givenName "Kim" ;
-  conx-person:citizenship "DE" ;
+  conx-person:isCitizenOf "DE" ;
 .
 
 ex:region-instead-of-country
   a conx-person:Person ;
   conx-person:fullName "Maria Beispiel" ;
   conx-person:givenName "Maria" ;
-  conx-person:citizenship ex:region ;
+  conx-person:isCitizenOf ex:region ;
 .
 
 ex:region
@@ -51,7 +51,7 @@ ex:country-outside-approved-scheme
   a conx-person:Person ;
   conx-person:fullName "Taylor Beispiel" ;
   conx-person:givenName "Taylor" ;
-  conx-person:citizenship ex:unlisted-country ;
+  conx-person:isCitizenOf ex:unlisted-country ;
 .
 
 ex:unlisted-country a conx-addr:Country .
