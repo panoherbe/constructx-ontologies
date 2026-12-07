@@ -1,8 +1,8 @@
 # Scope and Competency Questions of the Document Core Module
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/document`  
 **Implementation status:** T-Box, reference vocabularies, and Core Shapes implemented
 

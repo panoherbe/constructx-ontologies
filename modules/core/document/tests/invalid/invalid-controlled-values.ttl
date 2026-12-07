@@ -7,9 +7,9 @@
 
 ex:invalid-controlled-document
   a conx-doc:Document ;
-  conx-doc:documentType document-type:report,
+  conx-doc:hasDocumentType document-type:report,
                         ex:unknown-document-type ;
-  conx-doc:documentStatus document-status:draft,
+  conx-doc:hasDocumentStatus document-status:draft,
                           ex:unknown-document-status ;
 .
 
@@ -23,16 +23,16 @@ ex:unknown-document-status
 
 ex:literal-document-type
   a conx-doc:Document ;
-  conx-doc:documentType "report" ;
+  conx-doc:hasDocumentType "report" ;
 .
 
 ex:literal-document-status
   a conx-doc:Document ;
-  conx-doc:documentStatus "issued" ;
+  conx-doc:hasDocumentStatus "issued" ;
 .
 
 ex:invalid-reference-type
   a conx-doc:DocumentReference ;
-  conx-doc:documentType ex:unknown-document-type ;
+  conx-doc:hasDocumentType ex:unknown-document-type ;
   dcterms:references <https://external.example.org/document/unknown> ;
 .

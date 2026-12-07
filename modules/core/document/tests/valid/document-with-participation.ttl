@@ -9,7 +9,7 @@
 ex:structural-plan
   a conx-doc:Document ;
   conx-doc:title "Tragwerksplan Version 3"@de ;
-  conx-doc:documentType document-type:plan ;
+  conx-doc:hasDocumentType document-type:plan ;
 .
 
 ex:engineer

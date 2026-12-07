@@ -18,11 +18,11 @@ ex:typed-reference
 .
 
 ex:untyped-carrier
-  conx-doc:documentType document-type:report ;
+  conx-doc:hasDocumentType document-type:report ;
 .
 
 ex:untyped-status-carrier
-  conx-doc:documentStatus document-status:draft ;
+  conx-doc:hasDocumentStatus document-status:draft ;
 .
 
 ex:untyped-distribution

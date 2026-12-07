@@ -14,8 +14,8 @@ ex:inspection-report
                  "Structural inspection report"@en ;
   conx-doc:description "Freigegebener Bericht zur Tragwerkspruefung."@de ;
   conx-doc:language "de", "en" ;
-  conx-doc:documentType document-type:report ;
-  conx-doc:documentStatus document-status:issued ;
+  conx-doc:hasDocumentType document-type:report ;
+  conx-doc:hasDocumentStatus document-status:issued ;
   conx-doc:version "1.0" ;
   conx-doc:created "2026-08-20T09:30:00Z"^^xsd:dateTime ;
   conx-doc:issued "2026-08-22"^^xsd:date ;

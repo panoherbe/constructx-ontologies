@@ -39,7 +39,7 @@ ex:invalid-distribution-target
 
 ex:invalid-reference-type
   a conx-doc:DocumentReference ;
-  conx-doc:documentType ex:unknown-type ;
+  conx-doc:hasDocumentType ex:unknown-type ;
   dcterms:references <https://external.example.org/document/c> ;
 .
 
@@ -47,7 +47,7 @@ ex:unknown-type a conx-doc:DocumentType .
 
 ex:too-many-reference-types
   a conx-doc:DocumentReference ;
-  conx-doc:documentType document-type:contract,
+  conx-doc:hasDocumentType document-type:contract,
                         document-type:report ;
   dcterms:references <https://external.example.org/document/d> ;
 .

@@ -1,8 +1,8 @@
 # Domain-Specific SHACL Requirements for the Document Core Module
 
 **Status:** Implemented  
-**Version:** 0.1.1\
-**As of:** 3 December 2026\
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** Document Core Shapes  
 **Implementation status:** Core shape graph and automated test cases available
 
@@ -15,10 +15,10 @@ This document describes the binding data quality requirements of the Document Co
 ```text
 Shape graph: modules/core/document/shapes/conx-doc-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/document/core
-Version IRI: https://w3id.org/constructx/shapes/document/core/0.1.1
+Version IRI: https://w3id.org/constructx/shapes/document/core/0.2.0
 Namespace:   https://w3id.org/constructx/shapes/document/core#
 Prefix:      conx-doc-sh
-Version:     0.1.1
+Version:     0.2.0
 ```
 
 ## 3. Validation Principles
@@ -48,12 +48,12 @@ Version:     0.1.1
 | Shape IRI | Type | Target or Usage | Purpose |
 | --- | --- | --- | --- |
 | `conx-doc-sh:DocumentContextShape` | Node Shape | Subjects of `hasDocumentReference` | Checks contextual reference values |
-| `conx-doc-sh:DocumentCarrierShape` | Node Shape | Subjects of `documentType` or `hasDistribution` | Requires type `Document` or `DocumentReference` |
+| `conx-doc-sh:DocumentCarrierShape` | Node Shape | Subjects of `hasDocumentType` or `hasDistribution` | Requires type `Document` or `DocumentReference` |
 | `conx-doc-sh:DocumentShape` | Node Shape | Document targets | Checks document core and metadata |
 | `conx-doc-sh:DocumentReferenceShape` | Node Shape | Reference targets | Checks document references and reference targets |
 | `conx-doc-sh:DocumentDistributionShape` | Node Shape | Distribution targets | Checks technical distributions |
-| `conx-doc-sh:DocumentTypeConceptShape` | Node Shape | Values of `documentType` | Checks approved document types |
-| `conx-doc-sh:DocumentStatusConceptShape` | Node Shape | Values of `documentStatus` | Checks approved document statuses |
+| `conx-doc-sh:DocumentTypeConceptShape` | Node Shape | Values of `hasDocumentType` | Checks approved document types |
+| `conx-doc-sh:DocumentStatusConceptShape` | Node Shape | Values of `hasDocumentStatus` | Checks approved document statuses |
 | `conx-id-sh:ADMSIdentifierShape` | Node Shape from `identifier/core` | Values of `adms:identifier` | Checks the shared ADMS/SKOS identifier contract |
 | `conx-doc-sh:StringOrLangStringShape` | Reusable Node Shape | Text values | Allows `xsd:string` or `rdf:langString` |
 | `conx-doc-sh:NonEmptyStringOrLangStringShape` | Reusable Node Shape | Domain-specific text | Requires non-empty text values |
@@ -66,7 +66,7 @@ Version:     0.1.1
 
 `DocumentContextShape` uses `sh:targetSubjectsOf conx-doc:hasDocumentReference`. Every value must be an explicitly typed `DocumentReference` resource (`DOC-CTX-001`).
 
-`DocumentCarrierShape` uses `sh:targetSubjectsOf conx-doc:documentType` and `sh:targetSubjectsOf conx-doc:hasDistribution`. The subject must be explicitly typed as `Document` or `DocumentReference` (`DOC-CAR-001`). This checks shared properties without retyping references as documents.
+`DocumentCarrierShape` uses `sh:targetSubjectsOf conx-doc:hasDocumentType` and `sh:targetSubjectsOf conx-doc:hasDistribution`. The subject must be explicitly typed as `Document` or `DocumentReference` (`DOC-CAR-001`). This checks shared properties without retyping references as documents.
 
 ### 6.2 Documents
 
@@ -74,7 +74,7 @@ Version:     0.1.1
 
 - `sh:targetClass conx-doc:Document`,
 - `sh:targetObjectsOf conx-doc:referencesDocument`,
-- `sh:targetSubjectsOf conx-doc:documentStatus`.
+- `sh:targetSubjectsOf conx-doc:hasDocumentStatus`.
 
 ### 6.3 Document References
 
@@ -114,8 +114,8 @@ External DCAT properties are deliberately not global targets. They are checked o
 | `DOC-DOC-010` | `title` | 0 | Unbounded | Non-empty string or language-tagged literal |
 | `DOC-DOC-011` | `description` | 0 | Unbounded | Non-empty string or language-tagged literal |
 | `DOC-DOC-012` | `language` | 0 | Unbounded | Non-empty `xsd:string` |
-| `DOC-DOC-020` | `documentType` | 0 | 1 | IRI from the approved document type vocabulary |
-| `DOC-DOC-021` | `documentStatus` | 0 | 1 | IRI from the approved document status vocabulary |
+| `DOC-DOC-020` | `hasDocumentType` | 0 | 1 | IRI from the approved document type vocabulary |
+| `DOC-DOC-021` | `hasDocumentStatus` | 0 | 1 | IRI from the approved document status vocabulary |
 | `DOC-DOC-030` | `version` | 0 | 1 | Non-empty `xsd:string` |
 | `DOC-DOC-040` | `created` | 0 | 1 | `xsd:date` or `xsd:dateTime` |
 | `DOC-DOC-041` | `issued` | 0 | 1 | `xsd:date` or `xsd:dateTime` |
@@ -136,7 +136,7 @@ For unambiguous comparison, `validFrom` and `validUntil` should use the same dat
 | `DOC-REF-011` | `dcterms:references` | 0 | 1 | IRI of an external document resource |
 | `DOC-REF-012` | `hasDistribution` | 0 | Unbounded | Typed `DocumentDistribution` resource |
 | `DOC-REF-013` | Reference target | 1 alternative | - | Document, external IRI, or distribution |
-| `DOC-REF-020` | `documentType` | 0 | 1 | IRI from the approved document type vocabulary |
+| `DOC-REF-020` | `hasDocumentType` | 0 | 1 | IRI from the approved document type vocabulary |
 | `DOC-REF-030` | `adms:identifier` | 0 | Unbounded | Validly structured ADMS identifier resource |
 
 ## 10. Property Constraints for `DocumentDistribution`

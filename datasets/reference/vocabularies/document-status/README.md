@@ -1,6 +1,6 @@
 # Construct-X Document Statuses
 
-Controlled reference vocabulary for values of `conx-doc:documentStatus`.
+Controlled reference vocabulary for values of `conx-doc:hasDocumentStatus`.
 
 ## Version 0.1.1
 

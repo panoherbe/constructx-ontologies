@@ -2,13 +2,14 @@
 
 
 
+
 <!doctype html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Construct-X Document Ontology</title>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Document Ontology", "termSet": "https://w3id.org/constructx/document#", "url": "https://w3id.org/constructx/document"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Document Ontology, version 0.1.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-27", "dateModified": "2026-12-03", "description": "Defines the semantic core for documents, contextual document references, technical distributions, and controlled document types and statuses in the Construct-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-doc.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "adms", "url": "http://www.w3.org/ns/adms#"}, {"@type": "CreativeWork", "name": "dcat", "url": "http://www.w3.org/ns/dcat#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "foaf", "url": "http://xmlns.com/foaf/0.1/"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Document Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/document", "version": "0.1.0"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Document Ontology", "termSet": "https://w3id.org/constructx/document#", "url": "https://w3id.org/constructx/document"}, "author": [{"@type": "Person", "affiliation": "Ruhr University Bochum", "email": "mailto:sven.zentgraf@rub.de", "identifier": "https://orcid.org/0000-0001-6058-7614", "name": "Sven Zentgraf"}], "citation": "Construct-X Document Ontology, version 0.2.0", "contributor": [{"@type": "Person", "name": "Construction-X Arbeitspaket 3.4"}], "dateCreated": "2026-08-27", "dateModified": "2026-12-07", "description": "Defines the semantic core for documents, contextual document references, technical distributions, and controlled document types and statuses in the Construct-X ontology network.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-doc.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "adms", "url": "http://www.w3.org/ns/adms#"}, {"@type": "CreativeWork", "name": "dcat", "url": "http://www.w3.org/ns/dcat#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "foaf", "url": "http://xmlns.com/foaf/0.1/"}, {"@type": "CreativeWork", "name": "schema", "url": "https://schema.org/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Document Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/document", "version": "0.2.0"}</script>
 <script data-ontolens-asset="cytoscape.min.js">/*!
 Copyright (c) 2016-2024, The Cytoscape Consortium.
 
@@ -10537,6 +10538,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     h3 { margin: 26px 0 10px; color: var(--brand-dark); font-size: 1.15rem; }
     a { color: #0b5cad; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .union-operator { color: var(--muted); }
     table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; }
     th, td { padding: 9px 10px; border: 1px solid var(--line); vertical-align: top; text-align: left; }
     th { width: 230px; background: var(--panel); font-weight: 650; }
@@ -10939,6 +10941,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
       list-style: none;
     }
     .datatype-inspector-list li { border-top: 1px solid var(--line); }
+    .datatype-inspector-list .enumeration-value { padding: 8px 2px; overflow-wrap: anywhere; white-space: pre-wrap; }
     .datatype-inspector-list a {
       display: block;
       padding: 9px 2px;
@@ -11004,7 +11007,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
       <div class="hero-copy">
         <h1>Construct-X Document Ontology</h1>
 <p class="subtitle">Defines the semantic core for documents, contextual document references, technical distributions, and controlled document types and statuses in the Construct-X ontology network.</p>        <div class="hero-meta">
-<span class="version">Version 0.1.0</span><span class="hero-stat">Prefix conx-doc</span>          <span class="hero-stat">5 classes</span>
+<span class="version">Version 0.2.0</span><span class="hero-stat">Prefix conx-doc</span>          <span class="hero-stat">5 classes</span>
           <span class="hero-stat">15 properties</span>
         </div>
       </div>
@@ -11063,20 +11066,20 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <a class="toc-heading" href="#object-properties">Object Properties</a>
     <ul>
         <li>
-    <a href="#documentStatus">document status</a>
-        <span class="toc-alt">Dokumentstatus <span lang="de">[de]</span></span>
-  </li>
-        <li>
-    <a href="#documentType">document type</a>
-        <span class="toc-alt">Dokumenttyp <span lang="de">[de]</span></span>
-  </li>
-        <li>
     <a href="#hasDistribution">has distribution</a>
         <span class="toc-alt">hat Distribution <span lang="de">[de]</span></span>
   </li>
         <li>
     <a href="#hasDocumentReference">has document reference</a>
         <span class="toc-alt">hat Dokumentreferenz <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#hasDocumentStatus">has document status</a>
+        <span class="toc-alt">hat Dokumentstatus <span lang="de">[de]</span></span>
+  </li>
+        <li>
+    <a href="#hasDocumentType">has document type</a>
+        <span class="toc-alt">hat Dokumenttyp <span lang="de">[de]</span></span>
   </li>
         <li>
     <a href="#referencesDocument">references document</a>
@@ -11139,6 +11142,9 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <main>
     <section id="metadata">
       <h2>Ontology Metadata</h2>
+      <p class="muted">RDF languages in this document:
+de, en (primary).
+      </p>
       <table>
         <tr><th>URI</th><td><a href="https://w3id.org/constructx/document">https://w3id.org/constructx/document</a></td></tr>
         <tr class="">
@@ -11159,11 +11165,11 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Version info</th>
-          <td>0.1.0</td>
+          <td>0.2.0</td>
         </tr>
         <tr class="">
           <th>Version IRI</th>
-          <td><a href="https://w3id.org/constructx/document/0.1.0">https://w3id.org/constructx/document/0.1.0</a></td>
+          <td><a href="https://w3id.org/constructx/document/0.2.0">https://w3id.org/constructx/document/0.2.0</a></td>
         </tr>
         <tr class="">
           <th>Creation date</th>
@@ -11171,7 +11177,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Modification Date</th>
-          <td>2026-12-03</td>
+          <td>2026-12-07</td>
         </tr>
         <tr class="">
           <th>License</th>
@@ -11179,7 +11185,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Citation</th>
-          <td>Construct-X Document Ontology, version 0.1.0 <span class="lang">[en]</span><br>Construct-X Dokumentontologie, Version 0.1.0 <span class="lang">[de]</span></td>
+          <td>Construct-X Document Ontology, version 0.2.0 <span class="lang">[en]</span><br>Construct-X Dokumentontologie, Version 0.2.0 <span class="lang">[de]</span></td>
         </tr>
         <tr class="">
           <th>Publisher</th>
@@ -11334,10 +11340,10 @@ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 -->
-<template id="graph-document-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></template>          <aside class="datatype-inspector" id="datatype-inspector" aria-live="polite" hidden>
+<template id="graph-document-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></template>          <aside class="datatype-inspector" id="datatype-inspector" aria-labelledby="datatype-inspector-title" aria-live="polite" hidden>
             <div class="datatype-inspector-header">
               <h3 id="datatype-inspector-title">Datatype properties</h3>
-              <button class="datatype-inspector-close" id="datatype-inspector-close" type="button" aria-label="Close datatype property details" title="Close">&times;</button>
+              <button class="datatype-inspector-close" id="datatype-inspector-close" type="button" aria-label="Close graph details" title="Close">&times;</button>
             </div>
             <p class="datatype-inspector-route" id="datatype-inspector-route"></p>
             <ul class="datatype-inspector-list" id="datatype-inspector-list"></ul>
@@ -11504,70 +11510,6 @@ PERFORMANCE OF THIS SOFTWARE.
   </article>
 
         <h3 id="object-properties">Object Properties</h3>
-  <article id="documentStatus" class="term">
-    <h3>document status</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-doc:documentStatus</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/document#documentStatus">https://w3id.org/constructx/document#documentStatus</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">document status</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Dokumentstatus</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Assigns a controlled document-related state to a document. The property does not describe workflow or processing status.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Weist einem Dokument einen kontrollierten dokumentbezogenen Zustand zu. Die Property beschreibt keinen Workflow- oder Bearbeitungsstatus.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-        <tr>
-    <th>Domain</th>
-    <td><a href="https://w3id.org/constructx/document#Document">Document</a></td>
-  </tr>
-
-        <tr>
-    <th>Range</th>
-    <td><a href="https://w3id.org/constructx/document#DocumentStatus">Document status</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
-  <article id="documentType" class="term">
-    <h3>document type</h3>
-    <div class="term-meta">
-      <span class="pill">Object Property</span>
-      <span class="pill term-curie">conx-doc:documentType</span>
-    </div>
-    <table>
-      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/document#documentType">https://w3id.org/constructx/document#documentType</a></td></tr>
-        <tr>
-    <th>Labels</th>
-    <td><span class="term-label" lang="en">document type</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">Dokumenttyp</span> <span class="lang">[de]</span></td>
-  </tr>
-
-        <tr>
-    <th>Comments</th>
-    <td><span data-toc-text="Comments" lang="en">Assigns a controlled document type to a document or document reference. The property deliberately has no hard RDFS domain.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Weist einem Dokument oder einer Dokumentreferenz einen kontrollierten Dokumenttyp zu. Die Property besitzt bewusst keine harte RDFS-Domain.</span> <span class="lang">[de]</span></td>
-  </tr>
-
-<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
-      
-      
-        <tr>
-    <th>Range</th>
-    <td><a href="https://w3id.org/constructx/document#DocumentType">Document type</a></td>
-  </tr>
-
-      
-      
-    </table>
-  </article>
   <article id="hasDistribution" class="term">
     <h3>has distribution</h3>
     <div class="term-meta">
@@ -11588,7 +11530,7 @@ PERFORMANCE OF THIS SOFTWARE.
 
 <tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
       
-      
+
         <tr>
     <th>Range</th>
     <td><a href="https://w3id.org/constructx/document#DocumentDistribution">Document distribution</a></td>
@@ -11622,6 +11564,70 @@ PERFORMANCE OF THIS SOFTWARE.
         <tr>
     <th>Range</th>
     <td><a href="https://w3id.org/constructx/document#DocumentReference">Document reference</a></td>
+  </tr>
+
+      
+      
+    </table>
+  </article>
+  <article id="hasDocumentStatus" class="term">
+    <h3>has document status</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-doc:hasDocumentStatus</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/document#hasDocumentStatus">https://w3id.org/constructx/document#hasDocumentStatus</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">has document status</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat Dokumentstatus</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Assigns a controlled document-related state to a document. The property does not describe workflow or processing status.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Weist einem Dokument einen kontrollierten dokumentbezogenen Zustand zu. Die Property beschreibt keinen Workflow- oder Bearbeitungsstatus.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+      
+        <tr>
+    <th>Domain</th>
+    <td><a href="https://w3id.org/constructx/document#Document">Document</a></td>
+  </tr>
+
+        <tr>
+    <th>Range</th>
+    <td><a href="https://w3id.org/constructx/document#DocumentStatus">Document status</a></td>
+  </tr>
+
+      
+      
+    </table>
+  </article>
+  <article id="hasDocumentType" class="term">
+    <h3>has document type</h3>
+    <div class="term-meta">
+      <span class="pill">Object Property</span>
+      <span class="pill term-curie">conx-doc:hasDocumentType</span>
+    </div>
+    <table>
+      <tr><th>IRI</th><td><a class="term-iri" href="https://w3id.org/constructx/document#hasDocumentType">https://w3id.org/constructx/document#hasDocumentType</a></td></tr>
+        <tr>
+    <th>Labels</th>
+    <td><span class="term-label" lang="en">has document type</span> <span class="lang">[en]</span><br><span class="term-label" lang="de">hat Dokumenttyp</span> <span class="lang">[de]</span></td>
+  </tr>
+
+        <tr>
+    <th>Comments</th>
+    <td><span data-toc-text="Comments" lang="en">Assigns a controlled document type to a document or document reference. The property deliberately has no hard RDFS domain.</span> <span class="lang">[en]</span><br><span data-toc-text="Comments" lang="de">Weist einem Dokument oder einer Dokumentreferenz einen kontrollierten Dokumenttyp zu. Die Property besitzt bewusst keine harte RDFS-Domain.</span> <span class="lang">[de]</span></td>
+  </tr>
+
+<tr><th>Types</th><td><span class="curie">owl:ObjectProperty</span></td></tr>      
+      
+      
+        <tr>
+    <th>Range</th>
+    <td><a href="https://w3id.org/constructx/document#DocumentType">Document type</a></td>
   </tr>
 
       
@@ -11687,7 +11693,7 @@ PERFORMANCE OF THIS SOFTWARE.
       
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:date, xsd:dateTime)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>, <a href="http://www.w3.org/2001/XMLSchema#dateTime">xsd:dateTime</a>)</span></td>
   </tr>
 
       
@@ -11717,7 +11723,7 @@ PERFORMANCE OF THIS SOFTWARE.
       
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11781,7 +11787,7 @@ PERFORMANCE OF THIS SOFTWARE.
       
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:date, xsd:dateTime)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>, <a href="http://www.w3.org/2001/XMLSchema#dateTime">xsd:dateTime</a>)</span></td>
   </tr>
 
       
@@ -11841,7 +11847,7 @@ PERFORMANCE OF THIS SOFTWARE.
       
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:date, xsd:dateTime)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>, <a href="http://www.w3.org/2001/XMLSchema#dateTime">xsd:dateTime</a>)</span></td>
   </tr>
 
       
@@ -11871,7 +11877,7 @@ PERFORMANCE OF THIS SOFTWARE.
       
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:string, rdf:langString)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#string">xsd:string</a>, <a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">rdf:langString</a>)</span></td>
   </tr>
 
       
@@ -11901,7 +11907,7 @@ PERFORMANCE OF THIS SOFTWARE.
       
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:date, xsd:dateTime)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>, <a href="http://www.w3.org/2001/XMLSchema#dateTime">xsd:dateTime</a>)</span></td>
   </tr>
 
       
@@ -11931,7 +11937,7 @@ PERFORMANCE OF THIS SOFTWARE.
       
         <tr>
     <th>Range</th>
-    <td>unionOf (xsd:date, xsd:dateTime)</td>
+    <td><span class="union-expression"><span class="union-operator">unionOf</span> (<a href="http://www.w3.org/2001/XMLSchema#date">xsd:date</a>, <a href="http://www.w3.org/2001/XMLSchema#dateTime">xsd:dateTime</a>)</span></td>
   </tr>
 
       
@@ -11980,7 +11986,7 @@ PERFORMANCE OF THIS SOFTWARE.
     <div class="wrap">Generated by OntoLens.</div>
   </footer>
   <script>
-    window.ontolensVisualization = {"counts": {"edges": 6, "nodes": 9}, "elements": {"edges": [{"data": {"edgeKind": "object-property", "href": "#documentStatus", "id": "document status:https://w3id.org/constructx/document#Document-\u003ehttps://w3id.org/constructx/document#DocumentStatus", "label": "document status", "source": "https://w3id.org/constructx/document#Document", "target": "https://w3id.org/constructx/document#DocumentStatus"}}, {"data": {"edgeKind": "object-property", "href": "#documentType", "id": "document type:missing-domain:https://w3id.org/constructx/document#documentType-\u003ehttps://w3id.org/constructx/document#DocumentType", "label": "document type", "source": "missing-domain:https://w3id.org/constructx/document#documentType", "target": "https://w3id.org/constructx/document#DocumentType"}}, {"data": {"edgeKind": "object-property", "href": "#hasDistribution", "id": "has distribution:missing-domain:https://w3id.org/constructx/document#hasDistribution-\u003ehttps://w3id.org/constructx/document#DocumentDistribution", "label": "has distribution", "source": "missing-domain:https://w3id.org/constructx/document#hasDistribution", "target": "https://w3id.org/constructx/document#DocumentDistribution"}}, {"data": {"edgeKind": "object-property", "href": "#hasDocumentReference", "id": "has document reference:missing-domain:https://w3id.org/constructx/document#hasDocumentReference-\u003ehttps://w3id.org/constructx/document#DocumentReference", "label": "has document reference", "source": "missing-domain:https://w3id.org/constructx/document#hasDocumentReference", "target": "https://w3id.org/constructx/document#DocumentReference"}}, {"data": {"edgeKind": "object-property", "href": "#referencesDocument", "id": "references document:https://w3id.org/constructx/document#DocumentReference-\u003ehttps://w3id.org/constructx/document#Document", "label": "references document", "source": "https://w3id.org/constructx/document#DocumentReference", "target": "https://w3id.org/constructx/document#Document"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/document#DocumentDistribution-\u003ehttp://www.w3.org/2001/XMLSchema#string", "label": "1 datatype property", "properties": [{"curie": "conx-doc:fileName", "href": "#fileName", "title": "file name"}], "source": "https://w3id.org/constructx/document#DocumentDistribution", "target": "http://www.w3.org/2001/XMLSchema#string"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:Document", "href": "#Document", "id": "https://w3id.org/constructx/document#Document", "kind": "class", "label": "Document", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:DocumentDistribution", "href": "#DocumentDistribution", "id": "https://w3id.org/constructx/document#DocumentDistribution", "kind": "class", "label": "Document distribution", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:DocumentReference", "href": "#DocumentReference", "id": "https://w3id.org/constructx/document#DocumentReference", "kind": "class", "label": "Document reference", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:DocumentStatus", "href": "#DocumentStatus", "id": "https://w3id.org/constructx/document#DocumentStatus", "kind": "class", "label": "Document status", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:DocumentType", "href": "#DocumentType", "id": "https://w3id.org/constructx/document#DocumentType", "kind": "class", "label": "Document type", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#documentType", "id": "missing-domain:https://w3id.org/constructx/document#documentType", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasDistribution", "id": "missing-domain:https://w3id.org/constructx/document#hasDistribution", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasDocumentReference", "id": "missing-domain:https://w3id.org/constructx/document#hasDocumentReference", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:string", "href": null, "id": "http://www.w3.org/2001/XMLSchema#string", "kind": "literal", "label": "xsd:string", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-doc", "uri": "https://w3id.org/constructx/document#"}]};
+    window.ontolensVisualization = {"counts": {"edges": 6, "nodes": 9}, "elements": {"edges": [{"data": {"edgeKind": "object-property", "href": "#hasDistribution", "id": "object-property:#hasDistribution:missing-domain:https://w3id.org/constructx/document#hasDistribution-\u003ehttps://w3id.org/constructx/document#DocumentDistribution", "label": "has distribution", "source": "missing-domain:https://w3id.org/constructx/document#hasDistribution", "target": "https://w3id.org/constructx/document#DocumentDistribution"}}, {"data": {"edgeKind": "object-property", "href": "#hasDocumentReference", "id": "object-property:#hasDocumentReference:missing-domain:https://w3id.org/constructx/document#hasDocumentReference-\u003ehttps://w3id.org/constructx/document#DocumentReference", "label": "has document reference", "source": "missing-domain:https://w3id.org/constructx/document#hasDocumentReference", "target": "https://w3id.org/constructx/document#DocumentReference"}}, {"data": {"edgeKind": "object-property", "href": "#hasDocumentStatus", "id": "object-property:#hasDocumentStatus:https://w3id.org/constructx/document#Document-\u003ehttps://w3id.org/constructx/document#DocumentStatus", "label": "has document status", "source": "https://w3id.org/constructx/document#Document", "target": "https://w3id.org/constructx/document#DocumentStatus"}}, {"data": {"edgeKind": "object-property", "href": "#hasDocumentType", "id": "object-property:#hasDocumentType:missing-domain:https://w3id.org/constructx/document#hasDocumentType-\u003ehttps://w3id.org/constructx/document#DocumentType", "label": "has document type", "source": "missing-domain:https://w3id.org/constructx/document#hasDocumentType", "target": "https://w3id.org/constructx/document#DocumentType"}}, {"data": {"edgeKind": "object-property", "href": "#referencesDocument", "id": "object-property:#referencesDocument:https://w3id.org/constructx/document#DocumentReference-\u003ehttps://w3id.org/constructx/document#Document", "label": "references document", "source": "https://w3id.org/constructx/document#DocumentReference", "target": "https://w3id.org/constructx/document#Document"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/document#DocumentDistribution-\u003ehttp://www.w3.org/2001/XMLSchema#string", "label": "1 datatype property", "properties": [{"curie": "conx-doc:fileName", "href": "#fileName", "title": "file name"}], "source": "https://w3id.org/constructx/document#DocumentDistribution", "target": "http://www.w3.org/2001/XMLSchema#string"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:Document", "href": "#Document", "id": "https://w3id.org/constructx/document#Document", "kind": "class", "label": "Document", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:DocumentDistribution", "href": "#DocumentDistribution", "id": "https://w3id.org/constructx/document#DocumentDistribution", "kind": "class", "label": "Document distribution", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:DocumentReference", "href": "#DocumentReference", "id": "https://w3id.org/constructx/document#DocumentReference", "kind": "class", "label": "Document reference", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:DocumentStatus", "href": "#DocumentStatus", "id": "https://w3id.org/constructx/document#DocumentStatus", "kind": "class", "label": "Document status", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-doc:DocumentType", "href": "#DocumentType", "id": "https://w3id.org/constructx/document#DocumentType", "kind": "class", "label": "Document type", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasDistribution", "id": "missing-domain:https://w3id.org/constructx/document#hasDistribution", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasDocumentReference", "id": "missing-domain:https://w3id.org/constructx/document#hasDocumentReference", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasDocumentType", "id": "missing-domain:https://w3id.org/constructx/document#hasDocumentType", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/document#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:string", "href": null, "id": "http://www.w3.org/2001/XMLSchema#string", "kind": "literal", "label": "xsd:string", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-doc", "uri": "https://w3id.org/constructx/document#"}]};
     (function () {
       const fallback = document.getElementById("visualization-fallback");
       const container = document.getElementById("ontology-graph");
@@ -12136,6 +12142,13 @@ PERFORMANCE OF THIS SOFTWARE.
             }
           },
           {
+            selector: "edge[edgeKind = 'rdf-property']",
+            style: {
+              "line-color": "#426a92", "target-arrow-color": "#426a92",
+              "line-style": "dashed", "line-dash-pattern": [8, 3, 2, 3], "width": 1.8
+            }
+          },
+          {
             selector: "edge[edgeKind = 'datatype-property']",
             style: {
               "line-color": "#66898c",
@@ -12257,8 +12270,8 @@ PERFORMANCE OF THIS SOFTWARE.
         const edges = originalElements.edges.filter(function (edge) {
           return (showDatatypeProperties || edge.data.edgeKind !== "datatype-property") && visibleNodeIds.has(edge.data.source) && visibleNodeIds.has(edge.data.target);
         });
-        const connectedLiterals = new Set(edges.filter(edge => edge.data.edgeKind === "datatype-property").map(edge => edge.data.target));
-        const connectedNodes = nodes.filter(node => node.data.kind !== "literal" || connectedLiterals.has(node.data.id));
+        const endpoints = new Set(edges.flatMap(edge => [edge.data.source, edge.data.target]));
+        const connectedNodes = nodes.filter(node => !["literal", "missing-endpoint"].includes(node.data.kind) || endpoints.has(node.data.id));
         return neighborhoodElements({ nodes: connectedNodes, edges }, focusId);
       }
 
@@ -12449,15 +12462,19 @@ PERFORMANCE OF THIS SOFTWARE.
         window.setTimeout(function () { cy.resize(); }, 0);
       }
 
+      function showGraphDetails(title, route, items) {
+        datatypeInspectorTitle.textContent = title;
+        datatypeInspectorRoute.textContent = route;
+        datatypeInspectorList.replaceChildren(...items);
+        datatypeInspector.hidden = false;
+        window.setTimeout(() => fitGraph(), 0);
+      }
+
       function showDatatypeInspector(edge) {
         const properties = edge.data("properties") || [];
-        if (!datatypeInspector || !datatypeInspectorTitle || !datatypeInspectorRoute || !datatypeInspectorList || !properties.length) {
-          return;
-        }
         const count = properties.length;
-        datatypeInspectorTitle.textContent = `${count} datatype ${count === 1 ? "property" : "properties"}`;
-        datatypeInspectorRoute.textContent = `${edge.source().data("label")} -> ${edge.target().data("label")}`;
-        datatypeInspectorList.replaceChildren(...properties.map(function (property) {
+        if (!count) return;
+        const items = properties.map(function (property) {
           const item = document.createElement("li");
           const link = document.createElement("a");
           const curie = document.createElement("small");
@@ -12467,11 +12484,21 @@ PERFORMANCE OF THIS SOFTWARE.
           link.appendChild(curie);
           item.appendChild(link);
           return item;
-        }));
-        datatypeInspector.hidden = false;
-        window.setTimeout(function () {
-          fitGraph();
-        }, 0);
+        });
+        showGraphDetails(`${count} datatype ${count === 1 ? "property" : "properties"}`,
+          `${edge.source().data("label")} -> ${edge.target().data("label")}`, items);
+      }
+
+      function showEnumeration(node) {
+        const values = node.data("oneOfValues");
+        const properties = node.connectedEdges().map(edge => edge.data("properties")?.map(p => p.title) || [edge.data("label")]).flat();
+        const items = values.map(value => {
+          const item = document.createElement("li");
+          item.className = "enumeration-value";
+          item.textContent = value;
+          return item;
+        });
+        showGraphDetails(`oneOf · ${values.length} values`, [...new Set(properties)].join(", "), items);
       }
 
       function safeFileName(extension) {
@@ -12505,6 +12532,13 @@ PERFORMANCE OF THIS SOFTWARE.
         return text.length <= maxLength ? text : `${text.slice(0, maxLength - 1)}...`;
       }
 
+      function exportRelationKeys() {
+        return [
+          {kind:"subClassOf", label:"rdfs:subClassOf", color:"#111111", dash:[]},
+          {kind:"rdf-property", label:"rdf:Property", color:"#426a92", dash:[8,3,2,3]}
+        ].filter(key => cy.edges(`[edgeKind = '${key.kind}']`).length);
+      }
+
       async function exportRaster(format) {
         positionEdgeLabels();
         fitGraph();
@@ -12512,10 +12546,10 @@ PERFORMANCE OF THIS SOFTWARE.
         const groups = datatypeLegendGroups();
         const ontologies = ontologyLegendEntries();
         const ontologyHeight = 44 + ontologies.length * 24;
-        const hasSubclass = cy.edges("[edgeKind = 'subClassOf']").length > 0;
-        const relationHeight = hasSubclass ? 36 : 0;
+        const relations = exportRelationKeys();
+        const relationHeight = 36 * relations.length;
         const options = { full: true, scale, bg: "#ffffff", output: "blob" };
-        if (!groups.length && !ontologies.length && !hasSubclass) {
+        if (!groups.length && !ontologies.length && !relations.length) {
           const graphOnly = format === "jpg" ? cy.jpg(options) : cy.png(options);
           downloadBlob(graphOnly, safeFileName(format));
           return;
@@ -12554,15 +12588,17 @@ PERFORMANCE OF THIS SOFTWARE.
         });
         context.fillStyle = "#0f4449";
         context.font = "600 16px system-ui, sans-serif";
-        if (hasSubclass) {
-          const y = ontologyHeight + 12;
-          context.strokeStyle = context.fillStyle = "#111111";
+        relations.forEach((key, index) => {
+          const y = ontologyHeight + 12 + 36 * index;
+          context.strokeStyle = context.fillStyle = key.color;
+          context.setLineDash(key.dash);
           context.lineWidth = 1.55;
           context.beginPath(); context.moveTo(legendX + 24, y); context.lineTo(legendX + 50, y); context.stroke();
           context.beginPath(); context.moveTo(legendX + 48, y - 4); context.lineTo(legendX + 55, y); context.lineTo(legendX + 48, y + 4); context.closePath(); context.fill();
           context.font = "12px system-ui, sans-serif";
-          context.fillText("rdfs:subClassOf", legendX + 66, y + 4);
-        }
+          context.fillText(key.label, legendX + 66, y + 4);
+        });
+        context.setLineDash([]);
         context.fillStyle = "#0f4449";
         context.font = "600 16px system-ui, sans-serif";
         if (groups.length) context.fillText("Datatype properties", legendX + 24, ontologyHeight + relationHeight + 30);
@@ -12619,10 +12655,10 @@ PERFORMANCE OF THIS SOFTWARE.
         const groups = datatypeLegendGroups();
         const ontologies = ontologyLegendEntries();
         const ontologyHeight = ontologies.length ? 44 + ontologies.length * 24 : 0;
-        const hasSubclass = cy.edges("[edgeKind = 'subClassOf']").length > 0;
-        const relationHeight = hasSubclass ? 36 : 0;
+        const relations = exportRelationKeys();
+        const relationHeight = 36 * relations.length;
         const graphWidth = Math.max(bounds.w + padding * 2, 640);
-        const legendWidth = groups.length || ontologies.length || hasSubclass ? 380 : 0;
+        const legendWidth = groups.length || ontologies.length || relations.length ? 380 : 0;
         const legendHeight = 54 + ontologyHeight + relationHeight + groups.reduce(function (height, group) {
           return height + 38 + group.properties.length * 18;
         }, 0);
@@ -12643,8 +12679,9 @@ PERFORMANCE OF THIS SOFTWARE.
           const y1 = source.y + offsetY;
           const x2 = target.x + offsetX;
           const y2 = target.y + offsetY;
-          const stroke = edgeKind === "datatype-property" ? "#66898c" : edgeKind === "object-property" ? "#0f4449" : "#111111";
-          const dash = edgeKind === "object-property" ? " stroke-dasharray=\"7 5\"" : edgeKind === "datatype-property" ? " stroke-dasharray=\"2 5\"" : "";
+          const stroke = edge.style("line-color");
+          const dashPattern = {"object-property":"7 5", "datatype-property":"2 5", "rdf-property":"8 3 2 3"}[edgeKind];
+          const dash = dashPattern ? ` stroke-dasharray="${dashPattern}"` : "";
           const marker = edge.data("arrow") === "none" || edgeKind === "equivalent-class" || edgeKind === "equivalent-class-parallel" ? "" : " marker-end=\"url(#arrow)\"";
           const placement = edgeLabelPositions.get(edge.id());
           const labelX = placement?.x ?? (x1 + x2) / 2;
@@ -12686,8 +12723,10 @@ PERFORMANCE OF THIS SOFTWARE.
           const y = minY + 54 + index * 24;
           return `<rect x="${legendX + 24}" y="${y - 10}" width="12" height="12" fill="${item.color}"/><text x="${legendX + 44}" y="${y}" font-family="system-ui, sans-serif" font-size="12" fill="#202124">${xmlEscape(shortened(item.label))}</text>`;
         }).join("");
-        const relationY = minY + ontologyHeight + 12;
-        const relationSvg = hasSubclass ? `<path d="M${legendX + 24} ${relationY}h26" fill="none" stroke="#111" stroke-width="1.55"/><path d="M${legendX + 48} ${relationY - 4}l7 4l-7 4Z" fill="#111"/><text x="${legendX + 66}" y="${relationY + 4}" font-family="system-ui, sans-serif" font-size="12" fill="#202124">rdfs:subClassOf</text>` : "";
+        const relationSvg = relations.map((key, index) => {
+          const y = minY + ontologyHeight + 12 + 36 * index;
+          return `<path d="M${legendX + 24} ${y}h26" fill="none" stroke="${key.color}" stroke-width="1.55" stroke-dasharray="${key.dash.join(' ') || 'none'}"/><path d="M${legendX + 48} ${y - 4}l7 4l-7 4Z" fill="${key.color}"/><text x="${legendX + 66}" y="${y + 4}" font-family="system-ui, sans-serif" font-size="12" fill="#202124">${key.label}</text>`;
+        }).join("");
         const ontologyTitle = relationSvg + (ontologies.length ? `<text x="${legendX + 24}" y="${minY + 30}" font-family="system-ui, sans-serif" font-size="16" fill="#0f4449">Ontologies</text>` : "");
         const legendSvg = groups.length ? `<line x1="${legendX}" y1="${minY}" x2="${legendX}" y2="${minY + height}" stroke="#d8e0e1"/><text x="${legendX + 24}" y="${minY + ontologyHeight + relationHeight + 30}" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#0f4449">Datatype properties</text>${groups.map(function (group) {
           const routeY = legendY;
@@ -12754,6 +12793,15 @@ PERFORMANCE OF THIS SOFTWARE.
       cy.on("mouseout", "edge", () => { container.removeAttribute("title"); });
       cy.on("tap", "edge[edgeKind = 'datatype-property']", function (event) {
         showDatatypeInspector(event.target);
+      });
+      cy.on("tap", "node[oneOfValues]", event => showEnumeration(event.target));
+      cy.on("mouseover", "node[oneOfValues]", function (event) {
+        container.title = `Show all ${event.target.data("oneOfValues").length} values`;
+        container.style.cursor = "pointer";
+      });
+      cy.on("mouseout", "node[oneOfValues]", function () {
+        container.removeAttribute("title");
+        container.style.cursor = "default";
       });
       cy.on("mouseover", "edge[edgeKind = 'datatype-property']", function () {
         container.style.cursor = "pointer";

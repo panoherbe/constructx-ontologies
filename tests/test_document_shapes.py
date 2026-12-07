@@ -113,10 +113,10 @@ def test_document_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://w3id.org/constructx/shapes/document/core/0.1.1")
+        URIRef("https://w3id.org/constructx/shapes/document/core/0.2.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
-        Literal("0.1.1")
+        Literal("0.2.0")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.imports)) == [
         URIRef("https://w3id.org/constructx/shapes/identifier/core/0.1.0")
@@ -130,10 +130,10 @@ def test_shared_document_properties_use_the_carrier_shape() -> None:
         graph.objects(CONX_DOC_SH.DocumentCarrierShape, SH.targetSubjectsOf)
     )
 
-    assert CONX_DOC.documentStatus in document_targets
-    assert CONX_DOC.documentType not in document_targets
+    assert CONX_DOC.hasDocumentStatus in document_targets
+    assert CONX_DOC.hasDocumentType not in document_targets
     assert CONX_DOC.hasDistribution not in document_targets
-    assert carrier_targets == {CONX_DOC.documentType, CONX_DOC.hasDistribution}
+    assert carrier_targets == {CONX_DOC.hasDocumentType, CONX_DOC.hasDistribution}
 
 
 def test_every_named_document_property_shape_has_bilingual_messages() -> None:
@@ -163,9 +163,9 @@ def test_document_module_metadata_registers_the_core_shape_set() -> None:
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-doc-core.shacl.ttl"
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/document/core",
-        "version_iri": "https://w3id.org/constructx/shapes/document/core/0.1.1",
+        "version_iri": "https://w3id.org/constructx/shapes/document/core/0.2.0",
         "namespace": "https://w3id.org/constructx/shapes/document/core#",
-        "version": "0.1.1",
+        "version": "0.2.0",
         "artifact": "shapes/conx-doc-core.shacl.ttl",
     }
 

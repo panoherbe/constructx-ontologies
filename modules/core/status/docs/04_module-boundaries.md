@@ -35,7 +35,7 @@ do not duplicate class hierarchies or assert an extra Agent type.
 
 ## 3. Existing Document Status
 
-Document's documentStatus links directly to a document-status concept.
+Document's hasDocumentStatus links directly to a document-status concept.
 Status Core's hasStatus links to a qualified assignment. They are not
 equivalent properties. This release leaves the Document module unchanged.
 A later integration must decide how their reported states remain consistent.

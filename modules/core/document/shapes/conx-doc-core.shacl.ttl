@@ -32,13 +32,13 @@
   dcterms:description "Validiert den allgemeinen Datenvertrag fuer Dokumente, Dokumentreferenzen, technische Distributionen und kontrollierte Dokumentwerte."@de ;
   dcterms:description "Validates the general data contract for documents, document references, technical distributions, and controlled document values."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-03"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Document Core Shapes"@en ;
   dcterms:title "Construct-X Document Core Shapes"@de ;
   owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/document/core/0.1.1> ;
-  owl:versionInfo "0.1.1" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/document/core/0.2.0> ;
+  owl:versionInfo "0.2.0" ;
 .
 
 ## Reusable value contracts
@@ -121,8 +121,8 @@ conx-doc-sh:DocumentOrReferenceShape
       [ sh:class conx-doc:Document ]
       [ sh:class conx-doc:DocumentReference ]
     ) ;
-  sh:message "[DOC-CAR-001] Eine Ressource mit documentType oder hasDistribution muss als Document oder DocumentReference typisiert sein."@de ;
-  sh:message "[DOC-CAR-001] A resource using documentType or hasDistribution must be typed as Document or DocumentReference."@en ;
+  sh:message "[DOC-CAR-001] Eine Ressource mit hasDocumentType oder hasDistribution muss als Document oder DocumentReference typisiert sein."@de ;
+  sh:message "[DOC-CAR-001] A resource using hasDocumentType or hasDistribution must be typed as Document or DocumentReference."@en ;
 .
 
 ## Controlled reference values
@@ -142,8 +142,8 @@ conx-doc-sh:DocumentTypeConceptShape
       document-type:evidenceDocument
       document-type:other
     ) ;
-  sh:message "[DOC-DOC-020] documentType muss auf einen freigegebenen Dokumenttyp verweisen."@de ;
-  sh:message "[DOC-DOC-020] documentType must reference an approved document type."@en ;
+  sh:message "[DOC-DOC-020] hasDocumentType muss auf einen freigegebenen Dokumenttyp verweisen."@de ;
+  sh:message "[DOC-DOC-020] hasDocumentType must reference an approved document type."@en ;
 .
 
 conx-doc-sh:DocumentStatusConceptShape
@@ -159,8 +159,8 @@ conx-doc-sh:DocumentStatusConceptShape
       document-status:expired
       document-status:archived
     ) ;
-  sh:message "[DOC-DOC-021] documentStatus muss auf einen freigegebenen Dokumentstatus verweisen."@de ;
-  sh:message "[DOC-DOC-021] documentStatus must reference an approved document status."@en ;
+  sh:message "[DOC-DOC-021] hasDocumentStatus muss auf einen freigegebenen Dokumentstatus verweisen."@de ;
+  sh:message "[DOC-DOC-021] hasDocumentStatus must reference an approved document status."@en ;
 .
 
 ## Target shapes
@@ -177,7 +177,7 @@ conx-doc-sh:DocumentCarrierShape
   a sh:NodeShape ;
   sh:name "Document carrier"@en ;
   sh:name "Dokumenttraeger"@de ;
-  sh:targetSubjectsOf conx-doc:documentType,
+  sh:targetSubjectsOf conx-doc:hasDocumentType,
                       conx-doc:hasDistribution ;
   sh:node conx-doc-sh:DocumentOrReferenceShape ;
 .
@@ -188,7 +188,7 @@ conx-doc-sh:DocumentShape
   sh:name "Dokument"@de ;
   sh:targetClass conx-doc:Document ;
   sh:targetObjectsOf conx-doc:referencesDocument ;
-  sh:targetSubjectsOf conx-doc:documentStatus ;
+  sh:targetSubjectsOf conx-doc:hasDocumentStatus ;
   sh:node conx-doc-sh:DocumentResourceShape,
           conx-doc-sh:ExplicitDocumentTypeShape ;
   sh:property conx-doc-sh:TitlePropertyShape,
@@ -292,22 +292,22 @@ conx-doc-sh:LanguagePropertyShape
 
 conx-doc-sh:DocumentTypePropertyShape
   a sh:PropertyShape ;
-  sh:path conx-doc:documentType ;
+  sh:path conx-doc:hasDocumentType ;
   sh:maxCount 1 ;
   sh:node conx-doc-sh:DocumentTypeConceptShape ;
   sh:severity sh:Violation ;
-  sh:message "[DOC-DOC-020] documentType darf hoechstens einmal vorkommen und muss auf einen freigegebenen Dokumenttyp verweisen."@de ;
-  sh:message "[DOC-DOC-020] documentType may occur at most once and must reference an approved document type."@en ;
+  sh:message "[DOC-DOC-020] hasDocumentType darf hoechstens einmal vorkommen und muss auf einen freigegebenen Dokumenttyp verweisen."@de ;
+  sh:message "[DOC-DOC-020] hasDocumentType may occur at most once and must reference an approved document type."@en ;
 .
 
 conx-doc-sh:DocumentStatusPropertyShape
   a sh:PropertyShape ;
-  sh:path conx-doc:documentStatus ;
+  sh:path conx-doc:hasDocumentStatus ;
   sh:maxCount 1 ;
   sh:node conx-doc-sh:DocumentStatusConceptShape ;
   sh:severity sh:Violation ;
-  sh:message "[DOC-DOC-021] documentStatus darf hoechstens einmal vorkommen und muss auf einen freigegebenen Dokumentstatus verweisen."@de ;
-  sh:message "[DOC-DOC-021] documentStatus may occur at most once and must reference an approved document status."@en ;
+  sh:message "[DOC-DOC-021] hasDocumentStatus darf hoechstens einmal vorkommen und muss auf einen freigegebenen Dokumentstatus verweisen."@de ;
+  sh:message "[DOC-DOC-021] hasDocumentStatus may occur at most once and must reference an approved document status."@en ;
 .
 
 conx-doc-sh:VersionPropertyShape
@@ -445,12 +445,12 @@ conx-doc-sh:ReferenceHasDistributionPropertyShape
 
 conx-doc-sh:ReferenceDocumentTypePropertyShape
   a sh:PropertyShape ;
-  sh:path conx-doc:documentType ;
+  sh:path conx-doc:hasDocumentType ;
   sh:maxCount 1 ;
   sh:node conx-doc-sh:DocumentTypeConceptShape ;
   sh:severity sh:Violation ;
-  sh:message "[DOC-REF-020] documentType darf an einer Dokumentreferenz hoechstens einmal vorkommen und muss freigegeben sein."@de ;
-  sh:message "[DOC-REF-020] documentType may occur at most once on a document reference and must be approved."@en ;
+  sh:message "[DOC-REF-020] hasDocumentType darf an einer Dokumentreferenz hoechstens einmal vorkommen und muss freigegeben sein."@de ;
+  sh:message "[DOC-REF-020] hasDocumentType may occur at most once on a document reference and must be approved."@en ;
 .
 
 conx-doc-sh:ReferenceIdentifierPropertyShape

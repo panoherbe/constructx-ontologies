@@ -1,6 +1,6 @@
 # Construct-X Document Types
 
-Controlled reference vocabulary for values of `conx-doc:documentType`.
+Controlled reference vocabulary for values of `conx-doc:hasDocumentType`.
 
 ## Version 0.1.1
 

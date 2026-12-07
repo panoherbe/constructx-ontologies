@@ -1,8 +1,8 @@
 # Domain Conceptual Model of the Document Core Module
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/document`  
 **Implementation status:** T-Box, reference vocabularies, and Core Shapes implemented
 
@@ -39,8 +39,8 @@ Actor roles, signatures, credentials, evidence, rights, workflows, archiving, an
 | Domain context | Contextual reference | `DocumentReference` |
 | `DocumentReference` | `referencesDocument` | `Document` |
 | `DocumentReference` | `hasDistribution` | `DocumentDistribution` |
-| `Document` | `documentType` | Controlled document type |
-| `Document` | `documentStatus` | Controlled document status |
+| `Document` | `hasDocumentType` | Controlled document type |
+| `Document` | `hasDocumentStatus` | Controlled document status |
 | `Document` | Identifiers | Identifier resources |
 | `Document` | Metadata | General descriptive information |
 | `Document` | `hasDistribution` | `DocumentDistribution` |
@@ -108,7 +108,7 @@ A distribution is not a storage, upload, archive, or repository model.
 
 `DocumentType` is a controlled document type. Document types are represented as reference vocabulary values rather than local subclasses of `Document`.
 
-This keeps the core stable: a `Document` references `document-type:invoice` through `documentType`, rather than introducing `InvoiceDocument rdfs:subClassOf Document`.
+This keeps the core stable: a `Document` references `document-type:invoice` through `hasDocumentType`, rather than introducing `InvoiceDocument rdfs:subClassOf Document`.
 
 Domain-specific profiles may later define stricter rules for particular document types.
 
@@ -141,8 +141,8 @@ Example:
 | Order 123 | `hasDocumentReference` | Contract annex reference |
 | Contract annex reference | `referencesDocument` | Contract annex A |
 | Contract annex reference | `hasDistribution` | `vertragsanlage-a.pdf` |
-| Contract annex A | `documentType` | `contract` |
-| Contract annex A | `documentStatus` | `issued` |
+| Contract annex A | `hasDocumentType` | `contract` |
+| Contract annex A | `hasDocumentStatus` | `issued` |
 
 This separation allows a document to be known without a file, to have multiple files, or to be referenced only externally.
 

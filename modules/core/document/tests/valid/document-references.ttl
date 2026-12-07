@@ -15,7 +15,7 @@ ex:order-123
 ex:contract-reference
   a conx-doc:DocumentReference ;
   conx-doc:title "Vertragsanlage A"@de ;
-  conx-doc:documentType document-type:contract ;
+  conx-doc:hasDocumentType document-type:contract ;
   conx-doc:referencesDocument ex:contract-annex-a ;
   adms:identifier ex:contract-reference-id ;
 .
@@ -28,7 +28,7 @@ ex:contract-reference-id
 ex:contract-annex-a
   a conx-doc:Document ;
   conx-doc:title "Vertragsanlage A"@de ;
-  conx-doc:documentType document-type:contract ;
+  conx-doc:hasDocumentType document-type:contract ;
 .
 
 ex:external-reference
@@ -38,7 +38,7 @@ ex:external-reference
 
 ex:distribution-reference
   a conx-doc:DocumentReference ;
-  conx-doc:documentType document-type:evidenceDocument ;
+  conx-doc:hasDocumentType document-type:evidenceDocument ;
   conx-doc:hasDistribution ex:evidence-pdf ;
 .
 

@@ -40,8 +40,8 @@ def test_document_tbox_contains_exactly_the_approved_terms() -> None:
         CONX_DOC.hasDocumentReference,
         CONX_DOC.referencesDocument,
         CONX_DOC.hasDistribution,
-        CONX_DOC.documentType,
-        CONX_DOC.documentStatus,
+        CONX_DOC.hasDocumentType,
+        CONX_DOC.hasDocumentStatus,
     }
     assert local_terms_of_type(graph, OWL.DatatypeProperty) == {
         CONX_DOC.title,
@@ -80,14 +80,14 @@ def test_document_class_and_object_property_contracts_match_the_model() -> None:
     assert list(graph.objects(CONX_DOC.hasDistribution, RDFS.range)) == [
         CONX_DOC.DocumentDistribution
     ]
-    assert not list(graph.objects(CONX_DOC.documentType, RDFS.domain))
-    assert list(graph.objects(CONX_DOC.documentType, RDFS.range)) == [
+    assert not list(graph.objects(CONX_DOC.hasDocumentType, RDFS.domain))
+    assert list(graph.objects(CONX_DOC.hasDocumentType, RDFS.range)) == [
         CONX_DOC.DocumentType
     ]
-    assert list(graph.objects(CONX_DOC.documentStatus, RDFS.domain)) == [
+    assert list(graph.objects(CONX_DOC.hasDocumentStatus, RDFS.domain)) == [
         CONX_DOC.Document
     ]
-    assert list(graph.objects(CONX_DOC.documentStatus, RDFS.range)) == [
+    assert list(graph.objects(CONX_DOC.hasDocumentStatus, RDFS.range)) == [
         CONX_DOC.DocumentStatus
     ]
 
@@ -129,9 +129,9 @@ def test_document_module_metadata_matches_the_implementation() -> None:
 
     assert metadata["id"] == "document"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.1.0"
+    assert metadata["version"] == "0.2.0"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.1.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.0"
     assert metadata["namespace"] == str(CONX_DOC)
     assert metadata["preferred_namespace_prefix"] == "conx-doc"
     assert metadata["artifacts"]["ontology"] == "ontology/conx-doc.ttl"
@@ -141,9 +141,9 @@ def test_document_module_metadata_matches_the_implementation() -> None:
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/document/core",
-        "version_iri": "https://w3id.org/constructx/shapes/document/core/0.1.1",
+        "version_iri": "https://w3id.org/constructx/shapes/document/core/0.2.0",
         "namespace": "https://w3id.org/constructx/shapes/document/core#",
-        "version": "0.1.1",
+        "version": "0.2.0",
         "artifact": "shapes/conx-doc-core.shacl.ttl",
     }
 

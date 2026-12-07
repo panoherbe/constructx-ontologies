@@ -1,7 +1,7 @@
 # Domain Concept Diagram for Document
 
-**Status:** Implemented domain target model 0.1.0  
-**As of:** 1 September 2026
+**Status:** Implemented domain target model 0.2.0\
+**As of:** 7 December 2026
 
 The diagrams show the implemented Document Core model from five perspectives: core model, contextual reference, distributions, actor roles, and module boundaries.
 
@@ -25,8 +25,8 @@ flowchart LR
     Ref -->|"referencesDocument 0..1"| Document
     Ref -->|"hasDistribution 0..*"| Distribution
     Document -->|"hasDistribution 0..*"| Distribution
-    Document -->|"documentType 0..1"| Type
-    Document -->|"documentStatus 0..1"| Status
+    Document -->|"hasDocumentType 0..1"| Type
+    Document -->|"hasDocumentStatus 0..1"| Status
     Document --> Metadata
 
     classDef context fill:#e7f0f7,stroke:#315b7d,color:#172b3a,stroke-width:2px;

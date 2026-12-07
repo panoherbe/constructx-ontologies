@@ -1,8 +1,8 @@
 # Module Boundaries of the Document Core Module
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** `core/document`
 
 ## 1. Purpose
@@ -110,8 +110,8 @@ The following applies to the MVP:
 - `hasDocumentReference`
 - `referencesDocument`
 - `hasDistribution`
-- `documentType`
-- `documentStatus`
+- `hasDocumentType`
+- `hasDocumentStatus`
 - Local metadata properties for title, description, language, version, date information, and filename
 - Direct use of `dcterms:references`, `dcat:accessURL`, `dcat:downloadURL`, and `dcat:mediaType`
 

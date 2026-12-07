@@ -1,8 +1,8 @@
 # Source Analysis for the Document Core Module
 
 **Status:** Consolidated analysis baseline  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Research cutoff date:** 27 August 2026  
 **Scope:** `core/document`  
 **Subject:** Documents, document references, distributions, document metadata, and boundaries with evidence and signatures
@@ -370,7 +370,7 @@ Recommendation:
 
 ## 15. Core Terms as the Implemented Analysis Outcome
 
-The following list shows how the research findings were implemented in version `0.1.0`.
+The following list maps the research findings to the terms in version `0.2.0`.
 
 ### 15.1 Implemented Classes
 
@@ -396,8 +396,8 @@ Optional future additions:
 | `referencesDocument` | Links a document reference to a described document | Only when the target is modeled in the graph |
 | `hasDistribution` | Links a document or document reference to a specific distribution | DCAT-oriented separation |
 | `dcterms:references`, `dcat:accessURL`, `dcat:downloadURL` | Reference an external document resource or technical access point | Direct reuse of established properties |
-| `documentType` | References a controlled document type | SKOS concept rather than class |
-| `documentStatus` | References a controlled status value | The core provides a small value set; profiles may extend it |
+| `hasDocumentType` | References a controlled document type | SKOS concept rather than class |
+| `hasDocumentStatus` | References a controlled status value | The core provides a small value set; profiles may extend it |
 
 ### 15.3 Implemented Metadata
 

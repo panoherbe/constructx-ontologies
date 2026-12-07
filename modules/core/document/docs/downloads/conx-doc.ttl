@@ -16,8 +16,8 @@
 
 <https://w3id.org/constructx/document>
   a owl:Ontology ;
-  dcterms:bibliographicCitation "Construct-X Document Ontology, version 0.1.0"@en ;
-  dcterms:bibliographicCitation "Construct-X Dokumentontologie, Version 0.1.0"@de ;
+  dcterms:bibliographicCitation "Construct-X Document Ontology, version 0.2.0"@en ;
+  dcterms:bibliographicCitation "Construct-X Dokumentontologie, Version 0.2.0"@de ;
   dcterms:contributor "Construction-X Arbeitspaket 3.4"@de ;
   dcterms:created "2026-08-27"^^xsd:date ;
   dcterms:creator [
@@ -33,7 +33,7 @@
   dcterms:description "Definiert den fachlichen Kern fuer Dokumente, kontextbezogene Dokumentreferenzen, technische Distributionen sowie kontrollierte Dokumenttypen und Dokumentstatus im Construct-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines the semantic core for documents, contextual document references, technical distributions, and controlled document types and statuses in the Construct-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-03"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://www.dublincore.org/specifications/dublin-core/dcmi-terms/> ;
   dcterms:source <https://www.w3.org/TR/vocab-dcat-3/> ;
@@ -44,8 +44,8 @@
   dcterms:title "Construct-X Dokumentontologie"@de ;
   vann:preferredNamespacePrefix "conx-doc" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/document#" ;
-  owl:versionIRI <https://w3id.org/constructx/document/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:versionIRI <https://w3id.org/constructx/document/0.2.0> ;
+  owl:versionInfo "0.2.0" ;
 .
 
 ## Classes
@@ -128,23 +128,23 @@ conx-doc:hasDistribution
   rdfs:seeAlso dcat:distribution ;
 .
 
-conx-doc:documentType
+conx-doc:hasDocumentType
   a owl:ObjectProperty ;
   rdfs:comment "Weist einem Dokument oder einer Dokumentreferenz einen kontrollierten Dokumenttyp zu. Die Property besitzt bewusst keine harte RDFS-Domain."@de ;
   rdfs:comment "Assigns a controlled document type to a document or document reference. The property deliberately has no hard RDFS domain."@en ;
-  rdfs:label "document type"@en ;
-  rdfs:label "Dokumenttyp"@de ;
+  rdfs:label "has document type"@en ;
+  rdfs:label "hat Dokumenttyp"@de ;
   rdfs:range conx-doc:DocumentType ;
   rdfs:seeAlso dcterms:type ;
 .
 
-conx-doc:documentStatus
+conx-doc:hasDocumentStatus
   a owl:ObjectProperty ;
   rdfs:comment "Weist einem Dokument einen kontrollierten dokumentbezogenen Zustand zu. Die Property beschreibt keinen Workflow- oder Bearbeitungsstatus."@de ;
   rdfs:comment "Assigns a controlled document-related state to a document. The property does not describe workflow or processing status."@en ;
   rdfs:domain conx-doc:Document ;
-  rdfs:label "document status"@en ;
-  rdfs:label "Dokumentstatus"@de ;
+  rdfs:label "has document status"@en ;
+  rdfs:label "hat Dokumentstatus"@de ;
   rdfs:range conx-doc:DocumentStatus ;
   rdfs:seeAlso adms:status ;
   rdfs:seeAlso schema:creativeWorkStatus ;

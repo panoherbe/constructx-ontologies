@@ -1,8 +1,8 @@
 # Document Core Shapes
 
 **Status:** Implemented  
-**Version:** 0.1.1\
-**As of:** 3 December 2026\
+**Version:** 0.2.0\
+**As of:** 7 December 2026\
 **Scope:** Document Core Shapes
 
 The Document Core Shapes validate the general, cross-domain data contracts of the Construct-X Document Ontology. The T-Box remains semantically open under the open-world assumption; the core profile checks concrete data submissions.
@@ -10,16 +10,16 @@ The Document Core Shapes validate the general, cross-domain data contracts of th
 ```text
 Shape graph: modules/core/document/shapes/conx-doc-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/document/core
-Version IRI: https://w3id.org/constructx/shapes/document/core/0.1.1
+Version IRI: https://w3id.org/constructx/shapes/document/core/0.2.0
 Namespace:   https://w3id.org/constructx/shapes/document/core#
-Version:     0.1.1
+Version:     0.2.0
 ```
 
 The shape graph imports the versioned contract `https://w3id.org/constructx/shapes/identifier/core/0.1.0`.
 
 ## 1. Target Strategy
 
-`Document`, `DocumentReference`, and `DocumentDistribution` are targeted through their classes and through unambiguous incoming or local properties. The shared properties `documentType` and `hasDistribution` activate a separate `DocumentCarrierShape`. This requires the subject to be typed as `Document` or `DocumentReference` without additionally turning a document reference into a document.
+`Document`, `DocumentReference`, and `DocumentDistribution` are targeted through their classes and through unambiguous incoming or local properties. The shared properties `hasDocumentType` and `hasDistribution` activate a separate `DocumentCarrierShape`. This requires the subject to be typed as `Document` or `DocumentReference` without additionally turning a document reference into a document.
 
 External DCAT properties are deliberately not global targets. They are checked only on resources already recognized as `DocumentDistribution`. This prevents the module from affecting arbitrary external DCAT data graphs.
 
@@ -29,7 +29,7 @@ External DCAT properties are deliberately not global targets. They are checked o
 - Values of `hasDocumentReference` must be typed `DocumentReference` resources.
 - A `DocumentReference` must have at least one target: a modeled document, an external IRI through `dcterms:references`, or a distribution.
 - `referencesDocument` and `dcterms:references` may each occur at most once.
-- `documentType` and `documentStatus` use only approved reference vocabularies; status is intended only for documents.
+- `hasDocumentType` and `hasDocumentStatus` use only approved reference vocabularies; status is intended only for documents.
 - Title and description allow non-empty `xsd:string` or `rdf:langString` values.
 - Language, version, and filename must be non-empty `xsd:string` values.
 - `created`, `issued`, `modified`, `validFrom`, and `validUntil` each allow at most one `xsd:date` or `xsd:dateTime` value.
