@@ -17,7 +17,7 @@ or documented by the Core modules.
 - [Construct-X Document Types](reference/vocabularies/document-type/README.md) — 0.2.0
 - [Construct-X Gender](reference/vocabularies/gender/README.md) — 0.2.0
 - [Construct-X Human Sex](reference/vocabularies/human-sex/README.md) — 0.2.0
-- [Construct-X Identifier Scheme Datatypes](reference/vocabularies/identifier-scheme/README.md) — 0.3.0
+- [Construct-X Identifier Scheme Datatypes](reference/vocabularies/identifier-scheme/README.md) — 0.4.0
 - [Construct-X Participation Roles](reference/vocabularies/participation-role/README.md) — 0.3.0
 - [Construct-X Status kinds](reference/vocabularies/status-kind/README.md) — 0.2.0
 - [Construct-X Status reasons](reference/vocabularies/status-reason/README.md) — 0.2.0

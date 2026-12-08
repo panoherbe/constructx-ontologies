@@ -32,8 +32,8 @@
   dcterms:title "Construct-X-Datentypen für Kennungssysteme"@de ;
   vann:preferredNamespacePrefix "id-scheme" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/vocab/identifier-scheme#" ;
-  owl:versionIRI <https://w3id.org/constructx/vocab/identifier-scheme/0.3.0> ;
-  owl:versionInfo "0.3.0" ;
+  owl:versionIRI <https://w3id.org/constructx/vocab/identifier-scheme/0.4.0> ;
+  owl:versionInfo "0.4.0" ;
 .
 
 id-scheme:iso-3166-1-alpha-2
@@ -79,4 +79,13 @@ id-scheme:nuts-2
   rdfs:isDefinedBy <https://w3id.org/constructx/vocab/identifier-scheme> ;
   rdfs:label "NUTS-2-Kennung"@de ;
   rdfs:label "NUTS 2 identifier"@en ;
+.
+
+id-scheme:gtin
+  a rdfs:Datatype ;
+  rdfs:comment "Datentyp für Global Trade Item Numbers (GTIN) nach den GS1 General Specifications, mit 8, 12, 13 oder 14 Ziffern einschließlich Prüfziffer."@de ;
+  rdfs:comment "Datatype for Global Trade Item Numbers (GTIN) as specified in the GS1 General Specifications, with 8, 12, 13 or 14 digits including the check digit."@en ;
+  rdfs:isDefinedBy <https://w3id.org/constructx/vocab/identifier-scheme> ;
+  rdfs:label "GTIN identifier"@en ;
+  rdfs:label "GTIN-Kennung"@de ;
 .

@@ -2,10 +2,10 @@ id: identifier-scheme
 title: Construct-X Identifier Scheme Datatypes
 type: reference-vocabulary
 status: draft
-version: 0.3.0
+version: 0.4.0
 
 vocabulary_iri: https://w3id.org/constructx/vocab/identifier-scheme
-version_iri: https://w3id.org/constructx/vocab/identifier-scheme/0.3.0
+version_iri: https://w3id.org/constructx/vocab/identifier-scheme/0.4.0
 namespace: https://w3id.org/constructx/vocab/identifier-scheme#
 preferred_namespace_prefix: id-scheme
 created: 2026-08-18
@@ -22,3 +22,4 @@ artifacts:
   release_files:
     - versions/0.2.0.ttl
     - versions/w3id/0.3.0.ttl
+    - versions/w3id/0.4.0.ttl

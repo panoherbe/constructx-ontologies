@@ -67,6 +67,7 @@ def test_identifier_scheme_terms_are_stable_declared_rdf_datatypes() -> None:
         URIRef(f"{ID_SCHEME}iso-3166-1-numeric"),
         URIRef(f"{ID_SCHEME}iso-3166-2"),
         URIRef(f"{ID_SCHEME}nuts-2"),
+        URIRef(f"{ID_SCHEME}gtin"),
     }
 
     assert set(graph.subjects(RDF.type, RDFS.Datatype)) == expected_terms
