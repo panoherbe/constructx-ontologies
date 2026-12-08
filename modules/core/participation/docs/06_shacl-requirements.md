@@ -1,8 +1,8 @@
 # Domain-Specific SHACL Requirements for the Participation MVP
 
 **Status:** Implemented  
-**Version:** 0.3.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.1\
+**As of:** 8 December 2026
 **Scope:** Participation Core Shapes
 
 ## 1. Purpose
@@ -31,10 +31,10 @@ Foundations:
 ```text
 Shape graph: modules/core/participation/shapes/conx-part-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/participation/core
-Version IRI: https://w3id.org/constructx/shapes/participation/core/0.3.0
+Version IRI: https://w3id.org/constructx/shapes/participation/core/0.3.1
 Namespace:   https://w3id.org/constructx/shapes/participation/core#
 Prefix:      conx-part-sh
-Version:     0.3.0
+Version:     0.3.1
 ```
 
 These values are established in the shape graph and `module.yaml` for version `0.3.0`.
@@ -254,7 +254,7 @@ Every value in the minimal vocabulary must:
 
 1. have an IRI,
 2. be a `conx-part:Role` and `skos:Concept`,
-3. belong specifically to the Scheme `https://www.construct-x.org/vocab/participation-role`,
+3. belong specifically to the Scheme `https://w3id.org/constructx/vocab/participation-role`,
 4. have exactly one stable `skos:notation`,
 5. have one German and one English preferred label,
 6. have one German and one English definition.

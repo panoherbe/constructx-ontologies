@@ -14,14 +14,15 @@
   a owl:Ontology ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-09-01"^^xsd:date ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
   dcterms:description "Validierungsregeln für den systemneutralen Kernvertrag der Construct-X Value Semantics Ontology."@de ;
   dcterms:description "Validation rules for the system-neutral core contract of the Construct-X Value Semantics Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X VSO Core Shapes"@de ;
   dcterms:title "Construct-X VSO Core Shapes"@en ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/vso/core/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/vso/core/0.1.1> ;
+  owl:versionInfo "0.1.1" ;
 .
 
 ## Node shapes

@@ -3,8 +3,8 @@
 # Construct-X Core-Modul Address
 
 **Status:** Freigegebene Confluence-Kurzfassung<br>
-**Version:** 0.3.0<br>
-**Stand:** 26. November 2026<br>
+**Version:** 0.3.1<br>
+**Stand:** 8. Dezember 2026<br>
 **Geltungsbereich:** `core/address`
 
 Dieses Dokument ist die Veröffentlichungsquelle für die kompakte
@@ -86,7 +86,7 @@ Das Modul besitzt keine verpflichtende Abhängigkeit von einem anderen Construct
 | Eigenschaft | Wert |
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
-| Version | `0.3.0` |
+| Version | `0.3.1` |
 | Ontologie-IRI | `https://w3id.org/constructx/address` |
 | Präfix | `conx-addr` |
 

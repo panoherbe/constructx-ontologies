@@ -134,18 +134,18 @@ def test_contact_module_metadata_registers_core_shapes_and_dependencies() -> Non
 
     assert metadata["id"] == "contact"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.3.0"
+    assert metadata["version"] == "0.3.1"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.3.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.3.1"
     assert metadata["namespace"] == str(CONX_CONTACT)
     assert metadata["artifacts"]["ontology"] == "ontology/conx-contact.ttl"
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-contact-core.shacl.ttl"
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/contact/core",
-        "version_iri": "https://w3id.org/constructx/shapes/contact/core/0.4.0",
+        "version_iri": "https://w3id.org/constructx/shapes/contact/core/0.5.0",
         "namespace": "https://w3id.org/constructx/shapes/contact/core#",
-        "version": "0.4.0",
+        "version": "0.5.0",
         "artifact": "shapes/conx-contact-core.shacl.ttl",
     }
 

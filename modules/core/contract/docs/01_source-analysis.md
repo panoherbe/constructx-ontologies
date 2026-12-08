@@ -1,8 +1,8 @@
 # Sources and modeling decisions
 
 **Status:** Implemented, draft release\
-**Version:** 0.2.0\
-**As of:** 24 November 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/contract`
 
 ## 1. Basis for the model
@@ -13,7 +13,7 @@ The November 2026 model decision defines one commissioning party and one distinc
 | --- | --- |
 | [Participation ontology 0.3.0](../../participation/ontology/conx-part.ttl) | Specialize the existing assignment and reuse its agent, role and context properties. |
 | [Participation Core shapes](../../participation/shapes/conx-part-core.shacl.ttl) | Each assignment explicitly identifies its context. Outgoing navigation must match that context. |
-| [Participation roles 0.2.1](../../../../datasets/reference/vocabularies/participation-role/participation-role.ttl) | Use the existing commissioning party and contractor role IRIs. |
+| [Participation roles 0.3.0](../../../../datasets/reference/vocabularies/participation-role/participation-role.ttl) | Use the existing commissioning party and contractor role IRIs. |
 | [Document types](../../../../datasets/reference/vocabularies/document-type/document-type.ttl) | The existing contract document type describes an information object recording an agreement. |
 | [Construct-X contract design discussion](https://construct-x.atlassian.net/wiki/spaces/ConstructX/pages/1114210316) | Record the direct subcontract link and classify agreements using SKOS concepts. |
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## Ontology 0.3.1 and Core shapes 0.3.1 - 2026-12-08
+
+The publisher uses a revision-specific w3id identifier.
+
 ## Namespace migration · 4 December 2026
 
 - Publish [ontology 0.3.0](versions/0.3.0/ontology.ttl) and [Core shapes 0.3.0](versions/0.3.0/shapes/core.ttl) under `https://w3id.org/constructx/participation`.

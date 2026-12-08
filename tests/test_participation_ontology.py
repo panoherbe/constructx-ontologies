@@ -91,9 +91,9 @@ def test_participation_module_metadata_matches_the_implementation() -> None:
 
     assert metadata["id"] == "participation"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.3.0"
+    assert metadata["version"] == "0.3.1"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.3.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.3.1"
     assert metadata["namespace"] == str(CONX_PART)
     assert metadata["preferred_namespace_prefix"] == "conx-part"
     assert metadata["artifacts"]["ontology"] == "ontology/conx-part.ttl"
@@ -101,9 +101,9 @@ def test_participation_module_metadata_matches_the_implementation() -> None:
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/participation/core",
-        "version_iri": "https://w3id.org/constructx/shapes/participation/core/0.3.0",
+        "version_iri": "https://w3id.org/constructx/shapes/participation/core/0.3.1",
         "namespace": "https://w3id.org/constructx/shapes/participation/core#",
-        "version": "0.3.0",
+        "version": "0.3.1",
         "artifact": "shapes/conx-part-core.shacl.ttl",
     }
 

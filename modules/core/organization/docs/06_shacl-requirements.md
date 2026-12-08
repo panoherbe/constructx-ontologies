@@ -1,8 +1,8 @@
 # Domain-Specific SHACL Requirements for the Organization MVP
 
 **Status:** Implemented  
-**Version:** 0.4.0\
-**As of:** 7 December 2026\
+**Version:** 0.5.0\
+**As of:** 8 December 2026\
 **Scope:** Organization Core Shapes
 
 ## 1. Purpose
@@ -24,13 +24,13 @@ Foundations:
 ```text
 Shape graph: modules/core/organization/shapes/conx-org-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/organization/core
-Version IRI: https://w3id.org/constructx/shapes/organization/core/0.4.0
+Version IRI: https://w3id.org/constructx/shapes/organization/core/0.5.0
 Namespace:   https://w3id.org/constructx/shapes/organization/core#
 Prefix:      conx-org-sh
-Version:     0.4.0
+Version:     0.5.0
 ```
 
-These IRIs are implemented as binding identifiers in the shape graph and module metadata for shape version `0.4.0`.
+These IRIs are implemented as binding identifiers in the shape graph and module metadata for shape version `0.5.0`.
 
 ## 3. Validation Principles
 
@@ -524,10 +524,10 @@ The following prefixes apply to all examples in this document:
 @prefix conx-org: <https://w3id.org/constructx/organization#> .
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-contact: <https://w3id.org/constructx/contact#> .
-@prefix roles: <https://www.construct-x.org/vocab/address-role#> .
-@prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .
-@prefix contact-purpose: <https://www.construct-x.org/vocab/contact-purpose#> .
-@prefix contact-usage: <https://www.construct-x.org/vocab/contact-usage#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
+@prefix contact-channel: <https://w3id.org/constructx/vocab/contact-channel#> .
+@prefix contact-purpose: <https://w3id.org/constructx/vocab/contact-purpose#> .
+@prefix contact-usage: <https://w3id.org/constructx/vocab/contact-usage#> .
 @prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -1002,4 +1002,4 @@ The `.shacl.ttl` implementation reflects the following confirmed points:
 7. IRIs are mandatory for Membership and LegalRepresentation.
 8. The documented error codes and test scenarios are accepted as the implementation contract.
 
-The fixtures exercise Core shapes 0.4.0 against T-Box 0.2.0. The [module manifest](../module.yaml) identifies both graphs.
+The fixtures exercise Core shapes 0.5.0 against T-Box 0.2.1. The [module manifest](../module.yaml) identifies both graphs.

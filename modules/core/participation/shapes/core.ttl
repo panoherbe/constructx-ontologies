@@ -27,12 +27,12 @@
   dcterms:description "Validierungsregeln fuer die allgemeinen, anwendungsfallunabhaengigen Vertraege der Construct-X Participation-Ontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Participation Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-04"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Participation Core Shapes"@de ;
   dcterms:title "Construct-X Participation Core Shapes"@en ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/participation/core/0.3.0> ;
-  owl:versionInfo "0.3.0" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/participation/core/0.3.1> ;
+  owl:versionInfo "0.3.1" ;
 .
 
 ## Participation target and node contracts

@@ -3,8 +3,8 @@
 # Construct-X Core-Modul Person
 
 **Status:** Freigegebene Confluence-Kurzfassung<br>
-**Version:** 0.2.0<br>
-**Stand:** 7. Dezember 2026<br>
+**Version:** 0.2.1<br>
+**Stand:** 8. Dezember 2026<br>
 **Geltungsbereich:** `core/person`
 
 Dieses Dokument ist die Veröffentlichungsquelle für die kompakte
@@ -83,7 +83,7 @@ Jede Person benötigt mindestens einen vollständigen Namen und einen Vornamen. 
 | Eigenschaft | Wert |
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
-| Version | `0.2.0` |
+| Version | `0.2.1` |
 | Ontologie-IRI | `https://w3id.org/constructx/person` |
 | Präfix | `conx-person` |
 

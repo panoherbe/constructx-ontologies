@@ -8,8 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 VOCABULARY_DIR = ROOT / "datasets/reference/vocabularies/participation-role"
 METADATA_FILE = VOCABULARY_DIR / "dataset.yaml"
 CONX_PART = Namespace("https://w3id.org/constructx/participation#")
-PART_ROLE = Namespace("https://www.construct-x.org/vocab/participation-role#")
-SCHEME = URIRef("https://www.construct-x.org/vocab/participation-role")
+PART_ROLE = Namespace("https://w3id.org/constructx/vocab/participation-role#")
+SCHEME = URIRef("https://w3id.org/constructx/vocab/participation-role")
 EXPECTED_NOTATIONS = {
     PART_ROLE.CommissioningPartyRole: Literal("commissioning-party"),
     PART_ROLE.ContractorRole: Literal("contractor"),
@@ -33,13 +33,13 @@ def test_participation_role_vocabulary_contains_exactly_the_approved_values() ->
     assert metadata["id"] == "participation-role"
     assert metadata["type"] == "reference-vocabulary"
     assert metadata["status"] == "draft"
-    assert metadata["version"] == "0.2.1"
+    assert metadata["version"] == "0.3.0"
     assert (SCHEME, RDF.type, OWL.Ontology) in graph
     assert (SCHEME, RDF.type, SKOS.ConceptScheme) in graph
     assert list(graph.objects(SCHEME, OWL.versionIRI)) == [
-        URIRef("https://www.construct-x.org/vocab/participation-role/0.2.1")
+        URIRef("https://w3id.org/constructx/vocab/participation-role/0.3.0")
     ]
-    assert list(graph.objects(SCHEME, OWL.versionInfo)) == [Literal("0.2.1")]
+    assert list(graph.objects(SCHEME, OWL.versionInfo)) == [Literal("0.3.0")]
 
     concepts = set(graph.subjects(SKOS.inScheme, SCHEME))
     assert (PART_ROLE.ClientRole, OWL.deprecated, Literal(True)) in graph

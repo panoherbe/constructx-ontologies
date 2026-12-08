@@ -1,5 +1,9 @@
 # Changelog
 
+## Ontology 0.1.2 and Core shapes 0.3.0 - 2026-12-08
+
+The publisher uses a revision-specific w3id identifier. Validation uses the w3id reference vocabulary IRIs.
+
 ## Core shapes 0.2.0 - 2026-12-07
 
 [Core shapes 0.2.0](versions/0.2.0/shapes/core.ttl).

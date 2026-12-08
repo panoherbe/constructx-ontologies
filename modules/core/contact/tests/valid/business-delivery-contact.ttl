@@ -1,10 +1,10 @@
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-contact: <https://w3id.org/constructx/contact#> .
-@prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .
-@prefix contact-purpose: <https://www.construct-x.org/vocab/contact-purpose#> .
-@prefix contact-usage: <https://www.construct-x.org/vocab/contact-usage#> .
+@prefix contact-channel: <https://w3id.org/constructx/vocab/contact-channel#> .
+@prefix contact-purpose: <https://w3id.org/constructx/vocab/contact-purpose#> .
+@prefix contact-usage: <https://w3id.org/constructx/vocab/contact-usage#> .
 @prefix ex: <https://example.org/id/> .
-@prefix roles: <https://www.construct-x.org/vocab/address-role#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
 
 ex:company-1
     conx-contact:hasContactPoint ex:company-1-delivery-contact .

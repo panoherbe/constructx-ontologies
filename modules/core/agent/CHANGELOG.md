@@ -1,5 +1,9 @@
 # Changelog
 
+## Ontology 0.1.1 - 2026-12-08
+
+The publisher uses a revision-specific w3id identifier.
+
 ## Unreleased
 
 - Adopt `https://w3id.org/constructx/agent#` for the Agent vocabulary. The

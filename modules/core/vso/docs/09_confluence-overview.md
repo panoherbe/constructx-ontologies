@@ -1,8 +1,8 @@
 # Construct-X Core-Modul VSO
 
 **Status:** Freigegebene Confluence-Kurzfassung<br>
-**Version:** 0.1.0<br>
-**Stand:** 3. September 2026<br>
+**Version:** 0.1.1<br>
+**Stand:** 8. Dezember 2026<br>
 **Geltungsbereich:** `core/vso`
 
 Dieses Dokument ist die Veröffentlichungsquelle für die kompakte
@@ -80,7 +80,7 @@ ISOProps-Regeln ergänzen, ohne den offenen VSO Core zu verändern.
 | Eigenschaft | Wert |
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
-| Version | `0.1.0` |
+| Version | `0.1.1` |
 | Ontologie-IRI | `https://w3id.org/constructx/vso` |
 | Präfix | `conx-vso` |
 

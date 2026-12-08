@@ -1,10 +1,10 @@
 # Domain Conceptual Model of the Organization Ontology
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/organization`  
-**Implementation status:** T-Box 0.2.0 and Core Shapes 0.4.0 implemented
+**Implementation status:** T-Box 0.2.1 and Core Shapes 0.5.0 implemented
 
 ## 1. Purpose
 
@@ -69,7 +69,7 @@ In the implemented core profile, each organizational unit requires at least one 
 
 ## 4. No General `EconomicActor`
 
-Version 0.2.0 introduces no class `EconomicActor`, `Enterprise`, or local `EconomicOperator`.
+Version 0.2.1 introduces no class `EconomicActor`, `Enterprise`, or local `EconomicOperator`.
 
 Depending on the legal and process context, the EU concepts “enterprise” and “economic operator” also encompass natural persons, public bodies, and temporary groups. This makes them unsuitable as fixed organization subclasses.
 
@@ -135,7 +135,7 @@ The stable resource IRI and domain-specific identifiers remain separate.
 | Technical | DID | Control of an identifier, not automatically legal identity |
 | Membership | Association or guild membership number | Identifier of the `Membership` |
 
-Version 0.2.0 does not place these schemes in a global allowlist. The implemented Core Shape checks the ADMS structure, but does not replace a national register service.
+Version 0.2.1 does not place these schemes in a global allowlist. The implemented Core Shape checks the ADMS structure, but does not replace a national register service.
 
 ## 7. Organizational Hierarchy
 
@@ -351,4 +351,4 @@ The referenced Identifier, Address, Contact, and Person resources are described 
 
 ## 16. Implementation Status
 
-The complete domain-specific [SHACL Requirements Document](06_shacl-requirements.md) is derived from this model. The [ontology reference](organization.html) documents T-Box 0.2.0. The Core shapes 0.4.0 check its relationships against the valid and invalid test graphs.
+The complete domain-specific [SHACL Requirements Document](06_shacl-requirements.md) is derived from this model. The [ontology reference](organization.html) documents T-Box 0.2.1. The Core shapes 0.5.0 check its relationships against the valid and invalid test graphs.

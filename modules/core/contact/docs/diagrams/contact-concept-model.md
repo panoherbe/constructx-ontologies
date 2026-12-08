@@ -1,7 +1,7 @@
 # Domain Concept Diagram for Contact
 
-**Status:** Domain model of T-Box 0.3.0 and Core Shapes 0.4.0\
-**As of:** 7 December 2026
+**Status:** Domain model of T-Box 0.3.1 and Core Shapes 0.5.0\
+**As of:** 8 December 2026
 
 The diagrams show the implemented contact model from five perspectives: core model, private/business contacts, postal address, reference vocabularies, and source mappings.
 

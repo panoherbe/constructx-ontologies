@@ -1,8 +1,8 @@
 # Contract validation requirements
 
 **Status:** Implemented, draft release\
-**Version:** 0.2.0\
-**As of:** 24 November 2026\
+**Version:** 0.3.0\
+**As of:** 8 December 2026\
 **Scope:** `core/contract`
 
 ## 1. Checks on the supplied data

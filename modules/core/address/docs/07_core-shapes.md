@@ -1,8 +1,8 @@
 # Core SHACL Shapes
 
 **Status:** Implemented\
-**Version:** 0.3.0\
-**As of:** 26 November 2026\
+**Version:** 0.3.1\
+**As of:** 8 December 2026\
 **Scope:** Address Core Shapes
 
 The Address Core Shapes validate the general contracts of the Address Ontology independently of a specific use case. They mirror the OWL cardinalities and make the ranges described in the T-Box executable as closed-world data checks.
@@ -10,9 +10,9 @@ The Address Core Shapes validate the general contracts of the Address Ontology i
 ```text
 Shape graph: modules/core/address/shapes/conx-addr-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/address/core
-Version IRI: https://w3id.org/constructx/shapes/address/core/0.3.0
+Version IRI: https://w3id.org/constructx/shapes/address/core/0.3.1
 Namespace:   https://w3id.org/constructx/shapes/address/core#
-Version:     0.3.0
+Version:     0.3.1
 ```
 
 `core` is the name of the shape set. Additional use-case-specific shape sets can be versioned independently under the same module path.

@@ -1,8 +1,8 @@
 # Term Catalog for the Person MVP
 
 **Status:** Implemented  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/person`
 
 ## 1. Purpose
@@ -17,7 +17,7 @@ The specifications form the domain basis of the implemented T-Box and Core Shape
 
 ```text
 Ontology IRI: https://w3id.org/constructx/person
-Version IRI:  https://w3id.org/constructx/person/0.2.0
+Version IRI:  https://w3id.org/constructx/person/0.2.1
 Namespace:    https://w3id.org/constructx/person#
 Prefix:       conx-person
 ```
@@ -26,7 +26,7 @@ Prefix:       conx-person
 
 ```text
 Ontology IRI: https://w3id.org/constructx/agent
-Version IRI:  https://w3id.org/constructx/agent/0.1.0
+Version IRI:  https://w3id.org/constructx/agent/0.1.1
 Namespace:    https://w3id.org/constructx/agent#
 Prefix:       conx-agent
 ```
@@ -34,18 +34,18 @@ Prefix:       conx-agent
 ### Human Sex Reference Vocabulary
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/human-sex
-Version IRI:    https://www.construct-x.org/vocab/human-sex/0.1.0
-Namespace:      https://www.construct-x.org/vocab/human-sex#
+Vocabulary IRI: https://w3id.org/constructx/vocab/human-sex
+Version IRI:    https://w3id.org/constructx/vocab/human-sex/0.2.0
+Namespace:      https://w3id.org/constructx/vocab/human-sex#
 Prefix:         human-sex
 ```
 
 ### Gender Reference Vocabulary
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/gender
-Version IRI:    https://www.construct-x.org/vocab/gender/0.1.0
-Namespace:      https://www.construct-x.org/vocab/gender#
+Vocabulary IRI: https://w3id.org/constructx/vocab/gender
+Version IRI:    https://w3id.org/constructx/vocab/gender/0.2.0
+Namespace:      https://w3id.org/constructx/vocab/gender#
 Prefix:         gender
 ```
 
@@ -261,7 +261,7 @@ ex:person-123 conx-person:birthPlaceName "Bochum"@de .
 | Definition | Classification of human sex recorded for information interchange according to ISO/IEC 5218:2022 |
 | Module | Property in `core/person`; values in a separate reference vocabulary |
 | Domain | `conx-person:Person` |
-| Range | `skos:Concept` from `https://www.construct-x.org/vocab/human-sex` |
+| Range | `skos:Concept` from `https://w3id.org/constructx/vocab/human-sex` |
 | Cardinality | `0..1` |
 | Requirement level | Optional |
 | Source | ISO/IEC 5218:2022, SEMIC `sex`, EU Authority Table `human-sex` |
@@ -281,7 +281,7 @@ ex:person-123 conx-person:hasSexClassification human-sex:female .
 | Definition | Gender identity, expression, or social or legal classification in the applicable context |
 | Module | Property in `core/person`; values in a separate reference vocabulary |
 | Domain | `conx-person:Person` |
-| Range | `skos:Concept` from `https://www.construct-x.org/vocab/gender` |
+| Range | `skos:Concept` from `https://w3id.org/constructx/vocab/gender` |
 | Cardinality | `0..1` |
 | Requirement level | Optional |
 | Source | SEMIC `gender`; Schema.org as a broad alignment source |
@@ -357,7 +357,7 @@ Example:
 
 ```turtle
 ex:person-123
-    conx-person:isCitizenOf <https://www.construct-x.org/vocab/country#DEU> .
+    conx-person:isCitizenOf <https://w3id.org/constructx/vocab/country#DEU> .
 ```
 
 Statelessness is not modeled in the MVP. It must not be inferred from the absence of the property.
@@ -460,9 +460,9 @@ The maximum values are SHACL decisions and should not automatically be adopted a
 
 ```turtle
 @prefix conx-person: <https://w3id.org/constructx/person#> .
-@prefix human-sex: <https://www.construct-x.org/vocab/human-sex#> .
-@prefix gender: <https://www.construct-x.org/vocab/gender#> .
-@prefix country: <https://www.construct-x.org/vocab/country#> .
+@prefix human-sex: <https://w3id.org/constructx/vocab/human-sex#> .
+@prefix gender: <https://w3id.org/constructx/vocab/gender#> .
+@prefix country: <https://w3id.org/constructx/vocab/country#> .
 @prefix ex: <https://example.org/id/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 

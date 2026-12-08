@@ -2,13 +2,14 @@
 
 
 
+
 <!doctype html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Construct-X Status Ontology</title>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Status Ontology", "termSet": "https://w3id.org/constructx/status#", "url": "https://w3id.org/constructx/status"}, "dateCreated": "2026-11-10", "dateModified": "2026-12-04", "description": "Defines timestamped status assignments, open status vocabularies, optional history navigation and VSO conditions.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-status.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "conx-agent", "url": "https://w3id.org/constructx/agent#"}, {"@type": "CreativeWork", "name": "conx-vso", "url": "https://w3id.org/constructx/vso#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Status Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/status", "version": "0.1.1"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Status Ontology", "termSet": "https://w3id.org/constructx/status#", "url": "https://w3id.org/constructx/status"}, "dateCreated": "2026-11-10", "dateModified": "2026-12-08", "description": "Defines timestamped status assignments, open status vocabularies, optional history navigation and VSO conditions.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-status.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "conx-agent", "url": "https://w3id.org/constructx/agent#"}, {"@type": "CreativeWork", "name": "conx-vso", "url": "https://w3id.org/constructx/vso#"}, {"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "skos", "url": "http://www.w3.org/2004/02/skos/core#"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Status Ontology", "publisher": "https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/status", "version": "0.1.2"}</script>
 <script data-ontolens-asset="cytoscape.min.js">/*!
 Copyright (c) 2016-2024, The Cytoscape Consortium.
 
@@ -10537,6 +10538,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     h3 { margin: 26px 0 10px; color: var(--brand-dark); font-size: 1.15rem; }
     a { color: #0b5cad; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .union-operator { color: var(--muted); }
     table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; }
     th, td { padding: 9px 10px; border: 1px solid var(--line); vertical-align: top; text-align: left; }
     th { width: 230px; background: var(--panel); font-weight: 650; }
@@ -10939,6 +10941,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
       list-style: none;
     }
     .datatype-inspector-list li { border-top: 1px solid var(--line); }
+    .datatype-inspector-list .enumeration-value { padding: 8px 2px; overflow-wrap: anywhere; white-space: pre-wrap; }
     .datatype-inspector-list a {
       display: block;
       padding: 9px 2px;
@@ -11004,7 +11007,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
       <div class="hero-copy">
         <h1>Construct-X Status Ontology</h1>
 <p class="subtitle">Defines timestamped status assignments, open status vocabularies, optional history navigation and VSO conditions.</p>        <div class="hero-meta">
-<span class="version">Version 0.1.1</span><span class="hero-stat">Prefix conx-status</span>          <span class="hero-stat">4 classes</span>
+<span class="version">Version 0.1.2</span><span class="hero-stat">Prefix conx-status</span>          <span class="hero-stat">4 classes</span>
           <span class="hero-stat">15 properties</span>
         </div>
       </div>
@@ -11135,6 +11138,9 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <main>
     <section id="metadata">
       <h2>Ontology Metadata</h2>
+      <p class="muted">RDF languages in this document:
+de, en (primary).
+      </p>
       <table>
         <tr><th>URI</th><td><a href="https://w3id.org/constructx/status">https://w3id.org/constructx/status</a></td></tr>
         <tr class="">
@@ -11155,11 +11161,11 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Version info</th>
-          <td>0.1.1</td>
+          <td>0.1.2</td>
         </tr>
         <tr class="">
           <th>Version IRI</th>
-          <td><a href="https://w3id.org/constructx/status/0.1.1">https://w3id.org/constructx/status/0.1.1</a></td>
+          <td><a href="https://w3id.org/constructx/status/0.1.2">https://w3id.org/constructx/status/0.1.2</a></td>
         </tr>
         <tr class="">
           <th>Creation date</th>
@@ -11167,7 +11173,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Modification Date</th>
-          <td>2026-12-04</td>
+          <td>2026-12-08</td>
         </tr>
         <tr class="">
           <th>License</th>
@@ -11175,7 +11181,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Publisher</th>
-          <td><a href="https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1">https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1</a></td>
+          <td><a href="https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1">https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1</a></td>
         </tr>
         <tr class="">
           <th>Source</th>
@@ -11298,10 +11304,10 @@ LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
 OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 -->
-<template id="graph-document-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></template>          <aside class="datatype-inspector" id="datatype-inspector" aria-live="polite" hidden>
+<template id="graph-document-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></template>          <aside class="datatype-inspector" id="datatype-inspector" aria-labelledby="datatype-inspector-title" aria-live="polite" hidden>
             <div class="datatype-inspector-header">
               <h3 id="datatype-inspector-title">Datatype properties</h3>
-              <button class="datatype-inspector-close" id="datatype-inspector-close" type="button" aria-label="Close datatype property details" title="Close">&times;</button>
+              <button class="datatype-inspector-close" id="datatype-inspector-close" type="button" aria-label="Close graph details" title="Close">&times;</button>
             </div>
             <p class="datatype-inspector-route" id="datatype-inspector-route"></p>
             <ul class="datatype-inspector-list" id="datatype-inspector-list"></ul>
@@ -11958,7 +11964,7 @@ PERFORMANCE OF THIS SOFTWARE.
     <div class="wrap">Generated by OntoLens.</div>
   </footer>
   <script>
-    window.ontolensVisualization = {"counts": {"edges": 14, "nodes": 12}, "elements": {"edges": [{"data": {"edgeKind": "object-property", "href": "#hasAllowedStatusReason", "id": "has allowed status reason:https://w3id.org/constructx/status#StatusKind-\u003ehttps://w3id.org/constructx/status#StatusReason", "label": "has allowed status reason", "source": "https://w3id.org/constructx/status#StatusKind", "target": "https://w3id.org/constructx/status#StatusReason"}}, {"data": {"edgeKind": "object-property", "href": "#hasAllowedStatusValue", "id": "has allowed status value:https://w3id.org/constructx/status#StatusKind-\u003ehttps://w3id.org/constructx/status#StatusValue", "label": "has allowed status value", "source": "https://w3id.org/constructx/status#StatusKind", "target": "https://w3id.org/constructx/status#StatusValue"}}, {"data": {"edgeKind": "object-property", "href": "#hasCondition", "id": "has condition:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/vso#AssignedProperty", "label": "has condition", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/vso#AssignedProperty"}}, {"data": {"edgeKind": "object-property", "href": "#hasCurrentStatus", "id": "has current status:missing-domain:https://w3id.org/constructx/status#hasCurrentStatus-\u003ehttps://w3id.org/constructx/status#StatusAssignment", "label": "has current status", "source": "missing-domain:https://w3id.org/constructx/status#hasCurrentStatus", "target": "https://w3id.org/constructx/status#StatusAssignment"}}, {"data": {"edgeKind": "object-property", "href": "#hasStatus", "id": "has status:missing-domain:https://w3id.org/constructx/status#hasStatus-\u003ehttps://w3id.org/constructx/status#StatusAssignment", "label": "has status", "source": "missing-domain:https://w3id.org/constructx/status#hasStatus", "target": "https://w3id.org/constructx/status#StatusAssignment"}}, {"data": {"edgeKind": "object-property", "href": "#hasStatusKind", "id": "has status kind:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/status#StatusKind", "label": "has status kind", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/status#StatusKind"}}, {"data": {"edgeKind": "object-property", "href": "#hasStatusReason", "id": "has status reason:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/status#StatusReason", "label": "has status reason", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/status#StatusReason"}}, {"data": {"edgeKind": "object-property", "href": "#hasStatusValue", "id": "has status value:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/status#StatusValue", "label": "has status value", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/status#StatusValue"}}, {"data": {"edgeKind": "object-property", "href": "#previousStatus", "id": "previous status:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/status#StatusAssignment", "label": "previous status", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/status#StatusAssignment"}}, {"data": {"edgeKind": "object-property", "href": "#reportedBy", "id": "reported by:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/agent#Agent", "label": "reported by", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/agent#Agent"}}, {"data": {"edgeKind": "datatype-property", "id": "2 datatype properties:https://w3id.org/constructx/status#StatusAssignment-\u003eliteral:Literal", "label": "2 datatype properties", "properties": [{"curie": "conx-status:description", "href": "#description", "title": "description"}, {"curie": "conx-status:reasonText", "href": "#reasonText", "title": "reason text"}], "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "literal:Literal"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/status#StatusAssignment-\u003ehttp://www.w3.org/2001/XMLSchema#dateTime", "label": "1 datatype property", "properties": [{"curie": "conx-status:recordedAt", "href": "#recordedAt", "title": "recorded at"}], "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "http://www.w3.org/2001/XMLSchema#dateTime"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/status#StatusAssignment-\u003ehttp://www.w3.org/2001/XMLSchema#date", "label": "1 datatype property", "properties": [{"curie": "conx-status:referenceDate", "href": "#referenceDate", "title": "reference date"}], "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "http://www.w3.org/2001/XMLSchema#date"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/status#StatusAssignment-\u003ehttp://www.w3.org/2001/XMLSchema#time", "label": "1 datatype property", "properties": [{"curie": "conx-status:referenceTime", "href": "#referenceTime", "title": "reference time"}], "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "http://www.w3.org/2001/XMLSchema#time"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-status:StatusAssignment", "href": "#StatusAssignment", "id": "https://w3id.org/constructx/status#StatusAssignment", "kind": "class", "label": "Status assignment", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-status:StatusKind", "href": "#StatusKind", "id": "https://w3id.org/constructx/status#StatusKind", "kind": "class", "label": "Status kind", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-status:StatusReason", "href": "#StatusReason", "id": "https://w3id.org/constructx/status#StatusReason", "kind": "class", "label": "Status reason", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-status:StatusValue", "href": "#StatusValue", "id": "https://w3id.org/constructx/status#StatusValue", "kind": "class", "label": "Status value", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#48542b", "color": "#65763c", "curie": "conx-vso:AssignedProperty", "href": "https://w3id.org/constructx/vso#AssignedProperty", "id": "https://w3id.org/constructx/vso#AssignedProperty", "kind": "external-class", "label": "conx-vso:AssignedProperty", "ontology": "https://w3id.org/constructx/vso#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasCurrentStatus", "id": "missing-domain:https://w3id.org/constructx/status#hasCurrentStatus", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasStatus", "id": "missing-domain:https://w3id.org/constructx/status#hasStatus", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#2b4864", "color": "#3c648c", "curie": "conx-agent:Agent", "href": "https://w3id.org/constructx/agent#Agent", "id": "https://w3id.org/constructx/agent#Agent", "kind": "external-class", "label": "conx-agent:Agent", "ontology": "https://w3id.org/constructx/agent#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "Literal", "href": null, "id": "literal:Literal", "kind": "literal", "label": "Literal", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:dateTime", "href": null, "id": "http://www.w3.org/2001/XMLSchema#dateTime", "kind": "literal", "label": "xsd:dateTime", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:date", "href": null, "id": "http://www.w3.org/2001/XMLSchema#date", "kind": "literal", "label": "xsd:date", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:time", "href": null, "id": "http://www.w3.org/2001/XMLSchema#time", "kind": "literal", "label": "xsd:time", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-status", "uri": "https://w3id.org/constructx/status#"}, {"border": "#2b4864", "color": "#3c648c", "label": "conx-agent", "uri": "https://w3id.org/constructx/agent#"}, {"border": "#48542b", "color": "#65763c", "label": "conx-vso", "uri": "https://w3id.org/constructx/vso#"}]};
+    window.ontolensVisualization = {"counts": {"edges": 14, "nodes": 12}, "elements": {"edges": [{"data": {"edgeKind": "object-property", "href": "#hasAllowedStatusReason", "id": "object-property:#hasAllowedStatusReason:https://w3id.org/constructx/status#StatusKind-\u003ehttps://w3id.org/constructx/status#StatusReason", "label": "has allowed status reason", "source": "https://w3id.org/constructx/status#StatusKind", "target": "https://w3id.org/constructx/status#StatusReason"}}, {"data": {"edgeKind": "object-property", "href": "#hasAllowedStatusValue", "id": "object-property:#hasAllowedStatusValue:https://w3id.org/constructx/status#StatusKind-\u003ehttps://w3id.org/constructx/status#StatusValue", "label": "has allowed status value", "source": "https://w3id.org/constructx/status#StatusKind", "target": "https://w3id.org/constructx/status#StatusValue"}}, {"data": {"edgeKind": "object-property", "href": "#hasCondition", "id": "object-property:#hasCondition:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/vso#AssignedProperty", "label": "has condition", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/vso#AssignedProperty"}}, {"data": {"edgeKind": "object-property", "href": "#hasCurrentStatus", "id": "object-property:#hasCurrentStatus:missing-domain:https://w3id.org/constructx/status#hasCurrentStatus-\u003ehttps://w3id.org/constructx/status#StatusAssignment", "label": "has current status", "source": "missing-domain:https://w3id.org/constructx/status#hasCurrentStatus", "target": "https://w3id.org/constructx/status#StatusAssignment"}}, {"data": {"edgeKind": "object-property", "href": "#hasStatus", "id": "object-property:#hasStatus:missing-domain:https://w3id.org/constructx/status#hasStatus-\u003ehttps://w3id.org/constructx/status#StatusAssignment", "label": "has status", "source": "missing-domain:https://w3id.org/constructx/status#hasStatus", "target": "https://w3id.org/constructx/status#StatusAssignment"}}, {"data": {"edgeKind": "object-property", "href": "#hasStatusKind", "id": "object-property:#hasStatusKind:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/status#StatusKind", "label": "has status kind", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/status#StatusKind"}}, {"data": {"edgeKind": "object-property", "href": "#hasStatusReason", "id": "object-property:#hasStatusReason:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/status#StatusReason", "label": "has status reason", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/status#StatusReason"}}, {"data": {"edgeKind": "object-property", "href": "#hasStatusValue", "id": "object-property:#hasStatusValue:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/status#StatusValue", "label": "has status value", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/status#StatusValue"}}, {"data": {"edgeKind": "object-property", "href": "#previousStatus", "id": "object-property:#previousStatus:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/status#StatusAssignment", "label": "previous status", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/status#StatusAssignment"}}, {"data": {"edgeKind": "object-property", "href": "#reportedBy", "id": "object-property:#reportedBy:https://w3id.org/constructx/status#StatusAssignment-\u003ehttps://w3id.org/constructx/agent#Agent", "label": "reported by", "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "https://w3id.org/constructx/agent#Agent"}}, {"data": {"edgeKind": "datatype-property", "id": "2 datatype properties:https://w3id.org/constructx/status#StatusAssignment-\u003eliteral:Literal", "label": "2 datatype properties", "properties": [{"curie": "conx-status:description", "href": "#description", "title": "description"}, {"curie": "conx-status:reasonText", "href": "#reasonText", "title": "reason text"}], "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "literal:Literal"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/status#StatusAssignment-\u003ehttp://www.w3.org/2001/XMLSchema#dateTime", "label": "1 datatype property", "properties": [{"curie": "conx-status:recordedAt", "href": "#recordedAt", "title": "recorded at"}], "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "http://www.w3.org/2001/XMLSchema#dateTime"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/status#StatusAssignment-\u003ehttp://www.w3.org/2001/XMLSchema#date", "label": "1 datatype property", "properties": [{"curie": "conx-status:referenceDate", "href": "#referenceDate", "title": "reference date"}], "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "http://www.w3.org/2001/XMLSchema#date"}}, {"data": {"edgeKind": "datatype-property", "id": "1 datatype property:https://w3id.org/constructx/status#StatusAssignment-\u003ehttp://www.w3.org/2001/XMLSchema#time", "label": "1 datatype property", "properties": [{"curie": "conx-status:referenceTime", "href": "#referenceTime", "title": "reference time"}], "source": "https://w3id.org/constructx/status#StatusAssignment", "target": "http://www.w3.org/2001/XMLSchema#time"}}], "nodes": [{"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-status:StatusAssignment", "href": "#StatusAssignment", "id": "https://w3id.org/constructx/status#StatusAssignment", "kind": "class", "label": "Status assignment", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-status:StatusKind", "href": "#StatusKind", "id": "https://w3id.org/constructx/status#StatusKind", "kind": "class", "label": "Status kind", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-status:StatusReason", "href": "#StatusReason", "id": "https://w3id.org/constructx/status#StatusReason", "kind": "class", "label": "Status reason", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "conx-status:StatusValue", "href": "#StatusValue", "id": "https://w3id.org/constructx/status#StatusValue", "kind": "class", "label": "Status value", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#48542b", "color": "#65763c", "curie": "conx-vso:AssignedProperty", "href": "https://w3id.org/constructx/vso#AssignedProperty", "id": "https://w3id.org/constructx/vso#AssignedProperty", "kind": "external-class", "label": "conx-vso:AssignedProperty", "ontology": "https://w3id.org/constructx/vso#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasCurrentStatus", "id": "missing-domain:https://w3id.org/constructx/status#hasCurrentStatus", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#0f4247", "color": "#155c63", "curie": "", "href": "#hasStatus", "id": "missing-domain:https://w3id.org/constructx/status#hasStatus", "kind": "missing-endpoint", "label": "", "ontology": "https://w3id.org/constructx/status#"}}, {"data": {"border": "#2b4864", "color": "#3c648c", "curie": "conx-agent:Agent", "href": "https://w3id.org/constructx/agent#Agent", "id": "https://w3id.org/constructx/agent#Agent", "kind": "external-class", "label": "conx-agent:Agent", "ontology": "https://w3id.org/constructx/agent#"}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "Literal", "href": null, "id": "literal:Literal", "kind": "literal", "label": "Literal", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:dateTime", "href": null, "id": "http://www.w3.org/2001/XMLSchema#dateTime", "kind": "literal", "label": "xsd:dateTime", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:date", "href": null, "id": "http://www.w3.org/2001/XMLSchema#date", "kind": "literal", "label": "xsd:date", "ontology": ""}}, {"data": {"border": "#155c63", "color": "#ffffff", "curie": "xsd:time", "href": null, "id": "http://www.w3.org/2001/XMLSchema#time", "kind": "literal", "label": "xsd:time", "ontology": ""}}]}, "ontologies": [{"border": "#0f4247", "color": "#155c63", "label": "conx-status", "uri": "https://w3id.org/constructx/status#"}, {"border": "#2b4864", "color": "#3c648c", "label": "conx-agent", "uri": "https://w3id.org/constructx/agent#"}, {"border": "#48542b", "color": "#65763c", "label": "conx-vso", "uri": "https://w3id.org/constructx/vso#"}]};
     (function () {
       const fallback = document.getElementById("visualization-fallback");
       const container = document.getElementById("ontology-graph");
@@ -12114,6 +12120,13 @@ PERFORMANCE OF THIS SOFTWARE.
             }
           },
           {
+            selector: "edge[edgeKind = 'rdf-property']",
+            style: {
+              "line-color": "#426a92", "target-arrow-color": "#426a92",
+              "line-style": "dashed", "line-dash-pattern": [8, 3, 2, 3], "width": 1.8
+            }
+          },
+          {
             selector: "edge[edgeKind = 'datatype-property']",
             style: {
               "line-color": "#66898c",
@@ -12235,8 +12248,8 @@ PERFORMANCE OF THIS SOFTWARE.
         const edges = originalElements.edges.filter(function (edge) {
           return (showDatatypeProperties || edge.data.edgeKind !== "datatype-property") && visibleNodeIds.has(edge.data.source) && visibleNodeIds.has(edge.data.target);
         });
-        const connectedLiterals = new Set(edges.filter(edge => edge.data.edgeKind === "datatype-property").map(edge => edge.data.target));
-        const connectedNodes = nodes.filter(node => node.data.kind !== "literal" || connectedLiterals.has(node.data.id));
+        const endpoints = new Set(edges.flatMap(edge => [edge.data.source, edge.data.target]));
+        const connectedNodes = nodes.filter(node => !["literal", "missing-endpoint"].includes(node.data.kind) || endpoints.has(node.data.id));
         return neighborhoodElements({ nodes: connectedNodes, edges }, focusId);
       }
 
@@ -12427,15 +12440,19 @@ PERFORMANCE OF THIS SOFTWARE.
         window.setTimeout(function () { cy.resize(); }, 0);
       }
 
+      function showGraphDetails(title, route, items) {
+        datatypeInspectorTitle.textContent = title;
+        datatypeInspectorRoute.textContent = route;
+        datatypeInspectorList.replaceChildren(...items);
+        datatypeInspector.hidden = false;
+        window.setTimeout(() => fitGraph(), 0);
+      }
+
       function showDatatypeInspector(edge) {
         const properties = edge.data("properties") || [];
-        if (!datatypeInspector || !datatypeInspectorTitle || !datatypeInspectorRoute || !datatypeInspectorList || !properties.length) {
-          return;
-        }
         const count = properties.length;
-        datatypeInspectorTitle.textContent = `${count} datatype ${count === 1 ? "property" : "properties"}`;
-        datatypeInspectorRoute.textContent = `${edge.source().data("label")} -> ${edge.target().data("label")}`;
-        datatypeInspectorList.replaceChildren(...properties.map(function (property) {
+        if (!count) return;
+        const items = properties.map(function (property) {
           const item = document.createElement("li");
           const link = document.createElement("a");
           const curie = document.createElement("small");
@@ -12445,11 +12462,21 @@ PERFORMANCE OF THIS SOFTWARE.
           link.appendChild(curie);
           item.appendChild(link);
           return item;
-        }));
-        datatypeInspector.hidden = false;
-        window.setTimeout(function () {
-          fitGraph();
-        }, 0);
+        });
+        showGraphDetails(`${count} datatype ${count === 1 ? "property" : "properties"}`,
+          `${edge.source().data("label")} -> ${edge.target().data("label")}`, items);
+      }
+
+      function showEnumeration(node) {
+        const values = node.data("oneOfValues");
+        const properties = node.connectedEdges().map(edge => edge.data("properties")?.map(p => p.title) || [edge.data("label")]).flat();
+        const items = values.map(value => {
+          const item = document.createElement("li");
+          item.className = "enumeration-value";
+          item.textContent = value;
+          return item;
+        });
+        showGraphDetails(`oneOf · ${values.length} values`, [...new Set(properties)].join(", "), items);
       }
 
       function safeFileName(extension) {
@@ -12483,6 +12510,13 @@ PERFORMANCE OF THIS SOFTWARE.
         return text.length <= maxLength ? text : `${text.slice(0, maxLength - 1)}...`;
       }
 
+      function exportRelationKeys() {
+        return [
+          {kind:"subClassOf", label:"rdfs:subClassOf", color:"#111111", dash:[]},
+          {kind:"rdf-property", label:"rdf:Property", color:"#426a92", dash:[8,3,2,3]}
+        ].filter(key => cy.edges(`[edgeKind = '${key.kind}']`).length);
+      }
+
       async function exportRaster(format) {
         positionEdgeLabels();
         fitGraph();
@@ -12490,10 +12524,10 @@ PERFORMANCE OF THIS SOFTWARE.
         const groups = datatypeLegendGroups();
         const ontologies = ontologyLegendEntries();
         const ontologyHeight = 44 + ontologies.length * 24;
-        const hasSubclass = cy.edges("[edgeKind = 'subClassOf']").length > 0;
-        const relationHeight = hasSubclass ? 36 : 0;
+        const relations = exportRelationKeys();
+        const relationHeight = 36 * relations.length;
         const options = { full: true, scale, bg: "#ffffff", output: "blob" };
-        if (!groups.length && !ontologies.length && !hasSubclass) {
+        if (!groups.length && !ontologies.length && !relations.length) {
           const graphOnly = format === "jpg" ? cy.jpg(options) : cy.png(options);
           downloadBlob(graphOnly, safeFileName(format));
           return;
@@ -12532,15 +12566,17 @@ PERFORMANCE OF THIS SOFTWARE.
         });
         context.fillStyle = "#0f4449";
         context.font = "600 16px system-ui, sans-serif";
-        if (hasSubclass) {
-          const y = ontologyHeight + 12;
-          context.strokeStyle = context.fillStyle = "#111111";
+        relations.forEach((key, index) => {
+          const y = ontologyHeight + 12 + 36 * index;
+          context.strokeStyle = context.fillStyle = key.color;
+          context.setLineDash(key.dash);
           context.lineWidth = 1.55;
           context.beginPath(); context.moveTo(legendX + 24, y); context.lineTo(legendX + 50, y); context.stroke();
           context.beginPath(); context.moveTo(legendX + 48, y - 4); context.lineTo(legendX + 55, y); context.lineTo(legendX + 48, y + 4); context.closePath(); context.fill();
           context.font = "12px system-ui, sans-serif";
-          context.fillText("rdfs:subClassOf", legendX + 66, y + 4);
-        }
+          context.fillText(key.label, legendX + 66, y + 4);
+        });
+        context.setLineDash([]);
         context.fillStyle = "#0f4449";
         context.font = "600 16px system-ui, sans-serif";
         if (groups.length) context.fillText("Datatype properties", legendX + 24, ontologyHeight + relationHeight + 30);
@@ -12597,10 +12633,10 @@ PERFORMANCE OF THIS SOFTWARE.
         const groups = datatypeLegendGroups();
         const ontologies = ontologyLegendEntries();
         const ontologyHeight = ontologies.length ? 44 + ontologies.length * 24 : 0;
-        const hasSubclass = cy.edges("[edgeKind = 'subClassOf']").length > 0;
-        const relationHeight = hasSubclass ? 36 : 0;
+        const relations = exportRelationKeys();
+        const relationHeight = 36 * relations.length;
         const graphWidth = Math.max(bounds.w + padding * 2, 640);
-        const legendWidth = groups.length || ontologies.length || hasSubclass ? 380 : 0;
+        const legendWidth = groups.length || ontologies.length || relations.length ? 380 : 0;
         const legendHeight = 54 + ontologyHeight + relationHeight + groups.reduce(function (height, group) {
           return height + 38 + group.properties.length * 18;
         }, 0);
@@ -12621,8 +12657,9 @@ PERFORMANCE OF THIS SOFTWARE.
           const y1 = source.y + offsetY;
           const x2 = target.x + offsetX;
           const y2 = target.y + offsetY;
-          const stroke = edgeKind === "datatype-property" ? "#66898c" : edgeKind === "object-property" ? "#0f4449" : "#111111";
-          const dash = edgeKind === "object-property" ? " stroke-dasharray=\"7 5\"" : edgeKind === "datatype-property" ? " stroke-dasharray=\"2 5\"" : "";
+          const stroke = edge.style("line-color");
+          const dashPattern = {"object-property":"7 5", "datatype-property":"2 5", "rdf-property":"8 3 2 3"}[edgeKind];
+          const dash = dashPattern ? ` stroke-dasharray="${dashPattern}"` : "";
           const marker = edge.data("arrow") === "none" || edgeKind === "equivalent-class" || edgeKind === "equivalent-class-parallel" ? "" : " marker-end=\"url(#arrow)\"";
           const placement = edgeLabelPositions.get(edge.id());
           const labelX = placement?.x ?? (x1 + x2) / 2;
@@ -12664,8 +12701,10 @@ PERFORMANCE OF THIS SOFTWARE.
           const y = minY + 54 + index * 24;
           return `<rect x="${legendX + 24}" y="${y - 10}" width="12" height="12" fill="${item.color}"/><text x="${legendX + 44}" y="${y}" font-family="system-ui, sans-serif" font-size="12" fill="#202124">${xmlEscape(shortened(item.label))}</text>`;
         }).join("");
-        const relationY = minY + ontologyHeight + 12;
-        const relationSvg = hasSubclass ? `<path d="M${legendX + 24} ${relationY}h26" fill="none" stroke="#111" stroke-width="1.55"/><path d="M${legendX + 48} ${relationY - 4}l7 4l-7 4Z" fill="#111"/><text x="${legendX + 66}" y="${relationY + 4}" font-family="system-ui, sans-serif" font-size="12" fill="#202124">rdfs:subClassOf</text>` : "";
+        const relationSvg = relations.map((key, index) => {
+          const y = minY + ontologyHeight + 12 + 36 * index;
+          return `<path d="M${legendX + 24} ${y}h26" fill="none" stroke="${key.color}" stroke-width="1.55" stroke-dasharray="${key.dash.join(' ') || 'none'}"/><path d="M${legendX + 48} ${y - 4}l7 4l-7 4Z" fill="${key.color}"/><text x="${legendX + 66}" y="${y + 4}" font-family="system-ui, sans-serif" font-size="12" fill="#202124">${key.label}</text>`;
+        }).join("");
         const ontologyTitle = relationSvg + (ontologies.length ? `<text x="${legendX + 24}" y="${minY + 30}" font-family="system-ui, sans-serif" font-size="16" fill="#0f4449">Ontologies</text>` : "");
         const legendSvg = groups.length ? `<line x1="${legendX}" y1="${minY}" x2="${legendX}" y2="${minY + height}" stroke="#d8e0e1"/><text x="${legendX + 24}" y="${minY + ontologyHeight + relationHeight + 30}" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#0f4449">Datatype properties</text>${groups.map(function (group) {
           const routeY = legendY;
@@ -12732,6 +12771,15 @@ PERFORMANCE OF THIS SOFTWARE.
       cy.on("mouseout", "edge", () => { container.removeAttribute("title"); });
       cy.on("tap", "edge[edgeKind = 'datatype-property']", function (event) {
         showDatatypeInspector(event.target);
+      });
+      cy.on("tap", "node[oneOfValues]", event => showEnumeration(event.target));
+      cy.on("mouseover", "node[oneOfValues]", function (event) {
+        container.title = `Show all ${event.target.data("oneOfValues").length} values`;
+        container.style.cursor = "pointer";
+      });
+      cy.on("mouseout", "node[oneOfValues]", function () {
+        container.removeAttribute("title");
+        container.style.cursor = "default";
       });
       cy.on("mouseover", "edge[edgeKind = 'datatype-property']", function () {
         container.style.cursor = "pointer";

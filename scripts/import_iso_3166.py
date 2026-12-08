@@ -16,21 +16,21 @@ from rdflib.namespace import DCTERMS, OWL, SKOS, XSD
 
 ENDPOINT = "https://publications.europa.eu/webapi/rdf/sparql"
 SOURCE_VERSION = "20260617-0"
-COUNTRY_VERSION = "0.1.0"
-AREA_VERSION = "0.2.0"
+COUNTRY_VERSION = "0.2.0"
+AREA_VERSION = "0.3.0"
 RELEASE_DATE = "2026-08-18"
 
 EUVOC = Namespace("http://publications.europa.eu/ontology/euvoc#")
 ADMS = Namespace("http://www.w3.org/ns/adms#")
 ADDR = Namespace("https://w3id.org/constructx/address#")
-COUNTRIES = Namespace("https://www.construct-x.org/vocab/country#")
-AREAS = Namespace("https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#")
-ID_SCHEME = Namespace("https://www.construct-x.org/vocab/identifier-scheme#")
+COUNTRIES = Namespace("https://w3id.org/constructx/vocab/country#")
+AREAS = Namespace("https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de#")
+ID_SCHEME = Namespace("https://w3id.org/constructx/vocab/identifier-scheme#")
 SCHEMA = Namespace("https://schema.org/")
 
-COUNTRY_SCHEME = URIRef("https://www.construct-x.org/vocab/country")
+COUNTRY_SCHEME = URIRef("https://w3id.org/constructx/vocab/country")
 AREA_SCHEME = URIRef(
-    "https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de"
+    "https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de"
 )
 ISO_SOURCE = URIRef("https://www.iso.org/iso-3166-country-codes.html")
 EU_COUNTRY_DATASET = URIRef("http://publications.europa.eu/resource/dataset/country")
@@ -306,7 +306,7 @@ def add_scheme_metadata(
     suffix: str,
 ) -> None:
     version = AREA_VERSION if scheme == AREA_SCHEME else COUNTRY_VERSION
-    modified = "2026-11-26" if scheme == AREA_SCHEME else RELEASE_DATE
+    modified = "2026-12-08"
     graph.add((scheme, RDF.type, OWL.Ontology))
     graph.add((scheme, RDF.type, SKOS.ConceptScheme))
     graph.add((scheme, DCTERMS.title, Literal(title_de, lang="de")))
@@ -326,7 +326,7 @@ def add_scheme_metadata(
         (
             scheme,
             DCTERMS.publisher,
-            URIRef("https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1"),
+            URIRef("https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1"),
         )
     )
     graph.add((scheme, DCTERMS.source, ISO_SOURCE))

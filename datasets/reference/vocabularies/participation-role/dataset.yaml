@@ -2,21 +2,22 @@ id: participation-role
 title: Construct-X Participation Roles
 type: reference-vocabulary
 status: draft
-version: 0.2.1
+version: 0.3.0
 
-vocabulary_iri: https://www.construct-x.org/vocab/participation-role
-version_iri: https://www.construct-x.org/vocab/participation-role/0.2.1
-namespace: https://www.construct-x.org/vocab/participation-role#
+vocabulary_iri: https://w3id.org/constructx/vocab/participation-role
+version_iri: https://w3id.org/constructx/vocab/participation-role/0.3.0
+namespace: https://w3id.org/constructx/vocab/participation-role#
 preferred_namespace_prefix: part-role
 created: 2026-08-27
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 dependencies:
   - id: participation
-    version: 0.3.0
+    version: 0.3.1
     ontology_iri: https://w3id.org/constructx/participation
-    version_iri: https://w3id.org/constructx/participation/0.3.0
+    version_iri: https://w3id.org/constructx/participation/0.3.1
 
 artifacts:
   data: participation-role.ttl
@@ -25,3 +26,5 @@ artifacts:
   release_files:
     - versions/0.1.0.ttl
     - versions/0.2.0.ttl
+    - versions/0.2.1.ttl
+    - versions/w3id/0.3.0.ttl

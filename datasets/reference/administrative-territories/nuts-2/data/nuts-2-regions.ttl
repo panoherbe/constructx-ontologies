@@ -2,10 +2,10 @@
 
 PREFIX adms: <http://www.w3.org/ns/adms#>
 PREFIX conx-addr: <https://w3id.org/constructx/address#>
-PREFIX countries: <https://www.construct-x.org/vocab/country#>
+PREFIX countries: <https://w3id.org/constructx/vocab/country#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
-PREFIX id-scheme: <https://www.construct-x.org/vocab/identifier-scheme#>
-PREFIX nuts: <https://www.construct-x.org/vocab/administrative-area/nuts-2#>
+PREFIX id-scheme: <https://w3id.org/constructx/vocab/identifier-scheme#>
+PREFIX nuts: <https://w3id.org/constructx/vocab/administrative-area/nuts-2#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX schema: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -16,9 +16,9 @@ nuts:AT11
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Burgenland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -33,9 +33,9 @@ nuts:AT12
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Niederösterreich" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -50,9 +50,9 @@ nuts:AT13
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Wien" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -67,9 +67,9 @@ nuts:AT21
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Kärnten" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -84,9 +84,9 @@ nuts:AT22
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Steiermark" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -101,9 +101,9 @@ nuts:AT31
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Oberösterreich" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -118,9 +118,9 @@ nuts:AT32
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Salzburg" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -135,9 +135,9 @@ nuts:AT33
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Tirol" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -152,9 +152,9 @@ nuts:AT34
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Vorarlberg" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -169,9 +169,9 @@ nuts:ATZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -186,9 +186,9 @@ nuts:BE10
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -203,9 +203,9 @@ nuts:BE21
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. Antwerpen" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -220,9 +220,9 @@ nuts:BE22
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. Limburg (BE)" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -237,9 +237,9 @@ nuts:BE23
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. Oost-Vlaanderen" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -254,9 +254,9 @@ nuts:BE24
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. Vlaams-Brabant" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -271,9 +271,9 @@ nuts:BE25
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. West-Vlaanderen" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -288,9 +288,9 @@ nuts:BE31
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. Brabant wallon" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -305,9 +305,9 @@ nuts:BE32
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. Hainaut" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -322,9 +322,9 @@ nuts:BE33
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. Liège" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -339,9 +339,9 @@ nuts:BE34
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. Luxembourg (BE)" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -356,9 +356,9 @@ nuts:BE35
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Prov. Namur" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -373,9 +373,9 @@ nuts:BEZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -390,9 +390,9 @@ nuts:BG31
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Северозападен" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -407,9 +407,9 @@ nuts:BG32
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Северен централен" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -424,9 +424,9 @@ nuts:BG33
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Североизточен" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -441,9 +441,9 @@ nuts:BG34
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Югоизточен" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -458,9 +458,9 @@ nuts:BG41
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Югозападен" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -475,9 +475,9 @@ nuts:BG42
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Южен централен" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -492,9 +492,9 @@ nuts:BGZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -509,9 +509,9 @@ nuts:CY00
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Κύπρος" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -526,9 +526,9 @@ nuts:CYZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -543,9 +543,9 @@ nuts:CZ01
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Praha" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -560,9 +560,9 @@ nuts:CZ02
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Střední Čechy" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -577,9 +577,9 @@ nuts:CZ03
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Jihozápad" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -594,9 +594,9 @@ nuts:CZ04
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Severozápad" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -611,9 +611,9 @@ nuts:CZ05
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Severovýchod" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -628,9 +628,9 @@ nuts:CZ06
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Jihovýchod" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -645,9 +645,9 @@ nuts:CZ07
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Střední Morava" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -662,9 +662,9 @@ nuts:CZ08
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Moravskoslezsko" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -679,9 +679,9 @@ nuts:CZZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -696,9 +696,9 @@ nuts:DE11
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Stuttgart" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -713,9 +713,9 @@ nuts:DE12
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Karlsruhe" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -730,9 +730,9 @@ nuts:DE13
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Freiburg" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -747,9 +747,9 @@ nuts:DE14
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Tübingen" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -764,9 +764,9 @@ nuts:DE21
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Oberbayern" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -781,9 +781,9 @@ nuts:DE22
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Niederbayern" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -798,9 +798,9 @@ nuts:DE23
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Oberpfalz" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -815,9 +815,9 @@ nuts:DE24
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Oberfranken" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -832,9 +832,9 @@ nuts:DE25
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Mittelfranken" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -849,9 +849,9 @@ nuts:DE26
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Unterfranken" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -866,9 +866,9 @@ nuts:DE27
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Schwaben" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -883,9 +883,9 @@ nuts:DE30
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Berlin" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -900,9 +900,9 @@ nuts:DE40
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Brandenburg" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -917,9 +917,9 @@ nuts:DE50
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Bremen" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -934,9 +934,9 @@ nuts:DE60
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Hamburg" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -951,9 +951,9 @@ nuts:DE71
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Darmstadt" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -968,9 +968,9 @@ nuts:DE72
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Gießen" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -985,9 +985,9 @@ nuts:DE73
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Kassel" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1002,9 +1002,9 @@ nuts:DE80
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Mecklenburg-Vorpommern" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1019,9 +1019,9 @@ nuts:DE91
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Braunschweig" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1036,9 +1036,9 @@ nuts:DE92
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Hannover" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1053,9 +1053,9 @@ nuts:DE93
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Lüneburg" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1070,9 +1070,9 @@ nuts:DE94
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Weser-Ems" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1087,9 +1087,9 @@ nuts:DEA1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Düsseldorf" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1104,9 +1104,9 @@ nuts:DEA2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Köln" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1121,9 +1121,9 @@ nuts:DEA3
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Münster" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1138,9 +1138,9 @@ nuts:DEA4
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Detmold" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1155,9 +1155,9 @@ nuts:DEA5
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Arnsberg" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1172,9 +1172,9 @@ nuts:DEB1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Koblenz" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1189,9 +1189,9 @@ nuts:DEB2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Trier" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1206,9 +1206,9 @@ nuts:DEB3
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Rheinhessen-Pfalz" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1223,9 +1223,9 @@ nuts:DEC0
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Saarland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1240,9 +1240,9 @@ nuts:DED2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Dresden" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1257,9 +1257,9 @@ nuts:DED4
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Chemnitz" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1274,9 +1274,9 @@ nuts:DED5
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Leipzig" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1291,9 +1291,9 @@ nuts:DEE0
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sachsen-Anhalt" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1308,9 +1308,9 @@ nuts:DEF0
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Schleswig-Holstein" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1325,9 +1325,9 @@ nuts:DEG0
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Thüringen" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1342,9 +1342,9 @@ nuts:DEZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1359,9 +1359,9 @@ nuts:DK01
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Hovedstaden" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1376,9 +1376,9 @@ nuts:DK02
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sjælland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1393,9 +1393,9 @@ nuts:DK03
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Syddanmark" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1410,9 +1410,9 @@ nuts:DK04
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Midtjylland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1427,9 +1427,9 @@ nuts:DK05
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Nordjylland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1444,9 +1444,9 @@ nuts:DKZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1461,9 +1461,9 @@ nuts:EE00
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Eesti" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1478,9 +1478,9 @@ nuts:EEZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1495,9 +1495,9 @@ nuts:EL30
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Aττική" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1512,9 +1512,9 @@ nuts:EL41
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Βόρειο Αιγαίο" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1529,9 +1529,9 @@ nuts:EL42
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Νότιο Αιγαίο" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1546,9 +1546,9 @@ nuts:EL43
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Κρήτη" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1563,9 +1563,9 @@ nuts:EL51
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Aνατολική Μακεδονία, Θράκη" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1580,9 +1580,9 @@ nuts:EL52
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Κεντρική Μακεδονία" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1597,9 +1597,9 @@ nuts:EL53
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Δυτική Μακεδονία" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1614,9 +1614,9 @@ nuts:EL54
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Ήπειρος" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1631,9 +1631,9 @@ nuts:EL61
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Θεσσαλία" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1648,9 +1648,9 @@ nuts:EL62
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Ιόνια Νησιά" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1665,9 +1665,9 @@ nuts:EL63
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Δυτική Ελλάδα" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1682,9 +1682,9 @@ nuts:EL64
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Στερεά Ελλάδα" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1699,9 +1699,9 @@ nuts:EL65
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Πελοπόννησος" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1716,9 +1716,9 @@ nuts:ELZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1733,9 +1733,9 @@ nuts:ES11
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Galicia" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1750,9 +1750,9 @@ nuts:ES12
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Principado de Asturias" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1767,9 +1767,9 @@ nuts:ES13
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Cantabria" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1784,9 +1784,9 @@ nuts:ES21
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "País Vasco" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1801,9 +1801,9 @@ nuts:ES22
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Comunidad Foral de Navarra" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1818,9 +1818,9 @@ nuts:ES23
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "La Rioja" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1835,9 +1835,9 @@ nuts:ES24
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Aragón" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1852,9 +1852,9 @@ nuts:ES30
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Comunidad de Madrid" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1869,9 +1869,9 @@ nuts:ES41
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Castilla y León" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1886,9 +1886,9 @@ nuts:ES42
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Castilla-La Mancha" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1903,9 +1903,9 @@ nuts:ES43
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extremadura" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1920,9 +1920,9 @@ nuts:ES51
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Cataluña" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1937,9 +1937,9 @@ nuts:ES52
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Comunitat Valenciana" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1954,9 +1954,9 @@ nuts:ES53
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Illes Balears" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1971,9 +1971,9 @@ nuts:ES61
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Andalucía" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -1988,9 +1988,9 @@ nuts:ES62
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Región de Murcia" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2005,9 +2005,9 @@ nuts:ES63
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Ciudad de Ceuta" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2022,9 +2022,9 @@ nuts:ES64
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Ciudad de Melilla" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2039,9 +2039,9 @@ nuts:ES70
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Canarias" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2056,9 +2056,9 @@ nuts:ESZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2073,9 +2073,9 @@ nuts:FI19
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Länsi-Suomi" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2090,9 +2090,9 @@ nuts:FI1B
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Helsinki-Uusimaa" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2107,9 +2107,9 @@ nuts:FI1C
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Etelä-Suomi" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2124,9 +2124,9 @@ nuts:FI1D
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Pohjois- ja Itä-Suomi" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2141,9 +2141,9 @@ nuts:FI20
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Åland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2158,9 +2158,9 @@ nuts:FIZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2175,9 +2175,9 @@ nuts:FR10
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Ile-de-France" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2192,9 +2192,9 @@ nuts:FRB0
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Centre — Val de Loire" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2209,9 +2209,9 @@ nuts:FRC1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Bourgogne" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2226,9 +2226,9 @@ nuts:FRC2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Franche-Comté" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2243,9 +2243,9 @@ nuts:FRD1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Basse-Normandie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2260,9 +2260,9 @@ nuts:FRD2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Haute-Normandie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2277,9 +2277,9 @@ nuts:FRE1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Nord-Pas de Calais" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2294,9 +2294,9 @@ nuts:FRE2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Picardie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2311,9 +2311,9 @@ nuts:FRF1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Alsace" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2328,9 +2328,9 @@ nuts:FRF2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Champagne-Ardenne" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2345,9 +2345,9 @@ nuts:FRF3
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Lorraine" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2362,9 +2362,9 @@ nuts:FRG0
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Pays de la Loire" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2379,9 +2379,9 @@ nuts:FRH0
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Bretagne" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2396,9 +2396,9 @@ nuts:FRI1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Aquitaine" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2413,9 +2413,9 @@ nuts:FRI2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Limousin" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2430,9 +2430,9 @@ nuts:FRI3
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Poitou-Charentes" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2447,9 +2447,9 @@ nuts:FRJ1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Languedoc-Roussillon" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2464,9 +2464,9 @@ nuts:FRJ2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Midi-Pyrénées" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2481,9 +2481,9 @@ nuts:FRK1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Auvergne" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2498,9 +2498,9 @@ nuts:FRK2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Rhône-Alpes" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2515,9 +2515,9 @@ nuts:FRL0
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Provence-Alpes-Côte d’Azur" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2532,9 +2532,9 @@ nuts:FRM0
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Corse" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2549,9 +2549,9 @@ nuts:FRY1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Guadeloupe" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2566,9 +2566,9 @@ nuts:FRY2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Martinique" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2583,9 +2583,9 @@ nuts:FRY3
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Guyane" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2600,9 +2600,9 @@ nuts:FRY4
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "La Réunion" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2617,9 +2617,9 @@ nuts:FRY5
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Mayotte" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2634,9 +2634,9 @@ nuts:FRZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2651,9 +2651,9 @@ nuts:HR02
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Panonska Hrvatska" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2668,9 +2668,9 @@ nuts:HR03
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Jadranska Hrvatska" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2685,9 +2685,9 @@ nuts:HR05
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Grad Zagreb" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2702,9 +2702,9 @@ nuts:HR06
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sjeverna Hrvatska" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2719,9 +2719,9 @@ nuts:HRZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2736,9 +2736,9 @@ nuts:HU11
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Budapest" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2753,9 +2753,9 @@ nuts:HU12
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Pest" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2770,9 +2770,9 @@ nuts:HU21
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Közép-Dunántúl" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2787,9 +2787,9 @@ nuts:HU22
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Nyugat-Dunántúl" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2804,9 +2804,9 @@ nuts:HU23
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Dél-Dunántúl" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2821,9 +2821,9 @@ nuts:HU31
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Észak-Magyarország" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2838,9 +2838,9 @@ nuts:HU32
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Észak-Alföld" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2855,9 +2855,9 @@ nuts:HU33
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Dél-Alföld" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2872,9 +2872,9 @@ nuts:HUZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2889,9 +2889,9 @@ nuts:IE04
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Northern and Western" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2906,9 +2906,9 @@ nuts:IE05
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Southern" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2923,9 +2923,9 @@ nuts:IE06
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Eastern and Midland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2940,9 +2940,9 @@ nuts:IEZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2957,9 +2957,9 @@ nuts:ITC1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Piemonte" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2974,9 +2974,9 @@ nuts:ITC2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Valle d’Aosta/Vallée d’Aoste" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -2991,9 +2991,9 @@ nuts:ITC3
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Liguria" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3008,9 +3008,9 @@ nuts:ITC4
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Lombardia" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3025,9 +3025,9 @@ nuts:ITF1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Abruzzo" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3042,9 +3042,9 @@ nuts:ITF2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Molise" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3059,9 +3059,9 @@ nuts:ITF3
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Campania" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3076,9 +3076,9 @@ nuts:ITF4
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Puglia" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3093,9 +3093,9 @@ nuts:ITF5
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Basilicata" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3110,9 +3110,9 @@ nuts:ITF6
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Calabria" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3127,9 +3127,9 @@ nuts:ITG1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sicilia" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3144,9 +3144,9 @@ nuts:ITG2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sardegna" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3161,9 +3161,9 @@ nuts:ITH1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Provincia Autonoma di Bolzano/Bozen" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3178,9 +3178,9 @@ nuts:ITH2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Provincia Autonoma di Trento" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3195,9 +3195,9 @@ nuts:ITH3
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Veneto" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3212,9 +3212,9 @@ nuts:ITH4
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Friuli-Venezia Giulia" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3229,9 +3229,9 @@ nuts:ITH5
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Emilia-Romagna" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3246,9 +3246,9 @@ nuts:ITI1
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Toscana" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3263,9 +3263,9 @@ nuts:ITI2
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Umbria" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3280,9 +3280,9 @@ nuts:ITI3
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Marche" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3297,9 +3297,9 @@ nuts:ITI4
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Lazio" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3314,9 +3314,9 @@ nuts:ITZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3331,9 +3331,9 @@ nuts:LT01
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sostinės regionas" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3348,9 +3348,9 @@ nuts:LT02
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Vidurio ir vakarų Lietuvos regionas" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3365,9 +3365,9 @@ nuts:LTZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3382,9 +3382,9 @@ nuts:LU00
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Luxembourg" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3399,9 +3399,9 @@ nuts:LUZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3416,9 +3416,9 @@ nuts:LV00
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Latvija" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3433,9 +3433,9 @@ nuts:LVZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3450,9 +3450,9 @@ nuts:MT00
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Malta" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3467,9 +3467,9 @@ nuts:MTZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3484,9 +3484,9 @@ nuts:NL11
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Groningen" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3501,9 +3501,9 @@ nuts:NL12
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Friesland (NL)" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3518,9 +3518,9 @@ nuts:NL13
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Drenthe" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3535,9 +3535,9 @@ nuts:NL21
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Overijssel" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3552,9 +3552,9 @@ nuts:NL22
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Gelderland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3569,9 +3569,9 @@ nuts:NL23
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Flevoland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3586,9 +3586,9 @@ nuts:NL32
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Noord-Holland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3603,9 +3603,9 @@ nuts:NL34
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Zeeland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3620,9 +3620,9 @@ nuts:NL35
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Utrecht" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3637,9 +3637,9 @@ nuts:NL36
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Zuid-Holland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3654,9 +3654,9 @@ nuts:NL41
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Noord-Brabant" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3671,9 +3671,9 @@ nuts:NL42
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Limburg (NL)" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3688,9 +3688,9 @@ nuts:NLZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3705,9 +3705,9 @@ nuts:PL21
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Małopolskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3722,9 +3722,9 @@ nuts:PL22
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Śląskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3739,9 +3739,9 @@ nuts:PL41
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Wielkopolskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3756,9 +3756,9 @@ nuts:PL42
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Zachodniopomorskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3773,9 +3773,9 @@ nuts:PL43
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Lubuskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3790,9 +3790,9 @@ nuts:PL51
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Dolnośląskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3807,9 +3807,9 @@ nuts:PL52
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Opolskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3824,9 +3824,9 @@ nuts:PL61
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Kujawsko-pomorskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3841,9 +3841,9 @@ nuts:PL62
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Warmińsko-mazurskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3858,9 +3858,9 @@ nuts:PL63
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Pomorskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3875,9 +3875,9 @@ nuts:PL71
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Łódzkie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3892,9 +3892,9 @@ nuts:PL72
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Świętokrzyskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3909,9 +3909,9 @@ nuts:PL81
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Lubelskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3926,9 +3926,9 @@ nuts:PL82
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Podkarpackie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3943,9 +3943,9 @@ nuts:PL84
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Podlaskie" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3960,9 +3960,9 @@ nuts:PL91
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Warszawski stołeczny" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3977,9 +3977,9 @@ nuts:PL92
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Mazowiecki regionalny" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -3994,9 +3994,9 @@ nuts:PLZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4011,9 +4011,9 @@ nuts:PT11
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Norte" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4028,9 +4028,9 @@ nuts:PT15
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Algarve" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4045,9 +4045,9 @@ nuts:PT19
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Centro (PT)" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4062,9 +4062,9 @@ nuts:PT1A
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Grande Lisboa" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4079,9 +4079,9 @@ nuts:PT1B
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Península de Setúbal" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4096,9 +4096,9 @@ nuts:PT1C
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Alentejo" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4113,9 +4113,9 @@ nuts:PT1D
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Oeste e Vale do Tejo" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4130,9 +4130,9 @@ nuts:PT20
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Região Autónoma dos Açores" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4147,9 +4147,9 @@ nuts:PT30
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Região Autónoma da Madeira" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4164,9 +4164,9 @@ nuts:PTZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4181,9 +4181,9 @@ nuts:RO11
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Nord-Vest" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4198,9 +4198,9 @@ nuts:RO12
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Centru" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4215,9 +4215,9 @@ nuts:RO21
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Nord-Est" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4232,9 +4232,9 @@ nuts:RO22
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sud-Est" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4249,9 +4249,9 @@ nuts:RO31
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sud-Muntenia" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4266,9 +4266,9 @@ nuts:RO32
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Bucureşti-Ilfov" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4283,9 +4283,9 @@ nuts:RO41
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sud-Vest Oltenia" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4300,9 +4300,9 @@ nuts:RO42
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Vest" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4317,9 +4317,9 @@ nuts:ROZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4334,9 +4334,9 @@ nuts:SE11
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Stockholm" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4351,9 +4351,9 @@ nuts:SE12
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Östra Mellansverige" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4368,9 +4368,9 @@ nuts:SE21
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Småland med öarna" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4385,9 +4385,9 @@ nuts:SE22
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Sydsverige" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4402,9 +4402,9 @@ nuts:SE23
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Västsverige" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4419,9 +4419,9 @@ nuts:SE31
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Norra Mellansverige" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4436,9 +4436,9 @@ nuts:SE32
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Mellersta Norrland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4453,9 +4453,9 @@ nuts:SE33
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Övre Norrland" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4470,9 +4470,9 @@ nuts:SEZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4487,9 +4487,9 @@ nuts:SI03
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Vzhodna Slovenija" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4504,9 +4504,9 @@ nuts:SI04
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Zahodna Slovenija" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4521,9 +4521,9 @@ nuts:SIZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4538,9 +4538,9 @@ nuts:SK01
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Bratislavský kraj" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4555,9 +4555,9 @@ nuts:SK02
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Západné Slovensko" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4572,9 +4572,9 @@ nuts:SK03
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Stredné Slovensko" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4589,9 +4589,9 @@ nuts:SK04
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Východné Slovensko" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4606,9 +4606,9 @@ nuts:SKZZ
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <https://w3id.org/gaia-x/development#NUTS2Region> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     skos:prefLabel "Extra-Regio NUTS 2" ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/nuts-2> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/nuts-2> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -4618,7 +4618,7 @@ nuts:SKZZ
     conx-addr:hasBroaderAdministrativeTerritory countries:SVK ;
 .
 
-<https://www.construct-x.org/vocab/administrative-area/nuts-2>
+<https://w3id.org/constructx/vocab/administrative-area/nuts-2>
     a
         owl:Ontology ,
         skos:ConceptScheme ;
@@ -4639,17 +4639,17 @@ nuts:SKZZ
         "Versioniertes Referenzvokabular der von Gaia-X v2.3.0 verwendeten NUTS-2-Codes."@de ,
         "Versioned reference vocabulary of the NUTS 2 codes used by Gaia-X v2.3.0."@en ;
     dcterms:license <https://www.eclipse.org/legal/epl-2.0/> ;
-    dcterms:modified "2026-11-26"^^xsd:date ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
     dcterms:provenance "Gaia-X v2.3.0, commit 57131b2cec747de8a08a4115bea198369778aef6" ;
-    dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+    dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
     dcterms:source
         <https://gitlab.com/gaia-x/technical-committee/service-characteristics-working-group/service-characteristics/-/tree/v2.3.0> ,
         <https://w3id.org/gaia-x/development#NUTS2Region> ;
     dcterms:title
         "Construct-X NUTS-2-Regionen"@de ,
         "Construct-X NUTS 2 regions"@en ;
-    owl:versionIRI <https://www.construct-x.org/vocab/administrative-area/nuts-2/0.2.0> ;
-    owl:versionInfo "0.2.0" ;
+    owl:versionIRI <https://w3id.org/constructx/vocab/administrative-area/nuts-2/0.3.0> ;
+    owl:versionInfo "0.3.0" ;
     skos:hasTopConcept
         nuts:AT11 ,
         nuts:AT12 ,
@@ -4922,5 +4922,5 @@ nuts:SKZZ
         nuts:SK03 ,
         nuts:SK04 ,
         nuts:SKZZ ;
-    schema:version "0.2.0" ;
+    schema:version "0.3.0" ;
 .

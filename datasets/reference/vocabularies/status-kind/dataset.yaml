@@ -2,30 +2,33 @@ id: status-kind
 title: Construct-X Status kinds
 type: reference-vocabulary
 status: draft
-version: 0.1.1
-vocabulary_iri: https://www.construct-x.org/vocab/status-kind
-version_iri: https://www.construct-x.org/vocab/status-kind/0.1.1
-namespace: https://www.construct-x.org/vocab/status-kind#
+version: 0.2.0
+vocabulary_iri: https://w3id.org/constructx/vocab/status-kind
+version_iri: https://w3id.org/constructx/vocab/status-kind/0.2.0
+namespace: https://w3id.org/constructx/vocab/status-kind#
 preferred_namespace_prefix: status-kind
 created: 2026-11-10
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 dependencies:
   - id: status
-    version: 0.1.1
+    version: 0.1.2
     ontology_iri: https://w3id.org/constructx/status
-    version_iri: https://w3id.org/constructx/status/0.1.1
+    version_iri: https://w3id.org/constructx/status/0.1.2
   - id: status-value
-    version: 0.1.1
-    vocabulary_iri: https://www.construct-x.org/vocab/status-value
-    version_iri: https://www.construct-x.org/vocab/status-value/0.1.1
+    version: 0.2.0
+    vocabulary_iri: https://w3id.org/constructx/vocab/status-value
+    version_iri: https://w3id.org/constructx/vocab/status-value/0.2.0
   - id: status-reason
-    version: 0.1.1
-    vocabulary_iri: https://www.construct-x.org/vocab/status-reason
-    version_iri: https://www.construct-x.org/vocab/status-reason/0.1.1
+    version: 0.2.0
+    vocabulary_iri: https://w3id.org/constructx/vocab/status-reason
+    version_iri: https://w3id.org/constructx/vocab/status-reason/0.2.0
 artifacts:
   data: status-kind.ttl
   documentation: README.md
   changelog: CHANGELOG.md
   release_files:
     - versions/0.1.0.ttl
+    - versions/0.1.1.ttl
+    - versions/w3id/0.2.0.ttl

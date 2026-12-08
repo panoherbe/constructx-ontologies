@@ -1,8 +1,8 @@
 # Source Analysis for the Person Ontology
 
 **Status:** Consolidated analytical baseline  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Research cutoff date:** 20 August 2026  
 **Scope:** `core/person`
 
@@ -18,7 +18,7 @@ This analysis evaluates existing person, contact, organization, and identity mod
 - contact, address, organization, and project relationships,
 - risks arising from overly broad domains, unclear ranges, or sensitive identifiers.
 
-The analysis served as the basis for the local IRIs, references, and axioms of T-Box 0.2.0 and the Person Core Shapes.
+The analysis served as the basis for the local IRIs, references, and axioms of T-Box 0.2.1 and the Person Core Shapes.
 
 ## 2. Key Findings
 
@@ -148,7 +148,7 @@ SEMIC models citizenship as a legal relationship between a person and a jurisdic
 Construct-X already has an ISO 3166-1-based country vocabulary with stable IRIs, for example:
 
 ```text
-https://www.construct-x.org/vocab/country#DEU
+https://w3id.org/constructx/vocab/country#DEU
 ```
 
 The country resources have alpha-2, alpha-3, and numeric ADMS identifiers. Citizenship should therefore reference the country resource itself rather than an untyped string code.
@@ -408,7 +408,7 @@ The source analysis provides the following sound decisions for the modeling phas
 - long-term ownership of the `Country` class,
 - precise import, reference, and alignment decisions for each external source.
 
-These issues do not block T-Box 0.2.0. They form a focused decision list for alignments and subsequent modules. The individual local terms are described in the [Term Catalog](05_term-catalog.md), and their implemented validation contracts are described in the [SHACL Requirements Profile](06_shacl-requirements.md).
+These issues do not block T-Box 0.2.1. They form a focused decision list for alignments and subsequent modules. The individual local terms are described in the [Term Catalog](05_term-catalog.md), and their implemented validation contracts are described in the [SHACL Requirements Profile](06_shacl-requirements.md).
 
 ## 20. Illustrative Mapping Example
 

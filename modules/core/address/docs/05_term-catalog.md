@@ -1,8 +1,8 @@
 # Glossary of the Address Module
 
 **Status:** Technically approved and implemented  
-**Version:** 0.3.0  
-**As of:** 26 November 2026  
+**Version:** 0.3.1\
+**As of:** 8 December 2026
 **Scope:** `core/address`
 
 ## 1. Purpose

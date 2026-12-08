@@ -17,15 +17,15 @@ EXAMPLE_FILE = ROOT / "modules/core/address/examples/rub-address.ttl"
 
 ADMS = Namespace("http://www.w3.org/ns/adms#")
 CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
-COUNTRIES = Namespace("https://www.construct-x.org/vocab/country#")
-AREAS = Namespace("https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#")
-ID_SCHEME = Namespace("https://www.construct-x.org/vocab/identifier-scheme#")
-ROLES = Namespace("https://www.construct-x.org/vocab/address-role#")
+COUNTRIES = Namespace("https://w3id.org/constructx/vocab/country#")
+AREAS = Namespace("https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de#")
+ID_SCHEME = Namespace("https://w3id.org/constructx/vocab/identifier-scheme#")
+ROLES = Namespace("https://w3id.org/constructx/vocab/address-role#")
 EX = Namespace("https://example.org/id/")
 
-COUNTRY_SCHEME = URIRef("https://www.construct-x.org/vocab/country")
+COUNTRY_SCHEME = URIRef("https://w3id.org/constructx/vocab/country")
 AREA_SCHEME = URIRef(
-    "https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de"
+    "https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de"
 )
 SOURCE_VERSION = "20260617-0"
 
@@ -82,8 +82,8 @@ def test_dataset_metadata_records_scope_source_and_dependencies() -> None:
         areas = yaml.safe_load(handle)
 
     assert countries["id"] == "iso-3166-1-countries"
-    assert countries["version"] == "0.1.0"
-    assert countries["version_iri"] == f"{COUNTRY_SCHEME}/0.1.0"
+    assert countries["version"] == "0.2.0"
+    assert countries["version_iri"] == f"{COUNTRY_SCHEME}/0.2.0"
     assert countries["source"]["extraction_version"] == SOURCE_VERSION
     assert {dependency["id"] for dependency in countries["dependencies"]} == {
         "address",
@@ -92,8 +92,8 @@ def test_dataset_metadata_records_scope_source_and_dependencies() -> None:
     }
 
     assert areas["id"] == "iso-3166-2-de"
-    assert areas["version"] == "0.2.0"
-    assert areas["version_iri"] == f"{AREA_SCHEME}/0.2.0"
+    assert areas["version"] == "0.3.0"
+    assert areas["version_iri"] == f"{AREA_SCHEME}/0.3.0"
     assert areas["source"]["extraction_version"] == SOURCE_VERSION
     assert {dependency["id"] for dependency in areas["dependencies"]} == {
         "address",
@@ -110,7 +110,7 @@ def test_country_dataset_contains_exactly_249_current_iso_entries() -> None:
     assert len(countries) == 249
     assert (COUNTRY_SCHEME, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(COUNTRY_SCHEME, OWL.versionIRI)) == [
-        URIRef(f"{COUNTRY_SCHEME}/0.1.0")
+        URIRef(f"{COUNTRY_SCHEME}/0.2.0")
     ]
     assert all(str(country).startswith(str(COUNTRIES)) for country in countries)
     assert set(graph.objects(COUNTRY_SCHEME, SKOS.hasTopConcept)) == countries
@@ -174,7 +174,7 @@ def test_german_area_dataset_contains_only_the_16_states() -> None:
     assert areas == {AREAS[code] for code in EXPECTED_GERMAN_AREAS}
     assert (AREA_SCHEME, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(AREA_SCHEME, OWL.versionIRI)) == [
-        URIRef(f"{AREA_SCHEME}/0.2.0")
+        URIRef(f"{AREA_SCHEME}/0.3.0")
     ]
     assert set(graph.objects(AREA_SCHEME, SKOS.hasTopConcept)) == areas
 

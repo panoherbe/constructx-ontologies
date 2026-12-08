@@ -16,16 +16,16 @@
   a owl:Ontology ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-09-01"^^xsd:date ;
-  dcterms:modified "2026-12-04"^^xsd:date ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
   dcterms:description "ISOProps-v2.2-Profil für Merkmalszuweisungen der Construct-X Value Semantics Ontology."@de ;
   dcterms:description "ISOProps v2.2 profile for property assignments of the Construct-X Value Semantics Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://w3id.org/isoprops> ;
   dcterms:title "Construction-X VSO ISOProps Profile Shapes"@de ;
   dcterms:title "Construction-X VSO ISOProps Profile Shapes"@en ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/vso/isoprops/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/vso/isoprops/0.2.0> ;
+  owl:versionInfo "0.2.0" ;
 .
 
 ## Assignment and definition shapes
@@ -210,10 +210,10 @@ conx-vso-isoprops-sh:ConstructXRevisionIriConstraint
     SELECT $this
     WHERE {
       $this a <https://w3id.org/isoprops#Property> .
-      FILTER(STRSTARTS(STR($this), "https://www.construct-x.org/id/property/"))
+      FILTER(STRSTARTS(STR($this), "https://w3id.org/constructx/id/property/"))
       FILTER(!REGEX(
         STR($this),
-        "^https://www[.]construct-x[.]org/id/property/[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}/revision/[1-9][0-9]*$",
+        "^https://w3id[.]org/constructx/id/property/[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}/revision/[1-9][0-9]*$",
         "i"
       ))
     }
@@ -233,12 +233,12 @@ conx-vso-isoprops-sh:ConstructXIdentityConsistencyConstraint
             isoprops:revisionNumber ?revision .
       FILTER(REGEX(
         STR($this),
-        "^https://www[.]construct-x[.]org/id/property/[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}/revision/[1-9][0-9]*$",
+        "^https://w3id[.]org/constructx/id/property/[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}/revision/[1-9][0-9]*$",
         "i"
       ))
       BIND(REPLACE(
         STR($this),
-        "^https://www[.]construct-x[.]org/id/property/([0-9a-f-]+)/revision/[1-9][0-9]*$",
+        "^https://w3id[.]org/constructx/id/property/([0-9a-f-]+)/revision/[1-9][0-9]*$",
         "$1",
         "i"
       ) AS ?iriGuid)

@@ -10,7 +10,7 @@ ex:wall-42 conx-vso:hasProperty ex:wall-height-assignment .
 
 ex:wall-height-assignment
   a conx-vso:AssignedProperty ;
-  conx-vso:hasPropertyReference <https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2> ;
+  conx-vso:hasPropertyReference <https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2> ;
   conx-vso:hasPropertyState ex:wall-height-state ;
 .
 
@@ -20,7 +20,7 @@ ex:wall-height-state
   conx-vso:hasUsedUnit unit:M ;
 .
 
-<https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2>
+<https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2>
   a isoprops:Property ;
   isoprops:globallyUniqueIdentifier "550e8400-e29b-41d4-a716-446655440000" ;
   isoprops:versionNumber 1 ;

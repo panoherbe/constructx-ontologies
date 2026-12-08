@@ -2,38 +2,38 @@ id: document
 title: Construct-X Document Ontology
 type: core
 status: draft
-version: 0.2.0
+version: 0.2.1
 
 ontology_iri: https://w3id.org/constructx/document
-version_iri: https://w3id.org/constructx/document/0.2.0
+version_iri: https://w3id.org/constructx/document/0.2.1
 namespace: https://w3id.org/constructx/document#
 preferred_namespace_prefix: conx-doc
 created: 2026-08-27
-modified: 2026-12-07
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 shape_sets:
   core:
     graph_iri: https://w3id.org/constructx/shapes/document/core
-    version_iri: https://w3id.org/constructx/shapes/document/core/0.2.0
+    version_iri: https://w3id.org/constructx/shapes/document/core/0.3.0
     namespace: https://w3id.org/constructx/shapes/document/core#
-    version: 0.2.0
+    version: 0.3.0
     artifact: shapes/conx-doc-core.shacl.ttl
 
 dependencies:
   - id: identifier
     relation: shape-imported
     shape_graph_iri: https://w3id.org/constructx/shapes/identifier/core
-    version_iri: https://w3id.org/constructx/shapes/identifier/core/0.1.0
+    version_iri: https://w3id.org/constructx/shapes/identifier/core/0.1.1
     namespace: https://w3id.org/constructx/shapes/identifier/core#
     used_terms:
       - conx-id-sh:ADMSIdentifierShape
   - id: document-type
     relation: referenced-not-imported
-    vocabulary_iri: https://www.construct-x.org/vocab/document-type
-    version_iri: https://www.construct-x.org/vocab/document-type/0.1.1
-    namespace: https://www.construct-x.org/vocab/document-type#
+    vocabulary_iri: https://w3id.org/constructx/vocab/document-type
+    version_iri: https://w3id.org/constructx/vocab/document-type/0.2.0
+    namespace: https://w3id.org/constructx/vocab/document-type#
     used_terms:
       - document-type:contract
       - document-type:invoice
@@ -45,9 +45,9 @@ dependencies:
       - document-type:other
   - id: document-status
     relation: referenced-not-imported
-    vocabulary_iri: https://www.construct-x.org/vocab/document-status
-    version_iri: https://www.construct-x.org/vocab/document-status/0.1.1
-    namespace: https://www.construct-x.org/vocab/document-status#
+    vocabulary_iri: https://w3id.org/constructx/vocab/document-status
+    version_iri: https://w3id.org/constructx/vocab/document-status/0.2.0
+    namespace: https://w3id.org/constructx/vocab/document-status#
     used_terms:
       - document-status:draft
       - document-status:issued

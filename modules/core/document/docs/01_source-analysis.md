@@ -1,8 +1,8 @@
 # Source Analysis for the Document Core Module
 
 **Status:** Consolidated analysis baseline  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Research cutoff date:** 27 August 2026  
 **Scope:** `core/document`  
 **Subject:** Documents, document references, distributions, document metadata, and boundaries with evidence and signatures

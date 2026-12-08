@@ -2,52 +2,52 @@ id: person
 title: Construct-X Person Ontology
 type: core
 status: draft
-version: 0.2.0
+version: 0.2.1
 
 ontology_iri: https://w3id.org/constructx/person
-version_iri: https://w3id.org/constructx/person/0.2.0
+version_iri: https://w3id.org/constructx/person/0.2.1
 namespace: https://w3id.org/constructx/person#
 preferred_namespace_prefix: conx-person
 created: 2026-08-25
-modified: 2026-12-07
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 shape_sets:
   core:
     graph_iri: https://w3id.org/constructx/shapes/person/core
-    version_iri: https://w3id.org/constructx/shapes/person/core/0.2.0
+    version_iri: https://w3id.org/constructx/shapes/person/core/0.3.0
     namespace: https://w3id.org/constructx/shapes/person/core#
-    version: 0.2.0
+    version: 0.3.0
     artifact: shapes/conx-person-core.shacl.ttl
 
 dependencies:
   - id: identifier
     relation: shape-imported
     shape_graph_iri: https://w3id.org/constructx/shapes/identifier/core
-    version_iri: https://w3id.org/constructx/shapes/identifier/core/0.1.0
+    version_iri: https://w3id.org/constructx/shapes/identifier/core/0.1.1
     namespace: https://w3id.org/constructx/shapes/identifier/core#
     used_terms:
       - conx-id-sh:ADMSIdentifierShape
   - id: agent
     relation: referenced-not-imported
     ontology_iri: https://w3id.org/constructx/agent
-    version_iri: https://w3id.org/constructx/agent/0.1.0
+    version_iri: https://w3id.org/constructx/agent/0.1.1
     namespace: https://w3id.org/constructx/agent#
     used_terms:
       - conx-agent:Agent
   - id: address
     relation: referenced-not-imported
     ontology_iri: https://w3id.org/constructx/address
-    version_iri: https://w3id.org/constructx/address/0.3.0
+    version_iri: https://w3id.org/constructx/address/0.3.1
     namespace: https://w3id.org/constructx/address#
     used_terms:
       - conx-addr:Country
   - id: human-sex
     relation: referenced-not-imported
-    vocabulary_iri: https://www.construct-x.org/vocab/human-sex
-    version_iri: https://www.construct-x.org/vocab/human-sex/0.1.0
-    namespace: https://www.construct-x.org/vocab/human-sex#
+    vocabulary_iri: https://w3id.org/constructx/vocab/human-sex
+    version_iri: https://w3id.org/constructx/vocab/human-sex/0.2.0
+    namespace: https://w3id.org/constructx/vocab/human-sex#
     used_terms:
       - human-sex:notKnown
       - human-sex:male
@@ -55,9 +55,9 @@ dependencies:
       - human-sex:notApplicable
   - id: gender
     relation: referenced-not-imported
-    vocabulary_iri: https://www.construct-x.org/vocab/gender
-    version_iri: https://www.construct-x.org/vocab/gender/0.1.0
-    namespace: https://www.construct-x.org/vocab/gender#
+    vocabulary_iri: https://w3id.org/constructx/vocab/gender
+    version_iri: https://w3id.org/constructx/vocab/gender/0.2.0
+    namespace: https://w3id.org/constructx/vocab/gender#
     used_terms:
       - gender:man
       - gender:woman

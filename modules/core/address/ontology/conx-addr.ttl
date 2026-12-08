@@ -29,8 +29,8 @@
   dcterms:description "Definiert ein strukturiertes, wiederverwendbares Modell für Adressen, kontextbezogene Standortzuordnungen und referenzierbare administrative Gebiete im Construction-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines a structured, reusable model for addresses, contextual location assignments, and referenceable administrative territories in the Construction-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-11-26"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://schema.org/PostalAddress> ;
   dcterms:source <https://www.w3.org/TR/vcard-rdf/> ;
   dcterms:source <https://docs.oasis-open.org/ubl/cs01-UBL-2.5/xsd/common/UBL-CommonAggregateComponents-2.5.xsd> ;
@@ -38,8 +38,8 @@
   dcterms:title "Construct-X Adressontologie"@de ;
   vann:preferredNamespacePrefix "conx-addr" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/address#" ;
-  owl:versionIRI <https://w3id.org/constructx/address/0.3.0> ;
-  owl:versionInfo "0.3.0" ;
+  owl:versionIRI <https://w3id.org/constructx/address/0.3.1> ;
+  owl:versionInfo "0.3.1" ;
 .
 
 ## Classes

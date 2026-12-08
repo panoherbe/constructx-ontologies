@@ -216,27 +216,27 @@ dependencies:
     - gx:NUTS2Region
   conx_agent:
     ontology_iri: https://w3id.org/constructx/agent
-    version_iri: https://w3id.org/constructx/agent/0.1.0
+    version_iri: https://w3id.org/constructx/agent/0.1.1
     namespace: https://w3id.org/constructx/agent#
-    tested_version: 0.1.0
+    tested_version: 0.1.1
     status: referenced-not-imported
     resolution: modules/core/agent/module.yaml
     used_by:
     - modules/core/status
   conx_vso:
     ontology_iri: https://w3id.org/constructx/vso
-    version_iri: https://w3id.org/constructx/vso/0.1.0
+    version_iri: https://w3id.org/constructx/vso/0.1.1
     namespace: https://w3id.org/constructx/vso#
-    tested_version: 0.1.0
+    tested_version: 0.1.1
     status: referenced-not-imported
     resolution: modules/core/vso/module.yaml
     used_by:
     - modules/core/status
   conx_status:
     ontology_iri: https://w3id.org/constructx/status
-    version_iri: https://w3id.org/constructx/status/0.1.1
+    version_iri: https://w3id.org/constructx/status/0.1.2
     namespace: https://w3id.org/constructx/status#
-    tested_version: 0.1.1
+    tested_version: 0.1.2
     status: referenced-not-imported
     resolution: modules/core/status/module.yaml
     used_by:
@@ -244,29 +244,29 @@ dependencies:
     - datasets/reference/vocabularies/status-value
     - datasets/reference/vocabularies/status-reason
   status-kind:
-    vocabulary_iri: https://www.construct-x.org/vocab/status-kind
-    version_iri: https://www.construct-x.org/vocab/status-kind/0.1.1
-    namespace: https://www.construct-x.org/vocab/status-kind#
-    tested_version: 0.1.1
+    vocabulary_iri: https://w3id.org/constructx/vocab/status-kind
+    version_iri: https://w3id.org/constructx/vocab/status-kind/0.2.0
+    namespace: https://w3id.org/constructx/vocab/status-kind#
+    tested_version: 0.2.0
     status: validated-with
     resolution: datasets/reference/vocabularies/status-kind/dataset.yaml
     used_by:
     - modules/core/status
   status-value:
-    vocabulary_iri: https://www.construct-x.org/vocab/status-value
-    version_iri: https://www.construct-x.org/vocab/status-value/0.1.1
-    namespace: https://www.construct-x.org/vocab/status-value#
-    tested_version: 0.1.1
+    vocabulary_iri: https://w3id.org/constructx/vocab/status-value
+    version_iri: https://w3id.org/constructx/vocab/status-value/0.2.0
+    namespace: https://w3id.org/constructx/vocab/status-value#
+    tested_version: 0.2.0
     status: validated-with
     resolution: datasets/reference/vocabularies/status-value/dataset.yaml
     used_by:
     - modules/core/status
     - datasets/reference/vocabularies/status-kind
   status-reason:
-    vocabulary_iri: https://www.construct-x.org/vocab/status-reason
-    version_iri: https://www.construct-x.org/vocab/status-reason/0.1.1
-    namespace: https://www.construct-x.org/vocab/status-reason#
-    tested_version: 0.1.1
+    vocabulary_iri: https://w3id.org/constructx/vocab/status-reason
+    version_iri: https://w3id.org/constructx/vocab/status-reason/0.2.0
+    namespace: https://w3id.org/constructx/vocab/status-reason#
+    tested_version: 0.2.0
     status: validated-with
     resolution: datasets/reference/vocabularies/status-reason/dataset.yaml
     used_by:
@@ -274,18 +274,18 @@ dependencies:
     - datasets/reference/vocabularies/status-kind
   status-vso-core-shapes:
     shape_graph_iri: https://w3id.org/constructx/shapes/vso/core
-    version_iri: https://w3id.org/constructx/shapes/vso/core/0.1.0
+    version_iri: https://w3id.org/constructx/shapes/vso/core/0.1.1
     namespace: https://w3id.org/constructx/shapes/vso/core#
-    tested_version: 0.1.0
+    tested_version: 0.1.1
     status: validated-with
     resolution: modules/core/vso/shapes/conx-vso-core.shacl.ttl
     used_by:
     - modules/core/status
   status-vso-isoprops:
     shape_graph_iri: https://w3id.org/constructx/shapes/vso/isoprops
-    version_iri: https://w3id.org/constructx/shapes/vso/isoprops/0.1.0
+    version_iri: https://w3id.org/constructx/shapes/vso/isoprops/0.2.0
     namespace: https://w3id.org/constructx/shapes/vso/isoprops#
-    tested_version: 0.1.0
+    tested_version: 0.2.0
     status: validated-with
     resolution: profiles/construct-x/vso-isoprops/profile.yaml
     used_by:
@@ -311,9 +311,9 @@ dependencies:
 
   conx_participation:
     ontology_iri: https://w3id.org/constructx/participation
-    version_iri: https://w3id.org/constructx/participation/0.3.0
+    version_iri: https://w3id.org/constructx/participation/0.3.1
     namespace: https://w3id.org/constructx/participation#
-    tested_version: 0.3.0
+    tested_version: 0.3.1
     status: imported
     resolution: modules/core/participation/module.yaml
     used_terms:
@@ -328,19 +328,19 @@ dependencies:
 
   contract-participation-core-shapes:
     shape_graph_iri: https://w3id.org/constructx/shapes/participation/core
-    version_iri: https://w3id.org/constructx/shapes/participation/core/0.3.0
+    version_iri: https://w3id.org/constructx/shapes/participation/core/0.3.1
     namespace: https://w3id.org/constructx/shapes/participation/core#
-    tested_version: 0.3.0
+    tested_version: 0.3.1
     status: shape-imported
     resolution: modules/core/participation/shapes/conx-part-core.shacl.ttl
     used_by:
       - modules/core/contract
 
   participation-role:
-    vocabulary_iri: https://www.construct-x.org/vocab/participation-role
-    version_iri: https://www.construct-x.org/vocab/participation-role/0.2.1
-    namespace: https://www.construct-x.org/vocab/participation-role#
-    tested_version: 0.2.1
+    vocabulary_iri: https://w3id.org/constructx/vocab/participation-role
+    version_iri: https://w3id.org/constructx/vocab/participation-role/0.3.0
+    namespace: https://w3id.org/constructx/vocab/participation-role#
+    tested_version: 0.3.0
     status: referenced-not-imported
     resolution: datasets/reference/vocabularies/participation-role/dataset.yaml
     used_terms:
@@ -352,10 +352,10 @@ dependencies:
       - modules/core/participation
 
   contract-type:
-    vocabulary_iri: https://www.construct-x.org/vocab/contract-type
-    version_iri: https://www.construct-x.org/vocab/contract-type/0.1.0
-    namespace: https://www.construct-x.org/vocab/contract-type#
-    tested_version: 0.1.0
+    vocabulary_iri: https://w3id.org/constructx/vocab/contract-type
+    version_iri: https://w3id.org/constructx/vocab/contract-type/0.2.0
+    namespace: https://w3id.org/constructx/vocab/contract-type#
+    tested_version: 0.2.0
     status: referenced-not-imported
     resolution: datasets/reference/vocabularies/contract-type/dataset.yaml
     used_by:

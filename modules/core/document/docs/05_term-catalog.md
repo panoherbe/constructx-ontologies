@@ -1,14 +1,14 @@
 # Term Catalog for the Document Core Module
 
 **Status:** Implemented  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/document`  
 **Implementation status:** T-Box, reference vocabularies, and Core Shapes implemented
 
 ## 1. Purpose
 
-This catalog describes the local terms of Document T-Box 0.2.0 and the associated reference vocabularies. The stated cardinalities are checked by the Core Shape and are not strict OWL restrictions.
+This catalog describes the local terms of Document T-Box 0.2.1 and the associated reference vocabularies. The stated cardinalities are checked by the Core Shape and are not strict OWL restrictions.
 
 ## 2. Namespaces
 
@@ -16,7 +16,7 @@ This catalog describes the local terms of Document T-Box 0.2.0 and the associate
 
 ```text
 Ontology IRI: https://w3id.org/constructx/document
-Version IRI:  https://w3id.org/constructx/document/0.2.0
+Version IRI:  https://w3id.org/constructx/document/0.2.1
 Namespace:    https://w3id.org/constructx/document#
 Prefix:       conx-doc
 ```
@@ -24,18 +24,18 @@ Prefix:       conx-doc
 ### Document Type Vocabulary
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/document-type
-Version IRI:    https://www.construct-x.org/vocab/document-type/0.1.1
-Namespace:      https://www.construct-x.org/vocab/document-type#
+Vocabulary IRI: https://w3id.org/constructx/vocab/document-type
+Version IRI:    https://w3id.org/constructx/vocab/document-type/0.2.0
+Namespace:      https://w3id.org/constructx/vocab/document-type#
 Prefix:         document-type
 ```
 
 ### Document Status Vocabulary
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/document-status
-Version IRI:    https://www.construct-x.org/vocab/document-status/0.1.1
-Namespace:      https://www.construct-x.org/vocab/document-status#
+Vocabulary IRI: https://w3id.org/constructx/vocab/document-status
+Version IRI:    https://w3id.org/constructx/vocab/document-status/0.2.0
+Namespace:      https://w3id.org/constructx/vocab/document-status#
 Prefix:         document-status
 ```
 

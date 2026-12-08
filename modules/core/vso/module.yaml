@@ -2,16 +2,16 @@ id: vso
 title: Construct-X Value Semantics Ontology
 type: core
 status: draft
-version: 0.1.0
+version: 0.1.1
 
 ontology_iri: https://w3id.org/constructx/vso
-version_iri: https://w3id.org/constructx/vso/0.1.0
+version_iri: https://w3id.org/constructx/vso/0.1.1
 namespace: https://w3id.org/constructx/vso#
 preferred_namespace_prefix: conx-vso
 created: 2026-08-06
-modified: 2026-12-04
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 publication_profiles:
   - construct-x/vso-isoprops/profile.yaml
@@ -19,9 +19,9 @@ publication_profiles:
 shape_sets:
   core:
     graph_iri: https://w3id.org/constructx/shapes/vso/core
-    version_iri: https://w3id.org/constructx/shapes/vso/core/0.1.0
+    version_iri: https://w3id.org/constructx/shapes/vso/core/0.1.1
     namespace: https://w3id.org/constructx/shapes/vso/core#
-    version: 0.1.0
+    version: 0.1.1
     artifact: shapes/conx-vso-core.shacl.ttl
 
 dependencies:

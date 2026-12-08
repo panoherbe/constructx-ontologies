@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 - 2026-12-08
+
+Publish the vocabulary, its terms and its publisher under `https://w3id.org/constructx/`. The [preceding edition](versions/0.2.1.ttl) preserves its original identifiers.
+
 ## 0.2.1 · 4 December 2026
 
 - Classify the roles using the w3id Participation ontology. [Version 0.2.0](versions/0.2.0.ttl) preserves their earlier class IRI.

@@ -3,8 +3,8 @@
 # Construct-X Core-Modul Participation
 
 **Status:** Freigegebene Confluence-Kurzfassung<br>
-**Version:** 0.3.0<br>
-**Stand:** 19. November 2026<br>
+**Version:** 0.3.1<br>
+**Stand:** 8. Dezember 2026<br>
 **Geltungsbereich:** `core/participation`
 
 Dieses Dokument ist die Veröffentlichungsquelle für die kompakte
@@ -79,7 +79,7 @@ Jede Participation benötigt genau einen Agenten, eine Rolle und einen Kontext. 
 | Eigenschaft | Wert |
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
-| Version | `0.3.0` |
+| Version | `0.3.1` |
 | Ontologie-IRI | `https://w3id.org/constructx/participation` |
 | Präfix | `conx-part` |
 

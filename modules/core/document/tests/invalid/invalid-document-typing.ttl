@@ -1,7 +1,7 @@
 @prefix conx-doc: <https://w3id.org/constructx/document#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix document-status: <https://www.construct-x.org/vocab/document-status#> .
-@prefix document-type: <https://www.construct-x.org/vocab/document-type#> .
+@prefix document-status: <https://w3id.org/constructx/vocab/document-status#> .
+@prefix document-type: <https://w3id.org/constructx/vocab/document-type#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:context-with-untyped-reference

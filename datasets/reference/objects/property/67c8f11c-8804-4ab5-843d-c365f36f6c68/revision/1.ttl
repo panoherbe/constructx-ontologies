@@ -1,0 +1,7 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://w3id.org/constructx/id/property/67c8f11c-8804-4ab5-843d-c365f36f6c68/revision/1>
+    dcterms:identifier "67c8f11c-8804-4ab5-843d-c365f36f6c68" ;
+    rdfs:label "Fire resistance (example)"@en, "Feuerwiderstand (Beispiel)"@de ;
+    dcterms:isVersionOf <https://w3id.org/constructx/id/property/67c8f11c-8804-4ab5-843d-c365f36f6c68> .

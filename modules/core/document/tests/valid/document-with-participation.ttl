@@ -1,9 +1,9 @@
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-doc: <https://w3id.org/constructx/document#> .
 @prefix conx-part: <https://w3id.org/constructx/participation#> .
-@prefix document-type: <https://www.construct-x.org/vocab/document-type#> .
+@prefix document-type: <https://w3id.org/constructx/vocab/document-type#> .
 @prefix ex: <https://example.org/id/> .
-@prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix part-role: <https://w3id.org/constructx/vocab/participation-role#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 ex:structural-plan

@@ -3,9 +3,9 @@ from rdflib import Graph, Literal, Namespace, RDF, SKOS, URIRef
 from scripts.validate_status import ROOT, load_status_vocabularies, validate_status
 
 S = Namespace("https://w3id.org/constructx/status#")
-K = Namespace("https://www.construct-x.org/vocab/status-kind#")
-V = Namespace("https://www.construct-x.org/vocab/status-value#")
-R = Namespace("https://www.construct-x.org/vocab/status-reason#")
+K = Namespace("https://w3id.org/constructx/vocab/status-kind#")
+V = Namespace("https://w3id.org/constructx/vocab/status-value#")
+R = Namespace("https://w3id.org/constructx/vocab/status-reason#")
 
 
 def test_approved_initial_vocabularies_and_compatibility() -> None:

@@ -34,8 +34,8 @@
   dcterms:description "Definiert den fachlichen Kern für reale natürliche Personen, ihre Namen, Geburtsdaten, Geschlechtsangaben, Staatsangehörigkeiten und Verweise auf Identitätsnachweise im Construction-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines the domain core for real natural persons, their names, birth data, sex and gender information, citizenships, and links to identity evidence in the Construction-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-07"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <http://www.w3.org/ns/person> ;
   dcterms:source <https://docs.oasis-open.org/ubl/cs01-UBL-2.5/xsd/common/UBL-CommonAggregateComponents-2.5.xsd> ;
   dcterms:source <https://schema.org/Person> ;
@@ -44,8 +44,8 @@
   dcterms:title "Construct-X Personenontologie"@de ;
   vann:preferredNamespacePrefix "conx-person" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/person#" ;
-  owl:versionIRI <https://w3id.org/constructx/person/0.2.0> ;
-  owl:versionInfo "0.2.0" ;
+  owl:versionIRI <https://w3id.org/constructx/person/0.2.1> ;
+  owl:versionInfo "0.2.1" ;
 .
 
 ## Classes

@@ -1,11 +1,11 @@
 # Source Analysis for the Participation Module
 
 **Status:** Consolidated analysis baseline  
-**Version:** 0.3.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.1\
+**As of:** 8 December 2026
 **Research cutoff date:** 27 August 2026  
 **Scope:** `core/participation`  
-**Implementation status:** T-Box and Core Shapes 0.3.0; role vocabulary 0.2.1
+**Implementation status:** T-Box and Core Shapes 0.3.1; role vocabulary 0.3.0
 
 ## 1. Purpose and Method
 

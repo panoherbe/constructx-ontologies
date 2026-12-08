@@ -1,9 +1,9 @@
 # Participation Domain Diagrams
 
-**Status:** Conceptual diagrams of the implemented version 0.3.0  
-**Version:** 0.3.0  
+**Status:** Conceptual diagrams of the implemented version 0.3.1\
+**Version:** 0.3.1\
 **Scope:** `core/participation`  
-**As of:** 19 November 2026
+**As of:** 8 December 2026
 
 The Mermaid diagrams show the confirmed Participation model from six perspectives: the core model, separate combinations, unrestricted context, temporal validity, role vocabulary, and module boundaries.
 

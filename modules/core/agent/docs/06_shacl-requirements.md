@@ -1,8 +1,8 @@
 # Domain-Specific SHACL Requirements of the Agent Module
 
 **Status:** No dedicated shape required  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.1.1\
+**As of:** 8 December 2026
 **Scope:** `core/agent`
 
 ## 1. Purpose

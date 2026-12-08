@@ -1,8 +1,8 @@
 # Contract documentation
 
 **Status:** Implemented, draft release\
-**Version:** 0.2.0\
-**As of:** 4 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/contract`
 
 ## 1. Start with the school project
@@ -23,7 +23,7 @@ The city commissions design work and later commissions site supervision from the
 
 ## 3. Artifacts
 
-The [Contract reference](contract.html#Contract) describes the ontology at `https://w3id.org/constructx/contract`. Download the [ontology 0.2.0](../versions/0.2.0/ontology.ttl) and [Core shapes 0.2.0](../versions/0.2.0/shapes/core.ttl).
+The [Contract reference](contract.html#Contract) describes the ontology at `https://w3id.org/constructx/contract`. Download the [ontology 0.2.1](../versions/0.2.1/ontology.ttl) and [Core shapes 0.3.0](../versions/0.3.0/shapes/core.ttl).
 
 - [Module introduction and validation command](../README.md)
 - [Version history](../CHANGELOG.md) and [module metadata](../module.yaml)

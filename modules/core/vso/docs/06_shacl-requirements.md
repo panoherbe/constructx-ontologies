@@ -1,8 +1,8 @@
 # Domain SHACL Requirements of the VSO Module
 
 **Status:** Implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.1.1\
+**As of:** 8 December 2026
 **Scope:** VSO Core Shapes
 
 ## 1. Purpose

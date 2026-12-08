@@ -1,9 +1,11 @@
 # Construct-X Participation Roles
 
+Current graph: `https://w3id.org/constructx/vocab/participation-role`. [Turtle 0.3.0](versions/w3id/0.3.0.ttl) · [Previous publication 0.2.1](versions/0.2.1.ttl).
+
 Controlled reference vocabulary for general roles of agents in
 `conx-part:Participation`.
 
-## Version 0.2.1
+## Version 0.3.0
 
 Included values:
 

@@ -1,8 +1,8 @@
-@prefix areas: <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#> .
+@prefix areas: <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de#> .
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
-@prefix countries: <https://www.construct-x.org/vocab/country#> .
+@prefix countries: <https://w3id.org/constructx/vocab/country#> .
 @prefix ex: <https://example.org/id/> .
-@prefix roles: <https://www.construct-x.org/vocab/address-role#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
 
 ex:rub
     conx-addr:hasLocationAssignment ex:rub-postal-address-assignment .

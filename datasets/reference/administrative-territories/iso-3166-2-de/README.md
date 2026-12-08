@@ -1,5 +1,7 @@
 # Construct-X German States according to ISO 3166-2
 
+Current graph: `https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de`. [Turtle 0.3.0](versions/w3id/0.3.0.ttl) · [Previous publication 0.2.0](versions/0.2.0.ttl).
+
 This A-Box dataset provides only the 16 states of the Federal Republic of
 Germany as `conx-addr:AdministrativeArea` resources. Each state references
 `countries:DEU` through `conx-addr:hasBroaderAdministrativeTerritory`.
@@ -9,11 +11,11 @@ Germany as `conx-addr:AdministrativeArea` resources. Each state references
 ## Identification and Version
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de
-Version IRI:    https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de/0.2.0
-Namespace:      https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#
+Vocabulary IRI: https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de
+Version IRI:    https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de/0.3.0
+Namespace:      https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de#
 Prefix:         areas
-Version:        0.2.0
+Version:        0.3.0
 Status:         draft
 ```
 

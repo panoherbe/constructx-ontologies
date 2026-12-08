@@ -2,22 +2,23 @@ id: address
 title: Construct-X Address Ontology
 type: core
 status: draft
-version: 0.3.0
+version: 0.3.1
 
 ontology_iri: https://w3id.org/constructx/address
-version_iri: https://w3id.org/constructx/address/0.3.0
+version_iri: https://w3id.org/constructx/address/0.3.1
 namespace: https://w3id.org/constructx/address#
 preferred_namespace_prefix: conx-addr
 created: 2026-08-13
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 shape_sets:
   core:
     graph_iri: https://w3id.org/constructx/shapes/address/core
-    version_iri: https://w3id.org/constructx/shapes/address/core/0.3.0
+    version_iri: https://w3id.org/constructx/shapes/address/core/0.3.1
     namespace: https://w3id.org/constructx/shapes/address/core#
-    version: 0.3.0
+    version: 0.3.1
     artifact: shapes/conx-addr-core.shacl.ttl
 
 dependencies: []

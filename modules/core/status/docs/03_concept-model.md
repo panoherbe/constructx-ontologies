@@ -1,8 +1,8 @@
 # Status Conceptual Model
 
 **Status:** Implemented; draft release  
-**Version:** 0.1.1\
-**As of:** 11 November 2026  
+**Version:** 0.1.2\
+**As of:** 8 December 2026
 **Scope:** `core/status`
 
 ## 1. The Status Assignment
@@ -130,8 +130,8 @@ A delivery was shipped at 10:00 in UTC+01:00:
 
 ```turtle
 @prefix s: <https://w3id.org/constructx/status#> .
-@prefix kind: <https://www.construct-x.org/vocab/status-kind#> .
-@prefix value: <https://www.construct-x.org/vocab/status-value#> .
+@prefix kind: <https://w3id.org/constructx/vocab/status-kind#> .
+@prefix value: <https://w3id.org/constructx/vocab/status-value#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix ex: <https://example.org/status/> .
 

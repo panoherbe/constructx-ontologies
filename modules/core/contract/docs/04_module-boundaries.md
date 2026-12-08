@@ -1,8 +1,8 @@
 # Module boundaries
 
 **Status:** Implemented, draft release\
-**Version:** 0.2.0\
-**As of:** 24 November 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/contract`
 
 ## 1. Responsibilities
@@ -24,4 +24,4 @@ A signed PDF can be a distribution of a [Document](../../document/docs/00_index.
 
 Contract validates the two parties in the supplied graph. It compares the agent IRIs. Resolving whether two different IRIs identify the same organization is a data integration task.
 
-The Contract ontology imports `https://w3id.org/constructx/participation/0.3.0` for the meaning of party assignments and their shared properties. The Contract shape graph separately imports `https://w3id.org/constructx/shapes/participation/core/0.3.0` for validation. The offline validator loads the [Participation ontology](../../participation/ontology/conx-part.ttl), its [Core shapes](../../participation/shapes/conx-part-core.shacl.ttl) and both reference vocabularies from the repository. Both import versions are recorded in the [module metadata](../module.yaml).
+The Contract ontology imports `https://w3id.org/constructx/participation/0.3.1` for the meaning of party assignments and their shared properties. The Contract shape graph separately imports `https://w3id.org/constructx/shapes/participation/core/0.3.1` for validation. The offline validator loads the [Participation ontology](../../participation/ontology/conx-part.ttl), its [Core shapes](../../participation/shapes/conx-part-core.shacl.ttl) and both reference vocabularies from the repository. Both import versions are recorded in the [module metadata](../module.yaml).

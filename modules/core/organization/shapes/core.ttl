@@ -11,7 +11,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix roles: <https://www.construct-x.org/vocab/address-role#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
 @prefix schema: <https://schema.org/> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -34,13 +34,13 @@
   dcterms:description "Validierungsregeln für die allgemeinen, anwendungsfallunabhängigen Verträge der Construct-X Organisationsontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Organization Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-07"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Organization Core Shapes"@de ;
   dcterms:title "Construct-X Organization Core Shapes"@en ;
-  owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/organization/core/0.4.0> ;
-  owl:versionInfo "0.4.0" ;
+  owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.1> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/organization/core/0.5.0> ;
+  owl:versionInfo "0.5.0" ;
 .
 
 ## Reusable contracts

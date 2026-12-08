@@ -1,8 +1,8 @@
 # Status Source Analysis
 
 **Status:** Implemented; draft release  
-**Version:** 0.1.1\
-**As of:** 11 November 2026  
+**Version:** 0.1.2\
+**As of:** 8 December 2026
 **Scope:** `core/status`
 
 ## 1. Sources

@@ -2,25 +2,27 @@ id: address-roles
 title: Construct-X Address Roles
 type: reference-vocabulary
 status: draft
-version: 0.3.0
+version: 0.4.0
 
-vocabulary_iri: https://www.construct-x.org/vocab/address-role
-version_iri: https://www.construct-x.org/vocab/address-role/0.3.0
-namespace: https://www.construct-x.org/vocab/address-role#
+vocabulary_iri: https://w3id.org/constructx/vocab/address-role
+version_iri: https://w3id.org/constructx/vocab/address-role/0.4.0
+namespace: https://w3id.org/constructx/vocab/address-role#
 preferred_namespace_prefix: roles
 created: 2026-08-18
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 dependencies:
   - id: address
-    version: 0.3.0
+    version: 0.3.1
     ontology_iri: https://w3id.org/constructx/address
-    version_iri: https://w3id.org/constructx/address/0.3.0
+    version_iri: https://w3id.org/constructx/address/0.3.1
 
 artifacts:
   data: address-roles.ttl
   documentation: README.md
   changelog: CHANGELOG.md
-
-
+  release_files:
+    - versions/0.3.0.ttl
+    - versions/w3id/0.4.0.ttl

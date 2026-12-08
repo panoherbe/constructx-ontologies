@@ -1,7 +1,7 @@
 @prefix conx-contact: <https://w3id.org/constructx/contact#> .
-@prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .
-@prefix contact-platform: <https://www.construct-x.org/vocab/contact-platform#> .
-@prefix contact-purpose: <https://www.construct-x.org/vocab/contact-purpose#> .
+@prefix contact-channel: <https://w3id.org/constructx/vocab/contact-channel#> .
+@prefix contact-platform: <https://w3id.org/constructx/vocab/contact-platform#> .
+@prefix contact-purpose: <https://w3id.org/constructx/vocab/contact-purpose#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:support-contact

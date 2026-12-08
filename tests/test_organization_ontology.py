@@ -189,18 +189,18 @@ def test_organization_module_metadata_matches_the_implementation() -> None:
 
     assert metadata["id"] == "organization"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.2.0"
+    assert metadata["version"] == "0.2.1"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.1"
     assert metadata["namespace"] == str(CONX_ORG)
     assert metadata["artifacts"]["ontology"] == "ontology/conx-org.ttl"
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-org-core.shacl.ttl"
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/organization/core",
-        "version_iri": "https://w3id.org/constructx/shapes/organization/core/0.4.0",
+        "version_iri": "https://w3id.org/constructx/shapes/organization/core/0.5.0",
         "namespace": "https://w3id.org/constructx/shapes/organization/core#",
-        "version": "0.4.0",
+        "version": "0.5.0",
         "artifact": "shapes/conx-org-core.shacl.ttl",
     }
 

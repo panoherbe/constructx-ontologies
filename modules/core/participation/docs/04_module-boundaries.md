@@ -1,8 +1,8 @@
 # Module Boundaries of the Participation Module
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.3.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.1\
+**As of:** 8 December 2026
 **Scope:** `core/participation`
 
 ## 1. Purpose
@@ -212,7 +212,7 @@ Merely referencing external terms does not automatically create an `owl:imports`
 
 ## 16. Implementation Status of Module Boundaries
 
-The described module boundaries are implemented in version `0.3.0`:
+The described module boundaries are implemented in version `0.3.1`:
 
 1. The T-Box references `core/agent` and SKOS without adopting external domain semantics.
 2. The minimal role vocabulary is provided separately from the T-Box.

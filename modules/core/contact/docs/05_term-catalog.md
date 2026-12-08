@@ -1,13 +1,13 @@
 # Term Catalog for the Contact Module
 
 **Status:** Implemented  
-**Version:** 0.3.0\
-**As of:** 7 December 2026\
+**Version:** 0.3.1\
+**As of:** 8 December 2026\
 **Scope:** `core/contact`
 
 ## 1. Purpose
 
-This catalog describes the local terms of Contact T-Box 0.3.0 and the associated reference vocabularies. The SHACL cardinalities refer to the core profile, rather than strict OWL restrictions.
+This catalog describes the local terms of Contact T-Box 0.3.1 and the associated reference vocabularies. The SHACL cardinalities refer to the core profile, rather than strict OWL restrictions.
 
 ## 2. Namespaces
 
@@ -15,7 +15,7 @@ This catalog describes the local terms of Contact T-Box 0.3.0 and the associated
 
 ```text
 Ontology IRI: https://w3id.org/constructx/contact
-Version IRI:  https://w3id.org/constructx/contact/0.3.0
+Version IRI:  https://w3id.org/constructx/contact/0.3.1
 Namespace:    https://w3id.org/constructx/contact#
 Prefix:       conx-contact
 ```
@@ -23,36 +23,36 @@ Prefix:       conx-contact
 ### Contact Channel Vocabulary
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/contact-channel
-Version IRI:    https://www.construct-x.org/vocab/contact-channel/0.1.1
-Namespace:      https://www.construct-x.org/vocab/contact-channel#
+Vocabulary IRI: https://w3id.org/constructx/vocab/contact-channel
+Version IRI:    https://w3id.org/constructx/vocab/contact-channel/0.2.0
+Namespace:      https://w3id.org/constructx/vocab/contact-channel#
 Prefix:         contact-channel
 ```
 
 ### Contact Usage Vocabulary
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/contact-usage
-Version IRI:    https://www.construct-x.org/vocab/contact-usage/0.1.0
-Namespace:      https://www.construct-x.org/vocab/contact-usage#
+Vocabulary IRI: https://w3id.org/constructx/vocab/contact-usage
+Version IRI:    https://w3id.org/constructx/vocab/contact-usage/0.2.0
+Namespace:      https://w3id.org/constructx/vocab/contact-usage#
 Prefix:         contact-usage
 ```
 
 ### Contact Purpose Vocabulary
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/contact-purpose
-Version IRI:    https://www.construct-x.org/vocab/contact-purpose/0.1.0
-Namespace:      https://www.construct-x.org/vocab/contact-purpose#
+Vocabulary IRI: https://w3id.org/constructx/vocab/contact-purpose
+Version IRI:    https://w3id.org/constructx/vocab/contact-purpose/0.2.0
+Namespace:      https://w3id.org/constructx/vocab/contact-purpose#
 Prefix:         contact-purpose
 ```
 
 ### Contact Platform Vocabulary
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/contact-platform
-Version IRI:    https://www.construct-x.org/vocab/contact-platform/0.1.0
-Namespace:      https://www.construct-x.org/vocab/contact-platform#
+Vocabulary IRI: https://w3id.org/constructx/vocab/contact-platform
+Version IRI:    https://w3id.org/constructx/vocab/contact-platform/0.2.0
+Namespace:      https://w3id.org/constructx/vocab/contact-platform#
 Prefix:         contact-platform
 ```
 
@@ -330,9 +330,9 @@ The platform vocabulary should not be considered exhaustive.
 
 ```turtle
 @prefix conx-contact: <https://w3id.org/constructx/contact#> .
-@prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .
-@prefix contact-purpose: <https://www.construct-x.org/vocab/contact-purpose#> .
-@prefix contact-usage: <https://www.construct-x.org/vocab/contact-usage#> .
+@prefix contact-channel: <https://w3id.org/constructx/vocab/contact-channel#> .
+@prefix contact-purpose: <https://w3id.org/constructx/vocab/contact-purpose#> .
+@prefix contact-usage: <https://w3id.org/constructx/vocab/contact-usage#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:person-123

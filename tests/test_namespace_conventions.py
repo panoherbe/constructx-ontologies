@@ -14,7 +14,7 @@ MODULES = [
     {
         "path": ROOT / "modules/core/status/ontology/conx-status.ttl",
         "ontology_iri": URIRef("https://w3id.org/constructx/status"),
-        "version_iri": URIRef("https://w3id.org/constructx/status/0.1.1"),
+        "version_iri": URIRef("https://w3id.org/constructx/status/0.1.2"),
         "namespace": "https://w3id.org/constructx/status#",
         "prefix": "conx-status",
         "known_object_property_deviations": {"previousStatus", "reportedBy"},
@@ -23,7 +23,7 @@ MODULES = [
     {
         "path": ROOT / "modules/core/vso/ontology/conx-vso.ttl",
         "ontology_iri": URIRef("https://w3id.org/constructx/vso"),
-        "version_iri": URIRef("https://w3id.org/constructx/vso/0.1.0"),
+        "version_iri": URIRef("https://w3id.org/constructx/vso/0.1.1"),
         "namespace": "https://w3id.org/constructx/vso#",
         "prefix": "conx-vso",
         "known_object_property_deviations": set(),
@@ -32,7 +32,7 @@ MODULES = [
     {
         "path": ROOT / "modules/core/address/ontology/conx-addr.ttl",
         "ontology_iri": URIRef("https://w3id.org/constructx/address"),
-        "version_iri": URIRef("https://w3id.org/constructx/address/0.3.0"),
+        "version_iri": URIRef("https://w3id.org/constructx/address/0.3.1"),
         "namespace": "https://w3id.org/constructx/address#",
         "prefix": "conx-addr",
         "known_object_property_deviations": set(),
@@ -41,7 +41,7 @@ MODULES = [
     {
         "path": ROOT / "modules/core/participation/ontology/conx-part.ttl",
         "ontology_iri": URIRef("https://w3id.org/constructx/participation"),
-        "version_iri": URIRef("https://w3id.org/constructx/participation/0.3.0"),
+        "version_iri": URIRef("https://w3id.org/constructx/participation/0.3.1"),
         "namespace": "https://w3id.org/constructx/participation#",
         "prefix": "conx-part",
         "known_object_property_deviations": set(),

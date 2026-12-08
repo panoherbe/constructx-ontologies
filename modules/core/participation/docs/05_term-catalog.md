@@ -1,8 +1,8 @@
 # Term Catalog for the Participation MVP
 
 **Status:** Implemented  
-**Version:** 0.3.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.1\
+**As of:** 8 December 2026
 **Scope:** `core/participation`  
 **Implementation status:** Terms, initial roles, T-Box, and Core Shapes implemented
 
@@ -26,7 +26,7 @@ Foundations:
 
 ```text
 Ontology IRI: https://w3id.org/constructx/participation
-Version IRI:  https://w3id.org/constructx/participation/0.3.0
+Version IRI:  https://w3id.org/constructx/participation/0.3.1
 Namespace:    https://w3id.org/constructx/participation#
 Prefix:       conx-part
 ```
@@ -34,13 +34,13 @@ Prefix:       conx-part
 ### 2.2 Minimal Role Vocabulary
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/participation-role
-Version IRI:    https://www.construct-x.org/vocab/participation-role/0.2.1
-Namespace:      https://www.construct-x.org/vocab/participation-role#
+Vocabulary IRI: https://w3id.org/constructx/vocab/participation-role
+Version IRI:    https://w3id.org/constructx/vocab/participation-role/0.3.0
+Namespace:      https://w3id.org/constructx/vocab/participation-role#
 Prefix:         part-role
 ```
 
-The IRIs are established by module and dataset metadata and machine-readable artifacts: T-Box/Core Shapes 0.3.0, role vocabulary 0.2.1.
+The IRIs are established by module and dataset metadata and machine-readable artifacts: T-Box/Core Shapes 0.3.1, role vocabulary 0.3.0.
 
 Reused namespaces:
 
@@ -311,7 +311,7 @@ On 27 August 2026, the following were confirmed for further specification:
 4. the five initial roles and their definitions in Section 7.1,
 5. derivation of further roles from their respective domain modules.
 
-Version 0.3.0 names the three relationships `hasParticipant`, `hasRole`, and `hasContext` in line with the network naming conventions.
+Version 0.3.1 names the three relationships `hasParticipant`, `hasRole`, and `hasContext` in line with the network naming conventions.
 
 The interaction of these concepts is illustrated in the [Conceptual Model](03_concept-model.md), [Participation Diagrams](diagrams/participation-concept-model.md), and [Module Boundaries](04_module-boundaries.md). The executable validation contract is specified in the [SHACL Requirements](06_shacl-requirements.md) and implemented in the [Core Shapes](07_core-shapes.md).
 

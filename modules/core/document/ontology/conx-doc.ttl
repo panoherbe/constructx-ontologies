@@ -33,8 +33,8 @@
   dcterms:description "Definiert den fachlichen Kern fuer Dokumente, kontextbezogene Dokumentreferenzen, technische Distributionen sowie kontrollierte Dokumenttypen und Dokumentstatus im Construct-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines the semantic core for documents, contextual document references, technical distributions, and controlled document types and statuses in the Construct-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-07"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://www.dublincore.org/specifications/dublin-core/dcmi-terms/> ;
   dcterms:source <https://www.w3.org/TR/vocab-dcat-3/> ;
   dcterms:source <https://schema.org/DigitalDocument> ;
@@ -44,8 +44,8 @@
   dcterms:title "Construct-X Dokumentontologie"@de ;
   vann:preferredNamespacePrefix "conx-doc" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/document#" ;
-  owl:versionIRI <https://w3id.org/constructx/document/0.2.0> ;
-  owl:versionInfo "0.2.0" ;
+  owl:versionIRI <https://w3id.org/constructx/document/0.2.1> ;
+  owl:versionInfo "0.2.1" ;
 .
 
 ## Classes

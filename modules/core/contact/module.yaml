@@ -2,30 +2,30 @@ id: contact
 title: Construct-X Contact Ontology
 type: core
 status: draft
-version: 0.3.0
+version: 0.3.1
 
 ontology_iri: https://w3id.org/constructx/contact
-version_iri: https://w3id.org/constructx/contact/0.3.0
+version_iri: https://w3id.org/constructx/contact/0.3.1
 namespace: https://w3id.org/constructx/contact#
 preferred_namespace_prefix: conx-contact
 created: 2026-08-27
-modified: 2026-12-07
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 shape_sets:
   core:
     graph_iri: https://w3id.org/constructx/shapes/contact/core
-    version_iri: https://w3id.org/constructx/shapes/contact/core/0.4.0
+    version_iri: https://w3id.org/constructx/shapes/contact/core/0.5.0
     namespace: https://w3id.org/constructx/shapes/contact/core#
-    version: 0.4.0
+    version: 0.5.0
     artifact: shapes/conx-contact-core.shacl.ttl
 
 dependencies:
   - id: address
     relation: referenced-not-imported
     ontology_iri: https://w3id.org/constructx/address
-    version_iri: https://w3id.org/constructx/address/0.3.0
+    version_iri: https://w3id.org/constructx/address/0.3.1
     namespace: https://w3id.org/constructx/address#
     used_terms:
       - conx-addr:Address
@@ -33,9 +33,9 @@ dependencies:
       - conx-addr:LocationAssignment
   - id: contact-channel
     relation: referenced-not-imported
-    vocabulary_iri: https://www.construct-x.org/vocab/contact-channel
-    version_iri: https://www.construct-x.org/vocab/contact-channel/0.1.1
-    namespace: https://www.construct-x.org/vocab/contact-channel#
+    vocabulary_iri: https://w3id.org/constructx/vocab/contact-channel
+    version_iri: https://w3id.org/constructx/vocab/contact-channel/0.2.0
+    namespace: https://w3id.org/constructx/vocab/contact-channel#
     used_terms:
       - contact-channel:email
       - contact-channel:phone
@@ -47,18 +47,18 @@ dependencies:
       - contact-channel:postalAddress
   - id: contact-usage
     relation: referenced-not-imported
-    vocabulary_iri: https://www.construct-x.org/vocab/contact-usage
-    version_iri: https://www.construct-x.org/vocab/contact-usage/0.1.0
-    namespace: https://www.construct-x.org/vocab/contact-usage#
+    vocabulary_iri: https://w3id.org/constructx/vocab/contact-usage
+    version_iri: https://w3id.org/constructx/vocab/contact-usage/0.2.0
+    namespace: https://w3id.org/constructx/vocab/contact-usage#
     used_terms:
       - contact-usage:private
       - contact-usage:business
       - contact-usage:official
   - id: contact-purpose
     relation: referenced-not-imported
-    vocabulary_iri: https://www.construct-x.org/vocab/contact-purpose
-    version_iri: https://www.construct-x.org/vocab/contact-purpose/0.1.0
-    namespace: https://www.construct-x.org/vocab/contact-purpose#
+    vocabulary_iri: https://w3id.org/constructx/vocab/contact-purpose
+    version_iri: https://w3id.org/constructx/vocab/contact-purpose/0.2.0
+    namespace: https://w3id.org/constructx/vocab/contact-purpose#
     used_terms:
       - contact-purpose:general
       - contact-purpose:delivery
@@ -69,9 +69,9 @@ dependencies:
       - contact-purpose:emergency
   - id: contact-platform
     relation: referenced-not-imported
-    vocabulary_iri: https://www.construct-x.org/vocab/contact-platform
-    version_iri: https://www.construct-x.org/vocab/contact-platform/0.1.0
-    namespace: https://www.construct-x.org/vocab/contact-platform#
+    vocabulary_iri: https://w3id.org/constructx/vocab/contact-platform
+    version_iri: https://w3id.org/constructx/vocab/contact-platform/0.2.0
+    namespace: https://w3id.org/constructx/vocab/contact-platform#
     used_terms:
       - contact-platform:linkedin
       - contact-platform:instagram

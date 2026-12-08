@@ -1,5 +1,7 @@
 # Construct-X Address Roles
 
+Current graph: `https://w3id.org/constructx/vocab/address-role`. [Turtle 0.4.0](versions/w3id/0.4.0.ttl) · [Previous publication 0.3.0](versions/0.3.0.ttl).
+
 This directory contains the controlled address-role vocabulary for the Construct-X Address Ontology. As an A-Box reference dataset, it is separate from the T-Box at `modules/core/address/ontology/conx-addr.ttl`.
 
 <a id="kennung-und-version"></a>
@@ -7,11 +9,11 @@ This directory contains the controlled address-role vocabulary for the Construct
 ## Identification and Version
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/address-role
-Version IRI:    https://www.construct-x.org/vocab/address-role/0.3.0
-Namespace:      https://www.construct-x.org/vocab/address-role#
+Vocabulary IRI: https://w3id.org/constructx/vocab/address-role
+Version IRI:    https://w3id.org/constructx/vocab/address-role/0.4.0
+Namespace:      https://w3id.org/constructx/vocab/address-role#
 Prefix:         roles
-Version:        0.3.0
+Version:        0.4.0
 Status:         draft
 ```
 
@@ -21,7 +23,7 @@ The stable vocabulary IRI identifies the `skos:ConceptScheme`. Each specific rol
 
 ## Contents
 
-Version `0.3.0` contains eleven roles. German labels are retained alongside their English equivalents:
+Version `0.4.0` contains eleven roles. German labels are retained alongside their English equivalents:
 
 | German | English |
 | --- | --- |
@@ -60,7 +62,7 @@ Source: [OASIS UBL 2.5 CS01 Common Aggregate Components](https://docs.oasis-open
 ```turtle
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix ex: <https://example.org/id/> .
-@prefix roles: <https://www.construct-x.org/vocab/address-role#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
 
 ex:site-access-assignment
     a conx-addr:LocationAssignment ;

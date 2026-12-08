@@ -129,9 +129,9 @@ def test_document_module_metadata_matches_the_implementation() -> None:
 
     assert metadata["id"] == "document"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.2.0"
+    assert metadata["version"] == "0.2.1"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.1"
     assert metadata["namespace"] == str(CONX_DOC)
     assert metadata["preferred_namespace_prefix"] == "conx-doc"
     assert metadata["artifacts"]["ontology"] == "ontology/conx-doc.ttl"
@@ -141,9 +141,9 @@ def test_document_module_metadata_matches_the_implementation() -> None:
     assert metadata["artifacts"]["strict_shapes"] is None
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/document/core",
-        "version_iri": "https://w3id.org/constructx/shapes/document/core/0.2.0",
+        "version_iri": "https://w3id.org/constructx/shapes/document/core/0.3.0",
         "namespace": "https://w3id.org/constructx/shapes/document/core#",
-        "version": "0.2.0",
+        "version": "0.3.0",
         "artifact": "shapes/conx-doc-core.shacl.ttl",
     }
 

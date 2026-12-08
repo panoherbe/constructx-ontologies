@@ -102,10 +102,10 @@ def test_participation_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://w3id.org/constructx/shapes/participation/core/0.3.0")
+        URIRef("https://w3id.org/constructx/shapes/participation/core/0.3.1")
     ]
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
-        Literal("0.3.0")
+        Literal("0.3.1")
     ]
 
 

@@ -1,7 +1,7 @@
 # Person Domain Diagram
 
-**Status:** Domain model of the implemented T-Box 0.2.0 and its connections to other Core modules\
-**As of:** 7 December 2026
+**Status:** Domain model of the implemented T-Box 0.2.1 and its connections to other Core modules\
+**As of:** 8 December 2026
 
 The representation is divided into three views so that the Person core, contact modeling, and connections to other modules remain readable independently.
 
@@ -11,7 +11,7 @@ The representation is divided into three views so that the Person core, contact 
 flowchart TB
     Agent["Agent: common superclass"]
 
-    subgraph PERSON["core/person - T-Box 0.2.0"]
+    subgraph PERSON["core/person - T-Box 0.2.1"]
         direction TB
         Person["Person: real natural person"]
 
@@ -131,7 +131,7 @@ flowchart TB
         LocationAssignment -->|"hasLocationRole 1..*"| LocationRole
     end
 
-    subgraph ORGANIZATION["core/organization - T-Box 0.2.0"]
+    subgraph ORGANIZATION["core/organization - T-Box 0.2.1"]
         direction LR
         Membership["Membership: Agent + Organization"]
         Organization["Organization"]
@@ -139,7 +139,7 @@ flowchart TB
         Membership -->|"isMembershipIn 1"| Organization
     end
 
-    subgraph PARTICIPATION["core/participation - T-Box 0.2.0"]
+    subgraph PARTICIPATION["core/participation - T-Box 0.2.1"]
         direction LR
         Participation["Participation: Agent + role + context"]
         Context["Domain context"]

@@ -1,6 +1,6 @@
 @prefix conx-doc: <https://w3id.org/constructx/document#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
-@prefix document-type: <https://www.construct-x.org/vocab/document-type#> .
+@prefix document-type: <https://w3id.org/constructx/vocab/document-type#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:structural-plan

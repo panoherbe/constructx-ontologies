@@ -1,5 +1,7 @@
 # Construct-X ISO 3166-1 Countries
 
+Current graph: `https://w3id.org/constructx/vocab/country`. [Turtle 0.2.0](versions/w3id/0.2.0.ttl) · [Previous publication 0.1.0](versions/0.1.0.ttl).
+
 This A-Box dataset provides the 249 currently assigned ISO 3166-1 entries
 as referenceable resources of the class `conx-addr:Country`.
 
@@ -8,11 +10,11 @@ as referenceable resources of the class `conx-addr:Country`.
 ## Identification and Version
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/country
-Version IRI:    https://www.construct-x.org/vocab/country/0.1.0
-Namespace:      https://www.construct-x.org/vocab/country#
+Vocabulary IRI: https://w3id.org/constructx/vocab/country
+Version IRI:    https://w3id.org/constructx/vocab/country/0.2.0
+Namespace:      https://w3id.org/constructx/vocab/country#
 Prefix:         countries
-Version:        0.1.0
+Version:        0.2.0
 Status:         draft
 ```
 

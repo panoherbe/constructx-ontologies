@@ -1,8 +1,8 @@
 # Term Catalog of the Identifier Module
 
 **Status:** Implemented  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.1.1\
+**As of:** 8 December 2026
 **Scope:** `core/identifier`
 
 ## 1. Purpose

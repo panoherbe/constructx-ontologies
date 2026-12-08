@@ -273,6 +273,16 @@ def build_repository(root: Path) -> dict[str, Any]:
             )
         manifest["profiles"].append(profile_entry)
 
+    object_dir = root / "datasets/reference/objects"
+    if object_dir.is_dir():
+        object_files = []
+        for source in sorted(object_dir.rglob("*.ttl")):
+            target = dist_dir / source.relative_to(root)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
+            object_files.append(target.relative_to(root).as_posix())
+        manifest["reference_object_files"] = object_files
+
     manifest_path = dist_dir / "build-manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     return manifest

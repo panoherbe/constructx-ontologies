@@ -1,7 +1,7 @@
 @prefix ex: <https://example.org/participation-navigation/> .
 @prefix part: <https://w3id.org/constructx/participation#> .
 @prefix agent: <https://w3id.org/constructx/agent#> .
-@prefix role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix role: <https://w3id.org/constructx/vocab/participation-role#> .
 
 # Wrong target and a participation belonging to a different context.
 ex:contract part:hasParticipation ex:supplier, ex:participation .

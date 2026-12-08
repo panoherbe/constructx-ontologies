@@ -1,8 +1,8 @@
 # Organization Core Shapes
 
 **Status:** Implemented  
-**Version:** 0.4.0\
-**As of:** 7 December 2026\
+**Version:** 0.5.0\
+**As of:** 8 December 2026\
 **Scope:** Organization Core Shapes
 
 The Organization Core Shapes validate the general, use-case-independent data contracts of the Construct-X Organization Ontology. The T-Box remains semantically open under the open-world assumption; the core profile checks concrete data submissions.
@@ -10,9 +10,9 @@ The Organization Core Shapes validate the general, use-case-independent data con
 ```text
 Shape graph: modules/core/organization/shapes/conx-org-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/organization/core
-Version IRI: https://w3id.org/constructx/shapes/organization/core/0.4.0
+Version IRI: https://w3id.org/constructx/shapes/organization/core/0.5.0
 Namespace:   https://w3id.org/constructx/shapes/organization/core#
-Version:     0.4.0
+Version:     0.5.0
 ```
 
 ## 1. Validated Contracts

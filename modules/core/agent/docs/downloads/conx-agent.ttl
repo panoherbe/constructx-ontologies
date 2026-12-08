@@ -29,16 +29,16 @@
   dcterms:description "Definiert die minimale gemeinsame Oberklasse für Akteure im Construct-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines the minimal common superclass for agents in the Construct-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-08-25"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <http://xmlns.com/foaf/spec/> ;
   dcterms:source <https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/> ;
   dcterms:title "Construct-X Agent Ontology"@en ;
   dcterms:title "Construct-X Agent-Ontologie"@de ;
   vann:preferredNamespacePrefix "conx-agent" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/agent#" ;
-  owl:versionIRI <https://w3id.org/constructx/agent/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:versionIRI <https://w3id.org/constructx/agent/0.1.1> ;
+  owl:versionInfo "0.1.1" ;
 .
 
 conx-agent:Agent

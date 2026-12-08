@@ -41,14 +41,14 @@ def test_identifier_ontology_and_shape_metadata_are_versioned() -> None:
 
     assert (ONTOLOGY_IRI, RDF.type, OWL.Ontology) in ontology_graph
     assert list(ontology_graph.objects(ONTOLOGY_IRI, OWL.versionIRI)) == [
-        URIRef("https://w3id.org/constructx/identifier/0.1.0")
+        URIRef("https://w3id.org/constructx/identifier/0.1.1")
     ]
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in shapes_graph
     assert list(shapes_graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://w3id.org/constructx/shapes/identifier/core/0.1.0")
+        URIRef("https://w3id.org/constructx/shapes/identifier/core/0.1.1")
     ]
     assert list(shapes_graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [
-        Literal("0.1.0")
+        Literal("0.1.1")
     ]
 
 

@@ -1,8 +1,8 @@
 # VSO ISOProps Profile Requirements
 
 **Status:** Implemented  
-**Version:** 0.1.0  
-**As of:** 11 November 2026  
+**Version:** 0.2.0\
+**As of:** 8 December 2026
 **Scope:** `profile/vso-isoprops`
 
 ## 1. Composition
@@ -18,7 +18,7 @@ The profile is additive. Data must be validated against both the VSO Core Shapes
 | `ISOP-ID-002` | A Construct-X managed property IRI identifies an exact `/revision/{revision}` resource. |
 | `ISOP-ID-003` | GUID and revision encoded in a Construct-X IRI match the ISOProps metadata. |
 
-External ISOProps IRIs are allowed. The Construct-X path rules apply only to IRIs below `https://www.construct-x.org/id/property/`.
+External ISOProps IRIs are allowed. The Construct-X path rules apply only to IRIs below `https://w3id.org/constructx/id/property/`.
 
 ## 3. Version and Status
 

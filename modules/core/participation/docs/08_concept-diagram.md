@@ -1,8 +1,8 @@
 # Concept Diagram of the Participation Module
 
 **Status:** Implemented Documentation View  
-**Version:** 0.3.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.1\
+**As of:** 8 December 2026
 **Scope:** `core/participation`
 
 ## 1. Core Model

@@ -73,8 +73,8 @@ def test_new_measurement_has_a_separate_assignment_and_state() -> None:
     graph = Graph().parse(MODULE / "examples/status-with-condition.ttl")
     graph.parse(data="""
       @prefix s: <https://w3id.org/constructx/status#> .
-      @prefix kind: <https://www.construct-x.org/vocab/status-kind#> .
-      @prefix value: <https://www.construct-x.org/vocab/status-value#> .
+      @prefix kind: <https://w3id.org/constructx/vocab/status-kind#> .
+      @prefix value: <https://w3id.org/constructx/vocab/status-value#> .
       @prefix vso: <https://w3id.org/constructx/vso#> .
       @prefix schema: <https://schema.org/> .
       @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -109,7 +109,7 @@ def test_mismatched_reference_version_is_a_setup_error(tmp_path) -> None:
     shutil.copytree(ROOT / relative, tmp_path / relative)
     path = tmp_path / relative / "status-kind.ttl"
     graph = Graph().parse(path)
-    scheme = URIRef("https://www.construct-x.org/vocab/status-kind")
+    scheme = URIRef("https://w3id.org/constructx/vocab/status-kind")
     graph.set((scheme, OWL.versionIRI, URIRef(str(scheme) + "/9.0.0")))
     graph.serialize(path, format="turtle")
     with pytest.raises(StatusDependencyError, match="Expected"):

@@ -1,10 +1,10 @@
 @prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix conx-person: <https://w3id.org/constructx/person#> .
-@prefix country: <https://www.construct-x.org/vocab/country#> .
+@prefix country: <https://w3id.org/constructx/vocab/country#> .
 @prefix ex: <https://example.org/id/> .
-@prefix gender: <https://www.construct-x.org/vocab/gender#> .
-@prefix human-sex: <https://www.construct-x.org/vocab/human-sex#> .
-@prefix id-scheme: <https://www.construct-x.org/vocab/identifier-scheme#> .
+@prefix gender: <https://w3id.org/constructx/vocab/gender#> .
+@prefix human-sex: <https://w3id.org/constructx/vocab/human-sex#> .
+@prefix id-scheme: <https://w3id.org/constructx/vocab/identifier-scheme#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 

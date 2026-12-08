@@ -1,6 +1,6 @@
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
 @prefix conx-part: <https://w3id.org/constructx/participation#> .
-@prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix part-role: <https://w3id.org/constructx/vocab/participation-role#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:agent-a a conx-agent:Agent .

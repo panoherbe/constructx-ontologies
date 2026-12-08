@@ -1,8 +1,8 @@
 # Domain Organization Diagram
 
-**Status:** Domain model of implemented version 0.2.0\
-**As of:** 7 December 2026\
-**Implementation status:** T-Box 0.2.0 and Core Shapes 0.4.0 implemented
+**Status:** Domain model of implemented version 0.2.1\
+**As of:** 8 December 2026\
+**Implementation status:** T-Box 0.2.1 and Core Shapes 0.5.0 implemented
 
 The model is presented from four perspectives, keeping the class hierarchy, master data, organizational parts, and process roles separately readable.
 

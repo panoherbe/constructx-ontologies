@@ -12,9 +12,9 @@ METADATA_FILE = VOCABULARY_DIR / "dataset.yaml"
 ONTOLOGY_FILE = ROOT / "modules/core/address/ontology/conx-addr.ttl"
 
 CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
-ROLES = Namespace("https://www.construct-x.org/vocab/address-role#")
+ROLES = Namespace("https://w3id.org/constructx/vocab/address-role#")
 SCHEMA = Namespace("https://schema.org/")
-SCHEME = URIRef("https://www.construct-x.org/vocab/address-role")
+SCHEME = URIRef("https://w3id.org/constructx/vocab/address-role")
 UBL_SOURCE = URIRef(
     "https://docs.oasis-open.org/ubl/cs01-UBL-2.5/xsd/common/"
     "UBL-CommonAggregateComponents-2.5.xsd"
@@ -60,16 +60,16 @@ def test_address_role_dataset_metadata_is_explicit() -> None:
     assert metadata["id"] == "address-roles"
     assert metadata["type"] == "reference-vocabulary"
     assert metadata["status"] == "draft"
-    assert metadata["version"] == "0.3.0"
+    assert metadata["version"] == "0.4.0"
     assert metadata["vocabulary_iri"] == str(SCHEME)
-    assert metadata["version_iri"] == f"{SCHEME}/0.3.0"
+    assert metadata["version_iri"] == f"{SCHEME}/0.4.0"
     assert metadata["namespace"] == str(ROLES)
     assert metadata["dependencies"] == [
         {
             "id": "address",
-            "version": "0.3.0",
+            "version": "0.3.1",
             "ontology_iri": "https://w3id.org/constructx/address",
-            "version_iri": "https://w3id.org/constructx/address/0.3.0",
+            "version_iri": "https://w3id.org/constructx/address/0.3.1",
         }
     ]
 
@@ -82,9 +82,9 @@ def test_vocabulary_contains_exactly_the_approved_address_roles() -> None:
     assert (SCHEME, RDF.type, SKOS.ConceptScheme) in graph
     assert (SCHEME, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SCHEME, OWL.versionIRI)) == [
-        URIRef(f"{SCHEME}/0.3.0")
+        URIRef(f"{SCHEME}/0.4.0")
     ]
-    assert (SCHEME, SCHEMA.version, Literal("0.3.0")) in graph
+    assert (SCHEME, SCHEMA.version, Literal("0.4.0")) in graph
     assert set(graph.objects(SCHEME, SKOS.hasTopConcept)) == EXPECTED_ROLES
 
 

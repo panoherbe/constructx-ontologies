@@ -1,5 +1,7 @@
 # Construct-X Identifier Scheme Datatypes
 
+Current graph: `https://w3id.org/constructx/vocab/identifier-scheme`. [Turtle 0.3.0](versions/w3id/0.3.0.ttl) · [Previous publication 0.2.0](versions/0.2.0.ttl).
+
 This reference vocabulary defines the stable RDF datatype IRIs used to
 identify the identifier scheme of a `skos:notation` value. The underlying
 identifier model continues to come from ADMS and SKOS.
@@ -9,11 +11,11 @@ identifier model continues to come from ADMS and SKOS.
 ## Identification and Version
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/identifier-scheme
-Version IRI:    https://www.construct-x.org/vocab/identifier-scheme/0.2.0
-Namespace:      https://www.construct-x.org/vocab/identifier-scheme#
+Vocabulary IRI: https://w3id.org/constructx/vocab/identifier-scheme
+Version IRI:    https://w3id.org/constructx/vocab/identifier-scheme/0.3.0
+Namespace:      https://w3id.org/constructx/vocab/identifier-scheme#
 Prefix:         id-scheme
-Version:        0.2.0
+Version:        0.3.0
 Status:         draft
 ```
 
@@ -40,7 +42,7 @@ They are not an additional identifier class and replace neither
 
 ```turtle
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix id-scheme: <https://www.construct-x.org/vocab/identifier-scheme#> .
+@prefix id-scheme: <https://w3id.org/constructx/vocab/identifier-scheme#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 [] a adms:Identifier ;

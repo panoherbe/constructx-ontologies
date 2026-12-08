@@ -2,7 +2,7 @@
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-org: <https://w3id.org/constructx/organization#> .
 @prefix ex: <https://example.org/id/> .
-@prefix roles: <https://www.construct-x.org/vocab/address-role#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 ex:invalid-company

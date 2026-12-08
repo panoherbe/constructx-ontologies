@@ -3,7 +3,7 @@
 @prefix conx-contract: <https://w3id.org/constructx/contract#> .
 @prefix conx-part: <https://w3id.org/constructx/participation#> .
 @prefix conx-agent: <https://w3id.org/constructx/agent#> .
-@prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix part-role: <https://w3id.org/constructx/vocab/participation-role#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix vann: <http://purl.org/vocab/vann/> .
@@ -12,30 +12,30 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/constructx/contract> a owl:Ontology ;
-    owl:imports <https://w3id.org/constructx/participation/0.3.0> ;
+    owl:imports <https://w3id.org/constructx/participation/0.3.1> ;
     dcterms:title "Construct-X Contract Ontology"@en, "Construct-X Vertragsontologie"@de ;
     dcterms:bibliographicCitation "Construct-X Contract Ontology, version 0.2.0"@en,
                                  "Construct-X Vertragsontologie, Version 0.2.0"@de ;
     dcterms:description "Models bilateral agreements, their parties, project references, contract types and direct subcontracts."@en, "Beschreibt zweiseitige Verträge, ihre Parteien, Projektbezüge, Vertragsarten und direkten Unterverträge."@de ;
     dcterms:created "2026-11-19"^^xsd:date ;
-    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
-    dcterms:source <https://w3id.org/constructx/participation/0.3.0>,
-                   <https://w3id.org/constructx/agent/0.1.0>,
-                   <https://www.construct-x.org/vocab/participation-role/0.2.1>,
-                   <https://www.construct-x.org/vocab/contract-type/0.1.0> ;
+    dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+    dcterms:source <https://w3id.org/constructx/participation/0.3.1>,
+                   <https://w3id.org/constructx/agent/0.1.1>,
+                   <https://w3id.org/constructx/vocab/participation-role/0.3.0>,
+                   <https://w3id.org/constructx/vocab/contract-type/0.2.0> ;
     rdfs:seeAlso conx-part:hasParticipation, conx-part:hasContext,
                  conx-part:hasParticipant, conx-part:hasRole,
                  part-role:CommissioningPartyRole, part-role:ContractorRole,
-                 <https://w3id.org/constructx/shapes/contract/core/0.2.0>,
-                 <https://w3id.org/constructx/shapes/participation/core/0.3.0> ;
+                 <https://w3id.org/constructx/shapes/contract/core/0.3.0>,
+                 <https://w3id.org/constructx/shapes/participation/core/0.3.1> ;
     vann:preferredNamespacePrefix "conx-contract" ;
     vann:preferredNamespaceUri "https://w3id.org/constructx/contract#" ;
-    owl:versionIRI <https://w3id.org/constructx/contract/0.2.0> ;
-    owl:versionInfo "0.2.0" .
+    owl:versionIRI <https://w3id.org/constructx/contract/0.2.1> ;
+    owl:versionInfo "0.2.1" .
 
-<https://w3id.org/constructx/participation/0.3.0>
+<https://w3id.org/constructx/participation/0.3.1>
     rdfs:label "Construct-X Participation Ontology 0.3.0"@en,
                "Construct-X Participation-Ontologie 0.3.0"@de .
 
@@ -83,7 +83,7 @@ conx-contract:ContractType a owl:Class ;
     rdfs:label "Contract type"@en, "Vertragsart"@de ;
     rdfs:comment "A category assigned to an agreement, such as a construction or design contract."@en,
                  "Kategorie einer Vereinbarung, etwa Bauvertrag oder Planungsvertrag."@de ;
-    rdfs:seeAlso <https://www.construct-x.org/vocab/contract-type> ;
+    rdfs:seeAlso <https://w3id.org/constructx/vocab/contract-type> ;
     rdfs:isDefinedBy <https://w3id.org/constructx/contract> .
 
 conx-contract:hasContractType a owl:ObjectProperty ;

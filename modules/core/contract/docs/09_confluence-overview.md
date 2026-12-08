@@ -1,8 +1,8 @@
 # Construct-X Core-Modul Contract
 
 **Status:** Umgesetzt, Entwurf\
-**Version:** 0.2.0\
-**Stand:** 4. Dezember 2026\
+**Version:** 0.2.1\
+**Stand:** 8. Dezember 2026\
 **Geltungsbereich:** `core/contract`
 
 ## 1. Zweck
@@ -58,7 +58,7 @@ Contract importiert die Ontologie Participation in Version 0.3.0. So verwendet e
 
 ## 8. Version, Status und Artefakte
 
-Version 0.2.0 ist als Entwurf im Stammrepo umgesetzt. Die [Ontologie](../ontology/conx-contract.ttl), die [Prüfregeln](../shapes/conx-contract-core.shacl.ttl) und die [HTML-Referenz](contract.html) gehören zu dieser Version.
+Version 0.2.1 ist als Entwurf im Stammrepo umgesetzt. Die [Ontologie](../ontology/conx-contract.ttl), die [Prüfregeln](../shapes/conx-contract-core.shacl.ttl) und die [HTML-Referenz](contract.html) gehören zu dieser Version.
 
 ## 9. Weiterführende Dokumentation
 

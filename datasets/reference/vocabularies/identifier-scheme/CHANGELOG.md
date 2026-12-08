@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 - 2026-12-08
+
+Publish the vocabulary, its terms and its publisher under `https://w3id.org/constructx/`. The [preceding edition](versions/0.2.0.ttl) preserves its original identifiers.
+
 ## 0.2.0 - 2026-08-20
 
 - Added the stable `nuts-2` datatype IRI for NUTS level 2 region identifiers.

@@ -1,8 +1,8 @@
 # Construct-X VSO ISOProps Profile
 
 **Status:** Draft and implemented  
-**Version:** 0.1.0  
-**As of:** 11 November 2026  
+**Version:** 0.2.0\
+**As of:** 8 December 2026
 **Scope:** `profile/vso-isoprops`
 
 ## 1. Overview
@@ -14,9 +14,9 @@ definitions.
 
 The profile is applied together with:
 
-- VSO ontology `https://w3id.org/constructx/vso/0.1.0`;
-- VSO Core Shapes `https://w3id.org/constructx/shapes/vso/core/0.1.0`;
-- profile Shapes `https://w3id.org/constructx/shapes/vso/isoprops/0.1.0`.
+- VSO ontology `https://w3id.org/constructx/vso/0.1.1`;
+- VSO Core Shapes `https://w3id.org/constructx/shapes/vso/core/0.1.1`;
+- profile Shapes `https://w3id.org/constructx/shapes/vso/isoprops/0.2.0`.
 
 ## 3. Validation Contract
 
@@ -41,4 +41,4 @@ corrected in the draft on 11 November 2026; see ISOP-VALUE-002.
 Domain-specific property restrictions remain outside this profile. The profile
 adds ISOProps interoperability rules without changing the open VSO Core.
 
-The [current profile shapes](../../../../modules/core/vso/shapes/isoprops.ttl) and [version 0.1.0](../../../../modules/core/vso/versions/0.1.0/shapes/isoprops.ttl) are available as Turtle. The profile uses the external ISOProps vocabulary at `https://w3id.org/isoprops#`.
+The [current profile shapes](../../../../modules/core/vso/shapes/isoprops.ttl) and [version 0.2.0](../../../../modules/core/vso/versions/0.2.0/shapes/isoprops.ttl) are available as Turtle. The profile uses the external ISOProps vocabulary at `https://w3id.org/isoprops#`.

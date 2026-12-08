@@ -7,8 +7,8 @@
 @prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix conx-person-sh: <https://w3id.org/constructx/shapes/person/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix gender: <https://www.construct-x.org/vocab/gender#> .
-@prefix human-sex: <https://www.construct-x.org/vocab/human-sex#> .
+@prefix gender: <https://w3id.org/constructx/vocab/gender#> .
+@prefix human-sex: <https://w3id.org/constructx/vocab/human-sex#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix schema: <https://schema.org/> .
@@ -33,13 +33,13 @@
   dcterms:description "Validierungsregeln für die allgemeinen, anwendungsfallunabhängigen Verträge der Construct-X Personenontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Person Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-07"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Person Core Shapes"@de ;
   dcterms:title "Construct-X Person Core Shapes"@en ;
-  owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/person/core/0.2.0> ;
-  owl:versionInfo "0.2.0" ;
+  owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.1> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/person/core/0.3.0> ;
+  owl:versionInfo "0.3.0" ;
 .
 
 ## Reusable literal contracts
@@ -211,7 +211,7 @@ conx-person-sh:CitizenshipCountryShape
   sh:nodeKind sh:IRI ;
   sh:property [
       sh:path skos:inScheme ;
-      sh:hasValue <https://www.construct-x.org/vocab/country> ;
+      sh:hasValue <https://w3id.org/constructx/vocab/country> ;
       sh:message "[PER-040] Die Länderressource muss zum freigegebenen Construct-X-Ländervokabular gehören."@de ;
       sh:message "[PER-040] The country resource must belong to the approved Construct-X country vocabulary."@en ;
     ] ;

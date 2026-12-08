@@ -2,51 +2,51 @@ id: organization
 title: Construct-X Organization Ontology
 type: core
 status: draft
-version: 0.2.0
+version: 0.2.1
 
 ontology_iri: https://w3id.org/constructx/organization
-version_iri: https://w3id.org/constructx/organization/0.2.0
+version_iri: https://w3id.org/constructx/organization/0.2.1
 namespace: https://w3id.org/constructx/organization#
 preferred_namespace_prefix: conx-org
 created: 2026-08-27
-modified: 2026-12-07
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 shape_sets:
   core:
     graph_iri: https://w3id.org/constructx/shapes/organization/core
-    version_iri: https://w3id.org/constructx/shapes/organization/core/0.4.0
+    version_iri: https://w3id.org/constructx/shapes/organization/core/0.5.0
     namespace: https://w3id.org/constructx/shapes/organization/core#
-    version: 0.4.0
+    version: 0.5.0
     artifact: shapes/conx-org-core.shacl.ttl
 
 dependencies:
   - id: identifier
     relation: shape-imported
     shape_graph_iri: https://w3id.org/constructx/shapes/identifier/core
-    version_iri: https://w3id.org/constructx/shapes/identifier/core/0.1.0
+    version_iri: https://w3id.org/constructx/shapes/identifier/core/0.1.1
     namespace: https://w3id.org/constructx/shapes/identifier/core#
     used_terms:
       - conx-id-sh:ADMSIdentifierShape
   - id: agent
     relation: referenced-not-imported
     ontology_iri: https://w3id.org/constructx/agent
-    version_iri: https://w3id.org/constructx/agent/0.1.0
+    version_iri: https://w3id.org/constructx/agent/0.1.1
     namespace: https://w3id.org/constructx/agent#
     used_terms:
       - conx-agent:Agent
   - id: person
     relation: referenced-not-imported
     ontology_iri: https://w3id.org/constructx/person
-    version_iri: https://w3id.org/constructx/person/0.2.0
+    version_iri: https://w3id.org/constructx/person/0.2.1
     namespace: https://w3id.org/constructx/person#
     used_terms:
       - conx-person:Person
   - id: address
     relation: referenced-not-imported
     ontology_iri: https://w3id.org/constructx/address
-    version_iri: https://w3id.org/constructx/address/0.3.0
+    version_iri: https://w3id.org/constructx/address/0.3.1
     namespace: https://w3id.org/constructx/address#
     used_terms:
       - conx-addr:Address
@@ -57,15 +57,15 @@ dependencies:
   - id: contact
     relation: referenced-not-imported
     ontology_iri: https://w3id.org/constructx/contact
-    version_iri: https://w3id.org/constructx/contact/0.3.0
+    version_iri: https://w3id.org/constructx/contact/0.3.1
     namespace: https://w3id.org/constructx/contact#
     used_terms:
       - conx-contact:hasContactPoint
   - id: address-roles
     relation: referenced-not-imported
-    vocabulary_iri: https://www.construct-x.org/vocab/address-role
-    version_iri: https://www.construct-x.org/vocab/address-role/0.3.0
-    namespace: https://www.construct-x.org/vocab/address-role#
+    vocabulary_iri: https://w3id.org/constructx/vocab/address-role
+    version_iri: https://w3id.org/constructx/vocab/address-role/0.4.0
+    namespace: https://w3id.org/constructx/vocab/address-role#
     used_terms:
       - roles:LegalAddressRole
   - id: adms

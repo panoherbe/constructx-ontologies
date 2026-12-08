@@ -13,14 +13,15 @@
   a owl:Ontology ;
   dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
   dcterms:created "2026-09-01"^^xsd:date ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
   dcterms:description "Validiert den gemeinsamen ADMS/SKOS-Vertrag fuer fachliche Kennungen im Construct-X-Ontologienetzwerk."@de ;
   dcterms:description "Validates the shared ADMS/SKOS contract for domain identifiers in the Construct-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Identifier Core Shapes"@de ;
   dcterms:title "Construct-X Identifier Core Shapes"@en ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/identifier/core/0.1.0> ;
-  owl:versionInfo "0.1.0" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/identifier/core/0.1.1> ;
+  owl:versionInfo "0.1.1" ;
 .
 
 conx-id-sh:ADMSIdentifierShape

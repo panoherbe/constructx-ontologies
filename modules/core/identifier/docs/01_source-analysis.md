@@ -1,8 +1,8 @@
 # Source Analysis of the Identifier Module
 
 **Status:** Consolidated analysis baseline  
-**Version:** 0.1.0  
-**As of:** 3 September 2026  
+**Version:** 0.1.1\
+**As of:** 8 December 2026
 **Research cutoff date:** 3 September 2026  
 **Scope:** `core/identifier`
 

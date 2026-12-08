@@ -1,9 +1,9 @@
 # Construct-X Status Core Module
 
 **Status:** Implemented; draft release  
-**Version:** 0.1.1\
-**Core shapes:** [0.2.0](versions/0.2.0/shapes/core.ttl)\
-**As of:** 7 December 2026\
+**Version:** 0.1.2\
+**Core shapes:** [0.3.0](versions/0.3.0/shapes/core.ttl)\
+**As of:** 8 December 2026\
 **Scope:** `core/status`
 
 ## 1. Summary

@@ -1,8 +1,8 @@
 # Source Analysis for the Contact Module
 
 **Status:** Consolidated analysis baseline  
-**Version:** 0.3.0\
-**As of:** 7 December 2026\
+**Version:** 0.3.1\
+**As of:** 8 December 2026\
 **Research cutoff date:** 27 August 2026  
 **Scope:** `core/contact`
 

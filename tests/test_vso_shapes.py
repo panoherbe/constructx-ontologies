@@ -98,9 +98,9 @@ def test_vso_shape_graph_has_consistent_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://w3id.org/constructx/shapes/vso/core/0.1.0")
+        URIRef("https://w3id.org/constructx/shapes/vso/core/0.1.1")
     ]
-    assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [Literal("0.1.0")]
+    assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [Literal("0.1.1")]
 
 
 def test_assignment_owner_is_checked_through_inverse_has_property() -> None:
@@ -141,9 +141,9 @@ def test_vso_module_metadata_registers_the_core_shape_set() -> None:
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-vso-core.shacl.ttl"
     assert metadata["shape_sets"]["core"] == {
         "graph_iri": "https://w3id.org/constructx/shapes/vso/core",
-        "version_iri": "https://w3id.org/constructx/shapes/vso/core/0.1.0",
+        "version_iri": "https://w3id.org/constructx/shapes/vso/core/0.1.1",
         "namespace": "https://w3id.org/constructx/shapes/vso/core#",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "artifact": "shapes/conx-vso-core.shacl.ttl",
     }
 

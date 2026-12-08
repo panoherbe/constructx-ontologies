@@ -68,7 +68,7 @@ SHAPE_GRAPH_IRI_RE = re.compile(
     r"^https://(?:www\.construct-x\.org|w3id\.org/constructx)/shapes/[a-z][a-z0-9-]*/[a-z][a-z0-9-]*$"
 )
 VOCABULARY_IRI_RE = re.compile(
-    r"^https://www\.construct-x\.org/vocab/[a-z0-9-]+(?:/[a-z0-9-]+)*$"
+    r"^https://(?:w3id\.org/constructx|www\.construct-x\.org)/vocab/[a-z0-9-]+(?:/[a-z0-9-]+)*$"
 )
 
 

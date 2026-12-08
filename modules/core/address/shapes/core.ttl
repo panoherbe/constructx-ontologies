@@ -27,12 +27,12 @@
   dcterms:description "Validierungsregeln für die allgemeinen, anwendungsfallunabhängigen Verträge der Construct-X Adressontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Address Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-11-26"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Address Core Shapes"@en ;
   dcterms:title "Construct-X Address Core Shapes"@de ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/address/core/0.3.0> ;
-  owl:versionInfo "0.3.0" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/address/core/0.3.1> ;
+  owl:versionInfo "0.3.1" ;
 .
 
 ## Reusable literal contract

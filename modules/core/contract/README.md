@@ -1,8 +1,8 @@
 # Construct-X Contract Ontology
 
 **Status:** Implemented, draft release\
-**Version:** 0.2.0\
-**As of:** 4 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/contract`
 
 A contract records who commissioned work from whom. In the [school project example](examples/school-project.ttl) the same city and engineering office have two agreements. Each agreement links to its commissioning party and contractor assignments through `hasContractParticipation` and to the shared project through `hasProjectContext`.

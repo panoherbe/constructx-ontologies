@@ -3,8 +3,8 @@
 # Construct-X Core-Modul Agent
 
 **Status:** Freigegebene Confluence-Kurzfassung<br>
-**Version:** 0.1.0<br>
-**Stand:** 3. September 2026<br>
+**Version:** 0.1.1<br>
+**Stand:** 8. Dezember 2026<br>
 **Geltungsbereich:** `core/agent`
 
 Dieses Dokument ist die Veröffentlichungsquelle für die kompakte
@@ -78,7 +78,7 @@ Das Modul Agent besitzt bewusst kein eigenes Core Shape. Für die reine Oberklas
 | Eigenschaft | Wert |
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
-| Version | `0.1.0` |
+| Version | `0.1.1` |
 | Ontologie-IRI | `https://w3id.org/constructx/agent` |
 | Präfix | `conx-agent` |
 | Core Shape | Nicht erforderlich |

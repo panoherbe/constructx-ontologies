@@ -1,6 +1,6 @@
 PREFIX c: <https://w3id.org/constructx/contract#>
 PREFIX part: <https://w3id.org/constructx/participation#>
-PREFIX role: <https://www.construct-x.org/vocab/participation-role#>
+PREFIX role: <https://w3id.org/constructx/vocab/participation-role#>
 
 SELECT ?project ?contract ?commissioningParty ?contractor WHERE {
     ?contract a c:Contract ; c:hasProjectContext ?project .

@@ -114,9 +114,9 @@ def test_person_module_metadata_records_referenced_dependencies() -> None:
 
     assert metadata["id"] == "person"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.2.0"
+    assert metadata["version"] == "0.2.1"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.2.1"
     assert metadata["namespace"] == str(CONX_PERSON)
     assert metadata["artifacts"]["ontology"] == "ontology/conx-person.ttl"
     assert metadata["artifacts"]["core_shapes"] == "shapes/conx-person-core.shacl.ttl"

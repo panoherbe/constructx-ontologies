@@ -8,8 +8,8 @@ documentation, examples, SHACL validation rules and reference data.
 ## Address and the project namespace
 
 The project namespace is `https://w3id.org/constructx/`.
-Address is the first active module under this base. For example, a postal
-address now has the class IRI `https://w3id.org/constructx/address#Address`.
+All eleven Core modules use this base. For example, a postal
+address has the class IRI `https://w3id.org/constructx/address#Address`.
 Read the [Address class definition](modules/core/address/docs/address.html#Address),
 download the [Turtle ontology](modules/core/address/ontology/ontology.ttl), or
 inspect the [Core validation rules](modules/core/address/shapes/core.ttl).
@@ -25,23 +25,23 @@ inspect the [Core validation rules](modules/core/address/shapes/core.ttl).
 [Contract](modules/core/contract/docs/contract.html#Contract) also use this base.
 The [registered namespace](https://w3id.org/constructx/) serves the current Core
 graphs as their files are published on GitHub Pages. The proposed extension for
-exact graph versions is described in the [versioning guide](docs/architecture/versioning.md).
+exact graph versions, reference data and revision-specific object descriptions is described in the [versioning guide](docs/architecture/versioning.md).
 
 ## Core Modules
 
 | Module | Version | Purpose |
 | --- | --- | --- |
-| [Address](modules/core/address/README.md) | 0.3.0 | Structured addresses and location assignments with an address, a geographic reference, or both |
-| [Agent](modules/core/agent/README.md) | 0.1.0 | Shared superclass for actors |
-| [Contact](modules/core/contact/README.md) | 0.2.0 | Contact points and communication methods |
-| [Contract](modules/core/contract/README.md) | 0.2.0 | Bilateral agreements, contract parties and direct subcontracts |
-| [Document](modules/core/document/README.md) | 0.1.0 | Documents, references and technical distributions |
-| [Identifier](modules/core/identifier/README.md) | 0.1.0 | Shared ADMS/SKOS identifier contract |
-| [Organization](modules/core/organization/README.md) | 0.1.0 | Organizations, units, memberships and representation |
-| [Participation](modules/core/participation/README.md) | 0.3.0 | Roles of agents in business contexts |
-| [Person](modules/core/person/README.md) | 0.1.0 | Core data of natural persons |
-| [Status](modules/core/status/README.md) | 0.1.1 | Timestamped status assignments, history and optional conditions |
-| [VSO](modules/core/vso/README.md) | 0.1.0 | Property assignments, values and units |
+| [Address](modules/core/address/README.md) | 0.3.1 | Structured addresses and location assignments with an address, a geographic reference, or both |
+| [Agent](modules/core/agent/README.md) | 0.1.1 | Shared superclass for actors |
+| [Contact](modules/core/contact/README.md) | 0.3.1 | Contact points and communication methods |
+| [Contract](modules/core/contract/README.md) | 0.2.1 | Bilateral agreements, contract parties and direct subcontracts |
+| [Document](modules/core/document/README.md) | 0.2.1 | Documents, references and technical distributions |
+| [Identifier](modules/core/identifier/README.md) | 0.1.1 | Shared ADMS/SKOS identifier contract |
+| [Organization](modules/core/organization/README.md) | 0.2.1 | Organizations, units, memberships and representation |
+| [Participation](modules/core/participation/README.md) | 0.3.1 | Roles of agents in business contexts |
+| [Person](modules/core/person/README.md) | 0.2.1 | Core data of natural persons |
+| [Status](modules/core/status/README.md) | 0.1.2 | Timestamped status assignments, history and optional conditions |
+| [VSO](modules/core/vso/README.md) | 0.1.1 | Property assignments, values and units |
 
 Domain ontologies and optional alignments are outside this distribution.
 The VSO/ISOProps validation profile is included because the Status validation

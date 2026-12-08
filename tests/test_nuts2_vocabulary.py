@@ -15,17 +15,17 @@ METADATA_FILE = DATASET_DIR / "dataset.yaml"
 
 ADMS = Namespace("http://www.w3.org/ns/adms#")
 CONX_ADDR = Namespace("https://w3id.org/constructx/address#")
-COUNTRIES = Namespace("https://www.construct-x.org/vocab/country#")
-ID_SCHEME = Namespace("https://www.construct-x.org/vocab/identifier-scheme#")
-NUTS = Namespace("https://www.construct-x.org/vocab/administrative-area/nuts-2#")
-SCHEME = URIRef("https://www.construct-x.org/vocab/administrative-area/nuts-2")
+COUNTRIES = Namespace("https://w3id.org/constructx/vocab/country#")
+ID_SCHEME = Namespace("https://w3id.org/constructx/vocab/identifier-scheme#")
+NUTS = Namespace("https://w3id.org/constructx/vocab/administrative-area/nuts-2#")
+SCHEME = URIRef("https://w3id.org/constructx/vocab/administrative-area/nuts-2")
 
 
 def test_nuts2_dataset_is_versioned_and_pins_gaia_x_source() -> None:
     metadata = yaml.safe_load(METADATA_FILE.read_text(encoding="utf-8"))
 
-    assert metadata["version"] == "0.2.0"
-    assert metadata["version_iri"] == f"{SCHEME}/0.2.0"
+    assert metadata["version"] == "0.3.0"
+    assert metadata["version_iri"] == f"{SCHEME}/0.3.0"
     assert metadata["source"]["extraction_release"] == "v2.3.0"
     assert metadata["source"]["extraction_commit"] == (
         "57131b2cec747de8a08a4115bea198369778aef6"

@@ -1,8 +1,8 @@
 # Status SHACL Requirements
 
 **Status:** Implemented; draft release  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.3.0\
+**As of:** 8 December 2026\
 **Scope:** `core/status`
 
 ## 1. Validation Contract

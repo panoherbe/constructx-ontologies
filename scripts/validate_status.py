@@ -20,22 +20,22 @@ from rdflib.plugins.parsers.notation3 import RDFSink, SinkParser
 
 ROOT = Path(__file__).resolve().parents[1]
 SH = Namespace("http://www.w3.org/ns/shacl#")
-STATUS_VERSION = "0.1.1"
-STATUS_SHAPES_VERSION = "0.2.0"
+STATUS_VERSION = "0.1.2"
+STATUS_SHAPES_VERSION = "0.3.0"
 STATUS_ONTOLOGY = "https://w3id.org/constructx/status"
 STATUS_SHAPES = "https://w3id.org/constructx/shapes/status/core"
 SHAPE_DEPENDENCIES = (
     ("modules/core/vso/shapes/conx-vso-core.shacl.ttl",
-     "https://w3id.org/constructx/shapes/vso/core"),
+     "https://w3id.org/constructx/shapes/vso/core", "0.1.1"),
     ("profiles/construct-x/vso-isoprops/shapes/conx-vso-isoprops.shacl.ttl",
-     "https://w3id.org/constructx/shapes/vso/isoprops"),
+     "https://w3id.org/constructx/shapes/vso/isoprops", "0.2.0"),
 )
 ONTOLOGY_DEPENDENCIES = (
     ("modules/core/status/ontology/conx-status.ttl", STATUS_ONTOLOGY, STATUS_VERSION),
     ("modules/core/agent/ontology/conx-agent.ttl",
-     "https://w3id.org/constructx/agent", "0.1.0"),
+     "https://w3id.org/constructx/agent", "0.1.1"),
     ("modules/core/vso/ontology/conx-vso.ttl",
-     "https://w3id.org/constructx/vso", "0.1.0"),
+     "https://w3id.org/constructx/vso", "0.1.1"),
 )
 VOCABULARIES = ("status-kind", "status-value", "status-reason")
 BUNDLE_FILES = {"shapes": "shapes.ttl", "ontology": "ontology.ttl", "vocabularies": "vocabularies.ttl"}
@@ -66,7 +66,7 @@ def load_status_data(path: Path) -> Graph:
     return graph
 
 
-def load_pinned_graph(root: Path, relative: str, graph_iri: str, version: str = "0.1.0") -> Graph:
+def load_pinned_graph(root: Path, relative: str, graph_iri: str, version: str) -> Graph:
     path = root / relative
     if not path.is_file():
         raise StatusDependencyError(f"Missing status validation dependency: {path}")
@@ -98,8 +98,8 @@ def load_status_shapes(root: Path = ROOT) -> Graph:
     result = load_pinned_graph(
         root, "modules/core/status/shapes/conx-status-core.shacl.ttl", STATUS_SHAPES, STATUS_SHAPES_VERSION
     )
-    for relative, iri in SHAPE_DEPENDENCIES:
-        dependency = load_pinned_graph(root, relative, iri)
+    for relative, iri, version in SHAPE_DEPENDENCIES:
+        dependency = load_pinned_graph(root, relative, iri, version)
         for triple in dependency:
             if triple[1] not in TARGET_PREDICATES:
                 result.add(triple)
@@ -119,7 +119,7 @@ def load_status_vocabularies(root: Path = ROOT) -> Graph:
         result += load_pinned_graph(
             root,
             f"datasets/reference/vocabularies/{name}/{name}.ttl",
-            f"https://www.construct-x.org/vocab/{name}", "0.1.1",
+            f"https://w3id.org/constructx/vocab/{name}", "0.2.0",
         )
     return result
 

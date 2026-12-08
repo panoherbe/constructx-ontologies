@@ -1,0 +1,15 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix isoprops: <https://w3id.org/isoprops#> .
+
+<https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2>
+    a isoprops:Property ;
+    isoprops:globallyUniqueIdentifier "550e8400-e29b-41d4-a716-446655440000" ;
+    isoprops:versionNumber 1 ;
+    isoprops:revisionNumber 2 ;
+    isoprops:status "active" ;
+    isoprops:dataType "REAL" ;
+    isoprops:hasUnit <http://qudt.org/vocab/unit/M> ;
+    dcterms:identifier "550e8400-e29b-41d4-a716-446655440000" ;
+    rdfs:label "Wall height (example)"@en, "Wandhöhe (Beispiel)"@de ;
+    dcterms:isVersionOf <https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000> .

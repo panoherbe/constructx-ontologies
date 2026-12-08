@@ -6,7 +6,7 @@ Review updated: 2026-09-01
 
 ## Executive Summary
 
-The VSO 0.1.0 core model is syntactically valid and its previously open modelling questions have been decided. The ontology now has an executable, versioned Core Shape graph, public examples and focused positive and negative tests.
+The VSO 0.1.1 core model is syntactically valid and its previously open modelling questions have been decided. The ontology now has an executable, versioned Core Shape graph, public examples and focused positive and negative tests.
 
 The VSO remains system-neutral. OPM, QUDT and Schema.org are referenced but not imported. ISOProps-specific constraints are implemented in the separate `profiles/construct-x/vso-isoprops` profile.
 
@@ -15,9 +15,9 @@ The VSO remains system-neutral. OPM, QUDT and Schema.org are referenced but not 
 - Ontology triples: 73
 - Shape graph triples: 78
 - Ontology IRI: `https://w3id.org/constructx/vso`
-- Version IRI: `https://w3id.org/constructx/vso/0.1.0`
+- Version IRI: `https://w3id.org/constructx/vso/0.1.1`
 - Shape graph IRI: `https://w3id.org/constructx/shapes/vso/core`
-- Shape version IRI: `https://w3id.org/constructx/shapes/vso/core/0.1.0`
+- Shape version IRI: `https://w3id.org/constructx/shapes/vso/core/0.1.1`
 - Preferred prefix: `conx-vso`
 - `owl:imports`: none
 - Ontology A-Box instances: none

@@ -6,10 +6,10 @@ from rdflib import Graph, Literal, Namespace, OWL, RDF, RDFS, SKOS, URIRef
 
 ROOT = Path(__file__).resolve().parents[1]
 VOCABULARY_ROOT = ROOT / "datasets/reference/vocabularies"
-HUMAN_SEX = Namespace("https://www.construct-x.org/vocab/human-sex#")
-GENDER = Namespace("https://www.construct-x.org/vocab/gender#")
-HUMAN_SEX_SCHEME = URIRef("https://www.construct-x.org/vocab/human-sex")
-GENDER_SCHEME = URIRef("https://www.construct-x.org/vocab/gender")
+HUMAN_SEX = Namespace("https://w3id.org/constructx/vocab/human-sex#")
+GENDER = Namespace("https://w3id.org/constructx/vocab/gender#")
+HUMAN_SEX_SCHEME = URIRef("https://w3id.org/constructx/vocab/human-sex")
+GENDER_SCHEME = URIRef("https://w3id.org/constructx/vocab/gender")
 
 EXPECTED_HUMAN_SEX_CODES = {
     HUMAN_SEX.notKnown: Literal("0", datatype=HUMAN_SEX["iso-iec-5218"]),
@@ -40,7 +40,7 @@ def assert_controlled_vocabulary(
 ) -> None:
     assert metadata["type"] == "reference-vocabulary"
     assert metadata["status"] == "draft"
-    assert metadata["version"] == "0.1.0"
+    assert metadata["version"] == "0.2.0"
     assert (scheme, RDF.type, OWL.Ontology) in graph
     assert (scheme, RDF.type, SKOS.ConceptScheme) in graph
     assert list(graph.objects(scheme, OWL.versionIRI)) == [

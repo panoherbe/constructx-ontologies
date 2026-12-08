@@ -13,14 +13,14 @@ from scripts.validate_contract import (
 
 C = Namespace("https://w3id.org/constructx/contract#")
 PART = Namespace("https://w3id.org/constructx/participation#")
-ROLE = Namespace("https://www.construct-x.org/vocab/participation-role#")
+ROLE = Namespace("https://w3id.org/constructx/vocab/participation-role#")
 AGENT = Namespace("https://w3id.org/constructx/agent#")
 ORG = Namespace("https://w3id.org/constructx/organization#")
 EX = Namespace("https://example.org/contracts/")
 EXAMPLE = CONTRACT / "examples/school-project.ttl"
 CHAIN = CONTRACT / "examples/school-subcontracts.ttl"
 SCHOOL = Namespace("https://example.org/school-contracts/")
-TYPES = Namespace("https://www.construct-x.org/vocab/contract-type#")
+TYPES = Namespace("https://w3id.org/constructx/vocab/contract-type#")
 MINIMAL = CONTRACT / "tests/valid/minimal.ttl"
 
 
@@ -59,7 +59,7 @@ def test_contract_imports_the_pinned_participation_ontology():
     participation = Graph().parse(PARTICIPATION_ONTOLOGY)
     metadata = yaml.safe_load((CONTRACT / "module.yaml").read_text(encoding="utf-8"))
     dependency = next(item for item in metadata["dependencies"] if item["id"] == "participation")
-    version = URIRef("https://w3id.org/constructx/participation/0.3.0")
+    version = URIRef("https://w3id.org/constructx/participation/0.3.1")
     assert (URIRef(metadata["ontology_iri"]), OWL.imports, version) in contract
     assert (URIRef(dependency["ontology_iri"]), OWL.versionIRI, version) in participation
     assert dependency["relation"] == "imported"
@@ -218,7 +218,7 @@ def test_subcontract_axioms_and_bilingual_contract_types():
     assert (C.ContractType, RDFS.subClassOf, SKOS.Concept) in ontology
 
     vocabulary = Graph().parse(VOCABULARIES / "contract-type/contract-type.ttl")
-    scheme = URIRef("https://www.construct-x.org/vocab/contract-type")
+    scheme = URIRef("https://w3id.org/constructx/vocab/contract-type")
     terms = set(vocabulary.objects(scheme, SKOS.hasTopConcept))
     assert terms == {TYPES[name] for name in ("works", "construction", "design", "service",
                                               "supply", "rental", "framework")}

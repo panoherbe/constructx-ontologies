@@ -1,7 +1,7 @@
 # Domain Specification of the Agent Core
 
-**Status:** Implemented specification of T-Box 0.1.0  
-**As of:** 27 August 2026
+**Status:** Implemented specification of T-Box 0.1.1\
+**As of:** 8 December 2026
 
 ## 1. Purpose
 
@@ -24,12 +24,12 @@ The class is not defined as `conx-person:Agent`. Otherwise, the Organization mod
 
 ```text
 Ontology IRI: https://w3id.org/constructx/agent
-Version IRI:  https://w3id.org/constructx/agent/0.1.0
+Version IRI:  https://w3id.org/constructx/agent/0.1.1
 Namespace:    https://w3id.org/constructx/agent#
 Prefix:       conx-agent
 ```
 
-Version `0.1.0` is the current draft of the minimal Agent core.
+Version `0.1.1` is the current draft of the minimal Agent core.
 
 ## 4. Class `conx-agent:Agent`
 

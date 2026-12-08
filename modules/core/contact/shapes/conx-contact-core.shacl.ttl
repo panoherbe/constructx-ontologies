@@ -4,10 +4,10 @@
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-contact: <https://w3id.org/constructx/contact#> .
 @prefix conx-contact-sh: <https://w3id.org/constructx/shapes/contact/core#> .
-@prefix contact-channel: <https://www.construct-x.org/vocab/contact-channel#> .
-@prefix contact-platform: <https://www.construct-x.org/vocab/contact-platform#> .
-@prefix contact-purpose: <https://www.construct-x.org/vocab/contact-purpose#> .
-@prefix contact-usage: <https://www.construct-x.org/vocab/contact-usage#> .
+@prefix contact-channel: <https://w3id.org/constructx/vocab/contact-channel#> .
+@prefix contact-platform: <https://w3id.org/constructx/vocab/contact-platform#> .
+@prefix contact-purpose: <https://w3id.org/constructx/vocab/contact-purpose#> .
+@prefix contact-usage: <https://w3id.org/constructx/vocab/contact-usage#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
@@ -33,12 +33,12 @@
   dcterms:description "Validierungsregeln fuer die allgemeinen, anwendungsfallunabhaengigen Vertraege der Construct-X Kontaktontologie."@de ;
   dcterms:description "Validation rules for the general, application-independent contracts of the Construct-X Contact Ontology."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-07"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Contact Core Shapes"@de ;
   dcterms:title "Construct-X Contact Core Shapes"@en ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/contact/core/0.4.0> ;
-  owl:versionInfo "0.4.0" ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/contact/core/0.5.0> ;
+  owl:versionInfo "0.5.0" ;
 .
 
 ## Reusable literal contracts

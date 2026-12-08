@@ -1,8 +1,8 @@
 # Document Core Module Documentation
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/document`
 
 ## 1. Overview
@@ -33,8 +33,8 @@ The easiest starting point is the [Conceptual Model](03_concept-model.md).
 
 The [Document class](document.html#Document) has the IRI `https://w3id.org/constructx/document#Document`. An inspection report uses this class whether it is available as a PDF, as XML, or in both formats.
 
-- [Current ontology](../ontology/ontology.ttl) and [ontology version 0.2.0](../versions/0.2.0/ontology.ttl)
-- [Current Core shapes](../shapes/core.ttl) and [shape version 0.2.0](../versions/0.2.0/shapes/core.ttl)
+- [Current ontology](../ontology/ontology.ttl) and [ontology version 0.2.1](../versions/0.2.1/ontology.ttl)
+- [Current Core shapes](../shapes/core.ttl) and [shape version 0.3.0](../versions/0.3.0/shapes/core.ttl)
 - Reference vocabularies for [document type](../../../../datasets/reference/vocabularies/document-type/README.md) and [document status](../../../../datasets/reference/vocabularies/document-status/README.md)
 
 ## 5. Examples and Tests

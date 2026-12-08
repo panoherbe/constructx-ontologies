@@ -1,8 +1,8 @@
 # Concept Diagram of the Organization Module
 
 **Status:** Implemented Documentation View  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/organization`
 
 ## 1. Core Model

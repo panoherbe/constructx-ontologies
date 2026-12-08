@@ -2,7 +2,7 @@
 @prefix cs: <https://w3id.org/constructx/shapes/contract/core#> .
 @prefix c: <https://w3id.org/constructx/contract#> .
 @prefix part: <https://w3id.org/constructx/participation#> .
-@prefix role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix role: <https://w3id.org/constructx/vocab/participation-role#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -13,12 +13,12 @@
     dcterms:title "Construct-X Contract Core Shapes"@en, "Construct-X Prüfregeln für Verträge"@de ;
     dcterms:description "Validates bilateral parties, project references, contract types and direct subcontract chains."@en, "Prüft Parteien, Projektbezüge, Vertragsarten und Untervertragsketten."@de ;
     dcterms:created "2026-11-19"^^xsd:date ;
-    dcterms:modified "2026-12-04"^^xsd:date ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
-    owl:imports <https://w3id.org/constructx/shapes/participation/core/0.3.0> ;
-    owl:versionIRI <https://w3id.org/constructx/shapes/contract/core/0.2.0> ;
-    owl:versionInfo "0.2.0" .
+    dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+    owl:imports <https://w3id.org/constructx/shapes/participation/core/0.3.1> ;
+    owl:versionIRI <https://w3id.org/constructx/shapes/contract/core/0.3.0> ;
+    owl:versionInfo "0.3.0" .
 
 cs:ContractShape a sh:NodeShape ;
     sh:targetClass c:Contract ;
@@ -36,7 +36,7 @@ cs:ContractShape a sh:NodeShape ;
         sh:nodeKind sh:IRI ;
         sh:class c:ContractType ;
         sh:node [ sh:property [ sh:path skos:inScheme ;
-            sh:hasValue <https://www.construct-x.org/vocab/contract-type> ] ] ;
+            sh:hasValue <https://w3id.org/constructx/vocab/contract-type> ] ] ;
         sh:message "[CONTRACT-013] Use a ContractType IRI from the contract type scheme."@en,
                    "[CONTRACT-013] Die Vertragsart muss eine ContractType-IRI aus dem Vertragsarten-Vokabular sein."@de
     ], [
@@ -94,7 +94,7 @@ cs:ContractShape a sh:NodeShape ;
                    "[CONTRACT-006] Auftraggeber und Auftragnehmer müssen auf verschiedene Akteure verweisen."@de ;
         sh:select """
             PREFIX part: <https://w3id.org/constructx/participation#>
-            PREFIX role: <https://www.construct-x.org/vocab/participation-role#>
+            PREFIX role: <https://w3id.org/constructx/vocab/participation-role#>
             SELECT DISTINCT $this ?value WHERE {
                 ?commission part:hasContext $this ; part:hasRole role:CommissioningPartyRole ; part:hasParticipant ?value .
                 ?contractor part:hasContext $this ; part:hasRole role:ContractorRole ; part:hasParticipant ?value .

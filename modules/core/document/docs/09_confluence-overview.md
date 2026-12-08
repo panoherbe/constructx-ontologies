@@ -3,8 +3,8 @@
 # Construct-X Core-Modul Document
 
 **Status:** Freigegebene Confluence-Kurzfassung<br>
-**Version:** 0.2.0<br>
-**Stand:** 7. Dezember 2026<br>
+**Version:** 0.2.1<br>
+**Stand:** 8. Dezember 2026<br>
 **Geltungsbereich:** `core/document`
 
 Dieses Dokument ist die Veröffentlichungsquelle für die kompakte
@@ -80,8 +80,8 @@ Das Core Shape importiert die versionierten Prüfregeln aus `core/identifier`. D
 | Eigenschaft | Wert |
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
-| Version der Ontologie | [0.2.0](../versions/0.2.0/ontology.ttl) |
-| Version der Core Shapes | [0.2.0](../versions/0.2.0/shapes/core.ttl) |
+| Version der Ontologie | [0.2.1](../versions/0.2.1/ontology.ttl) |
+| Version der Core Shapes | [0.3.0](../versions/0.3.0/shapes/core.ttl) |
 | Ontologie-IRI | `https://w3id.org/constructx/document` |
 | Präfix | `conx-doc` |
 

@@ -1,7 +1,7 @@
 @prefix c: <https://w3id.org/constructx/contract#> .
 @prefix part: <https://w3id.org/constructx/participation#> .
 @prefix agent: <https://w3id.org/constructx/agent#> .
-@prefix role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix role: <https://w3id.org/constructx/vocab/participation-role#> .
 @prefix ex: <https://example.org/contracts/> .
 
 ex:planning a c:Contract ;

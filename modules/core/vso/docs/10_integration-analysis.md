@@ -6,13 +6,13 @@ Source file: `modules/core/vso/ontology/conx-vso.ttl`
 
 - Triple count: 73
 - Ontology IRI: `https://w3id.org/constructx/vso`
-- Version IRI: `https://w3id.org/constructx/vso/0.1.0`
-- Version info: `0.1.0`
+- Version IRI: `https://w3id.org/constructx/vso/0.1.1`
+- Version info: `0.1.1`
 - Preferred namespace prefix: `conx-vso`
 - Preferred namespace URI: `https://w3id.org/constructx/vso#`
 - Created: `2026-08-06`
 - License: `https://creativecommons.org/licenses/by/4.0/`
-- Publisher: `https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1`
+- Publisher: `https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1`
 
 ## Namespace Alignment
 
@@ -27,7 +27,7 @@ Applied namespace concept:
 
 - Ontology IRI: `https://w3id.org/constructx/vso`
 - Namespace: `https://w3id.org/constructx/vso#`
-- Version IRI: `https://w3id.org/constructx/vso/0.1.0`
+- Version IRI: `https://w3id.org/constructx/vso/0.1.1`
 - Repository path: `modules/core/vso/ontology/conx-vso.ttl`
 
 The prefix `conx-vso` already matched the convention and was retained.
@@ -78,8 +78,8 @@ Metadata IRIs such as license and publisher are ontology metadata references, no
 
 ## Follow-Up
 
-The approved Core semantics are implemented in `shapes/conx-vso-core.shacl.ttl`, public examples and automated tests. ISOProps-specific constraints remain a separate future profile or alignment.
+The approved Core semantics are implemented in `shapes/conx-vso-core.shacl.ttl`, public examples and automated tests. The [ISOProps profile](../../../../profiles/construct-x/vso-isoprops/docs/00_index.md) validates property definitions and their exact revisions.
 
-Before the first stable public release, confirm that `https://www.construct-x.org` is the permanent canonical Authority.
+Construct-X publishes its Core terms, controlled values and revision-specific references under `https://w3id.org/constructx/`.
 
 

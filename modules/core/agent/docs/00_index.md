@@ -1,8 +1,8 @@
 # Agent Core Module Documentation
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 1 December 2026\
+**Version:** 0.1.1\
+**As of:** 8 December 2026\
 **Scope:** `core/agent`
 
 ## 1. Overview

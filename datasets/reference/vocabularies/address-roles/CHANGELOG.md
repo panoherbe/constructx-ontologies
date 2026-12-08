@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 - 2026-12-08
+
+Publish the vocabulary, its terms and its publisher under `https://w3id.org/constructx/`. The [preceding edition](versions/0.3.0.ttl) preserves its original identifiers.
+
 ## 0.3.0 - 2026-11-19
 
 - Retyped the eleven existing role concepts as `conx-addr:LocationRole` using their stable IRIs.

@@ -1,10 +1,10 @@
 # Term Catalog for the Organization MVP
 
 **Status:** Implemented  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/organization`  
-**Implementation status:** T-Box 0.2.0 and Core Shapes 0.4.0 implemented
+**Implementation status:** T-Box 0.2.1 and Core Shapes 0.5.0 implemented
 
 ## 1. Purpose
 
@@ -25,12 +25,12 @@ Foundations:
 
 ```text
 Ontology IRI: https://w3id.org/constructx/organization
-Version IRI:  https://w3id.org/constructx/organization/0.2.0
+Version IRI:  https://w3id.org/constructx/organization/0.2.1
 Namespace:    https://w3id.org/constructx/organization#
 Prefix:       conx-org
 ```
 
-The IRIs are established by the module metadata and T-Box 0.2.0.
+The IRIs are established by the module metadata and T-Box 0.2.1.
 
 Reused namespaces:
 

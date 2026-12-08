@@ -1,5 +1,7 @@
 # Construct-X Status values
 
+Current graph: `https://w3id.org/constructx/vocab/status-value`. [Turtle 0.2.0](versions/w3id/0.2.0.ttl) · [Previous publication 0.1.1](versions/0.1.1.ttl).
+
 ## 1. Purpose
 
 This versioned SKOS vocabulary supplies initial status values for the
@@ -34,8 +36,8 @@ These publication requirements do not impose our metadata policy on external con
 
 ## 5. Version and validation
 
-Version: **0.1.1**, status: **draft**. Stable graph: `https://www.construct-x.org/vocab/status-value`.
-Release graph: `https://www.construct-x.org/vocab/status-value/0.1.1`. Term IRIs retain their identity across
+Version: **0.2.0**, status: **draft**. Stable graph: `https://w3id.org/constructx/vocab/status-value`.
+Release graph: `https://w3id.org/constructx/vocab/status-value/0.2.0`. Term IRIs retain their identity across
 compatible releases. See [dataset.yaml](dataset.yaml) and [CHANGELOG.md](CHANGELOG.md).
 Validate with the Status Core shapes and the pinned reference graphs;
 see the module's [validation guide](../../../../modules/core/status/docs/07_core-shapes.md).

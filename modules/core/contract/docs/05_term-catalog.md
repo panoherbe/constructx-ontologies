@@ -1,8 +1,8 @@
 # Contract term catalog
 
 **Status:** Implemented, draft release\
-**Version:** 0.2.0\
-**As of:** 24 November 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/contract`
 
 ## 1. Local terms

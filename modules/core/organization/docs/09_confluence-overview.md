@@ -3,8 +3,8 @@
 # Construct-X Core-Modul Organization
 
 **Status:** Freigegebene Confluence-Kurzfassung<br>
-**Version:** 0.2.0<br>
-**Stand:** 7. Dezember 2026<br>
+**Version:** 0.2.1<br>
+**Stand:** 8. Dezember 2026<br>
 **Geltungsbereich:** `core/organization`
 
 Dieses Dokument ist die Veröffentlichungsquelle für die kompakte
@@ -82,7 +82,7 @@ Organization spezialisiert `core/agent` und verwendet Personen aus `core/person`
 | Eigenschaft | Wert |
 | --- | --- |
 | Repository-Status | Entwurf; fachlich geprüft und umgesetzt |
-| Version | `0.2.0` |
+| Version | `0.2.1` |
 | Ontologie-IRI | `https://w3id.org/constructx/organization` |
 | Präfix | `conx-org` |
 

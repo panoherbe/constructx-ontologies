@@ -3,7 +3,7 @@
 @prefix conx-org: <https://w3id.org/constructx/organization#> .
 @prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix ex: <https://example.org/id/> .
-@prefix roles: <https://www.construct-x.org/vocab/address-role#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 

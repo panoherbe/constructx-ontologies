@@ -1,8 +1,8 @@
 # Status Core Shapes
 
 **Status:** Implemented; draft release  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.3.0\
+**As of:** 8 December 2026\
 **Scope:** `core/status`
 
 ## 1. Artifacts
@@ -14,7 +14,7 @@
 - [ISOProps graph](../../../../profiles/construct-x/vso-isoprops/shapes/conx-vso-isoprops.shacl.ttl)
 
 The stable Status shape graph is
-`https://w3id.org/constructx/shapes/status/core`, version 0.2.0.
+`https://w3id.org/constructx/shapes/status/core`, version 0.3.0.
 
 ## 2. Shape Composition
 

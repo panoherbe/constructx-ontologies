@@ -7,12 +7,12 @@ from rdflib import Graph, Literal, Namespace, OWL, RDF, SKOS, URIRef
 ROOT = Path(__file__).resolve().parents[1]
 VOCABULARY_ROOT = ROOT / "datasets/reference/vocabularies"
 CONX_DOC = Namespace("https://w3id.org/constructx/document#")
-DOCUMENT_TYPE = Namespace("https://www.construct-x.org/vocab/document-type#")
-DOCUMENT_STATUS = Namespace("https://www.construct-x.org/vocab/document-status#")
+DOCUMENT_TYPE = Namespace("https://w3id.org/constructx/vocab/document-type#")
+DOCUMENT_STATUS = Namespace("https://w3id.org/constructx/vocab/document-status#")
 
 VOCABULARIES = {
     "document-type": (
-        URIRef("https://www.construct-x.org/vocab/document-type"),
+        URIRef("https://w3id.org/constructx/vocab/document-type"),
         CONX_DOC.DocumentType,
         {
             DOCUMENT_TYPE.contract: Literal("contract"),
@@ -26,7 +26,7 @@ VOCABULARIES = {
         },
     ),
     "document-status": (
-        URIRef("https://www.construct-x.org/vocab/document-status"),
+        URIRef("https://w3id.org/constructx/vocab/document-status"),
         CONX_DOC.DocumentStatus,
         {
             DOCUMENT_STATUS.draft: Literal("draft"),
@@ -53,13 +53,13 @@ def test_document_reference_vocabularies_contain_the_approved_values() -> None:
 
         assert metadata["type"] == "reference-vocabulary"
         assert metadata["status"] == "draft"
-        assert metadata["version"] == "0.1.1"
+        assert metadata["version"] == "0.2.0"
         assert (scheme, RDF.type, OWL.Ontology) in graph
         assert (scheme, RDF.type, SKOS.ConceptScheme) in graph
         assert list(graph.objects(scheme, OWL.versionIRI)) == [
-            URIRef(f"{scheme}/0.1.1")
+            URIRef(f"{scheme}/0.2.0")
         ]
-        assert list(graph.objects(scheme, OWL.versionInfo)) == [Literal("0.1.1")]
+        assert list(graph.objects(scheme, OWL.versionInfo)) == [Literal("0.2.0")]
 
         concepts = set(graph.subjects(RDF.type, SKOS.Concept))
         assert concepts == set(expected_notations)

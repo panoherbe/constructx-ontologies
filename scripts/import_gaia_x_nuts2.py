@@ -14,7 +14,7 @@ from rdflib.namespace import DCTERMS, OWL, SKOS, XSD
 
 GAIA_X_RELEASE = "v2.3.0"
 GAIA_X_COMMIT = "57131b2cec747de8a08a4115bea198369778aef6"
-DATASET_VERSION = "0.2.0"
+DATASET_VERSION = "0.3.0"
 RELEASE_DATE = "2026-08-20"
 SOURCE_URL = (
     "https://gitlab.com/gaia-x/technical-committee/"
@@ -30,12 +30,12 @@ GAIA_X_ENUM = URIRef("https://w3id.org/gaia-x/development#NUTS2Region")
 
 ADMS = Namespace("http://www.w3.org/ns/adms#")
 ADDR = Namespace("https://w3id.org/constructx/address#")
-COUNTRIES = Namespace("https://www.construct-x.org/vocab/country#")
-ID_SCHEME = Namespace("https://www.construct-x.org/vocab/identifier-scheme#")
-NUTS = Namespace("https://www.construct-x.org/vocab/administrative-area/nuts-2#")
+COUNTRIES = Namespace("https://w3id.org/constructx/vocab/country#")
+ID_SCHEME = Namespace("https://w3id.org/constructx/vocab/identifier-scheme#")
+NUTS = Namespace("https://w3id.org/constructx/vocab/administrative-area/nuts-2#")
 SCHEMA = Namespace("https://schema.org/")
 
-SCHEME = URIRef("https://www.construct-x.org/vocab/administrative-area/nuts-2")
+SCHEME = URIRef("https://w3id.org/constructx/vocab/administrative-area/nuts-2")
 COUNTRY_FILE = Path(
     "datasets/reference/administrative-territories/"
     "iso-3166-1-countries/data/countries.ttl"
@@ -128,7 +128,7 @@ def build_graph(regions: list[tuple[str, str]], countries: dict[str, URIRef]) ->
     graph.add((SCHEME, RDF.type, OWL.Ontology))
     graph.add((SCHEME, RDF.type, SKOS.ConceptScheme))
     graph.add((SCHEME, DCTERMS.created, Literal(RELEASE_DATE, datatype=XSD.date)))
-    graph.add((SCHEME, DCTERMS.modified, Literal("2026-11-26", datatype=XSD.date)))
+    graph.add((SCHEME, DCTERMS.modified, Literal("2026-12-08", datatype=XSD.date)))
     graph.add((SCHEME, DCTERMS.title, Literal("Construct-X NUTS-2-Regionen", lang="de")))
     graph.add((SCHEME, DCTERMS.title, Literal("Construct-X NUTS 2 regions", lang="en")))
     graph.add(
@@ -155,7 +155,7 @@ def build_graph(regions: list[tuple[str, str]], countries: dict[str, URIRef]) ->
     )
     graph.add((SCHEME, DCTERMS.license, URIRef("https://www.eclipse.org/legal/epl-2.0/")))
     graph.add((SCHEME, DCTERMS.publisher, URIRef(
-        "https://www.construct-x.org/id/organization/"
+        "https://w3id.org/constructx/id/organization/"
         "ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1"
     )))
     graph.add((SCHEME, DCTERMS.source, GAIA_X_ENUM))

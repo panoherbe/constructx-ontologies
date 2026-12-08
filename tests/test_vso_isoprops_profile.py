@@ -78,9 +78,9 @@ def test_isoprops_profile_shape_graph_has_version_metadata() -> None:
 
     assert (SHAPE_GRAPH_IRI, RDF.type, OWL.Ontology) in graph
     assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionIRI)) == [
-        URIRef("https://w3id.org/constructx/shapes/vso/isoprops/0.1.0")
+        URIRef("https://w3id.org/constructx/shapes/vso/isoprops/0.2.0")
     ]
-    assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [Literal("0.1.0")]
+    assert list(graph.objects(SHAPE_GRAPH_IRI, OWL.versionInfo)) == [Literal("0.2.0")]
     assert not list(graph.objects(None, OWL.imports))
 
 
@@ -89,7 +89,7 @@ def test_profile_metadata_records_isoprops_v22_without_importing_it() -> None:
     dependency = next(item for item in metadata["dependencies"] if item["id"] == "isoprops")
 
     assert metadata["graph_iri"] == "https://w3id.org/constructx/shapes/vso/isoprops"
-    assert metadata["version_iri"] == "https://w3id.org/constructx/shapes/vso/isoprops/0.1.0"
+    assert metadata["version_iri"] == "https://w3id.org/constructx/shapes/vso/isoprops/0.2.0"
     assert dependency["ontology_iri"] == "https://w3id.org/isoprops"
     assert dependency["version_iri"] == "https://w3id.org/isoprops"
     assert dependency["version"] == "v2.2"

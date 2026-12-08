@@ -1,8 +1,8 @@
 # Source Analysis: Address Models in vCard, Schema.org, and UBL 2.5
 
 **Status:** Consolidated analysis baseline\
-**Version:** 0.3.0\
-**As of:** 26 November 2026\
+**Version:** 0.3.1\
+**As of:** 8 December 2026\
 **Research cutoff date:** 13 August 2026\
 **Scope:** `core/address`
 

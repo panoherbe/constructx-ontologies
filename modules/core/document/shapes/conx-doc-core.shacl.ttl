@@ -7,8 +7,8 @@
 @prefix conx-id-sh: <https://w3id.org/constructx/shapes/identifier/core#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix document-status: <https://www.construct-x.org/vocab/document-status#> .
-@prefix document-type: <https://www.construct-x.org/vocab/document-type#> .
+@prefix document-status: <https://w3id.org/constructx/vocab/document-status#> .
+@prefix document-type: <https://w3id.org/constructx/vocab/document-type#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix schema: <https://schema.org/> .
@@ -32,13 +32,13 @@
   dcterms:description "Validiert den allgemeinen Datenvertrag fuer Dokumente, Dokumentreferenzen, technische Distributionen und kontrollierte Dokumentwerte."@de ;
   dcterms:description "Validates the general data contract for documents, document references, technical distributions, and controlled document values."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-07"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:title "Construct-X Document Core Shapes"@en ;
   dcterms:title "Construct-X Document Core Shapes"@de ;
-  owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.0> ;
-  owl:versionIRI <https://w3id.org/constructx/shapes/document/core/0.2.0> ;
-  owl:versionInfo "0.2.0" ;
+  owl:imports <https://w3id.org/constructx/shapes/identifier/core/0.1.1> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/document/core/0.3.0> ;
+  owl:versionInfo "0.3.0" ;
 .
 
 ## Reusable value contracts

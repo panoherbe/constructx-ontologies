@@ -11,8 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CORE = ROOT / "modules/core"
 CONTRACT = CORE / "contract"
 PARTICIPATION = CORE / "participation"
-PARTICIPATION_ONTOLOGY = PARTICIPATION / "versions/0.3.0/ontology.ttl"
-PARTICIPATION_SHAPES = PARTICIPATION / "versions/0.3.0/shapes/core.ttl"
+PARTICIPATION_ONTOLOGY = PARTICIPATION / "versions/0.3.1/ontology.ttl"
+PARTICIPATION_SHAPES = PARTICIPATION / "versions/0.3.1/shapes/core.ttl"
 VOCABULARIES = ROOT / "datasets/reference/vocabularies"
 
 

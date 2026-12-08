@@ -17,15 +17,15 @@
   dcterms:description "Defines timestamped status assignments, open status vocabularies, optional history navigation and VSO conditions."@en ;
   dcterms:description "Definiert zeitbezogene Statusangaben, offene Statusvokabulare, optionale Historiennavigation und VSO-Conditions."@de ;
   dcterms:created "2026-11-10"^^xsd:date ;
-  dcterms:modified "2026-12-04"^^xsd:date ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://docs.oasis-open.org/ubl/cs01-UBL-2.5/UBL-2.5.html>,
                  <https://www.w3.org/TR/skos-reference/> ;
   vann:preferredNamespacePrefix "conx-status" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/status#" ;
-  owl:versionIRI <https://w3id.org/constructx/status/0.1.1> ;
-  owl:versionInfo "0.1.1" .
+  owl:versionIRI <https://w3id.org/constructx/status/0.1.2> ;
+  owl:versionInfo "0.1.2" .
 
 conx-status:StatusAssignment a owl:Class ;
   rdfs:label "Status assignment"@en, "Statusangabe"@de ;

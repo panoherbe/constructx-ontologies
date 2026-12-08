@@ -1,7 +1,7 @@
 # Agent Integration Model
 
 **Status:** Documentation view of the implemented network version 0.1.0  
-**As of:** 27 August 2026
+**As of:** 8 December 2026
 
 This diagram does not describe any additional OWL axioms. It shows how `conx-agent:Agent` is currently used as a minimal superclass and which domain-specific relationships remain in other modules.
 

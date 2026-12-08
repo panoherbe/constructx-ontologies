@@ -1,6 +1,6 @@
 @prefix conx-doc: <https://w3id.org/constructx/document#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix document-type: <https://www.construct-x.org/vocab/document-type#> .
+@prefix document-type: <https://w3id.org/constructx/vocab/document-type#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:no-target

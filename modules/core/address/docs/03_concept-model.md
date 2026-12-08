@@ -1,8 +1,8 @@
 # Conceptual Model of the Construct-X Address Ontology
 
 **Status:** Confirmed through domain review and implemented\
-**Version:** 0.3.0\
-**As of:** 26 November 2026\
+**Version:** 0.3.1\
+**As of:** 8 December 2026\
 **Scope:** `core/address`
 
 ## 1. Purpose
@@ -132,7 +132,7 @@ Identifiers such as ISO alpha-2, ISO alpha-3, ISO numeric, or national municipal
 
 ## 10. Controlled Address Roles
 
-The core T-Box defines only `LocationRole` and `hasLocationRole`. Specific roles are maintained as individuals in the separate controlled vocabulary `https://www.construct-x.org/vocab/address-role`. Version `0.3.0` contains the following roles:
+The core T-Box defines only `LocationRole` and `hasLocationRole`. Specific roles are maintained as individuals in the separate controlled vocabulary `https://w3id.org/constructx/vocab/address-role`. Version `0.4.0` contains the following roles:
 
 | Role Resource | Meaning |
 | ------------- | ------- |
@@ -162,9 +162,9 @@ The following Turtle snippets illustrate the model. An executable example instan
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-di: <https://www.construct-x.org/ontology/delivery-instructions#> .
 @prefix ex: <https://example.org/id/> .
-@prefix roles: <https://www.construct-x.org/vocab/address-role#> .
-@prefix countries: <https://www.construct-x.org/vocab/country#> .
-@prefix areas: <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
+@prefix countries: <https://w3id.org/constructx/vocab/country#> .
+@prefix areas: <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de#> .
 
 ex:company-17
     conx-addr:hasLocationAssignment ex:company-17-delivery-address .
@@ -199,7 +199,7 @@ An application may generate a formatted postal address from this structured info
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
 @prefix conx-di: <https://www.construct-x.org/ontology/delivery-instructions#> .
 @prefix ex: <https://example.org/id/> .
-@prefix roles: <https://www.construct-x.org/vocab/address-role#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
 
 ex:company-17
     conx-addr:hasLocationAssignment
@@ -236,9 +236,9 @@ A later `hasAssignedAddress` can be added to the same assignment. A second gate 
 
 ```turtle
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix areas: <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#> .
-@prefix countries: <https://www.construct-x.org/vocab/country#> .
-@prefix id-scheme: <https://www.construct-x.org/vocab/identifier-scheme#> .
+@prefix areas: <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de#> .
+@prefix countries: <https://w3id.org/constructx/vocab/country#> .
+@prefix id-scheme: <https://w3id.org/constructx/vocab/identifier-scheme#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
 countries:DEU
@@ -268,16 +268,16 @@ Cities are deliberately excluded from this initial territory A-Box. The structur
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-<https://www.construct-x.org/vocab/address-role>
+<https://w3id.org/constructx/vocab/address-role>
     a owl:Ontology, skos:ConceptScheme ;
-    owl:versionIRI <https://www.construct-x.org/vocab/address-role/0.3.0> ;
-    owl:versionInfo "0.3.0" ;
+    owl:versionIRI <https://w3id.org/constructx/vocab/address-role/0.4.0> ;
+    owl:versionInfo "0.4.0" ;
     skos:prefLabel "Construct-X address roles"@en,
                    "Construct-X Adressrollen"@de .
 
 roles:DeliveryAddressRole
     a conx-addr:LocationRole, skos:Concept ;
-    skos:inScheme <https://www.construct-x.org/vocab/address-role> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/address-role> ;
     skos:notation "delivery" ;
     skos:prefLabel "Lieferadresse"@de,
                    "Delivery address"@en .

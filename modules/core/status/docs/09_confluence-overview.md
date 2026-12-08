@@ -1,9 +1,9 @@
 # Überblick über das Status-Core-Modul
 
 **Status:** Implementiert; Entwurfsversion  
-**Version:** 0.1.1\
-**Core Shapes:** 0.2.0\
-**Stand:** 7. Dezember 2026\
+**Version:** 0.1.2\
+**Core Shapes:** 0.3.0\
+**Stand:** 8. Dezember 2026\
 **Geltungsbereich:** `core/status`
 
 ## 1. Zweck

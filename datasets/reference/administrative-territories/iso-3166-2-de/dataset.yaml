@@ -2,15 +2,16 @@ id: iso-3166-2-de
 title: Construct-X German States according to ISO 3166-2
 type: reference-vocabulary
 status: draft
-version: 0.2.0
+version: 0.3.0
 
-vocabulary_iri: https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de
-version_iri: https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de/0.2.0
-namespace: https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#
+vocabulary_iri: https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de
+version_iri: https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de/0.3.0
+namespace: https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de#
 preferred_namespace_prefix: areas
 created: 2026-08-18
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 source:
   standard: ISO 3166-2
@@ -21,17 +22,17 @@ source:
 
 dependencies:
   - id: address
-    version: 0.3.0
+    version: 0.3.1
     ontology_iri: https://w3id.org/constructx/address
-    version_iri: https://w3id.org/constructx/address/0.3.0
+    version_iri: https://w3id.org/constructx/address/0.3.1
   - id: iso-3166-1-countries
-    version: 0.1.0
-    vocabulary_iri: https://www.construct-x.org/vocab/country
-    version_iri: https://www.construct-x.org/vocab/country/0.1.0
-  - id: identifier-scheme
     version: 0.2.0
-    vocabulary_iri: https://www.construct-x.org/vocab/identifier-scheme
-    version_iri: https://www.construct-x.org/vocab/identifier-scheme/0.2.0
+    vocabulary_iri: https://w3id.org/constructx/vocab/country
+    version_iri: https://w3id.org/constructx/vocab/country/0.2.0
+  - id: identifier-scheme
+    version: 0.3.0
+    vocabulary_iri: https://w3id.org/constructx/vocab/identifier-scheme
+    version_iri: https://w3id.org/constructx/vocab/identifier-scheme/0.3.0
   - id: adms
     version: "2.0"
     namespace: http://www.w3.org/ns/adms#
@@ -40,6 +41,6 @@ artifacts:
   data: data/administrative-areas.ttl
   documentation: README.md
   changelog: CHANGELOG.md
-
-
-
+  release_files:
+    - versions/0.2.0.ttl
+    - versions/w3id/0.3.0.ttl

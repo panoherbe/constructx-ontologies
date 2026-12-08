@@ -1,8 +1,8 @@
 # Domain-Specific SHACL Requirements for the Contact Module
 
 **Status:** Implemented  
-**Version:** 0.4.0\
-**As of:** 7 December 2026\
+**Version:** 0.5.0\
+**As of:** 8 December 2026\
 **Scope:** Contact Core Shapes
 
 ## 1. Purpose
@@ -14,10 +14,10 @@ This document specifies the data quality requirements for the Contact module. It
 ```text
 Shape graph: modules/core/contact/shapes/conx-contact-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/contact/core
-Version IRI: https://w3id.org/constructx/shapes/contact/core/0.4.0
+Version IRI: https://w3id.org/constructx/shapes/contact/core/0.5.0
 Namespace:   https://w3id.org/constructx/shapes/contact/core#
 Prefix:      conx-contact-sh
-Version:     0.4.0
+Version:     0.5.0
 ```
 
 ## 3. Validation Principles

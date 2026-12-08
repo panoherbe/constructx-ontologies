@@ -30,8 +30,8 @@
   dcterms:description "Definiert eine allgemeine qualifizierte Zuordnung genau eines Agenten zu genau einer Rolle in genau einem fachlichen Kontext."@de ;
   dcterms:description "Defines a general qualified assignment of exactly one agent to exactly one role in exactly one domain context."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-04"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://www.w3.org/TR/swbp-n-aryRelations/> ;
   dcterms:source <https://www.w3.org/TR/vocab-org/> ;
   dcterms:source <https://www.w3.org/TR/skos-reference/> ;
@@ -39,8 +39,8 @@
   dcterms:title "Construct-X Participation-Ontologie"@de ;
   vann:preferredNamespacePrefix "conx-part" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/participation#" ;
-  owl:versionIRI <https://w3id.org/constructx/participation/0.3.0> ;
-  owl:versionInfo "0.3.0" ;
+  owl:versionIRI <https://w3id.org/constructx/participation/0.3.1> ;
+  owl:versionInfo "0.3.1" ;
 .
 
 ## Classes

@@ -8,7 +8,7 @@ ex:door-17
 
 ex:fire-resistance-assignment
   a conx-vso:AssignedProperty ;
-  conx-vso:hasPropertyReference <https://www.construct-x.org/id/property/67c8f11c-8804-4ab5-843d-c365f36f6c68/revision/1> ;
+  conx-vso:hasPropertyReference <https://w3id.org/constructx/id/property/67c8f11c-8804-4ab5-843d-c365f36f6c68/revision/1> ;
   conx-vso:hasPropertyState ex:fire-resistance-state ;
 .
 

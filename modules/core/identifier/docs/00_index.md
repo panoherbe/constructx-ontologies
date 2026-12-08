@@ -1,8 +1,8 @@
 # Identifier Core Module Documentation
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.1.0  
-**As of:** 3 December 2026\
+**Version:** 0.1.1\
+**As of:** 8 December 2026\
 **Scope:** `core/identifier`
 
 ## 1. Overview
@@ -33,7 +33,7 @@ The easiest starting point is the [Conceptual Model](03_concept-model.md).
 
 The [Identifier ontology](identifier.html#metadata) has the IRI `https://w3id.org/constructx/identifier`.
 An identifier such as a commercial register number still uses `adms:Identifier` and `skos:notation`.
-The [ontology snapshot](../versions/0.1.0/ontology.ttl) and the [Core shape snapshot](../versions/0.1.0/shapes/core.ttl) contain edition 0.1.0.
+The [ontology snapshot](../versions/0.1.1/ontology.ttl) and the [Core shape snapshot](../versions/0.1.1/shapes/core.ttl) contain edition 0.1.1.
 
 - Architectural decision: [Identifier Model](../../../../docs/architecture/identifier-model.md)
 

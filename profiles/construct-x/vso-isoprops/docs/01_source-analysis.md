@@ -1,8 +1,8 @@
 # ISOProps v2.2 Source Analysis
 
 **Status:** Consolidated analysis baseline  
-**Version:** 0.1.0  
-**As of:** 1 September 2026  
+**Version:** 0.2.0\
+**As of:** 8 December 2026
 **Scope:** `profile/vso-isoprops`
 
 ## 1. Reviewed Source

@@ -1,5 +1,9 @@
 # Changelog
 
+## Ontology 0.3.1 and Core shapes 0.3.1 - 2026-12-08
+
+The publisher uses a revision-specific w3id identifier.
+
 ## 0.3.0 - 2026-11-26
 
 - Migrate predicates on existing triples: `assignedAddress` to `hasAssignedAddress`, `locationRole` to `hasLocationRole`, and `broaderAdministrativeTerritory` to `hasBroaderAdministrativeTerritory`. Keep subjects and objects unchanged. This also applies to administrative-area reference data.

@@ -7,14 +7,14 @@ from rdflib import Graph, Literal, Namespace, OWL, RDF, SKOS, URIRef
 ROOT = Path(__file__).resolve().parents[1]
 VOCABULARY_ROOT = ROOT / "datasets/reference/vocabularies"
 CONX_CONTACT = Namespace("https://w3id.org/constructx/contact#")
-CONTACT_CHANNEL = Namespace("https://www.construct-x.org/vocab/contact-channel#")
-CONTACT_USAGE = Namespace("https://www.construct-x.org/vocab/contact-usage#")
-CONTACT_PURPOSE = Namespace("https://www.construct-x.org/vocab/contact-purpose#")
-CONTACT_PLATFORM = Namespace("https://www.construct-x.org/vocab/contact-platform#")
+CONTACT_CHANNEL = Namespace("https://w3id.org/constructx/vocab/contact-channel#")
+CONTACT_USAGE = Namespace("https://w3id.org/constructx/vocab/contact-usage#")
+CONTACT_PURPOSE = Namespace("https://w3id.org/constructx/vocab/contact-purpose#")
+CONTACT_PLATFORM = Namespace("https://w3id.org/constructx/vocab/contact-platform#")
 
 VOCABULARIES = {
     "contact-channel": (
-        URIRef("https://www.construct-x.org/vocab/contact-channel"),
+        URIRef("https://w3id.org/constructx/vocab/contact-channel"),
         CONX_CONTACT.ContactChannel,
         {
             CONTACT_CHANNEL.email: Literal("email"),
@@ -28,7 +28,7 @@ VOCABULARIES = {
         },
     ),
     "contact-usage": (
-        URIRef("https://www.construct-x.org/vocab/contact-usage"),
+        URIRef("https://w3id.org/constructx/vocab/contact-usage"),
         CONX_CONTACT.ContactUsage,
         {
             CONTACT_USAGE.private: Literal("private"),
@@ -37,7 +37,7 @@ VOCABULARIES = {
         },
     ),
     "contact-purpose": (
-        URIRef("https://www.construct-x.org/vocab/contact-purpose"),
+        URIRef("https://w3id.org/constructx/vocab/contact-purpose"),
         CONX_CONTACT.ContactPurpose,
         {
             CONTACT_PURPOSE.general: Literal("general"),
@@ -50,7 +50,7 @@ VOCABULARIES = {
         },
     ),
     "contact-platform": (
-        URIRef("https://www.construct-x.org/vocab/contact-platform"),
+        URIRef("https://w3id.org/constructx/vocab/contact-platform"),
         CONX_CONTACT.ContactPlatform,
         {
             CONTACT_PLATFORM.linkedin: Literal("linkedin"),
@@ -79,7 +79,7 @@ def test_contact_reference_vocabularies_contain_the_approved_values() -> None:
 
         assert metadata["type"] == "reference-vocabulary"
         assert metadata["status"] == "draft"
-        version = "0.1.1" if vocabulary_id == "contact-channel" else "0.1.0"
+        version = "0.2.0"
         assert metadata["version"] == version
         assert (scheme, RDF.type, OWL.Ontology) in graph
         assert (scheme, RDF.type, SKOS.ConceptScheme) in graph

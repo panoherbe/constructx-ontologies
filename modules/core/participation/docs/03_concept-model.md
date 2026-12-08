@@ -1,8 +1,8 @@
 # Domain Conceptual Model of the Participation Module
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.3.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.1\
+**As of:** 8 December 2026
 **Scope:** `core/participation`  
 **Implementation status:** Implemented as T-Box, role vocabulary, and Core Shapes
 
@@ -204,11 +204,11 @@ Origin, evidence, provenance, power of attorney, and authorization are neither m
 
 ## 14. Overall Conceptual Example
 
-The example uses Participation 0.3.0 and the role vocabulary 0.2.1:
+The example uses Participation 0.3.1 and the role vocabulary 0.3.0:
 
 ```turtle
 @prefix conx-part: <https://w3id.org/constructx/participation#> .
-@prefix part-role: <https://www.construct-x.org/vocab/participation-role#> .
+@prefix part-role: <https://w3id.org/constructx/vocab/participation-role#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix ex: <https://example.org/id/> .
 

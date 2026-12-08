@@ -1,8 +1,8 @@
 # Domain SHACL Requirements for the Person MVP
 
 **Status:** Implemented  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.3.0\
+**As of:** 8 December 2026\
 **Scope:** Person Core Shapes
 
 ## 1. Purpose
@@ -16,10 +16,10 @@ The executable shape graph is located at `shapes/conx-person-core.shacl.ttl`. Co
 ```text
 Shape graph: modules/core/person/shapes/conx-person-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/person/core
-Version IRI: https://w3id.org/constructx/shapes/person/core/0.2.0
+Version IRI: https://w3id.org/constructx/shapes/person/core/0.3.0
 Namespace:   https://w3id.org/constructx/shapes/person/core#
 Prefix:      conx-person-sh
-Version:     0.2.0
+Version:     0.3.0
 ```
 
 The IRIs and version are specified in `module.yaml` and the shape graph.
@@ -222,7 +222,7 @@ Every `isCitizenOf` value must:
 
 1. be an IRI,
 2. be typed as `conx-addr:Country`,
-3. have `skos:inScheme <https://www.construct-x.org/vocab/country>`.
+3. have `skos:inScheme <https://w3id.org/constructx/vocab/country>`.
 
 A literal such as `"DE"`, an ISO 3166-2 subdivision, or a NUTS-2 region is not permitted. Multiple citizenships are allowed. Citizenship is not mandatory.
 

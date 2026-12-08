@@ -6,9 +6,9 @@ The Address T-Box defines only the domain structure through `Country`, `Administ
 
 | Dataset | Version IRI | Coverage | Resource Type |
 | --- | --- | --- | --- |
-| [ISO 3166-1 Countries](../../../../datasets/reference/administrative-territories/iso-3166-1-countries/README.md) | `https://www.construct-x.org/vocab/country/0.1.0` | 249 current ISO 3166-1 entries | `conx-addr:Country` |
-| [German States according to ISO 3166-2](../../../../datasets/reference/administrative-territories/iso-3166-2-de/README.md) | `https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de/0.2.0` | 16 German federal states | `conx-addr:AdministrativeArea` |
-| [NUTS 2 Regions](../../../../datasets/reference/administrative-territories/nuts-2/README.md) | `https://www.construct-x.org/vocab/administrative-area/nuts-2/0.2.0` | 271 Gaia-X-compatible NUTS 2 values | `conx-addr:AdministrativeArea` |
+| [ISO 3166-1 Countries](../../../../datasets/reference/administrative-territories/iso-3166-1-countries/README.md) | `https://w3id.org/constructx/vocab/country/0.2.0` | 249 current ISO 3166-1 entries | `conx-addr:Country` |
+| [German States according to ISO 3166-2](../../../../datasets/reference/administrative-territories/iso-3166-2-de/README.md) | `https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de/0.3.0` | 16 German federal states | `conx-addr:AdministrativeArea` |
+| [NUTS 2 Regions](../../../../datasets/reference/administrative-territories/nuts-2/README.md) | `https://w3id.org/constructx/vocab/administrative-area/nuts-2/0.3.0` | 271 Gaia-X-compatible NUTS 2 values | `conx-addr:AdministrativeArea` |
 
 Country resources use the ISO alpha-3 code in their IRI, for example `countries:DEU`. German federal states use their complete ISO 3166-2 code, for example `areas:DE-NW`. Identifiers are modeled according to the [network-wide ADMS identifier profile](../../../../docs/architecture/identifier-model.md).
 
@@ -17,9 +17,9 @@ The datatypes of the ISO identifiers come from the versioned [Identifier Scheme 
 ## Use with an Address
 
 ```turtle
-@prefix areas: <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#> .
+@prefix areas: <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de#> .
 @prefix conx-addr: <https://w3id.org/constructx/address#> .
-@prefix countries: <https://www.construct-x.org/vocab/country#> .
+@prefix countries: <https://w3id.org/constructx/vocab/country#> .
 @prefix ex: <https://example.org/id/> .
 
 ex:rub-address

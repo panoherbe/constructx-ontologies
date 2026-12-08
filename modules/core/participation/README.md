@@ -1,8 +1,8 @@
 # Construct-X Participation Core Module
 
 **Status:** Draft, domain-reviewed, and implemented  
-**Version:** 0.3.0  
-**As of:** 19 November 2026
+**Version:** 0.3.1\
+**As of:** 8 December 2026
 
 ## 1. Summary
 

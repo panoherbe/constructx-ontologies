@@ -1,5 +1,7 @@
 # Construct-X NUTS 2 Regions
 
+Current graph: `https://w3id.org/constructx/vocab/administrative-area/nuts-2`. [Turtle 0.3.0](versions/w3id/0.3.0.ttl) · [Previous publication 0.2.0](versions/0.2.0.ttl).
+
 This A-Box reference vocabulary provides the 271 NUTS 2 values allowed by
 Gaia-X release `v2.3.0` for `Address.region`. These include the regular EU-27
 regions and the `ZZ` extra-regio codes listed by Gaia-X.
@@ -9,11 +11,11 @@ regions and the `ZZ` extra-regio codes listed by Gaia-X.
 ## Identification and Version
 
 ```text
-Vocabulary IRI: https://www.construct-x.org/vocab/administrative-area/nuts-2
-Version IRI:    https://www.construct-x.org/vocab/administrative-area/nuts-2/0.2.0
-Namespace:      https://www.construct-x.org/vocab/administrative-area/nuts-2#
+Vocabulary IRI: https://w3id.org/constructx/vocab/administrative-area/nuts-2
+Version IRI:    https://w3id.org/constructx/vocab/administrative-area/nuts-2/0.3.0
+Namespace:      https://w3id.org/constructx/vocab/administrative-area/nuts-2#
 Prefix:         nuts
-Version:        0.2.0
+Version:        0.3.0
 Status:         draft
 ```
 

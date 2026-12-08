@@ -3,8 +3,8 @@
 # The Organization -> Agent relationship comes from that Core ontology.
 @prefix s: <https://w3id.org/constructx/status#> .
 @prefix org: <https://w3id.org/constructx/organization#> .
-@prefix kind: <https://www.construct-x.org/vocab/status-kind#> .
-@prefix value: <https://www.construct-x.org/vocab/status-value#> .
+@prefix kind: <https://w3id.org/constructx/vocab/status-kind#> .
+@prefix value: <https://w3id.org/constructx/vocab/status-value#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix ex: <https://example.org/status/organization-reporter/> .
 

@@ -33,8 +33,8 @@
   dcterms:description "Definiert den fachlichen Kern für Organisationen, rechtliche Einheiten, Organisationseinheiten, Mitgliedschaften und rechtliche Vertretungen im Construct-X-Ontologienetzwerk."@de ;
   dcterms:description "Defines the domain core for organizations, legal entities, organizational units, memberships, and legal representations in the Construct-X ontology network."@en ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:modified "2026-12-07"^^xsd:date ;
-  dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
   dcterms:source <https://www.w3.org/TR/vocab-org/> ;
   dcterms:source <https://semiceu.github.io/Core-Business-Vocabulary/releases/2.3.0/> ;
   dcterms:source <https://docs.oasis-open.org/ubl/cs01-UBL-2.5/> ;
@@ -43,8 +43,8 @@
   dcterms:title "Construct-X Organisationsontologie"@de ;
   vann:preferredNamespacePrefix "conx-org" ;
   vann:preferredNamespaceUri "https://w3id.org/constructx/organization#" ;
-  owl:versionIRI <https://w3id.org/constructx/organization/0.2.0> ;
-  owl:versionInfo "0.2.0" ;
+  owl:versionIRI <https://w3id.org/constructx/organization/0.2.1> ;
+  owl:versionInfo "0.2.1" ;
 .
 
 ## Classes

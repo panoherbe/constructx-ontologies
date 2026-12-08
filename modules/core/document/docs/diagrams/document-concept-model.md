@@ -1,7 +1,7 @@
 # Domain Concept Diagram for Document
 
 **Status:** Implemented domain target model 0.2.0\
-**As of:** 7 December 2026
+**As of:** 8 December 2026
 
 The diagrams show the implemented Document Core model from five perspectives: core model, contextual reference, distributions, actor roles, and module boundaries.
 

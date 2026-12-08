@@ -1,8 +1,8 @@
 # Scope and Competency Questions of the Person Ontology
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/person`
 
 ## 1. Purpose

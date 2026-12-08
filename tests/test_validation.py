@@ -51,7 +51,7 @@ def test_reference_vocabulary_without_version_iri_is_rejected(tmp_path: Path) ->
     dataset_dir = tmp_path / "vocabulary"
     dataset_dir.mkdir()
     (dataset_dir / "vocabulary.ttl").write_text(
-        "<https://www.construct-x.org/vocab/example> "
+        "<https://w3id.org/constructx/vocab/example> "
         "a <http://www.w3.org/2002/07/owl#Ontology> .\n",
         encoding="utf-8",
     )
@@ -64,8 +64,8 @@ def test_reference_vocabulary_without_version_iri_is_rejected(tmp_path: Path) ->
                 "type: reference-vocabulary",
                 "status: draft",
                 "version: 0.1.0",
-                "vocabulary_iri: https://www.construct-x.org/vocab/example",
-                "namespace: https://www.construct-x.org/vocab/example#",
+                "vocabulary_iri: https://w3id.org/constructx/vocab/example",
+                "namespace: https://w3id.org/constructx/vocab/example#",
                 "dependencies: []",
                 "artifacts:",
                 "  data: vocabulary.ttl",

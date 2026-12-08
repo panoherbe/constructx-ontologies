@@ -2,13 +2,14 @@
 
 
 
+
 <!doctype html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Construct-X Identifier Ontology</title>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Identifier Ontology", "termSet": "https://w3id.org/constructx/identifier#", "url": "https://w3id.org/constructx/identifier"}, "dateCreated": "2026-09-01", "description": "Defines the shared Construct-X contract for domain identifiers based on ADMS and SKOS without introducing parallel local identifier terms.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-id.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Identifier Ontology", "publisher": "https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/identifier", "version": "0.1.0"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "about": {"@type": "DefinedTermSet", "name": "Construct-X Identifier Ontology", "termSet": "https://w3id.org/constructx/identifier#", "url": "https://w3id.org/constructx/identifier"}, "dateCreated": "2026-09-01", "dateModified": "2026-12-08", "description": "Defines the shared Construct-X contract for domain identifiers based on ADMS and SKOS without introducing parallel local identifier terms.", "encoding": [{"@type": "MediaObject", "contentUrl": "downloads/conx-id.ttl", "encodingFormat": "text/turtle", "name": "Turtle source"}], "license": "https://creativecommons.org/licenses/by/4.0/", "mentions": [{"@type": "CreativeWork", "name": "dcterms", "url": "http://purl.org/dc/terms/"}, {"@type": "CreativeWork", "name": "vann", "url": "http://purl.org/vocab/vann/"}], "name": "Construct-X Identifier Ontology", "publisher": "https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1", "url": "https://w3id.org/constructx/identifier", "version": "0.1.1"}</script>
 <script data-ontolens-asset="cytoscape.min.js">/*!
 Copyright (c) 2016-2024, The Cytoscape Consortium.
 
@@ -10537,6 +10538,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     h3 { margin: 26px 0 10px; color: var(--brand-dark); font-size: 1.15rem; }
     a { color: #0b5cad; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .union-operator { color: var(--muted); }
     table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; }
     th, td { padding: 9px 10px; border: 1px solid var(--line); vertical-align: top; text-align: left; }
     th { width: 230px; background: var(--panel); font-weight: 650; }
@@ -11005,7 +11007,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
       <div class="hero-copy">
         <h1>Construct-X Identifier Ontology</h1>
 <p class="subtitle">Defines the shared Construct-X contract for domain identifiers based on ADMS and SKOS without introducing parallel local identifier terms.</p>        <div class="hero-meta">
-<span class="version">Version 0.1.0</span><span class="hero-stat">Prefix conx-id</span>          <span class="hero-stat">0 classes</span>
+<span class="version">Version 0.1.1</span><span class="hero-stat">Prefix conx-id</span>          <span class="hero-stat">0 classes</span>
           <span class="hero-stat">0 properties</span>
         </div>
       </div>
@@ -11045,6 +11047,9 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
     <main>
     <section id="metadata">
       <h2>Ontology Metadata</h2>
+      <p class="muted">RDF languages in this document:
+de, en (primary).
+      </p>
       <table>
         <tr><th>URI</th><td><a href="https://w3id.org/constructx/identifier">https://w3id.org/constructx/identifier</a></td></tr>
         <tr class="">
@@ -11065,15 +11070,19 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Version info</th>
-          <td>0.1.0</td>
+          <td>0.1.1</td>
         </tr>
         <tr class="">
           <th>Version IRI</th>
-          <td><a href="https://w3id.org/constructx/identifier/0.1.0">https://w3id.org/constructx/identifier/0.1.0</a></td>
+          <td><a href="https://w3id.org/constructx/identifier/0.1.1">https://w3id.org/constructx/identifier/0.1.1</a></td>
         </tr>
         <tr class="">
           <th>Creation date</th>
           <td>2026-09-01</td>
+        </tr>
+        <tr class="">
+          <th>Modification Date</th>
+          <td>2026-12-08</td>
         </tr>
         <tr class="">
           <th>License</th>
@@ -11081,7 +11090,7 @@ module.exports = __WEBPACK_EXTERNAL_MODULE__140__;
         </tr>
         <tr class="">
           <th>Publisher</th>
-          <td><a href="https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1">https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1</a></td>
+          <td><a href="https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1">https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1</a></td>
         </tr>
       </table>
     </section>

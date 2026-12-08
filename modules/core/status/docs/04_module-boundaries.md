@@ -1,8 +1,8 @@
 # Status Module Boundaries
 
 **Status:** Implemented; draft release  
-**Version:** 0.1.1\
-**As of:** 11 November 2026  
+**Version:** 0.1.2\
+**As of:** 8 December 2026
 **Scope:** `core/status`
 
 ## 1. Responsibility
@@ -15,12 +15,12 @@ projects, goods, measurement definitions or actors.
 
 | Dependency | Use |
 | --- | --- |
-| Agent Core 0.1.0 | Type of the optional reportedBy actor |
-| Person / Organization Core 0.2.0 (optional context) | Establish that a specifically typed reporting actor is an Agent |
-| VSO Core 0.1.0 | AssignedProperty, PropertyState and their existing rules |
-| VSO/ISOProps profile 0.1.0 | ISOProps v2.2 definition metadata, datatype and unit validation |
+| Agent Core 0.1.1 | Type of the optional reportedBy actor |
+| Person / Organization Core 0.2.1 (optional context) | Establish that a specifically typed reporting actor is an Agent |
+| VSO Core 0.1.1 | AssignedProperty, PropertyState and their existing rules |
+| VSO/ISOProps profile 0.2.0 | ISOProps v2.2 definition metadata, datatype and unit validation |
 | SKOS | Concept types, labeling and vocabulary organization |
-| Three status vocabularies 0.1.1 | Initial concepts and explicit compatibility links |
+| Three status vocabularies 0.2.0 | Initial concepts and explicit compatibility links |
 
 Dependencies are referenced or loaded for validation, not silently downloaded
 through owl:imports. The runtime bundle uses local pinned versions.

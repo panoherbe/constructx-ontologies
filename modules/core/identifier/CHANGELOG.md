@@ -1,5 +1,9 @@
 # Changelog
 
+## Ontology 0.1.1 and Core shapes 0.1.1 - 2026-12-08
+
+The publisher uses a revision-specific w3id identifier.
+
 ## Unreleased
 
 - Adopt `https://w3id.org/constructx/identifier` and `https://w3id.org/constructx/shapes/identifier/core`. Both graphs retain draft version `0.1.0`. Person, Organization and Document import the versioned Core shapes.

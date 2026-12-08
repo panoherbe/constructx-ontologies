@@ -42,9 +42,9 @@ def test_agent_module_metadata_matches_the_tbox() -> None:
 
     assert metadata["id"] == "agent"
     assert metadata["type"] == "core"
-    assert metadata["version"] == "0.1.0"
+    assert metadata["version"] == "0.1.1"
     assert metadata["ontology_iri"] == str(ONTOLOGY_IRI)
-    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.1.0"
+    assert metadata["version_iri"] == f"{ONTOLOGY_IRI}/0.1.1"
     assert metadata["namespace"] == str(CONX_AGENT)
     assert metadata["artifacts"]["ontology"] == "ontology/conx-agent.ttl"
     assert metadata["artifacts"]["core_shapes"] is None

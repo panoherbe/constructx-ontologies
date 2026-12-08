@@ -1,13 +1,13 @@
 # Status Module Index
 
 **Status:** Implemented; draft release  
-**Version:** 0.1.1\
-**As of:** 7 December 2026\
+**Version:** 0.1.2\
+**As of:** 8 December 2026\
 **Scope:** `core/status`
 
 ## 1. Overview
 
-The Status ontology 0.1.1 defines the vocabulary. The Core shapes 0.2.0
+The Status ontology 0.1.2 defines the vocabulary. The Core shapes 0.3.0
 define the validation requirements. The complete
 runtime bundle is assembled by [validate_status.py](../../../../scripts/validate_status.py).
 It can also be exported as a complete standalone package using
@@ -45,7 +45,7 @@ The detailed repository documentation remains in English.
 
 ## 4. Technical Artifacts
 
-The [Status reference](status.html#StatusAssignment) describes the ontology at `https://w3id.org/constructx/status`. Download the [ontology 0.1.1](../versions/0.1.1/ontology.ttl) and [Core shapes 0.2.0](../versions/0.2.0/shapes/core.ttl).
+The [Status reference](status.html#StatusAssignment) describes the ontology at `https://w3id.org/constructx/status`. Download the [ontology 0.1.2](../versions/0.1.2/ontology.ttl) and [Core shapes 0.3.0](../versions/0.3.0/shapes/core.ttl).
 
 - [Module metadata](../module.yaml)
 - [Ontology](../ontology/conx-status.ttl)

@@ -1,10 +1,10 @@
 # Scope and Competency Questions of the Organization Ontology
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.2.0\
-**As of:** 7 December 2026\
+**Version:** 0.2.1\
+**As of:** 8 December 2026\
 **Scope:** `core/organization`  
-**Implementation status:** T-Box 0.2.0 and Core Shapes 0.4.0 implemented
+**Implementation status:** T-Box 0.2.1 and Core Shapes 0.5.0 implemented
 
 ## 1. Purpose
 
@@ -114,7 +114,7 @@ A fixed global list of VAT ID, LEI, EUID, EORI, and GLN would be incorrect. Thes
 - GLN for GS1-identified legal entities, functions, or locations,
 - DID for technical control, rather than sole proof of legal identity.
 
-Version 0.2.0 therefore checks the ADMS structure but not a jurisdiction-dependent allowlist. Business-partner-specific customer, supplier, tenant, or location numbers belong to the respective relationship or process resource rather than generally to the organization.
+Version 0.2.1 therefore checks the ADMS structure but not a jurisdiction-dependent allowlist. Business-partner-specific customer, supplier, tenant, or location numbers belong to the respective relationship or process resource rather than generally to the organization.
 
 ### OCQ-07: How are organizational units and locations separated?
 

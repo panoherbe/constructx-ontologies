@@ -1,8 +1,8 @@
 # Contact Core Shapes
 
 **Status:** Implemented  
-**Version:** 0.4.0\
-**As of:** 7 December 2026\
+**Version:** 0.5.0\
+**As of:** 8 December 2026\
 **Scope:** Contact Core Shapes
 
 The Contact Core Shapes validate the general, use-case-independent data contracts of the Construct-X Contact Ontology. The T-Box remains semantically open under the open-world assumption; the core profile, by contrast, checks concrete data submissions.
@@ -10,9 +10,9 @@ The Contact Core Shapes validate the general, use-case-independent data contract
 ```text
 Shape graph: modules/core/contact/shapes/conx-contact-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/contact/core
-Version IRI: https://w3id.org/constructx/shapes/contact/core/0.4.0
+Version IRI: https://w3id.org/constructx/shapes/contact/core/0.5.0
 Namespace:   https://w3id.org/constructx/shapes/contact/core#
-Version:     0.4.0
+Version:     0.5.0
 ```
 
 ## 1. Validated Contracts

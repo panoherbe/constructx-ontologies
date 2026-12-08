@@ -1,6 +1,6 @@
 @prefix conx-person: <https://w3id.org/constructx/person#> .
 @prefix ex: <https://example.org/id/> .
-@prefix gender: <https://www.construct-x.org/vocab/gender#> .
+@prefix gender: <https://w3id.org/constructx/vocab/gender#> .
 
 ex:person-without-disclosed-gender
   a conx-person:Person ;

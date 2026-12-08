@@ -1,11 +1,11 @@
 # Generated from ISO identifiers published in the EU ATU authority table.
 
 PREFIX adms: <http://www.w3.org/ns/adms#>
-PREFIX areas: <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de#>
+PREFIX areas: <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de#>
 PREFIX conx-addr: <https://w3id.org/constructx/address#>
-PREFIX countries: <https://www.construct-x.org/vocab/country#>
+PREFIX countries: <https://w3id.org/constructx/vocab/country#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
-PREFIX id-scheme: <https://www.construct-x.org/vocab/identifier-scheme#>
+PREFIX id-scheme: <https://w3id.org/constructx/vocab/identifier-scheme#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX schema: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -16,9 +16,9 @@ areas:DE-BB
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_BB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Land Brandenburg"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -33,9 +33,9 @@ areas:DE-BE
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_STS_BE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Stadtstaat Berlin"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -50,9 +50,9 @@ areas:DE-BW
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_BW> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Land Baden-Württemberg"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -67,9 +67,9 @@ areas:DE-BY
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_BY> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Bayern"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -84,9 +84,9 @@ areas:DE-HB
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_STS_HB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Stadtstaat Bremen"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -101,9 +101,9 @@ areas:DE-HE
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_HE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Land Hessen"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -118,9 +118,9 @@ areas:DE-HH
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_STS_HH> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Stadtstaat Hamburg"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -135,9 +135,9 @@ areas:DE-MV
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_MV> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Land Mecklenburg-Vorpommern"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -152,9 +152,9 @@ areas:DE-NI
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_NI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Land Niedersachsen"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -169,9 +169,9 @@ areas:DE-NW
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_NW> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Land Nordrhein-Westfalen"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -186,9 +186,9 @@ areas:DE-RP
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_RP> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Land Rheinland-Pfalz"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -203,9 +203,9 @@ areas:DE-SH
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_SH> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Land Schleswig-Holstein"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -220,9 +220,9 @@ areas:DE-SL
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_SL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Saarland"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -237,9 +237,9 @@ areas:DE-SN
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_SN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Freistaat Sachsen"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -254,9 +254,9 @@ areas:DE-ST
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_ST> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Land Sachsen-Anhalt"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -271,9 +271,9 @@ areas:DE-TH
         skos:Concept ,
         conx-addr:AdministrativeArea ;
     dcterms:source <http://publications.europa.eu/resource/authority/atu/DEU_LD_TH> ;
-    skos:inScheme <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     skos:prefLabel "Freistaat Thüringen"@de ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de> ;
     adms:identifier
         [
             a adms:Identifier ;
@@ -283,7 +283,7 @@ areas:DE-TH
     conx-addr:hasBroaderAdministrativeTerritory countries:DEU ;
 .
 
-<https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de>
+<https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de>
     a
         owl:Ontology ,
         skos:ConceptScheme ;
@@ -304,8 +304,8 @@ areas:DE-TH
         "Die 16 Länder der Bundesrepublik Deutschland mit ISO-3166-2-Kennung."@de ,
         "The 16 states of the Federal Republic of Germany with ISO 3166-2 codes."@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-11-26"^^xsd:date ;
-    dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
     dcterms:source
         <http://publications.europa.eu/resource/dataset/atu> ,
         <https://www.iso.org/iso-3166-country-codes.html> ;
@@ -329,9 +329,9 @@ areas:DE-TH
         areas:DE-SN ,
         areas:DE-ST ,
         areas:DE-TH ;
-    schema:version "0.2.0" ;
-    owl:versionIRI <https://www.construct-x.org/vocab/administrative-area/iso-3166-2-de/0.2.0> ;
-    owl:versionInfo "0.2.0" ;
+    schema:version "0.3.0" ;
+    owl:versionIRI <https://w3id.org/constructx/vocab/administrative-area/iso-3166-2-de/0.3.0> ;
+    owl:versionInfo "0.3.0" ;
 .
 
 

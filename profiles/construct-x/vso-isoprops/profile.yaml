@@ -2,30 +2,30 @@ id: vso-isoprops
 title: Construction-X VSO ISOProps Profile
 type: profile
 status: draft
-version: 0.1.0
+version: 0.2.0
 
 target_module: vso
 shape_set: isoprops
 graph_iri: https://w3id.org/constructx/shapes/vso/isoprops
-version_iri: https://w3id.org/constructx/shapes/vso/isoprops/0.1.0
+version_iri: https://w3id.org/constructx/shapes/vso/isoprops/0.2.0
 namespace: https://w3id.org/constructx/shapes/vso/isoprops#
 created: 2026-09-01
-modified: 2026-12-04
+modified: 2026-12-08
 license: https://creativecommons.org/licenses/by/4.0/
-publisher: https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
 
 dependencies:
   - id: vso
     relation: validated-with
-    version: 0.1.0
+    version: 0.1.1
     ontology_iri: https://w3id.org/constructx/vso
-    version_iri: https://w3id.org/constructx/vso/0.1.0
+    version_iri: https://w3id.org/constructx/vso/0.1.1
     namespace: https://w3id.org/constructx/vso#
   - id: vso-core-shapes
     relation: validated-with
-    version: 0.1.0
+    version: 0.1.1
     graph_iri: https://w3id.org/constructx/shapes/vso/core
-    version_iri: https://w3id.org/constructx/shapes/vso/core/0.1.0
+    version_iri: https://w3id.org/constructx/shapes/vso/core/0.1.1
     namespace: https://w3id.org/constructx/shapes/vso/core#
   - id: isoprops
     relation: referenced-not-imported

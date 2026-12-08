@@ -40,7 +40,7 @@ def test_term_catalog_documents_every_address_tbox_term() -> None:
 def test_address_role_documentation_covers_every_controlled_role() -> None:
     documentation = ROLE_DOCUMENTATION.read_text(encoding="utf-8")
     roles = Graph().parse(ROLES_FILE, format="turtle")
-    role_namespace = Namespace("https://www.construct-x.org/vocab/address-role#")
+    role_namespace = Namespace("https://w3id.org/constructx/vocab/address-role#")
 
     role_resources = set(roles.subjects(RDF.type, CONX_ADDR.LocationRole))
     assert len(role_resources) == 11

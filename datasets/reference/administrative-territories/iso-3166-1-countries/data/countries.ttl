@@ -2,9 +2,9 @@
 
 PREFIX adms: <http://www.w3.org/ns/adms#>
 PREFIX conx-addr: <https://w3id.org/constructx/address#>
-PREFIX countries: <https://www.construct-x.org/vocab/country#>
+PREFIX countries: <https://w3id.org/constructx/vocab/country#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
-PREFIX id-scheme: <https://www.construct-x.org/vocab/identifier-scheme#>
+PREFIX id-scheme: <https://w3id.org/constructx/vocab/identifier-scheme#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX schema: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -15,11 +15,11 @@ countries:ABW
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ABW> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Aruba"@de ,
         "Aruba"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -43,11 +43,11 @@ countries:AFG
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/AFG> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Afghanistan"@de ,
         "Afghanistan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -71,11 +71,11 @@ countries:AGO
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/AGO> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Angola"@de ,
         "Angola"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -99,11 +99,11 @@ countries:AIA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/AIA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Anguilla"@de ,
         "Anguilla"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -127,11 +127,11 @@ countries:ALA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ALA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Ålandinseln"@de ,
         "Åland Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -155,11 +155,11 @@ countries:ALB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ALB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Albanien"@de ,
         "Albania"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -183,11 +183,11 @@ countries:AND
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/AND> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Andorra"@de ,
         "Andorra"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -211,11 +211,11 @@ countries:ARE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ARE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Vereinigte Arabische Emirate"@de ,
         "United Arab Emirates"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -239,11 +239,11 @@ countries:ARG
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ARG> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Argentinien"@de ,
         "Argentina"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -267,11 +267,11 @@ countries:ARM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ARM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Armenien"@de ,
         "Armenia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -295,11 +295,11 @@ countries:ASM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ASM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Amerikanisch-Samoa"@de ,
         "American Samoa"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -323,11 +323,11 @@ countries:ATA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ATA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Antarktis"@de ,
         "Antarctica"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -351,11 +351,11 @@ countries:ATF
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ATF> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Französische Süd- und Antarktisgebiete"@de ,
         "French Southern and Antarctic Lands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -379,11 +379,11 @@ countries:ATG
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ATG> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Antigua und Barbuda"@de ,
         "Antigua and Barbuda"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -407,11 +407,11 @@ countries:AUS
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/AUS> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Australien"@de ,
         "Australia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -435,11 +435,11 @@ countries:AUT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/AUT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Österreich"@de ,
         "Austria"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -463,11 +463,11 @@ countries:AZE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/AZE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Aserbaidschan"@de ,
         "Azerbaijan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -491,11 +491,11 @@ countries:BDI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BDI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Burundi"@de ,
         "Burundi"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -519,11 +519,11 @@ countries:BEL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BEL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Belgien"@de ,
         "Belgium"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -547,11 +547,11 @@ countries:BEN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BEN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Benin"@de ,
         "Benin"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -575,11 +575,11 @@ countries:BES
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BES> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bonaire, Sint Eustatius und Saba"@de ,
         "Bonaire, Sint Eustatius and Saba"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -603,11 +603,11 @@ countries:BFA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BFA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Burkina Faso"@de ,
         "Burkina Faso"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -631,11 +631,11 @@ countries:BGD
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BGD> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bangladesch"@de ,
         "Bangladesh"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -659,11 +659,11 @@ countries:BGR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BGR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bulgarien"@de ,
         "Bulgaria"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -687,11 +687,11 @@ countries:BHR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BHR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bahrain"@de ,
         "Bahrain"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -715,11 +715,11 @@ countries:BHS
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BHS> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bahamas"@de ,
         "Bahamas"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -743,11 +743,11 @@ countries:BIH
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BIH> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bosnien und Herzegowina"@de ,
         "Bosnia and Herzegovina"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -771,11 +771,11 @@ countries:BLM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BLM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "St. Barthélemy"@de ,
         "Saint Barthélemy"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -799,11 +799,11 @@ countries:BLR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BLR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Belarus"@de ,
         "Belarus"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -827,11 +827,11 @@ countries:BLZ
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BLZ> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Belize"@de ,
         "Belize"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -855,11 +855,11 @@ countries:BMU
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BMU> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bermuda"@de ,
         "Bermuda"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -883,11 +883,11 @@ countries:BOL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BOL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bolivien"@de ,
         "Bolivia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -911,11 +911,11 @@ countries:BRA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BRA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Brasilien"@de ,
         "Brazil"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -939,11 +939,11 @@ countries:BRB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BRB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Barbados"@de ,
         "Barbados"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -967,11 +967,11 @@ countries:BRN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BRN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Brunei"@de ,
         "Brunei"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -995,11 +995,11 @@ countries:BTN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BTN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bhutan"@de ,
         "Bhutan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1023,11 +1023,11 @@ countries:BVT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BVT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Bouvetinsel"@de ,
         "Bouvet Island"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1051,11 +1051,11 @@ countries:BWA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/BWA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Botsuana"@de ,
         "Botswana"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1079,11 +1079,11 @@ countries:CAF
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CAF> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Zentralafrikanische Republik"@de ,
         "Central African Republic"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1107,11 +1107,11 @@ countries:CAN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CAN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kanada"@de ,
         "Canada"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1135,11 +1135,11 @@ countries:CCK
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CCK> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kokosinseln"@de ,
         "Cocos (Keeling) Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1163,11 +1163,11 @@ countries:CHE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CHE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Schweiz"@de ,
         "Switzerland"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1191,11 +1191,11 @@ countries:CHL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CHL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Chile"@de ,
         "Chile"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1219,11 +1219,11 @@ countries:CHN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CHN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "China"@de ,
         "China"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1247,11 +1247,11 @@ countries:CIV
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CIV> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Côte d’Ivoire"@de ,
         "Côte d’Ivoire"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1275,11 +1275,11 @@ countries:CMR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CMR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kamerun"@de ,
         "Cameroon"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1303,11 +1303,11 @@ countries:COD
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/COD> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Demokratische Republik Kongo"@de ,
         "Democratic Republic of the Congo"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1331,11 +1331,11 @@ countries:COG
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/COG> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kongo"@de ,
         "Congo"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1359,11 +1359,11 @@ countries:COK
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/COK> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Cookinseln"@de ,
         "Cook Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1387,11 +1387,11 @@ countries:COL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/COL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kolumbien"@de ,
         "Colombia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1415,11 +1415,11 @@ countries:COM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/COM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Komoren"@de ,
         "Comoros"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1443,11 +1443,11 @@ countries:CPV
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CPV> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Cabo Verde"@de ,
         "Cabo Verde"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1471,11 +1471,11 @@ countries:CRI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CRI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Costa Rica"@de ,
         "Costa Rica"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1499,11 +1499,11 @@ countries:CUB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CUB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kuba"@de ,
         "Cuba"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1527,11 +1527,11 @@ countries:CUW
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CUW> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Curaçao"@de ,
         "Curaçao"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1555,11 +1555,11 @@ countries:CXR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CXR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Weihnachtsinsel"@de ,
         "Christmas Island"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1583,11 +1583,11 @@ countries:CYM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CYM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kaimaninseln"@de ,
         "Cayman Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1611,11 +1611,11 @@ countries:CYP
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CYP> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Zypern"@de ,
         "Cyprus"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1639,11 +1639,11 @@ countries:CZE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/CZE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Tschechien"@de ,
         "Czechia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1667,11 +1667,11 @@ countries:DEU
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/DEU> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Deutschland"@de ,
         "Germany"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1695,11 +1695,11 @@ countries:DJI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/DJI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Dschibuti"@de ,
         "Djibouti"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1723,11 +1723,11 @@ countries:DMA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/DMA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Dominica"@de ,
         "Dominica"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1751,11 +1751,11 @@ countries:DNK
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/DNK> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Dänemark"@de ,
         "Denmark"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1779,11 +1779,11 @@ countries:DOM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/DOM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Dominikanische Republik"@de ,
         "Dominican Republic"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1807,11 +1807,11 @@ countries:DZA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/DZA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Algerien"@de ,
         "Algeria"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1835,11 +1835,11 @@ countries:ECU
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ECU> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Ecuador"@de ,
         "Ecuador"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1863,11 +1863,11 @@ countries:EGY
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/EGY> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Ägypten"@de ,
         "Egypt"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1891,11 +1891,11 @@ countries:ERI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ERI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Eritrea"@de ,
         "Eritrea"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1919,11 +1919,11 @@ countries:ESH
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ESH> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Westsahara"@de ,
         "Western Sahara"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1947,11 +1947,11 @@ countries:ESP
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ESP> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Spanien"@de ,
         "Spain"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -1975,11 +1975,11 @@ countries:EST
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/EST> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Estland"@de ,
         "Estonia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2003,11 +2003,11 @@ countries:ETH
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ETH> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Äthiopien"@de ,
         "Ethiopia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2031,11 +2031,11 @@ countries:FIN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/FIN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Finnland"@de ,
         "Finland"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2059,11 +2059,11 @@ countries:FJI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/FJI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Fidschi"@de ,
         "Fiji"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2087,11 +2087,11 @@ countries:FLK
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/FLK> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Falklandinseln"@de ,
         "Falkland Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2115,11 +2115,11 @@ countries:FRA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/FRA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Frankreich"@de ,
         "France"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2143,11 +2143,11 @@ countries:FRO
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/FRO> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Färöer"@de ,
         "Faroes"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2171,11 +2171,11 @@ countries:FSM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/FSM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Mikronesien"@de ,
         "Micronesia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2199,11 +2199,11 @@ countries:GAB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GAB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Gabun"@de ,
         "Gabon"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2227,11 +2227,11 @@ countries:GBR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GBR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Vereinigtes Königreich"@de ,
         "United Kingdom"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2255,11 +2255,11 @@ countries:GEO
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GEO> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Georgien"@de ,
         "Georgia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2283,11 +2283,11 @@ countries:GGY
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GGY> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Guernsey"@de ,
         "Guernsey"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2311,11 +2311,11 @@ countries:GHA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GHA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Ghana"@de ,
         "Ghana"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2339,11 +2339,11 @@ countries:GIB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GIB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Gibraltar"@de ,
         "Gibraltar"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2367,11 +2367,11 @@ countries:GIN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GIN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Guinea"@de ,
         "Guinea"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2395,11 +2395,11 @@ countries:GLP
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GLP> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Guadeloupe"@de ,
         "Guadeloupe"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2423,11 +2423,11 @@ countries:GMB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GMB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Gambia"@de ,
         "The Gambia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2451,11 +2451,11 @@ countries:GNB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GNB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Guinea-Bissau"@de ,
         "Guinea-Bissau"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2479,11 +2479,11 @@ countries:GNQ
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GNQ> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Äquatorialguinea"@de ,
         "Equatorial Guinea"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2507,11 +2507,11 @@ countries:GRC
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GRC> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Griechenland"@de ,
         "Greece"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2535,11 +2535,11 @@ countries:GRD
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GRD> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Grenada"@de ,
         "Grenada"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2563,11 +2563,11 @@ countries:GRL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GRL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Grönland"@de ,
         "Greenland"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2591,11 +2591,11 @@ countries:GTM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GTM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Guatemala"@de ,
         "Guatemala"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2619,11 +2619,11 @@ countries:GUF
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GUF> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Französisch-Guayana"@de ,
         "French Guiana"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2647,11 +2647,11 @@ countries:GUM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GUM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Guam"@de ,
         "Guam"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2675,11 +2675,11 @@ countries:GUY
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/GUY> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Guyana"@de ,
         "Guyana"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2703,11 +2703,11 @@ countries:HKG
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/HKG> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Hongkong"@de ,
         "Hong Kong"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2731,11 +2731,11 @@ countries:HMD
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/HMD> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Heard und die McDonaldinseln"@de ,
         "Heard Island and McDonald Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2759,11 +2759,11 @@ countries:HND
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/HND> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Honduras"@de ,
         "Honduras"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2787,11 +2787,11 @@ countries:HRV
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/HRV> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kroatien"@de ,
         "Croatia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2815,11 +2815,11 @@ countries:HTI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/HTI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Haiti"@de ,
         "Haiti"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2843,11 +2843,11 @@ countries:HUN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/HUN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Ungarn"@de ,
         "Hungary"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2871,11 +2871,11 @@ countries:IDN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/IDN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Indonesien"@de ,
         "Indonesia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2899,11 +2899,11 @@ countries:IMN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/IMN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Insel Man"@de ,
         "Isle of Man"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2927,11 +2927,11 @@ countries:IND
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/IND> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Indien"@de ,
         "India"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2955,11 +2955,11 @@ countries:IOT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/IOT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Britisches Territorium im Indischen Ozean"@de ,
         "British Indian Ocean Territory"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -2983,11 +2983,11 @@ countries:IRL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/IRL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Irland"@de ,
         "Ireland"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3011,11 +3011,11 @@ countries:IRN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/IRN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Iran"@de ,
         "Iran"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3039,11 +3039,11 @@ countries:IRQ
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/IRQ> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Irak"@de ,
         "Iraq"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3067,11 +3067,11 @@ countries:ISL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ISL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Island"@de ,
         "Iceland"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3095,11 +3095,11 @@ countries:ISR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ISR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Israel"@de ,
         "Israel"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3123,11 +3123,11 @@ countries:ITA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ITA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Italien"@de ,
         "Italy"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3151,11 +3151,11 @@ countries:JAM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/JAM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Jamaika"@de ,
         "Jamaica"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3179,11 +3179,11 @@ countries:JEY
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/JEY> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Jersey"@de ,
         "Jersey"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3207,11 +3207,11 @@ countries:JOR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/JOR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Jordanien"@de ,
         "Jordan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3235,11 +3235,11 @@ countries:JPN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/JPN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Japan"@de ,
         "Japan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3263,11 +3263,11 @@ countries:KAZ
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/KAZ> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kasachstan"@de ,
         "Kazakhstan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3291,11 +3291,11 @@ countries:KEN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/KEN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kenia"@de ,
         "Kenya"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3319,11 +3319,11 @@ countries:KGZ
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/KGZ> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kirgisistan"@de ,
         "Kyrgyzstan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3347,11 +3347,11 @@ countries:KHM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/KHM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kambodscha"@de ,
         "Cambodia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3375,11 +3375,11 @@ countries:KIR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/KIR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kiribati"@de ,
         "Kiribati"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3403,11 +3403,11 @@ countries:KNA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/KNA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "St. Kitts und Nevis"@de ,
         "Saint Kitts and Nevis"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3431,11 +3431,11 @@ countries:KOR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/KOR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Südkorea"@de ,
         "South Korea"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3459,11 +3459,11 @@ countries:KWT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/KWT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kuwait"@de ,
         "Kuwait"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3487,11 +3487,11 @@ countries:LAO
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LAO> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Laos"@de ,
         "Laos"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3515,11 +3515,11 @@ countries:LBN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LBN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Libanon"@de ,
         "Lebanon"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3543,11 +3543,11 @@ countries:LBR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LBR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Liberia"@de ,
         "Liberia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3571,11 +3571,11 @@ countries:LBY
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LBY> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Libyen"@de ,
         "Libya"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3599,11 +3599,11 @@ countries:LCA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LCA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "St. Lucia"@de ,
         "Saint Lucia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3627,11 +3627,11 @@ countries:LIE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LIE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Liechtenstein"@de ,
         "Liechtenstein"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3655,11 +3655,11 @@ countries:LKA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LKA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Sri Lanka"@de ,
         "Sri Lanka"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3683,11 +3683,11 @@ countries:LSO
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LSO> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Lesotho"@de ,
         "Lesotho"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3711,11 +3711,11 @@ countries:LTU
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LTU> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Litauen"@de ,
         "Lithuania"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3739,11 +3739,11 @@ countries:LUX
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LUX> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Luxemburg"@de ,
         "Luxembourg"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3767,11 +3767,11 @@ countries:LVA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/LVA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Lettland"@de ,
         "Latvia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3795,11 +3795,11 @@ countries:MAC
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MAC> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Macau"@de ,
         "Macao"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3823,11 +3823,11 @@ countries:MAF
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MAF> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "St. Martin"@de ,
         "Saint Martin"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3851,11 +3851,11 @@ countries:MAR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MAR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Marokko"@de ,
         "Morocco"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3879,11 +3879,11 @@ countries:MCO
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MCO> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Monaco"@de ,
         "Monaco"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3907,11 +3907,11 @@ countries:MDA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MDA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Moldau"@de ,
         "Moldova"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3935,11 +3935,11 @@ countries:MDG
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MDG> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Madagaskar"@de ,
         "Madagascar"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3963,11 +3963,11 @@ countries:MDV
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MDV> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Malediven"@de ,
         "Maldives"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -3991,11 +3991,11 @@ countries:MEX
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MEX> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Mexiko"@de ,
         "Mexico"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4019,11 +4019,11 @@ countries:MHL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MHL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Marshallinseln"@de ,
         "Marshall Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4047,11 +4047,11 @@ countries:MKD
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MKD> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Nordmazedonien"@de ,
         "North Macedonia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4075,11 +4075,11 @@ countries:MLI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MLI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Mali"@de ,
         "Mali"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4103,11 +4103,11 @@ countries:MLT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MLT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Malta"@de ,
         "Malta"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4131,11 +4131,11 @@ countries:MMR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MMR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Myanmar/Birma"@de ,
         "Myanmar/Burma"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4159,11 +4159,11 @@ countries:MNE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MNE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Montenegro"@de ,
         "Montenegro"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4187,11 +4187,11 @@ countries:MNG
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MNG> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Mongolei"@de ,
         "Mongolia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4215,11 +4215,11 @@ countries:MNP
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MNP> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Nördliche Marianen"@de ,
         "Northern Mariana Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4243,11 +4243,11 @@ countries:MOZ
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MOZ> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Mosambik"@de ,
         "Mozambique"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4271,11 +4271,11 @@ countries:MRT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MRT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Mauretanien"@de ,
         "Mauritania"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4299,11 +4299,11 @@ countries:MSR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MSR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Montserrat"@de ,
         "Montserrat"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4327,11 +4327,11 @@ countries:MTQ
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MTQ> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Martinique"@de ,
         "Martinique"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4355,11 +4355,11 @@ countries:MUS
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MUS> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Mauritius"@de ,
         "Mauritius"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4383,11 +4383,11 @@ countries:MWI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MWI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Malawi"@de ,
         "Malawi"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4411,11 +4411,11 @@ countries:MYS
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MYS> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Malaysia"@de ,
         "Malaysia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4439,11 +4439,11 @@ countries:MYT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/MYT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Mayotte"@de ,
         "Mayotte"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4467,11 +4467,11 @@ countries:NAM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NAM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Namibia"@de ,
         "Namibia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4495,11 +4495,11 @@ countries:NCL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NCL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Neukaledonien"@de ,
         "New Caledonia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4523,11 +4523,11 @@ countries:NER
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NER> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Niger"@de ,
         "Niger"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4551,11 +4551,11 @@ countries:NFK
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NFK> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Norfolkinsel"@de ,
         "Norfolk Island"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4579,11 +4579,11 @@ countries:NGA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NGA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Nigeria"@de ,
         "Nigeria"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4607,11 +4607,11 @@ countries:NIC
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NIC> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Nicaragua"@de ,
         "Nicaragua"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4635,11 +4635,11 @@ countries:NIU
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NIU> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Niue"@de ,
         "Niue"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4663,11 +4663,11 @@ countries:NLD
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NLD> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Niederlande"@de ,
         "Netherlands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4691,11 +4691,11 @@ countries:NOR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NOR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Norwegen"@de ,
         "Norway"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4719,11 +4719,11 @@ countries:NPL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NPL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Nepal"@de ,
         "Nepal"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4747,11 +4747,11 @@ countries:NRU
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NRU> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Nauru"@de ,
         "Nauru"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4775,11 +4775,11 @@ countries:NZL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/NZL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Neuseeland"@de ,
         "New Zealand"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4803,11 +4803,11 @@ countries:OMN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/OMN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Oman"@de ,
         "Oman"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4831,11 +4831,11 @@ countries:PAK
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PAK> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Pakistan"@de ,
         "Pakistan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4859,11 +4859,11 @@ countries:PAN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PAN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Panama"@de ,
         "Panama"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4887,11 +4887,11 @@ countries:PCN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PCN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Pitcairninseln"@de ,
         "Pitcairn Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4915,11 +4915,11 @@ countries:PER
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PER> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Peru"@de ,
         "Peru"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4943,11 +4943,11 @@ countries:PHL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PHL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Philippinen"@de ,
         "Philippines"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4971,11 +4971,11 @@ countries:PLW
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PLW> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Palau"@de ,
         "Palau"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -4999,11 +4999,11 @@ countries:PNG
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PNG> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Papua-Neuguinea"@de ,
         "Papua New Guinea"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5027,11 +5027,11 @@ countries:POL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/POL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Polen"@de ,
         "Poland"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5055,11 +5055,11 @@ countries:PRI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PRI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Puerto Rico"@de ,
         "Puerto Rico"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5083,11 +5083,11 @@ countries:PRK
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PRK> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Nordkorea"@de ,
         "North Korea"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5111,11 +5111,11 @@ countries:PRT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PRT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Portugal"@de ,
         "Portugal"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5139,11 +5139,11 @@ countries:PRY
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PRY> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Paraguay"@de ,
         "Paraguay"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5167,11 +5167,11 @@ countries:PSE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PSE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Palästina*"@de ,
         "Palestine*"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5195,11 +5195,11 @@ countries:PYF
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/PYF> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Französisch-Polynesien"@de ,
         "French Polynesia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5223,11 +5223,11 @@ countries:QAT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/QAT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Katar"@de ,
         "Qatar"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5251,11 +5251,11 @@ countries:REU
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/REU> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Réunion"@de ,
         "Réunion"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5279,11 +5279,11 @@ countries:ROU
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ROU> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Rumänien"@de ,
         "Romania"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5307,11 +5307,11 @@ countries:RUS
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/RUS> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Russland"@de ,
         "Russia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5335,11 +5335,11 @@ countries:RWA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/RWA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Ruanda"@de ,
         "Rwanda"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5363,11 +5363,11 @@ countries:SAU
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SAU> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Saudi-Arabien"@de ,
         "Saudi Arabia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5391,11 +5391,11 @@ countries:SDN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SDN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Sudan"@de ,
         "Sudan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5419,11 +5419,11 @@ countries:SEN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SEN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Senegal"@de ,
         "Senegal"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5447,11 +5447,11 @@ countries:SGP
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SGP> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Singapur"@de ,
         "Singapore"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5475,11 +5475,11 @@ countries:SGS
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SGS> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Südgeorgien und die Südlichen Sandwichinseln"@de ,
         "South Georgia and the South Sandwich Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5503,11 +5503,11 @@ countries:SHN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SHN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "St. Helena, Ascension und Tristan da Cunha"@de ,
         "Saint Helena, Ascension and Tristan da Cunha"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5531,11 +5531,11 @@ countries:SJM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SJM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Svalbard und Jan Mayen"@de ,
         "Svalbard and Jan Mayen"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5559,11 +5559,11 @@ countries:SLB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SLB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Salomonen"@de ,
         "Solomon Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5587,11 +5587,11 @@ countries:SLE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SLE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Sierra Leone"@de ,
         "Sierra Leone"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5615,11 +5615,11 @@ countries:SLV
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SLV> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "El Salvador"@de ,
         "El Salvador"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5643,11 +5643,11 @@ countries:SMR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SMR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "San Marino"@de ,
         "San Marino"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5671,11 +5671,11 @@ countries:SOM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SOM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Somalia"@de ,
         "Somalia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5699,11 +5699,11 @@ countries:SPM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SPM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "St. Pierre und Miquelon"@de ,
         "Saint Pierre and Miquelon"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5727,11 +5727,11 @@ countries:SRB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SRB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Serbien"@de ,
         "Serbia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5755,11 +5755,11 @@ countries:SSD
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SSD> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Südsudan"@de ,
         "South Sudan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5783,11 +5783,11 @@ countries:STP
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/STP> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "São Tomé und Príncipe"@de ,
         "São Tomé and Príncipe"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5811,11 +5811,11 @@ countries:SUR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SUR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Suriname"@de ,
         "Suriname"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5839,11 +5839,11 @@ countries:SVK
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SVK> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Slowakei"@de ,
         "Slovakia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5867,11 +5867,11 @@ countries:SVN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SVN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Slowenien"@de ,
         "Slovenia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5895,11 +5895,11 @@ countries:SWE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SWE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Schweden"@de ,
         "Sweden"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5923,11 +5923,11 @@ countries:SWZ
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SWZ> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Eswatini"@de ,
         "Eswatini"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5951,11 +5951,11 @@ countries:SXM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SXM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Sint Maarten"@de ,
         "Sint Maarten"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -5979,11 +5979,11 @@ countries:SYC
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SYC> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Seychellen"@de ,
         "Seychelles"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6007,11 +6007,11 @@ countries:SYR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/SYR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Syrien"@de ,
         "Syria"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6035,11 +6035,11 @@ countries:TCA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TCA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Turks- und Caicosinseln"@de ,
         "Turks and Caicos Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6063,11 +6063,11 @@ countries:TCD
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TCD> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Tschad"@de ,
         "Chad"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6091,11 +6091,11 @@ countries:TGO
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TGO> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Togo"@de ,
         "Togo"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6119,11 +6119,11 @@ countries:THA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/THA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Thailand"@de ,
         "Thailand"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6147,11 +6147,11 @@ countries:TJK
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TJK> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Tadschikistan"@de ,
         "Tajikistan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6175,11 +6175,11 @@ countries:TKL
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TKL> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Tokelau"@de ,
         "Tokelau"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6203,11 +6203,11 @@ countries:TKM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TKM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Turkmenistan"@de ,
         "Turkmenistan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6231,11 +6231,11 @@ countries:TLS
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TLS> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Timor-Leste"@de ,
         "Timor-Leste"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6259,11 +6259,11 @@ countries:TON
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TON> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Tonga"@de ,
         "Tonga"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6287,11 +6287,11 @@ countries:TTO
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TTO> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Trinidad und Tobago"@de ,
         "Trinidad and Tobago"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6315,11 +6315,11 @@ countries:TUN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TUN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Tunesien"@de ,
         "Tunisia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6343,11 +6343,11 @@ countries:TUR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TUR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Türkei"@de ,
         "Türkiye"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6371,11 +6371,11 @@ countries:TUV
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TUV> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Tuvalu"@de ,
         "Tuvalu"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6399,11 +6399,11 @@ countries:TWN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TWN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Taiwan"@de ,
         "Taiwan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6427,11 +6427,11 @@ countries:TZA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/TZA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Tansania"@de ,
         "Tanzania"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6455,11 +6455,11 @@ countries:UGA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/UGA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Uganda"@de ,
         "Uganda"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6483,11 +6483,11 @@ countries:UKR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/UKR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Ukraine"@de ,
         "Ukraine"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6511,11 +6511,11 @@ countries:UMI
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/UMI> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Kleinere Amerikanischen Überseeinseln"@de ,
         "United States Minor Outlying Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6539,11 +6539,11 @@ countries:URY
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/URY> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Uruguay"@de ,
         "Uruguay"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6567,11 +6567,11 @@ countries:USA
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/USA> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Vereinigte Staaten"@de ,
         "United States"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6595,11 +6595,11 @@ countries:UZB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/UZB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Usbekistan"@de ,
         "Uzbekistan"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6623,11 +6623,11 @@ countries:VAT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/VAT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Heiliger Stuhl"@de ,
         "Holy See"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6651,11 +6651,11 @@ countries:VCT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/VCT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "St. Vincent und die Grenadinen"@de ,
         "Saint Vincent and the Grenadines"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6679,11 +6679,11 @@ countries:VEN
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/VEN> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Venezuela"@de ,
         "Venezuela"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6707,11 +6707,11 @@ countries:VGB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/VGB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Britische Jungferninseln"@de ,
         "British Virgin Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6735,11 +6735,11 @@ countries:VIR
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/VIR> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Amerikanische Jungferninseln"@de ,
         "US Virgin Islands"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6763,11 +6763,11 @@ countries:VNM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/VNM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Vietnam"@de ,
         "Viet Nam"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6791,11 +6791,11 @@ countries:VUT
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/VUT> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Vanuatu"@de ,
         "Vanuatu"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6819,11 +6819,11 @@ countries:WLF
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/WLF> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Wallis und Futuna"@de ,
         "Wallis and Futuna"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6847,11 +6847,11 @@ countries:WSM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/WSM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Samoa"@de ,
         "Samoa"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6875,11 +6875,11 @@ countries:YEM
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/YEM> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Jemen"@de ,
         "Yemen"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6903,11 +6903,11 @@ countries:ZAF
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ZAF> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Südafrika"@de ,
         "South Africa"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6931,11 +6931,11 @@ countries:ZMB
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ZMB> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Sambia"@de ,
         "Zambia"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6959,11 +6959,11 @@ countries:ZWE
         skos:Concept ,
         conx-addr:Country ;
     dcterms:source <http://publications.europa.eu/resource/authority/country/ZWE> ;
-    skos:inScheme <https://www.construct-x.org/vocab/country> ;
+    skos:inScheme <https://w3id.org/constructx/vocab/country> ;
     skos:prefLabel
         "Simbabwe"@de ,
         "Zimbabwe"@en ;
-    skos:topConceptOf <https://www.construct-x.org/vocab/country> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/country> ;
     adms:identifier 
         [
             a adms:Identifier ;
@@ -6982,7 +6982,7 @@ countries:ZWE
         ] ;
 .
 
-<https://www.construct-x.org/vocab/country>
+<https://w3id.org/constructx/vocab/country>
     a
         owl:Ontology ,
         skos:ConceptScheme ;
@@ -7003,8 +7003,8 @@ countries:ZWE
         "Aktuelle Länder und Gebiete mit ISO-3166-1-Kennungen."@de ,
         "Current countries and territories with ISO 3166-1 identifiers."@en ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-08-18"^^xsd:date ;
-    dcterms:publisher <https://www.construct-x.org/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
     dcterms:source
         <http://publications.europa.eu/resource/dataset/country> ,
         <https://www.iso.org/iso-3166-country-codes.html> ;
@@ -7261,9 +7261,9 @@ countries:ZWE
         countries:ZAF ,
         countries:ZMB ,
         countries:ZWE ;
-    schema:version "0.1.0" ;
-    owl:versionIRI <https://www.construct-x.org/vocab/country/0.1.0> ;
-    owl:versionInfo "0.1.0" ;
+    schema:version "0.2.0" ;
+    owl:versionIRI <https://w3id.org/constructx/vocab/country/0.2.0> ;
+    owl:versionInfo "0.2.0" ;
 .
 
 

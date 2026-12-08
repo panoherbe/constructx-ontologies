@@ -1,8 +1,8 @@
 # Participation Core Shapes
 
 **Status:** Implemented  
-**Version:** 0.3.0  
-**As of:** 19 November 2026  
+**Version:** 0.3.1\
+**As of:** 8 December 2026
 **Scope:** Participation Core Shapes
 
 The Participation Core Shapes validate the general, use-case-independent data contracts of the Construct-X Participation Ontology. The T-Box remains semantically open under the open-world assumption; the core profile checks concrete data submissions.
@@ -10,9 +10,9 @@ The Participation Core Shapes validate the general, use-case-independent data co
 ```text
 Shape graph: modules/core/participation/shapes/conx-part-core.shacl.ttl
 Shape IRI:   https://w3id.org/constructx/shapes/participation/core
-Version IRI: https://w3id.org/constructx/shapes/participation/core/0.3.0
+Version IRI: https://w3id.org/constructx/shapes/participation/core/0.3.1
 Namespace:   https://w3id.org/constructx/shapes/participation/core#
-Version:     0.3.0
+Version:     0.3.1
 ```
 
 ## 1. Validated Contracts

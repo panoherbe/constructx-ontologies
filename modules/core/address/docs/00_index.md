@@ -1,8 +1,8 @@
 # Address Core Module Documentation
 
 **Status:** Confirmed through domain review and implemented  
-**Version:** 0.3.0  
-**As of:** 1 December 2026\
+**Version:** 0.3.1\
+**As of:** 8 December 2026\
 **Scope:** `core/address`
 
 ## 1. Overview
@@ -74,5 +74,5 @@ To check the active graph identifiers, the examples and the HTML download,
 run `uv run pytest -q tests/test_address_w3id_pilot.py` from the repository root.
 
 The [registered Address IRI](https://w3id.org/constructx/address) serves the
-current graph. The [ontology snapshot](../versions/0.3.0/ontology.ttl) and
-[shapes snapshot](../versions/0.3.0/shapes/core.ttl) preserve edition 0.3.0.
+current graph. The [ontology snapshot](../versions/0.3.1/ontology.ttl) and
+[shapes snapshot](../versions/0.3.1/shapes/core.ttl) preserve edition 0.3.1.
