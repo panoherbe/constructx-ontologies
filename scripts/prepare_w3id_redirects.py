@@ -142,6 +142,35 @@ def prepare_publication(manifests: list[Path], *, check: bool = False) -> list[P
     return [*snapshots, *current]
 
 
+def prepare_vocabulary_versions(root: Path, *, check: bool = False) -> list[Path]:
+    pending = {}
+    for manifest in sorted((root / "datasets/reference").rglob("dataset.yaml")):
+        metadata = read_yaml_file(manifest)
+        iri = metadata.get("vocabulary_iri", "")
+        if not iri.startswith(f"{NAMESPACE}/vocab/"):
+            continue
+        version = str(metadata["version"])
+        if (not version.isascii() or not SEMVER_RE.fullmatch(version)
+                or metadata["version_iri"] != f"{iri}/{version}" or metadata["namespace"] != iri + "#"):
+            raise ValueError(f"{manifest}: inconsistent vocabulary identifiers")
+        source = manifest.parent / metadata["artifacts"]["data"]
+        data = source.read_bytes()
+        graph = Graph().parse(data=data, format="turtle", publicID=iri)
+        errors = validate_graph_version(graph, iri, metadata["version_iri"], version, str(source))
+        if errors:
+            raise ValueError("\n".join(errors))
+        snapshot = manifest.parent / "versions" / "w3id" / f"{version}.ttl"
+        if snapshot.exists():
+            if snapshot.read_bytes() != data:
+                raise ValueError(f"{snapshot}: published vocabulary differs; bump the graph version")
+        else:
+            pending[snapshot] = data
+    if not check:
+        for path, data in pending.items():
+            _write_copy(path, data, immutable=True)
+    return list(pending)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Report missing or stale files without writing.")
@@ -150,6 +179,7 @@ def main() -> None:
     manifests = sorted((root / "modules/core").glob("*/module.yaml"))
     try:
         changed = prepare_publication(manifests, check=args.check)
+        changed.extend(prepare_vocabulary_versions(root, check=args.check))
     except ValueError as exc:
         parser.exit(1, f"{exc}\n")
     for path in changed:

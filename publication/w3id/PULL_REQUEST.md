@@ -1,20 +1,17 @@
-# constructx: resolve versioned Core ontology and shape IRIs
+# constructx: resolve versions, reference data and named shapes
 
-The Construct-X Core Ontologies use version IRIs in `owl:imports` so that
-validators can load the exact edition of a graph. This extends the namespace
-registered in [PR #7361](https://github.com/perma-id/w3id.org/pull/7361).
+The Construct-X Core Ontologies use the namespace registered in [PR #7361](https://github.com/perma-id/w3id.org/pull/7361). This proposal extends the existing rules to publish versioned Core graphs, named shape sets, Core reference vocabularies and revision-specific object descriptions from GitHub Pages.
 
-The two new rules return HTTP 303 to a version-specific Turtle file on GitHub
-Pages. The ontology and its Core SHACL graph each have their own version.
-For example, the Contact ontology is at version 0.2.0 and its shapes are at 0.3.0.
+All the examples below return a 303 redirect to Turtle. The existing project homepage and HTML/Turtle negotiation for ontology IRIs keep their original targets.
 
-| IRI | Turtle target |
+| Path under `/constructx/` | GitHub Pages target |
 | --- | --- |
-| `https://w3id.org/constructx/contact/0.2.0` | [Contact ontology 0.2.0](https://project-construct-x.github.io/constructx-ontologies/modules/core/contact/versions/0.2.0/ontology.ttl) |
-| `https://w3id.org/constructx/shapes/contact/core/0.3.0` | [Contact Core shapes 0.3.0](https://project-construct-x.github.io/constructx-ontologies/modules/core/contact/versions/0.3.0/shapes/core.ttl) |
+| `contact/0.3.1` | [Contact ontology](https://project-construct-x.github.io/constructx-ontologies/modules/core/contact/versions/0.3.1/ontology.ttl) |
+| `shapes/vso/isoprops/0.2.0` | [ISOProps validation profile](https://project-construct-x.github.io/constructx-ontologies/modules/core/vso/versions/0.2.0/shapes/isoprops.ttl) |
+| `vocab/contact-channel` | [Current contact channels](https://project-construct-x.github.io/constructx-ontologies/datasets/reference/vocabularies/contact-channel/contact-channel.ttl) |
+| `vocab/administrative-area/nuts-2/0.3.0` | [NUTS 2 edition](https://project-construct-x.github.io/constructx-ontologies/datasets/reference/administrative-territories/nuts-2/versions/w3id/0.3.0.ttl) |
+| `id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1` | [Publisher revision](https://project-construct-x.github.io/constructx-ontologies/datasets/reference/objects/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1.ttl) |
 
-Each new graph version gets its own file. The same rules serve future numeric
-versions and Core modules under these paths. The original module IRIs continue
-to serve HTML or Turtle according to the request's `Accept` header.
+Vocabulary terms share their vocabulary's hash namespace. A versioned vocabulary request selects an edition published under w3id. Reference objects use a stable GUID and a separate numbered revision.
 
 Maintainer: Sven Zentgraf · [@TC131425](https://github.com/TC131425) · [sven.zentgraf@rub.de](mailto:sven.zentgraf@rub.de)

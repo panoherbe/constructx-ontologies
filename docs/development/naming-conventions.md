@@ -15,58 +15,60 @@
 
 ## Public Construct-X IRIs
 
-Construct-X uses dereferenceable HTTPS IRIs under the provisional authority `https://www.construct-x.org`.
+All Construct-X Core ontologies and their SHACL graphs use the project namespace `https://w3id.org/constructx/`. The [namespace and IRI concept](../architecture/construct-x-namespace-konzept.md) defines the patterns for new publications.
 
 Public ontology IRIs follow this pattern:
 
 ```text
-https://www.construct-x.org/ontology/{module}
+https://w3id.org/constructx/{module}
 ```
 
 Term namespace:
 
 ```text
-https://www.construct-x.org/ontology/{module}#
+https://w3id.org/constructx/{module}#
 ```
 
 Version IRI:
 
 ```text
-https://www.construct-x.org/ontology/{module}/{semver}
+https://w3id.org/constructx/{module}/{semver}
 ```
 
 SHACL graphs and their shapes use a named shape set:
 
 ```text
-https://www.construct-x.org/shapes/{module}/{shape-set}
-https://www.construct-x.org/shapes/{module}/{shape-set}/{semver}
-https://www.construct-x.org/shapes/{module}/{shape-set}#{localName}
+https://w3id.org/constructx/shapes/{module}/{shape-set}
+https://w3id.org/constructx/shapes/{module}/{shape-set}/{semver}
+https://w3id.org/constructx/shapes/{module}/{shape-set}#{localName}
 ```
 
-Examples of shape sets include `core`, `delivery`, and `construction-site`.
+For example, the VSO module publishes the `core` and `isoprops` shape sets. A term such as `https://w3id.org/constructx/vso#AssignedProperty` keeps the same IRI across releases.
+
+The Core reference datasets and the publisher use the following w3id patterns. Each published vocabulary version and each object revision identifies a fixed edition.
 
 Reference vocabularies use:
 
 ```text
-https://www.construct-x.org/vocab/{vocabulary}
+https://w3id.org/constructx/vocab/{vocabulary}
 ```
 
 Vocabulary terms use:
 
 ```text
-https://www.construct-x.org/vocab/{vocabulary}#{localName}
+https://w3id.org/constructx/vocab/{vocabulary}#{localName}
 ```
 
 Persistent reference objects use:
 
 ```text
-https://www.construct-x.org/id/{type}/{guid}
+https://w3id.org/constructx/id/{type}/{guid}
 ```
 
 Exact revisions use:
 
 ```text
-https://www.construct-x.org/id/{type}/{guid}/revision/{revision}
+https://w3id.org/constructx/id/{type}/{guid}/revision/{revision}
 ```
 
 Repository categories such as `core`, `domain`, and `alignments` must not be part of public ontology IRIs.

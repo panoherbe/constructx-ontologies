@@ -59,7 +59,7 @@ should consist only of new files.
 For example, the Person shapes 0.1.1 and Organization shapes 0.3.1 import the w3id edition of the
 [Identifier shapes 0.1.0](../../modules/core/identifier/versions/0.1.0/shapes/core.ttl). The earlier Person 0.1.0 and Organization 0.3.0 shape files preserve their original import IRI.
 
-VSO also publishes its [ISOProps profile](../../modules/core/vso/shapes/isoprops.ttl) and the [0.1.0 snapshot](../../modules/core/vso/versions/0.1.0/shapes/isoprops.ttl). The current w3id rules match the `core` shape set. Resolving the `isoprops` shape set through w3id requires a redirect for named profiles. The relative Pages links point directly to the files.
+VSO also publishes its [ISOProps profile](../../modules/core/vso/shapes/isoprops.ttl) and the [0.2.0 snapshot](../../modules/core/vso/versions/0.2.0/shapes/isoprops.ttl). The local redirect proposal covers both named shape sets. The relative Pages links point directly to the files.
 
 Before submitting the [version redirect proposal](../../publication/w3id/PULL_REQUEST.md),
 publish these files to Pages and check that the target URLs serve Turtle.
@@ -83,12 +83,14 @@ Rules:
 Example:
 
 ```text
-Vocabulary:         https://www.construct-x.org/vocab/wall-type
-Vocabulary version: https://www.construct-x.org/vocab/wall-type/1.2.0
-Term:               https://www.construct-x.org/vocab/wall-type#ExternalWall
+Vocabulary:         https://w3id.org/constructx/vocab/wall-type
+Vocabulary version: https://w3id.org/constructx/vocab/wall-type/1.2.0
+Term:               https://w3id.org/constructx/vocab/wall-type#ExternalWall
 ```
 
-A new vocabulary version does not automatically create new IRIs for terms that continue to exist unchanged.
+Current Core datasets serve Turtle from the artifact declared in `dataset.yaml`. A w3id version resolves to the corresponding `versions/w3id/{semver}.ttl`. Earlier editions under the former authority are archived separately in `versions/{semver}.ttl`. Term IRIs are stable across releases under the same authority.
+
+Run `uv run python -m scripts.prepare_w3id_redirects` after updating the version in the manifest and in the RDF. Include the new snapshot in `artifacts.release_files` to ship it with the release package. The same command with `--check` verifies that the current data and its published edition match.
 
 <a id="3-referenzobjekte"></a>
 
@@ -108,10 +110,10 @@ Example:
 
 ```text
 Current revision:
-https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000
+https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000
 
 Exact revision:
-https://www.construct-x.org/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
+https://w3id.org/constructx/id/property/550e8400-e29b-41d4-a716-446655440000/revision/2
 ```
 
 The SemVer version of a published graph and the revision of a reference object described within it are independent pieces of information.

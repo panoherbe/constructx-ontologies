@@ -664,7 +664,7 @@ Technical adjustments:
 
 ### Publication status
 
-- The [Construct-X namespace](https://w3id.org/constructx/) is registered. The current module and Core shape IRIs are covered by the [original registration](https://github.com/perma-id/w3id.org/pull/7361). The [follow-up proposal](../../publication/w3id/PULL_REQUEST.md) adds version-specific Turtle redirects. Existing publisher and reference vocabulary IRIs are used as recorded by their owners.
+- The [Construct-X namespace](https://w3id.org/constructx/) is registered. The current module and Core shape IRIs are covered by the [original registration](https://github.com/perma-id/w3id.org/pull/7361). The [follow-up proposal](../../publication/w3id/PULL_REQUEST.md) adds Turtle redirects for exact graph versions, named shape sets, reference vocabularies and revisioned objects. The [reference data](../../datasets/README.md) includes the Core vocabularies, the publisher and the property examples under the project namespace.
 
 <a id="13-verbindliche-empfehlung"></a>
 

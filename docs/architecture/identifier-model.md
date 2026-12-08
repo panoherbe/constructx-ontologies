@@ -18,10 +18,10 @@ The shared semantic and validation contract is versioned in the Core module
 
 ```turtle
 @prefix adms: <http://www.w3.org/ns/adms#> .
-@prefix id-scheme: <https://www.construct-x.org/vocab/identifier-scheme#> .
+@prefix id-scheme: <https://w3id.org/constructx/vocab/identifier-scheme#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-<https://www.construct-x.org/vocab/country#DEU>
+<https://w3id.org/constructx/vocab/country#DEU>
     adms:identifier [
         a adms:Identifier ;
         skos:notation "DE"^^id-scheme:iso-3166-1-alpha-2 ;
@@ -45,9 +45,9 @@ The datatype IRIs are stable identifiers for the identifier schemes used in
 the network. They do not introduce new identifier logic. The semantics of
 identifiers, identifier values, and issuing agencies come from ADMS and SKOS.
 The corresponding graph is published as a reference vocabulary under the
-stable IRI `https://www.construct-x.org/vocab/identifier-scheme`, with version
-`0.2.0` published at
-`https://www.construct-x.org/vocab/identifier-scheme/0.2.0`.
+stable IRI `https://w3id.org/constructx/vocab/identifier-scheme`, with version
+`0.3.0` published at
+`https://w3id.org/constructx/vocab/identifier-scheme/0.3.0`.
 
 <a id="modellierungsregeln"></a>
 
@@ -61,7 +61,7 @@ stable IRI `https://www.construct-x.org/vocab/identifier-scheme`, with version
 5. The issuing agency can be documented using `adms:schemaAgency`.
 6. A resource may have multiple identifiers from different schemes.
 
-The [shared Core shapes](../../modules/core/identifier/versions/0.1.0/shapes/core.ttl) declare the version IRI `https://w3id.org/constructx/shapes/identifier/core/0.1.0`.
+The [shared Core shapes](../../modules/core/identifier/versions/0.1.0/shapes/core.ttl) declare the version IRI `https://w3id.org/constructx/shapes/identifier/core/0.1.1`.
 
 The same pattern is reused for person, organization, membership, document,
 and document-reference identifiers. Additional domain modules can use it

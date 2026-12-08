@@ -1,9 +1,12 @@
 from pathlib import Path
+from shutil import copytree
 
+import pytest
 import yaml
 from rdflib import Graph, Literal, RDF, RDFS, URIRef
 from rdflib.namespace import OWL
 
+from scripts.prepare_w3id_redirects import prepare_vocabulary_versions
 
 ROOT = Path(__file__).resolve().parents[1]
 DATASET_FILES = (
@@ -28,7 +31,7 @@ DATASET_FILES = (
     ROOT / "datasets/reference/vocabularies/status-value/dataset.yaml",
     ROOT / "datasets/reference/vocabularies/status-reason/dataset.yaml",
 )
-ID_SCHEME = "https://www.construct-x.org/vocab/identifier-scheme#"
+ID_SCHEME = "https://w3id.org/constructx/vocab/identifier-scheme#"
 
 
 def test_every_reference_vocabulary_has_consistent_graph_version_metadata() -> None:
@@ -43,6 +46,7 @@ def test_every_reference_vocabulary_has_consistent_graph_version_metadata() -> N
         )
         subject = URIRef(stable_iri)
 
+        assert stable_iri.startswith("https://w3id.org/constructx/vocab/")
         assert version_iri == f"{stable_iri}/{version}"
         assert namespace == f"{stable_iri}#"
         assert (subject, RDF.type, OWL.Ontology) in graph
@@ -69,3 +73,22 @@ def test_identifier_scheme_terms_are_stable_declared_rdf_datatypes() -> None:
         (term, RDFS.isDefinedBy, URIRef(metadata["vocabulary_iri"])) in graph
         for term in expected_terms
     )
+
+
+def test_vocabulary_publication_keeps_each_w3id_edition_immutable(tmp_path: Path) -> None:
+    source = DATASET_FILES[0].parent
+    dataset = tmp_path / source.relative_to(ROOT)
+    copytree(source, dataset)
+    metadata = yaml.safe_load((dataset / "dataset.yaml").read_text(encoding="utf-8"))
+    canonical = dataset / metadata["artifacts"]["data"]
+    snapshot = dataset / "versions/w3id" / f"{metadata['version']}.ttl"
+    original = snapshot.read_bytes()
+    snapshot.unlink()
+    assert prepare_vocabulary_versions(tmp_path, check=True) == [snapshot]
+    assert not snapshot.exists()
+    assert prepare_vocabulary_versions(tmp_path) == [snapshot]
+    assert snapshot.read_bytes() == original
+    canonical.write_bytes(original + b"\n# Changed publication\n")
+    with pytest.raises(ValueError, match="bump the graph version"):
+        prepare_vocabulary_versions(tmp_path)
+    assert snapshot.read_bytes() == original
