@@ -1,0 +1,55 @@
+@prefix ex: <https://example.org/north-gate/> .
+@prefix conx-addr: <https://w3id.org/constructx/address#> .
+@prefix conx-georef: <https://w3id.org/constructx/georeferencing#> .
+@prefix roles: <https://w3id.org/constructx/vocab/address-role#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+# The site access assignment points to the measured threshold.
+ex:site conx-addr:hasLocationAssignment ex:northGateAccess .
+ex:northGateAccess a conx-addr:LocationAssignment ;
+    conx-addr:hasLocationRole roles:ConstructionSiteAccessRole ;
+    conx-addr:hasGeoReference ex:threshold .
+
+ex:threshold a geo:Geometry ;
+    geo:asWKT "<https://example.org/north-gate/siteCRS> POINT Z (350020 5700010 1.25)"^^geo:wktLiteral .
+
+# A model revision and a separate survey sheet can use the same reference.
+ex:modelRevisionA conx-georef:hasGeoReferencing ex:siteReference .
+ex:surveySheet conx-georef:hasGeoReferencing ex:siteReference .
+ex:siteReference a conx-georef:GeoReferencing ;
+    conx-georef:hasCoordinateReferenceSystem ex:siteCRS ;
+    conx-georef:hasModelCoordinateSystem ex:modelAxes .
+
+# This local CRS combines projected easting/northing with the site's own height.
+# Its axis order is easting, northing, height above N1. All three are in metres.
+ex:siteCRS a conx-georef:CoordinateReferenceSystem ;
+    conx-georef:coordinateReferenceSystem "ProjectedCRS" ;
+    conx-georef:hasDatum ex:horizontalDatum ;
+    conx-georef:hasVerticalDatum ex:siteHeightDatum ;
+    dcterms:references <http://www.opengis.net/def/crs/EPSG/0/25832> ;
+    rdfs:comment "Easting and northing in ETRS89 / UTM zone 32N; height positive upwards from the marked top of bolt N1. All axes use metres."@en .
+
+ex:horizontalDatum a conx-georef:Datum ;
+    conx-georef:nameInLanguage "ETRS89"@en .
+
+ex:siteHeightDatum a conx-georef:Datum ;
+    conx-georef:nameInLanguage "Site height datum N1"@en ;
+    rdfs:comment "The marked top of bolt N1 is assigned a height of 0.00 m."@en ;
+    conx-georef:hasType ex:registerH01 .
+
+ex:registerH01 a conx-georef:DatumRegistryReference ;
+    conx-georef:nameInLanguage "Site survey register H-01"@en ;
+    conx-georef:descriptionInLanguage "Entry H-01 records the zero level at the marked top of bolt N1."@en .
+
+# Model axes are parallel to grid east/north, model units are metres, z points up.
+ex:modelAxes a conx-georef:ModelCoordinateSystem ;
+    conx-georef:firstCoordinate 350000.00 ;
+    conx-georef:secondCoordinate 5700000.00 ;
+    conx-georef:height 0.50 ;
+    conx-georef:isProjected false ;
+    conx-georef:xAxisAbscissa 1.0 ;
+    conx-georef:xAxisOrdinate 0.0 ;
+    conx-georef:horizontalScale 1.0 ;
+    conx-georef:unitScale 1.0 .

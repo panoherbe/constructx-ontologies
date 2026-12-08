@@ -1,0 +1,9 @@
+@prefix g: <https://w3id.org/constructx/georeferencing#> .
+@prefix ex: <https://example.org/test/> .
+
+ex:crs a g:CoordinateReferenceSystem ;
+    g:coordinateReferenceSystem "EngineeringCRS" ;
+    g:hasDatum ex:horizontal ; g:hasVerticalDatum ex:markA, ex:markB .
+ex:horizontal a g:Datum ; g:nameInLanguage "Local grid"@en .
+ex:markA a g:Datum ; g:nameInLanguage "Bolt A"@en .
+ex:markB a g:Datum ; g:nameInLanguage "Bolt B"@en .

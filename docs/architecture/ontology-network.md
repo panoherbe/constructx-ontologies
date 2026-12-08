@@ -10,7 +10,7 @@ separate so they can be maintained and validated independently.
 
 ## Structure
 
-- `modules/core/` contains the eleven Core modules listed in the [module index](../README.md).
+- `modules/core/` contains the Core modules listed in the [module index](../README.md).
 - `datasets/reference/` contains their controlled vocabularies and administrative reference data.
 - `profiles/construct-x/vso-isoprops/` contains the validation dependency used by Status conditions.
 - `network/` records external references and validation dependencies.
@@ -19,7 +19,7 @@ separate so they can be maintained and validated independently.
 
 ## Current Modules
 
-Address, Agent, Contact, Contract, Document, Identifier, Organization,
+Address, Agent, Contact, Contract, Document, [Georeferencing](../../modules/core/georeferencing/docs/00_index.md), Identifier, Organization,
 Participation, Person, Status and VSO are included. Their versions and registered artifacts
 are listed in the [generated overview](../generated/module-overview.md).
 

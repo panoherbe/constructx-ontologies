@@ -1,0 +1,44 @@
+id: georeferencing
+title: Construct-X Georeferencing Ontology
+type: core
+status: draft
+version: 0.1.0
+
+ontology_iri: https://w3id.org/constructx/georeferencing
+version_iri: https://w3id.org/constructx/georeferencing/0.1.0
+namespace: https://w3id.org/constructx/georeferencing#
+preferred_namespace_prefix: conx-georef
+created: 2026-12-08
+modified: 2026-12-08
+license: https://creativecommons.org/licenses/by/4.0/
+publisher: https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1
+
+shape_sets:
+  core:
+    graph_iri: https://w3id.org/constructx/shapes/georeferencing/core
+    version_iri: https://w3id.org/constructx/shapes/georeferencing/core/0.1.0
+    namespace: https://w3id.org/constructx/shapes/georeferencing/core#
+    version: 0.1.0
+    artifact: shapes/conx-georef-core.shacl.ttl
+
+dependencies: []
+maintainers: [AP 3.4]
+
+artifacts:
+  readme: README.md
+  changelog: CHANGELOG.md
+  ontology: ontology/conx-georef.ttl
+  core_shapes: shapes/conx-georef-core.shacl.ttl
+  strict_shapes: null
+  html_documentation: docs/georeferencing.html
+  documentation: docs/00_index.md
+  source_analysis: docs/01_source-analysis.md
+  scope_and_competency_questions: docs/02_scope-and-competency-questions.md
+  concept_model: docs/03_concept-model.md
+  module_boundaries: docs/04_module-boundaries.md
+  term_catalog: docs/05_term-catalog.md
+  shacl_requirements: docs/06_shacl-requirements.md
+  core_shapes_documentation: docs/07_core-shapes.md
+  concept_model_diagram: docs/08_concept-diagram.md
+  confluence_overview: docs/09_confluence-overview.md
+  north_gate_example: examples/north-gate.ttl

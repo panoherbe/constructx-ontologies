@@ -10,6 +10,7 @@ Do not treat it as manually maintained source documentation.
 | contact | Construct-X Contact Ontology | core | draft | ontology/conx-contact.ttl | modules/core/contact/docs/contact.html |
 | contract | Construct-X Contract Ontology | core | draft | ontology/conx-contract.ttl | modules/core/contract/docs/contract.html |
 | document | Construct-X Document Ontology | core | draft | ontology/conx-doc.ttl | modules/core/document/docs/document.html |
+| georeferencing | Construct-X Georeferencing Ontology | core | draft | ontology/conx-georef.ttl | modules/core/georeferencing/docs/georeferencing.html |
 | identifier | Construct-X Identifier Ontology | core | draft | ontology/conx-id.ttl | modules/core/identifier/docs/identifier.html |
 | organization | Construct-X Organization Ontology | core | draft | ontology/conx-org.ttl | modules/core/organization/docs/organization.html |
 | participation | Construct-X Participation Ontology | core | draft | ontology/conx-part.ttl | modules/core/participation/docs/participation.html |

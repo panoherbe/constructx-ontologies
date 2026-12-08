@@ -1,0 +1,14 @@
+@prefix g: <https://w3id.org/constructx/georeferencing#> .
+@prefix ex: <https://example.org/test/> .
+
+ex:datum a g:Datum ; g:nameInLanguage "Project datum"@en ;
+    g:hasType ex:siteEntry, ex:surveyEntry .
+
+ex:siteEntry a g:DatumRegistryReference ;
+    g:nameInLanguage "Site register"@en ;
+    g:descriptionInLanguage "Entry H-01"@en .
+ex:surveyEntry a g:DatumRegistryReference ;
+    g:nameInLanguage "Survey register"@en ;
+    g:descriptionInLanguage "Survey entry S-42"@en ;
+    g:hasReferenceType ex:surveyRecord .
+ex:surveyRecord a g:ReferenceType .

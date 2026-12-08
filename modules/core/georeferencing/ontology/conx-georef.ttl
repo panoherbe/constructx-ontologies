@@ -1,0 +1,196 @@
+# baseURI: https://w3id.org/constructx/georeferencing
+# prefix: conx-georef
+
+@prefix conx-georef: <https://w3id.org/constructx/georeferencing#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/constructx/georeferencing>
+  a owl:Ontology ;
+  dcterms:title "Construct-X Georeferencing Ontology"@en, "Construct-X Georeferenzierungsontologie"@de ;
+  dcterms:description "Describes model coordinates, datums and datum registry references."@en ;
+  dcterms:description "Beschreibt Modellkoordinaten, Bezugsdaten und Registerverweise."@de ;
+  dcterms:created "2026-12-08"^^xsd:date ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:source <https://w3id.org/loin> ;
+  vann:preferredNamespacePrefix "conx-georef" ;
+  vann:preferredNamespaceUri "https://w3id.org/constructx/georeferencing#" ;
+  owl:versionIRI <https://w3id.org/constructx/georeferencing/0.1.0> ;
+  owl:versionInfo "0.1.0" .
+
+conx-georef:GeoReferencing
+  a owl:Class ;
+  rdfs:label "Georeferencing"@en, "Georeferenzierung"@de ;
+  rdfs:comment "Groups the reference system and the local model coordinate systems used by a resource."@en, "Verknüpft das Bezugssystem und die lokalen Modellkoordinatensysteme einer Ressource."@de ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:hasCoordinateReferenceSystem ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] .
+
+conx-georef:CoordinateReferenceSystem
+  a owl:Class ;
+  rdfs:label "Coordinate reference system"@en, "Koordinatenreferenzsystem"@de ;
+  rdfs:comment "Describes the type of coordinate reference system, its datum and an optional vertical datum."@en, "Beschreibt die Art des Bezugssystems, sein Datum und gegebenenfalls das Höhendatum."@de ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:hasDatum ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:hasVerticalDatum ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:coordinateReferenceSystem ; owl:cardinality "1"^^xsd:nonNegativeInteger ] .
+
+conx-georef:ModelCoordinateSystem
+  a owl:Class ;
+  rdfs:label "Model coordinate system"@en, "Modellkoordinatensystem"@de ;
+  rdfs:comment "Locates the model origin in the reference system and describes how the horizontal axes and scales relate to it."@en, "Verortet den Modellursprung im Bezugssystem und beschreibt die Ausrichtung und Skalierung der horizontalen Achsen."@de ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:firstCoordinate ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:secondCoordinate ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:height ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:isProjected ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:horizontalScale ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:unitScale ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:xAxisAbscissa ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:xAxisOrdinate ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] .
+
+conx-georef:Datum
+  a owl:Class ;
+  rdfs:label "Datum"@en, "Bezugsdatum"@de ;
+  rdfs:comment "Identifies the basis for horizontal coordinates or heights, including a locally defined zero level."@en, "Bezeichnet den Bezug für Lagekoordinaten oder Höhen, etwa einen örtlich festgelegten Höhenbezug."@de ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:nameInLanguage ; owl:cardinality "1"^^xsd:nonNegativeInteger ] .
+
+conx-georef:DatumRegistryReference
+  a owl:Class ;
+  rdfs:label "Datum registry reference"@en, "Registerverweis zum Datum"@de ;
+  rdfs:comment "Identifies and describes a register or register entry used to document a datum."@en, "Benennt und beschreibt ein Register oder einen Registereintrag, der das Datum dokumentiert."@de ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:hasReferenceType ; owl:maxCardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:nameInLanguage ; owl:cardinality "1"^^xsd:nonNegativeInteger ] ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty conx-georef:descriptionInLanguage ; owl:minCardinality "1"^^xsd:nonNegativeInteger ] .
+
+conx-georef:ReferenceType
+  a owl:Class ;
+  rdfs:label "Reference type"@en, "Referenztyp"@de ;
+  rdfs:comment "Identifies the kind of reference used by a datum registry reference."@en, "Bezeichnet die Art der Referenz, die ein Registerverweis verwendet."@de .
+
+conx-georef:hasGeoReferencing
+  a owl:ObjectProperty ;
+  rdfs:label "has georeferencing"@en, "hat Georeferenzierung"@de ;
+  rdfs:comment "Links any resource to georeferencing information."@en, "Verknüpft eine beliebige Ressource mit einer Georeferenzierung."@de ;
+  rdfs:range conx-georef:GeoReferencing .
+
+conx-georef:hasCoordinateReferenceSystem
+  a owl:ObjectProperty ;
+  rdfs:label "has coordinate reference system"@en, "hat Koordinatenreferenzsystem"@de ;
+  rdfs:comment "Identifies the reference system for this georeferencing."@en, "Gibt das Bezugssystem dieser Georeferenzierung an."@de ;
+  rdfs:domain conx-georef:GeoReferencing ;
+  rdfs:range conx-georef:CoordinateReferenceSystem .
+
+conx-georef:hasModelCoordinateSystem
+  a owl:ObjectProperty ;
+  rdfs:label "has model coordinate system"@en, "hat Modellkoordinatensystem"@de ;
+  rdfs:comment "Links a georeferencing to a local model coordinate system."@en, "Ordnet der Georeferenzierung ein lokales Modellkoordinatensystem zu."@de ;
+  rdfs:domain conx-georef:GeoReferencing ;
+  rdfs:range conx-georef:ModelCoordinateSystem .
+
+conx-georef:hasDatum
+  a owl:ObjectProperty ;
+  rdfs:label "has datum"@en, "hat Bezugsdatum"@de ;
+  rdfs:comment "Identifies the datum on which the coordinate reference system is based."@en, "Benennt das Datum, auf dem das Koordinatenreferenzsystem beruht."@de ;
+  rdfs:domain conx-georef:CoordinateReferenceSystem ;
+  rdfs:range conx-georef:Datum .
+
+conx-georef:hasVerticalDatum
+  a owl:ObjectProperty ;
+  rdfs:label "has vertical datum"@en, "hat Höhendatum"@de ;
+  rdfs:comment "Identifies the reference against which heights are measured."@en, "Gibt den Bezug an, gegen den Höhen gemessen werden."@de ;
+  rdfs:domain conx-georef:CoordinateReferenceSystem ;
+  rdfs:range conx-georef:Datum .
+
+conx-georef:hasType
+  a owl:ObjectProperty ;
+  rdfs:label "has registry reference"@en, "hat Registerverweis"@de ;
+  rdfs:comment "Links a datum to a reference documenting its identity or definition in a register."@en, "Verweist auf einen Registerbeleg zur Identität oder Definition eines Datums."@de ;
+  rdfs:domain conx-georef:Datum ;
+  rdfs:range conx-georef:DatumRegistryReference .
+
+conx-georef:hasReferenceType
+  a owl:ObjectProperty ;
+  rdfs:label "has reference type"@en, "hat Referenztyp"@de ;
+  rdfs:comment "Classifies the kind of registry reference."@en, "Gibt die Art des Registerverweises an."@de ;
+  rdfs:domain conx-georef:DatumRegistryReference ;
+  rdfs:range conx-georef:ReferenceType .
+
+conx-georef:coordinateReferenceSystem
+  a owl:DatatypeProperty ;
+  rdfs:label "coordinate reference system type"@en, "Art des Koordinatenreferenzsystems"@de ;
+  rdfs:comment "Selects NotRequired, ProjectedCRS, EngineeringCRS or GeographicCRS."@en, "Wählt NotRequired, ProjectedCRS, EngineeringCRS oder GeographicCRS."@de ;
+  rdfs:domain conx-georef:CoordinateReferenceSystem ;
+  rdfs:range [ a rdfs:Datatype ; owl:oneOf ( "NotRequired" "ProjectedCRS" "EngineeringCRS" "GeographicCRS" ) ] .
+
+conx-georef:nameInLanguage
+  a owl:DatatypeProperty ;
+  rdfs:label "name in language"@en, "Name mit Sprachkennzeichen"@de ;
+  rdfs:comment "Gives the name of the datum or registry reference in one stated language."@en, "Benennt das Datum oder den Registerverweis mit Sprachkennzeichen."@de ;
+  rdfs:domain [ a owl:Class ; owl:unionOf ( conx-georef:Datum conx-georef:DatumRegistryReference ) ] ;
+  rdfs:range rdf:langString .
+
+conx-georef:descriptionInLanguage
+  a owl:DatatypeProperty ;
+  rdfs:label "description in language"@en, "Beschreibung mit Sprachkennzeichen"@de ;
+  rdfs:comment "Describes a registry reference in a stated language."@en, "Beschreibt einen Registerverweis mit Sprachkennzeichen."@de ;
+  rdfs:domain conx-georef:DatumRegistryReference ;
+  rdfs:range rdf:langString .
+
+conx-georef:firstCoordinate
+  a owl:DatatypeProperty ;
+  rdfs:label "first coordinate"@en, "erste Koordinate"@de ;
+  rdfs:comment "Gives the first horizontal coordinate of the model origin in the reference system."@en, "Gibt die erste horizontale Koordinate des Modellursprungs im Bezugssystem an."@de ;
+  rdfs:domain conx-georef:ModelCoordinateSystem ;
+  rdfs:range xsd:decimal .
+
+conx-georef:secondCoordinate
+  a owl:DatatypeProperty ;
+  rdfs:label "second coordinate"@en, "zweite Koordinate"@de ;
+  rdfs:comment "Gives the second horizontal coordinate of the model origin in the reference system."@en, "Gibt die zweite horizontale Koordinate des Modellursprungs im Bezugssystem an."@de ;
+  rdfs:domain conx-georef:ModelCoordinateSystem ;
+  rdfs:range xsd:decimal .
+
+conx-georef:height
+  a owl:DatatypeProperty ;
+  rdfs:label "height"@en, "Höhe"@de ;
+  rdfs:comment "Gives the height of the model origin relative to the applicable height reference."@en, "Gibt die Höhe des Modellursprungs im geltenden Höhenbezug an."@de ;
+  rdfs:domain conx-georef:ModelCoordinateSystem ;
+  rdfs:range xsd:decimal .
+
+conx-georef:isProjected
+  a owl:DatatypeProperty ;
+  rdfs:label "projection distortion included"@en, "Projektionsverzerrung berücksichtigt"@de ;
+  rdfs:comment "Indicates whether the model coordinate system incorporates projection distortion."@en, "Gibt an, ob das Modellkoordinatensystem die Projektionsverzerrung berücksichtigt."@de ;
+  rdfs:domain conx-georef:ModelCoordinateSystem ;
+  rdfs:range xsd:boolean .
+
+conx-georef:horizontalScale
+  a owl:DatatypeProperty ;
+  rdfs:label "horizontal scale"@en, "horizontaler Maßstab"@de ;
+  rdfs:comment "Gives the horizontal scale factor relating model distances to distances in the reference system."@en, "Gibt den horizontalen Maßstabsfaktor zwischen Modell und Bezugssystem an."@de ;
+  rdfs:domain conx-georef:ModelCoordinateSystem ;
+  rdfs:range xsd:decimal .
+
+conx-georef:unitScale
+  a owl:DatatypeProperty ;
+  rdfs:label "unit scale"@en, "Einheitenfaktor"@de ;
+  rdfs:comment "Multiplies model lengths to express them in reference system units."@en, "Rechnet Modelllängen durch Multiplikation in die Einheit des Bezugssystems um."@de ;
+  rdfs:domain conx-georef:ModelCoordinateSystem ;
+  rdfs:range xsd:decimal .
+
+conx-georef:xAxisAbscissa
+  a owl:DatatypeProperty ;
+  rdfs:label "x-axis abscissa"@en, "Abszisse der x-Achse"@de ;
+  rdfs:comment "Gives the first component of the positive model x-axis direction in the reference system."@en, "Gibt die erste Komponente der positiven Modell-x-Achsenrichtung im Bezugssystem an."@de ;
+  rdfs:domain conx-georef:ModelCoordinateSystem ;
+  rdfs:range xsd:decimal .
+
+conx-georef:xAxisOrdinate
+  a owl:DatatypeProperty ;
+  rdfs:label "x-axis ordinate"@en, "Ordinate der x-Achse"@de ;
+  rdfs:comment "Gives the second component of the positive model x-axis direction in the reference system."@en, "Gibt die zweite Komponente der positiven Modell-x-Achsenrichtung im Bezugssystem an."@de ;
+  rdfs:domain conx-georef:ModelCoordinateSystem ;
+  rdfs:range xsd:decimal .

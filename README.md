@@ -8,7 +8,7 @@ documentation, examples, SHACL validation rules and reference data.
 ## Address and the project namespace
 
 The project namespace is `https://w3id.org/constructx/`.
-All eleven Core modules use this base. For example, a postal
+All Core modules use this base. For example, a postal
 address has the class IRI `https://w3id.org/constructx/address#Address`.
 Read the [Address class definition](modules/core/address/docs/address.html#Address),
 download the [Turtle ontology](modules/core/address/ontology/ontology.ttl), or
@@ -17,6 +17,7 @@ inspect the [Core validation rules](modules/core/address/shapes/core.ttl).
 [Contact](modules/core/contact/docs/contact.html#ContactPoint),
 [Person](modules/core/person/docs/person.html#Person),
 [Organization](modules/core/organization/docs/organization.html#Organization),
+[Georeferencing](modules/core/georeferencing/docs/georeferencing.html#GeoReferencing),
 [Identifier](modules/core/identifier/docs/identifier.html#metadata),
 [Document](modules/core/document/docs/document.html#Document),
 [VSO](modules/core/vso/docs/vso.html#AssignedProperty),
@@ -36,6 +37,7 @@ exact graph versions, reference data and revision-specific object descriptions i
 | [Contact](modules/core/contact/README.md) | 0.3.1 | Contact points and communication methods |
 | [Contract](modules/core/contract/README.md) | 0.2.1 | Bilateral agreements, contract parties and direct subcontracts |
 | [Document](modules/core/document/README.md) | 0.2.1 | Documents, references and technical distributions |
+| [Georeferencing](modules/core/georeferencing/README.md) | 0.1.0 | Model origins, coordinate reference systems, datums and datum registry references |
 | [Identifier](modules/core/identifier/README.md) | 0.1.1 | Shared ADMS/SKOS identifier contract |
 | [Organization](modules/core/organization/README.md) | 0.2.1 | Organizations, units, memberships and representation |
 | [Participation](modules/core/participation/README.md) | 0.3.1 | Roles of agents in business contexts |

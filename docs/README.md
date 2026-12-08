@@ -13,6 +13,7 @@ RDF or SHACL experience.
 | Contact | [Documentation](../modules/core/contact/docs/00_index.md) | [German overview](../modules/core/contact/docs/09_confluence-overview.md) |
 | Contract | [Documentation](../modules/core/contract/docs/00_index.md) | [German overview](../modules/core/contract/docs/09_confluence-overview.md) |
 | Document | [Documentation](../modules/core/document/docs/00_index.md) | [German overview](../modules/core/document/docs/09_confluence-overview.md) |
+| Georeferencing | [Documentation](../modules/core/georeferencing/docs/00_index.md) | [German overview](../modules/core/georeferencing/docs/09_confluence-overview.md) |
 | Identifier | [Documentation](../modules/core/identifier/docs/00_index.md) | [German overview](../modules/core/identifier/docs/09_confluence-overview.md) |
 | Organization | [Documentation](../modules/core/organization/docs/00_index.md) | [German overview](../modules/core/organization/docs/09_confluence-overview.md) |
 | Participation | [Documentation](../modules/core/participation/docs/00_index.md) | [German overview](../modules/core/participation/docs/09_confluence-overview.md) |

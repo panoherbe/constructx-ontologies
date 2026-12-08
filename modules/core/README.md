@@ -10,6 +10,7 @@ Current Core modules:
 
 - `vso`: Construct-X Value Semantics Ontology
 - `address`: Construct-X Address Ontology
+- [`georeferencing`](georeferencing/docs/00_index.md): model origins, coordinate reference systems, datums and datum registry references
 - `agent`: minimal common superclass for agents
 - `identifier`: shared ADMS/SKOS contract for domain identifiers
 - `person`: core data of real natural persons

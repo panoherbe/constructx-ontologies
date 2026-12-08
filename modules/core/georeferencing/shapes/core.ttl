@@ -1,0 +1,235 @@
+# baseURI: https://w3id.org/constructx/shapes/georeferencing/core
+# prefix: conx-georef-sh
+
+@prefix conx-georef: <https://w3id.org/constructx/georeferencing#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix conx-georef-sh: <https://w3id.org/constructx/shapes/georeferencing/core#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+<https://w3id.org/constructx/shapes/georeferencing/core>
+  a owl:Ontology ;
+  dcterms:title "Construct-X Georeferencing Core Shapes"@en, "Construct-X Core-Shapes zur Georeferenzierung"@de ;
+  dcterms:description "Describes validation rules for model coordinates, datums and datum registry references."@en ;
+  dcterms:description "Beschreibt Prüfregeln für Modellkoordinaten, Bezugsdaten und Registerverweise."@de ;
+  dcterms:created "2026-12-08"^^xsd:date ;
+  dcterms:modified "2026-12-08"^^xsd:date ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+  dcterms:conformsTo <https://www.w3.org/TR/shacl/> ;
+  owl:versionIRI <https://w3id.org/constructx/shapes/georeferencing/core/0.1.0> ;
+  owl:versionInfo "0.1.0" .
+
+conx-georef-sh:GeoreferencingSourceShape
+  a sh:NodeShape ;
+  sh:targetSubjectsOf conx-georef:hasGeoReferencing ;
+  sh:property conx-georef-sh:HasGeoReferencingShape .
+
+conx-georef-sh:GeoReferencingShape
+  a sh:NodeShape ;
+  sh:targetClass conx-georef:GeoReferencing ;
+  sh:targetObjectsOf conx-georef:hasGeoReferencing ;
+  sh:targetSubjectsOf conx-georef:hasCoordinateReferenceSystem, conx-georef:hasModelCoordinateSystem ;
+  sh:class conx-georef:GeoReferencing ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:property conx-georef-sh:HasCoordinateReferenceSystemShape,
+              conx-georef-sh:HasModelCoordinateSystemShape .
+
+conx-georef-sh:CoordinateReferenceSystemShape
+  a sh:NodeShape ;
+  sh:targetClass conx-georef:CoordinateReferenceSystem ;
+  sh:targetObjectsOf conx-georef:hasCoordinateReferenceSystem ;
+  sh:targetSubjectsOf conx-georef:hasDatum, conx-georef:hasVerticalDatum, conx-georef:coordinateReferenceSystem ;
+  sh:class conx-georef:CoordinateReferenceSystem ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:property conx-georef-sh:HasDatumShape,
+              conx-georef-sh:HasVerticalDatumShape,
+              conx-georef-sh:CoordinateReferenceSystemTypeShape .
+
+conx-georef-sh:ModelCoordinateSystemShape
+  a sh:NodeShape ;
+  sh:targetClass conx-georef:ModelCoordinateSystem ;
+  sh:targetObjectsOf conx-georef:hasModelCoordinateSystem ;
+  sh:targetSubjectsOf conx-georef:firstCoordinate, conx-georef:secondCoordinate, conx-georef:height, conx-georef:isProjected, conx-georef:horizontalScale, conx-georef:unitScale, conx-georef:xAxisAbscissa, conx-georef:xAxisOrdinate ;
+  sh:class conx-georef:ModelCoordinateSystem ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:property conx-georef-sh:FirstCoordinateShape,
+              conx-georef-sh:SecondCoordinateShape,
+              conx-georef-sh:HeightShape,
+              conx-georef-sh:IsProjectedShape,
+              conx-georef-sh:HorizontalScaleShape,
+              conx-georef-sh:UnitScaleShape,
+              conx-georef-sh:XAxisAbscissaShape,
+              conx-georef-sh:XAxisOrdinateShape .
+
+conx-georef-sh:DatumShape
+  a sh:NodeShape ;
+  sh:targetClass conx-georef:Datum ;
+  sh:targetObjectsOf conx-georef:hasDatum, conx-georef:hasVerticalDatum ;
+  sh:targetSubjectsOf conx-georef:hasType ;
+  sh:class conx-georef:Datum ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:property conx-georef-sh:HasTypeShape,
+              conx-georef-sh:NameInLanguageShape .
+
+conx-georef-sh:DatumRegistryReferenceShape
+  a sh:NodeShape ;
+  sh:targetClass conx-georef:DatumRegistryReference ;
+  sh:targetObjectsOf conx-georef:hasType ;
+  sh:targetSubjectsOf conx-georef:hasReferenceType, conx-georef:descriptionInLanguage ;
+  sh:class conx-georef:DatumRegistryReference ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:property conx-georef-sh:HasReferenceTypeShape,
+              conx-georef-sh:NameInLanguageShape,
+              conx-georef-sh:DescriptionInLanguageShape .
+
+conx-georef-sh:ReferenceTypeShape
+  a sh:NodeShape ;
+  sh:targetClass conx-georef:ReferenceType ;
+  sh:targetObjectsOf conx-georef:hasReferenceType ;
+  sh:class conx-georef:ReferenceType ;
+  sh:nodeKind sh:BlankNodeOrIRI .
+
+conx-georef-sh:HasGeoReferencingShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:hasGeoReferencing ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:class conx-georef:GeoReferencing ;
+  sh:message "has georeferencing (hasGeoReferencing): 0..*, GeoReferencing."@en, "hat Georeferenzierung (hasGeoReferencing): 0..*, GeoReferencing."@de .
+
+conx-georef-sh:HasCoordinateReferenceSystemShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:hasCoordinateReferenceSystem ;
+  sh:maxCount 1 ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:class conx-georef:CoordinateReferenceSystem ;
+  sh:message "has coordinate reference system (hasCoordinateReferenceSystem): 0..1, CoordinateReferenceSystem."@en, "hat Koordinatenreferenzsystem (hasCoordinateReferenceSystem): 0..1, CoordinateReferenceSystem."@de .
+
+conx-georef-sh:HasModelCoordinateSystemShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:hasModelCoordinateSystem ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:class conx-georef:ModelCoordinateSystem ;
+  sh:message "has model coordinate system (hasModelCoordinateSystem): 0..*, ModelCoordinateSystem."@en, "hat Modellkoordinatensystem (hasModelCoordinateSystem): 0..*, ModelCoordinateSystem."@de .
+
+conx-georef-sh:HasDatumShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:hasDatum ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:class conx-georef:Datum ;
+  sh:message "has datum (hasDatum): 1, Datum."@en, "hat Bezugsdatum (hasDatum): 1, Datum."@de .
+
+conx-georef-sh:HasVerticalDatumShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:hasVerticalDatum ;
+  sh:maxCount 1 ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:class conx-georef:Datum ;
+  sh:message "has vertical datum (hasVerticalDatum): 0..1, Datum."@en, "hat Höhendatum (hasVerticalDatum): 0..1, Datum."@de .
+
+conx-georef-sh:HasTypeShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:hasType ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:class conx-georef:DatumRegistryReference ;
+  sh:message "has registry reference (hasType): 0..*, DatumRegistryReference."@en, "hat Registerverweis (hasType): 0..*, DatumRegistryReference."@de .
+
+conx-georef-sh:HasReferenceTypeShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:hasReferenceType ;
+  sh:maxCount 1 ;
+  sh:nodeKind sh:BlankNodeOrIRI ;
+  sh:class conx-georef:ReferenceType ;
+  sh:message "has reference type (hasReferenceType): 0..1, ReferenceType."@en, "hat Referenztyp (hasReferenceType): 0..1, ReferenceType."@de .
+
+conx-georef-sh:CoordinateReferenceSystemTypeShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:coordinateReferenceSystem ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:string ;
+  # Some RDF libraries preserve an explicit xsd:string tag during list membership checks.
+  sh:in ( "NotRequired" "ProjectedCRS" "EngineeringCRS" "GeographicCRS"
+          "NotRequired"^^xsd:string "ProjectedCRS"^^xsd:string
+          "EngineeringCRS"^^xsd:string "GeographicCRS"^^xsd:string ) ;
+  sh:message "coordinate reference system type (coordinateReferenceSystem): 1, NotRequired | ProjectedCRS | EngineeringCRS | GeographicCRS."@en, "Art des Koordinatenreferenzsystems (coordinateReferenceSystem): 1, NotRequired | ProjectedCRS | EngineeringCRS | GeographicCRS."@de .
+
+conx-georef-sh:NameInLanguageShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:nameInLanguage ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype rdf:langString ;
+  sh:message "name in language (nameInLanguage): 1, rdf:langString."@en, "Name mit Sprachkennzeichen (nameInLanguage): 1, rdf:langString."@de .
+
+conx-georef-sh:DescriptionInLanguageShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:descriptionInLanguage ;
+  sh:minCount 1 ;
+  sh:datatype rdf:langString ;
+  sh:message "description in language (descriptionInLanguage): 1..*, rdf:langString."@en, "Beschreibung mit Sprachkennzeichen (descriptionInLanguage): 1..*, rdf:langString."@de .
+
+conx-georef-sh:FirstCoordinateShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:firstCoordinate ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:decimal ;
+  sh:message "first coordinate (firstCoordinate): 1, xsd:decimal."@en, "erste Koordinate (firstCoordinate): 1, xsd:decimal."@de .
+
+conx-georef-sh:SecondCoordinateShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:secondCoordinate ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:decimal ;
+  sh:message "second coordinate (secondCoordinate): 1, xsd:decimal."@en, "zweite Koordinate (secondCoordinate): 1, xsd:decimal."@de .
+
+conx-georef-sh:HeightShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:height ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:decimal ;
+  sh:message "height (height): 1, xsd:decimal."@en, "Höhe (height): 1, xsd:decimal."@de .
+
+conx-georef-sh:IsProjectedShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:isProjected ;
+  sh:minCount 1 ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:boolean ;
+  sh:message "projection distortion included (isProjected): 1, xsd:boolean."@en, "Projektionsverzerrung berücksichtigt (isProjected): 1, xsd:boolean."@de .
+
+conx-georef-sh:HorizontalScaleShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:horizontalScale ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:decimal ;
+  sh:message "horizontal scale (horizontalScale): 0..1, xsd:decimal."@en, "horizontaler Maßstab (horizontalScale): 0..1, xsd:decimal."@de .
+
+conx-georef-sh:UnitScaleShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:unitScale ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:decimal ;
+  sh:message "unit scale (unitScale): 0..1, xsd:decimal."@en, "Einheitenfaktor (unitScale): 0..1, xsd:decimal."@de .
+
+conx-georef-sh:XAxisAbscissaShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:xAxisAbscissa ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:decimal ;
+  sh:message "x-axis abscissa (xAxisAbscissa): 0..1, xsd:decimal."@en, "Abszisse der x-Achse (xAxisAbscissa): 0..1, xsd:decimal."@de .
+
+conx-georef-sh:XAxisOrdinateShape
+  a sh:PropertyShape ;
+  sh:path conx-georef:xAxisOrdinate ;
+  sh:maxCount 1 ;
+  sh:datatype xsd:decimal ;
+  sh:message "x-axis ordinate (xAxisOrdinate): 0..1, xsd:decimal."@en, "Ordinate der x-Achse (xAxisOrdinate): 0..1, xsd:decimal."@de .

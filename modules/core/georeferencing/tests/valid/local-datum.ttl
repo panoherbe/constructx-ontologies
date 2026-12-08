@@ -1,0 +1,4 @@
+@prefix g: <https://w3id.org/constructx/georeferencing#> .
+@prefix ex: <https://example.org/test/> .
+
+ex:localDatum a g:Datum ; g:nameInLanguage "Project benchmark N1"@en .

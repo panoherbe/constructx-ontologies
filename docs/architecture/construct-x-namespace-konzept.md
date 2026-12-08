@@ -104,7 +104,7 @@ The IRI without a revision segment may point to the current revision of the conc
 
 ## 2. Authority and Guiding Principle
 
-The project base is `https://w3id.org/constructx/`. All eleven Core ontologies use this base. Modules with Core SHACL rules use the corresponding `shapes/{module}/core` IRI. The VSO module also declares an ISOProps validation profile. Consult each module or dataset manifest for its current identifiers.
+The project base is `https://w3id.org/constructx/`. All Core ontologies use this base. Modules with Core SHACL rules use the corresponding `shapes/{module}/core` IRI. The VSO module also declares an ISOProps validation profile. Consult each module or dataset manifest for its current identifiers.
 
 Public IRIs should remain stable in terms of their domain meaning. Repository categories such as `core`, `domain`, and `alignments` must not be part of public ontology IRIs. The Address module in `modules/core/address` uses the registered public path `/constructx/address`. Reserve the first path segments `shapes`, `vocab`, `id`, `alignment`, `catalog` and `docs` for the resource families below. Each module name must be unique across the network.
 
