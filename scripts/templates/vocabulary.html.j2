@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ metadata.title }}</title>
+  <link rel="stylesheet" href="{{ home }}/site.css">
+  <link rel="alternate" type="text/turtle" href="data.ttl">
+  <style>
+    main { padding-block: 1.5rem 3rem; }
+    main > p { margin-block: .65rem 1.25rem; }
+    table { border-collapse: collapse; width: 100%; }
+    td, th { padding: .5rem; border-bottom: 1px solid var(--line); text-align: left; overflow-wrap: anywhere; }
+    tbody th { font-weight: normal; }
+    tr:target { background: var(--code); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a href="{{ home }}/index.html">Construct-X</a>
+    <h1>{{ metadata.title }}</h1>
+    <p>Version {{ metadata.version }} · <a href="data.ttl" download>Turtle</a> ·
+      <a href="versions/{{ metadata.version }}.ttl">Versioned Turtle</a> ·
+      <a href="https://github.com/project-construct-x/constructx-ontologies/blob/main/{{ readme }}">Dataset README and attribution</a>
+      {% if metadata.license %} · <a rel="license" href="{{ metadata.license }}">License</a>{% endif %}
+    </p>
+    <table aria-label="Vocabulary terms">
+      <thead><tr><th scope="col">Term</th><th scope="col">Labels</th></tr></thead>
+      <tbody>
+      {% for anchor, name, labels in terms %}
+        <tr id="{{ anchor }}"><th scope="row"><a href="#{{ name }}"><code>{{ name }}</code></a></th>
+          <td>{% for label in labels %}<span{% if label.language %} lang="{{ label.language }}"{% endif %}>{{ label }}</span>{% if not loop.last %} · {% endif %}{% endfor %}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

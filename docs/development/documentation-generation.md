@@ -83,7 +83,7 @@ shapes from their manifest paths to `ontology/ontology.ttl` and `shapes/core.ttl
 in each migrated module. It also creates a write-once Turtle snapshot per
 graph version. Run the same command with `--check` to check the publication
 without writing. Publish the current files, version directories and HTML together.
-See [Versioning](../architecture/versioning.md) for a worked example.
+The same command prepares HTML term anchors, the current Turtle graph and immutable editions for each reference dataset with a Construct-X `/vocab/` IRI. Its `dataset.yaml` identifies the source files. See [Versioning](../architecture/versioning.md) for the public paths.
 
 Examples:
 

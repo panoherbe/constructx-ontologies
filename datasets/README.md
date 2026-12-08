@@ -42,4 +42,6 @@ The VSO examples use two illustrative property identifiers for [wall height](ref
 
 Replace the former project base `https://www.construct-x.org/` with `https://w3id.org/constructx/` on the migrated Core `vocab/` and `id/` resources. Keep each term's exact suffix and each object's GUID and revision. For example, an email method references `https://w3id.org/constructx/vocab/contact-channel#email`. Apply the same change to datatype IRIs on identifiers, cached graphs and SPARQL queries. Load matching editions of the ontology, validation shapes and reference data together.
 
+The Pages publication command derives the public path from each vocabulary IRI. The [country term list](published/country/index.html#DEU) and its [current Turtle graph](published/country/data.ttl) illustrate the two representations. The [versioning guide](../docs/architecture/versioning.md#2-referenzvokabulare) explains the layout for additional datasets and editions.
+
 The current data file and the exact w3id edition in `versions/w3id/` contain the same Turtle bytes. The preceding editions in `versions/` retain the original graph and term identifiers. The [versioning guide](../docs/architecture/versioning.md) explains how to prepare a new edition.

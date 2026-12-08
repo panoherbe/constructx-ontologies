@@ -6,8 +6,10 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 from tempfile import NamedTemporaryFile
+from urllib.parse import quote, unquote
 
-from rdflib import Graph
+from jinja2 import Environment, FileSystemLoader
+from rdflib import Graph, Literal, RDFS, SKOS, URIRef
 
 from scripts.generate_docs import read_yaml_file, repository_root
 from scripts.validate import SEMVER_RE, validate_graph_version
@@ -142,33 +144,102 @@ def prepare_publication(manifests: list[Path], *, check: bool = False) -> list[P
     return [*snapshots, *current]
 
 
-def prepare_vocabulary_versions(root: Path, *, check: bool = False) -> list[Path]:
-    pending = {}
+def _vocabulary_html(graph: Graph, metadata: dict, readme: Path, home: str) -> bytes:
+    namespace = metadata["namespace"]
+    subjects = {s for s in graph.subjects() if isinstance(s, URIRef) and str(s).startswith(namespace)}
+    terms = []
+    for subject in sorted(subjects):
+        name = str(subject).removeprefix(namespace)
+        labels = set(graph.objects(subject, SKOS.prefLabel)) or set(graph.objects(subject, RDFS.label))
+        labels = sorted((v for v in labels if isinstance(v, Literal)),
+                        key=lambda v: (v.language != "en", v.language or "", str(v)))
+        terms.append((unquote(name), name, labels))
+    template = Environment(
+        loader=FileSystemLoader(Path(__file__).with_name("templates")),
+        autoescape=True, trim_blocks=True, lstrip_blocks=True, keep_trailing_newline=True,
+    ).get_template("vocabulary.html.j2")
+    return template.render(metadata=metadata, terms=terms, home=home,
+                           readme=quote(readme.as_posix())).encode("utf-8")
+
+
+def prepare_vocabulary_versions(root: Path, *, check: bool = False, include_pages: bool = False) -> list[Path]:
+    """Prepare immutable source editions and, on request, their public HTML and Turtle targets."""
+    root = root.resolve()
+    snapshots = {}
+    current = {}
+    owners = {}
+
+    def snapshot(target: Path, data: bytes) -> None:
+        if target.resolve() != target:
+            raise ValueError(f"{target}: public snapshot must be a regular repository-local file")
+        if not target.exists():
+            snapshots[target] = data
+        elif target.read_bytes() != data:
+            raise ValueError(f"{target}: published vocabulary differs; bump the graph version")
+
     for manifest in sorted((root / "datasets/reference").rglob("dataset.yaml")):
         metadata = read_yaml_file(manifest)
         iri = metadata.get("vocabulary_iri", "")
         if not iri.startswith(f"{NAMESPACE}/vocab/"):
             continue
+        path = iri.removeprefix(f"{NAMESPACE}/vocab/")
+        if not re.fullmatch(r"[a-z][a-z0-9-]*(?:/[a-z][a-z0-9-]*)*", path):
+            raise ValueError(f"{manifest}: invalid public vocabulary path {path!r}")
+        if path in owners:
+            raise ValueError(f"{manifest}: vocabulary IRI also declared in {owners[path]}")
+        owners[path] = manifest
         version = str(metadata["version"])
         if (not version.isascii() or not SEMVER_RE.fullmatch(version)
                 or metadata["version_iri"] != f"{iri}/{version}" or metadata["namespace"] != iri + "#"):
             raise ValueError(f"{manifest}: inconsistent vocabulary identifiers")
-        source = manifest.parent / metadata["artifacts"]["data"]
+        source = (manifest.parent / metadata["artifacts"]["data"]).resolve()
+        if not source.is_relative_to(manifest.parent) or not source.is_file():
+            raise ValueError(f"{manifest}: missing dataset-local Turtle artifact")
         data = source.read_bytes()
         graph = Graph().parse(data=data, format="turtle", publicID=iri)
         errors = validate_graph_version(graph, iri, metadata["version_iri"], version, str(source))
         if errors:
             raise ValueError("\n".join(errors))
-        snapshot = manifest.parent / "versions" / "w3id" / f"{version}.ttl"
-        if snapshot.exists():
-            if snapshot.read_bytes() != data:
-                raise ValueError(f"{snapshot}: published vocabulary differs; bump the graph version")
-        else:
-            pending[snapshot] = data
+        editions = manifest.parent / "versions" / "w3id"
+        snapshot(editions / f"{version}.ttl", data)
+        if not include_pages:
+            continue
+
+        public = root / "datasets/published" / path
+        snapshot(public / "versions" / f"{version}.ttl", data)
+        # Older w3id editions retain their original bytes, including after a fresh checkout.
+        for edition in sorted(editions.glob("*.ttl")):
+            if edition.stem == version:
+                continue
+            if not edition.stem.isascii() or not SEMVER_RE.fullmatch(edition.stem):
+                raise ValueError(f"{edition}: invalid vocabulary edition filename")
+            archived = edition.read_bytes()
+            rdf = Graph().parse(data=archived, format="turtle", publicID=iri)
+            errors = validate_graph_version(rdf, iri, f"{iri}/{edition.stem}", edition.stem, str(edition))
+            if errors:
+                raise ValueError("\n".join(errors))
+            snapshot(public / "versions" / edition.name, archived)
+
+        readme = (manifest.parent / metadata["artifacts"]["documentation"]).resolve()
+        if not readme.is_relative_to(manifest.parent) or not readme.is_file():
+            raise ValueError(f"{manifest}: missing dataset-local documentation")
+        home = Path(os.path.relpath(root, public)).as_posix()
+        html = _vocabulary_html(graph, metadata, readme.relative_to(root), home)
+        for name, content in (("data.ttl", data), ("index.html", html)):
+            target = public / name
+            if target.resolve() != target:
+                raise ValueError(f"{target}: public target must be a regular repository-local file")
+            previous = target.read_bytes() if target.is_file() else None
+            if previous is not None and name == "index.html":
+                previous = previous.replace(b"\r\n", b"\n")
+            if previous != content:
+                current[target] = content
     if not check:
-        for path, data in pending.items():
-            _write_copy(path, data, immutable=True)
-    return list(pending)
+        for target, data in snapshots.items():
+            _write_copy(target, data, immutable=True)
+        for target, data in current.items():
+            _write_copy(target, data, immutable=False)
+    return [*snapshots, *current]
 
 
 def main() -> None:
@@ -179,7 +250,7 @@ def main() -> None:
     manifests = sorted((root / "modules/core").glob("*/module.yaml"))
     try:
         changed = prepare_publication(manifests, check=args.check)
-        changed.extend(prepare_vocabulary_versions(root, check=args.check))
+        changed.extend(prepare_vocabulary_versions(root, check=args.check, include_pages=True))
     except ValueError as exc:
         parser.exit(1, f"{exc}\n")
     for path in changed:

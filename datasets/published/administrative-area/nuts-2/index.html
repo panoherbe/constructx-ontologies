@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Construct-X NUTS 2 Regions</title>
+  <link rel="stylesheet" href="../../../../site.css">
+  <link rel="alternate" type="text/turtle" href="data.ttl">
+  <style>
+    main { padding-block: 1.5rem 3rem; }
+    main > p { margin-block: .65rem 1.25rem; }
+    table { border-collapse: collapse; width: 100%; }
+    td, th { padding: .5rem; border-bottom: 1px solid var(--line); text-align: left; overflow-wrap: anywhere; }
+    tbody th { font-weight: normal; }
+    tr:target { background: var(--code); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a href="../../../../index.html">Construct-X</a>
+    <h1>Construct-X NUTS 2 Regions</h1>
+    <p>Version 0.3.0 · <a href="data.ttl" download>Turtle</a> ·
+      <a href="versions/0.3.0.ttl">Versioned Turtle</a> ·
+      <a href="https://github.com/project-construct-x/constructx-ontologies/blob/main/datasets/reference/administrative-territories/nuts-2/README.md">Dataset README and attribution</a>
+ · <a rel="license" href="https://www.eclipse.org/legal/epl-2.0/">License</a>    </p>
+    <table aria-label="Vocabulary terms">
+      <thead><tr><th scope="col">Term</th><th scope="col">Labels</th></tr></thead>
+      <tbody>
+        <tr id="AT11"><th scope="row"><a href="#AT11"><code>AT11</code></a></th>
+          <td><span>Burgenland</span></td></tr>
+        <tr id="AT12"><th scope="row"><a href="#AT12"><code>AT12</code></a></th>
+          <td><span>Niederösterreich</span></td></tr>
+        <tr id="AT13"><th scope="row"><a href="#AT13"><code>AT13</code></a></th>
+          <td><span>Wien</span></td></tr>
+        <tr id="AT21"><th scope="row"><a href="#AT21"><code>AT21</code></a></th>
+          <td><span>Kärnten</span></td></tr>
+        <tr id="AT22"><th scope="row"><a href="#AT22"><code>AT22</code></a></th>
+          <td><span>Steiermark</span></td></tr>
+        <tr id="AT31"><th scope="row"><a href="#AT31"><code>AT31</code></a></th>
+          <td><span>Oberösterreich</span></td></tr>
+        <tr id="AT32"><th scope="row"><a href="#AT32"><code>AT32</code></a></th>
+          <td><span>Salzburg</span></td></tr>
+        <tr id="AT33"><th scope="row"><a href="#AT33"><code>AT33</code></a></th>
+          <td><span>Tirol</span></td></tr>
+        <tr id="AT34"><th scope="row"><a href="#AT34"><code>AT34</code></a></th>
+          <td><span>Vorarlberg</span></td></tr>
+        <tr id="ATZZ"><th scope="row"><a href="#ATZZ"><code>ATZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="BE10"><th scope="row"><a href="#BE10"><code>BE10</code></a></th>
+          <td><span>Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest</span></td></tr>
+        <tr id="BE21"><th scope="row"><a href="#BE21"><code>BE21</code></a></th>
+          <td><span>Prov. Antwerpen</span></td></tr>
+        <tr id="BE22"><th scope="row"><a href="#BE22"><code>BE22</code></a></th>
+          <td><span>Prov. Limburg (BE)</span></td></tr>
+        <tr id="BE23"><th scope="row"><a href="#BE23"><code>BE23</code></a></th>
+          <td><span>Prov. Oost-Vlaanderen</span></td></tr>
+        <tr id="BE24"><th scope="row"><a href="#BE24"><code>BE24</code></a></th>
+          <td><span>Prov. Vlaams-Brabant</span></td></tr>
+        <tr id="BE25"><th scope="row"><a href="#BE25"><code>BE25</code></a></th>
+          <td><span>Prov. West-Vlaanderen</span></td></tr>
+        <tr id="BE31"><th scope="row"><a href="#BE31"><code>BE31</code></a></th>
+          <td><span>Prov. Brabant wallon</span></td></tr>
+        <tr id="BE32"><th scope="row"><a href="#BE32"><code>BE32</code></a></th>
+          <td><span>Prov. Hainaut</span></td></tr>
+        <tr id="BE33"><th scope="row"><a href="#BE33"><code>BE33</code></a></th>
+          <td><span>Prov. Liège</span></td></tr>
+        <tr id="BE34"><th scope="row"><a href="#BE34"><code>BE34</code></a></th>
+          <td><span>Prov. Luxembourg (BE)</span></td></tr>
+        <tr id="BE35"><th scope="row"><a href="#BE35"><code>BE35</code></a></th>
+          <td><span>Prov. Namur</span></td></tr>
+        <tr id="BEZZ"><th scope="row"><a href="#BEZZ"><code>BEZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="BG31"><th scope="row"><a href="#BG31"><code>BG31</code></a></th>
+          <td><span>Северозападен</span></td></tr>
+        <tr id="BG32"><th scope="row"><a href="#BG32"><code>BG32</code></a></th>
+          <td><span>Северен централен</span></td></tr>
+        <tr id="BG33"><th scope="row"><a href="#BG33"><code>BG33</code></a></th>
+          <td><span>Североизточен</span></td></tr>
+        <tr id="BG34"><th scope="row"><a href="#BG34"><code>BG34</code></a></th>
+          <td><span>Югоизточен</span></td></tr>
+        <tr id="BG41"><th scope="row"><a href="#BG41"><code>BG41</code></a></th>
+          <td><span>Югозападен</span></td></tr>
+        <tr id="BG42"><th scope="row"><a href="#BG42"><code>BG42</code></a></th>
+          <td><span>Южен централен</span></td></tr>
+        <tr id="BGZZ"><th scope="row"><a href="#BGZZ"><code>BGZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="CY00"><th scope="row"><a href="#CY00"><code>CY00</code></a></th>
+          <td><span>Κύπρος</span></td></tr>
+        <tr id="CYZZ"><th scope="row"><a href="#CYZZ"><code>CYZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="CZ01"><th scope="row"><a href="#CZ01"><code>CZ01</code></a></th>
+          <td><span>Praha</span></td></tr>
+        <tr id="CZ02"><th scope="row"><a href="#CZ02"><code>CZ02</code></a></th>
+          <td><span>Střední Čechy</span></td></tr>
+        <tr id="CZ03"><th scope="row"><a href="#CZ03"><code>CZ03</code></a></th>
+          <td><span>Jihozápad</span></td></tr>
+        <tr id="CZ04"><th scope="row"><a href="#CZ04"><code>CZ04</code></a></th>
+          <td><span>Severozápad</span></td></tr>
+        <tr id="CZ05"><th scope="row"><a href="#CZ05"><code>CZ05</code></a></th>
+          <td><span>Severovýchod</span></td></tr>
+        <tr id="CZ06"><th scope="row"><a href="#CZ06"><code>CZ06</code></a></th>
+          <td><span>Jihovýchod</span></td></tr>
+        <tr id="CZ07"><th scope="row"><a href="#CZ07"><code>CZ07</code></a></th>
+          <td><span>Střední Morava</span></td></tr>
+        <tr id="CZ08"><th scope="row"><a href="#CZ08"><code>CZ08</code></a></th>
+          <td><span>Moravskoslezsko</span></td></tr>
+        <tr id="CZZZ"><th scope="row"><a href="#CZZZ"><code>CZZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="DE11"><th scope="row"><a href="#DE11"><code>DE11</code></a></th>
+          <td><span>Stuttgart</span></td></tr>
+        <tr id="DE12"><th scope="row"><a href="#DE12"><code>DE12</code></a></th>
+          <td><span>Karlsruhe</span></td></tr>
+        <tr id="DE13"><th scope="row"><a href="#DE13"><code>DE13</code></a></th>
+          <td><span>Freiburg</span></td></tr>
+        <tr id="DE14"><th scope="row"><a href="#DE14"><code>DE14</code></a></th>
+          <td><span>Tübingen</span></td></tr>
+        <tr id="DE21"><th scope="row"><a href="#DE21"><code>DE21</code></a></th>
+          <td><span>Oberbayern</span></td></tr>
+        <tr id="DE22"><th scope="row"><a href="#DE22"><code>DE22</code></a></th>
+          <td><span>Niederbayern</span></td></tr>
+        <tr id="DE23"><th scope="row"><a href="#DE23"><code>DE23</code></a></th>
+          <td><span>Oberpfalz</span></td></tr>
+        <tr id="DE24"><th scope="row"><a href="#DE24"><code>DE24</code></a></th>
+          <td><span>Oberfranken</span></td></tr>
+        <tr id="DE25"><th scope="row"><a href="#DE25"><code>DE25</code></a></th>
+          <td><span>Mittelfranken</span></td></tr>
+        <tr id="DE26"><th scope="row"><a href="#DE26"><code>DE26</code></a></th>
+          <td><span>Unterfranken</span></td></tr>
+        <tr id="DE27"><th scope="row"><a href="#DE27"><code>DE27</code></a></th>
+          <td><span>Schwaben</span></td></tr>
+        <tr id="DE30"><th scope="row"><a href="#DE30"><code>DE30</code></a></th>
+          <td><span>Berlin</span></td></tr>
+        <tr id="DE40"><th scope="row"><a href="#DE40"><code>DE40</code></a></th>
+          <td><span>Brandenburg</span></td></tr>
+        <tr id="DE50"><th scope="row"><a href="#DE50"><code>DE50</code></a></th>
+          <td><span>Bremen</span></td></tr>
+        <tr id="DE60"><th scope="row"><a href="#DE60"><code>DE60</code></a></th>
+          <td><span>Hamburg</span></td></tr>
+        <tr id="DE71"><th scope="row"><a href="#DE71"><code>DE71</code></a></th>
+          <td><span>Darmstadt</span></td></tr>
+        <tr id="DE72"><th scope="row"><a href="#DE72"><code>DE72</code></a></th>
+          <td><span>Gießen</span></td></tr>
+        <tr id="DE73"><th scope="row"><a href="#DE73"><code>DE73</code></a></th>
+          <td><span>Kassel</span></td></tr>
+        <tr id="DE80"><th scope="row"><a href="#DE80"><code>DE80</code></a></th>
+          <td><span>Mecklenburg-Vorpommern</span></td></tr>
+        <tr id="DE91"><th scope="row"><a href="#DE91"><code>DE91</code></a></th>
+          <td><span>Braunschweig</span></td></tr>
+        <tr id="DE92"><th scope="row"><a href="#DE92"><code>DE92</code></a></th>
+          <td><span>Hannover</span></td></tr>
+        <tr id="DE93"><th scope="row"><a href="#DE93"><code>DE93</code></a></th>
+          <td><span>Lüneburg</span></td></tr>
+        <tr id="DE94"><th scope="row"><a href="#DE94"><code>DE94</code></a></th>
+          <td><span>Weser-Ems</span></td></tr>
+        <tr id="DEA1"><th scope="row"><a href="#DEA1"><code>DEA1</code></a></th>
+          <td><span>Düsseldorf</span></td></tr>
+        <tr id="DEA2"><th scope="row"><a href="#DEA2"><code>DEA2</code></a></th>
+          <td><span>Köln</span></td></tr>
+        <tr id="DEA3"><th scope="row"><a href="#DEA3"><code>DEA3</code></a></th>
+          <td><span>Münster</span></td></tr>
+        <tr id="DEA4"><th scope="row"><a href="#DEA4"><code>DEA4</code></a></th>
+          <td><span>Detmold</span></td></tr>
+        <tr id="DEA5"><th scope="row"><a href="#DEA5"><code>DEA5</code></a></th>
+          <td><span>Arnsberg</span></td></tr>
+        <tr id="DEB1"><th scope="row"><a href="#DEB1"><code>DEB1</code></a></th>
+          <td><span>Koblenz</span></td></tr>
+        <tr id="DEB2"><th scope="row"><a href="#DEB2"><code>DEB2</code></a></th>
+          <td><span>Trier</span></td></tr>
+        <tr id="DEB3"><th scope="row"><a href="#DEB3"><code>DEB3</code></a></th>
+          <td><span>Rheinhessen-Pfalz</span></td></tr>
+        <tr id="DEC0"><th scope="row"><a href="#DEC0"><code>DEC0</code></a></th>
+          <td><span>Saarland</span></td></tr>
+        <tr id="DED2"><th scope="row"><a href="#DED2"><code>DED2</code></a></th>
+          <td><span>Dresden</span></td></tr>
+        <tr id="DED4"><th scope="row"><a href="#DED4"><code>DED4</code></a></th>
+          <td><span>Chemnitz</span></td></tr>
+        <tr id="DED5"><th scope="row"><a href="#DED5"><code>DED5</code></a></th>
+          <td><span>Leipzig</span></td></tr>
+        <tr id="DEE0"><th scope="row"><a href="#DEE0"><code>DEE0</code></a></th>
+          <td><span>Sachsen-Anhalt</span></td></tr>
+        <tr id="DEF0"><th scope="row"><a href="#DEF0"><code>DEF0</code></a></th>
+          <td><span>Schleswig-Holstein</span></td></tr>
+        <tr id="DEG0"><th scope="row"><a href="#DEG0"><code>DEG0</code></a></th>
+          <td><span>Thüringen</span></td></tr>
+        <tr id="DEZZ"><th scope="row"><a href="#DEZZ"><code>DEZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="DK01"><th scope="row"><a href="#DK01"><code>DK01</code></a></th>
+          <td><span>Hovedstaden</span></td></tr>
+        <tr id="DK02"><th scope="row"><a href="#DK02"><code>DK02</code></a></th>
+          <td><span>Sjælland</span></td></tr>
+        <tr id="DK03"><th scope="row"><a href="#DK03"><code>DK03</code></a></th>
+          <td><span>Syddanmark</span></td></tr>
+        <tr id="DK04"><th scope="row"><a href="#DK04"><code>DK04</code></a></th>
+          <td><span>Midtjylland</span></td></tr>
+        <tr id="DK05"><th scope="row"><a href="#DK05"><code>DK05</code></a></th>
+          <td><span>Nordjylland</span></td></tr>
+        <tr id="DKZZ"><th scope="row"><a href="#DKZZ"><code>DKZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="EE00"><th scope="row"><a href="#EE00"><code>EE00</code></a></th>
+          <td><span>Eesti</span></td></tr>
+        <tr id="EEZZ"><th scope="row"><a href="#EEZZ"><code>EEZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="EL30"><th scope="row"><a href="#EL30"><code>EL30</code></a></th>
+          <td><span>Aττική</span></td></tr>
+        <tr id="EL41"><th scope="row"><a href="#EL41"><code>EL41</code></a></th>
+          <td><span>Βόρειο Αιγαίο</span></td></tr>
+        <tr id="EL42"><th scope="row"><a href="#EL42"><code>EL42</code></a></th>
+          <td><span>Νότιο Αιγαίο</span></td></tr>
+        <tr id="EL43"><th scope="row"><a href="#EL43"><code>EL43</code></a></th>
+          <td><span>Κρήτη</span></td></tr>
+        <tr id="EL51"><th scope="row"><a href="#EL51"><code>EL51</code></a></th>
+          <td><span>Aνατολική Μακεδονία, Θράκη</span></td></tr>
+        <tr id="EL52"><th scope="row"><a href="#EL52"><code>EL52</code></a></th>
+          <td><span>Κεντρική Μακεδονία</span></td></tr>
+        <tr id="EL53"><th scope="row"><a href="#EL53"><code>EL53</code></a></th>
+          <td><span>Δυτική Μακεδονία</span></td></tr>
+        <tr id="EL54"><th scope="row"><a href="#EL54"><code>EL54</code></a></th>
+          <td><span>Ήπειρος</span></td></tr>
+        <tr id="EL61"><th scope="row"><a href="#EL61"><code>EL61</code></a></th>
+          <td><span>Θεσσαλία</span></td></tr>
+        <tr id="EL62"><th scope="row"><a href="#EL62"><code>EL62</code></a></th>
+          <td><span>Ιόνια Νησιά</span></td></tr>
+        <tr id="EL63"><th scope="row"><a href="#EL63"><code>EL63</code></a></th>
+          <td><span>Δυτική Ελλάδα</span></td></tr>
+        <tr id="EL64"><th scope="row"><a href="#EL64"><code>EL64</code></a></th>
+          <td><span>Στερεά Ελλάδα</span></td></tr>
+        <tr id="EL65"><th scope="row"><a href="#EL65"><code>EL65</code></a></th>
+          <td><span>Πελοπόννησος</span></td></tr>
+        <tr id="ELZZ"><th scope="row"><a href="#ELZZ"><code>ELZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="ES11"><th scope="row"><a href="#ES11"><code>ES11</code></a></th>
+          <td><span>Galicia</span></td></tr>
+        <tr id="ES12"><th scope="row"><a href="#ES12"><code>ES12</code></a></th>
+          <td><span>Principado de Asturias</span></td></tr>
+        <tr id="ES13"><th scope="row"><a href="#ES13"><code>ES13</code></a></th>
+          <td><span>Cantabria</span></td></tr>
+        <tr id="ES21"><th scope="row"><a href="#ES21"><code>ES21</code></a></th>
+          <td><span>País Vasco</span></td></tr>
+        <tr id="ES22"><th scope="row"><a href="#ES22"><code>ES22</code></a></th>
+          <td><span>Comunidad Foral de Navarra</span></td></tr>
+        <tr id="ES23"><th scope="row"><a href="#ES23"><code>ES23</code></a></th>
+          <td><span>La Rioja</span></td></tr>
+        <tr id="ES24"><th scope="row"><a href="#ES24"><code>ES24</code></a></th>
+          <td><span>Aragón</span></td></tr>
+        <tr id="ES30"><th scope="row"><a href="#ES30"><code>ES30</code></a></th>
+          <td><span>Comunidad de Madrid</span></td></tr>
+        <tr id="ES41"><th scope="row"><a href="#ES41"><code>ES41</code></a></th>
+          <td><span>Castilla y León</span></td></tr>
+        <tr id="ES42"><th scope="row"><a href="#ES42"><code>ES42</code></a></th>
+          <td><span>Castilla-La Mancha</span></td></tr>
+        <tr id="ES43"><th scope="row"><a href="#ES43"><code>ES43</code></a></th>
+          <td><span>Extremadura</span></td></tr>
+        <tr id="ES51"><th scope="row"><a href="#ES51"><code>ES51</code></a></th>
+          <td><span>Cataluña</span></td></tr>
+        <tr id="ES52"><th scope="row"><a href="#ES52"><code>ES52</code></a></th>
+          <td><span>Comunitat Valenciana</span></td></tr>
+        <tr id="ES53"><th scope="row"><a href="#ES53"><code>ES53</code></a></th>
+          <td><span>Illes Balears</span></td></tr>
+        <tr id="ES61"><th scope="row"><a href="#ES61"><code>ES61</code></a></th>
+          <td><span>Andalucía</span></td></tr>
+        <tr id="ES62"><th scope="row"><a href="#ES62"><code>ES62</code></a></th>
+          <td><span>Región de Murcia</span></td></tr>
+        <tr id="ES63"><th scope="row"><a href="#ES63"><code>ES63</code></a></th>
+          <td><span>Ciudad de Ceuta</span></td></tr>
+        <tr id="ES64"><th scope="row"><a href="#ES64"><code>ES64</code></a></th>
+          <td><span>Ciudad de Melilla</span></td></tr>
+        <tr id="ES70"><th scope="row"><a href="#ES70"><code>ES70</code></a></th>
+          <td><span>Canarias</span></td></tr>
+        <tr id="ESZZ"><th scope="row"><a href="#ESZZ"><code>ESZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="FI19"><th scope="row"><a href="#FI19"><code>FI19</code></a></th>
+          <td><span>Länsi-Suomi</span></td></tr>
+        <tr id="FI1B"><th scope="row"><a href="#FI1B"><code>FI1B</code></a></th>
+          <td><span>Helsinki-Uusimaa</span></td></tr>
+        <tr id="FI1C"><th scope="row"><a href="#FI1C"><code>FI1C</code></a></th>
+          <td><span>Etelä-Suomi</span></td></tr>
+        <tr id="FI1D"><th scope="row"><a href="#FI1D"><code>FI1D</code></a></th>
+          <td><span>Pohjois- ja Itä-Suomi</span></td></tr>
+        <tr id="FI20"><th scope="row"><a href="#FI20"><code>FI20</code></a></th>
+          <td><span>Åland</span></td></tr>
+        <tr id="FIZZ"><th scope="row"><a href="#FIZZ"><code>FIZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="FR10"><th scope="row"><a href="#FR10"><code>FR10</code></a></th>
+          <td><span>Ile-de-France</span></td></tr>
+        <tr id="FRB0"><th scope="row"><a href="#FRB0"><code>FRB0</code></a></th>
+          <td><span>Centre — Val de Loire</span></td></tr>
+        <tr id="FRC1"><th scope="row"><a href="#FRC1"><code>FRC1</code></a></th>
+          <td><span>Bourgogne</span></td></tr>
+        <tr id="FRC2"><th scope="row"><a href="#FRC2"><code>FRC2</code></a></th>
+          <td><span>Franche-Comté</span></td></tr>
+        <tr id="FRD1"><th scope="row"><a href="#FRD1"><code>FRD1</code></a></th>
+          <td><span>Basse-Normandie</span></td></tr>
+        <tr id="FRD2"><th scope="row"><a href="#FRD2"><code>FRD2</code></a></th>
+          <td><span>Haute-Normandie</span></td></tr>
+        <tr id="FRE1"><th scope="row"><a href="#FRE1"><code>FRE1</code></a></th>
+          <td><span>Nord-Pas de Calais</span></td></tr>
+        <tr id="FRE2"><th scope="row"><a href="#FRE2"><code>FRE2</code></a></th>
+          <td><span>Picardie</span></td></tr>
+        <tr id="FRF1"><th scope="row"><a href="#FRF1"><code>FRF1</code></a></th>
+          <td><span>Alsace</span></td></tr>
+        <tr id="FRF2"><th scope="row"><a href="#FRF2"><code>FRF2</code></a></th>
+          <td><span>Champagne-Ardenne</span></td></tr>
+        <tr id="FRF3"><th scope="row"><a href="#FRF3"><code>FRF3</code></a></th>
+          <td><span>Lorraine</span></td></tr>
+        <tr id="FRG0"><th scope="row"><a href="#FRG0"><code>FRG0</code></a></th>
+          <td><span>Pays de la Loire</span></td></tr>
+        <tr id="FRH0"><th scope="row"><a href="#FRH0"><code>FRH0</code></a></th>
+          <td><span>Bretagne</span></td></tr>
+        <tr id="FRI1"><th scope="row"><a href="#FRI1"><code>FRI1</code></a></th>
+          <td><span>Aquitaine</span></td></tr>
+        <tr id="FRI2"><th scope="row"><a href="#FRI2"><code>FRI2</code></a></th>
+          <td><span>Limousin</span></td></tr>
+        <tr id="FRI3"><th scope="row"><a href="#FRI3"><code>FRI3</code></a></th>
+          <td><span>Poitou-Charentes</span></td></tr>
+        <tr id="FRJ1"><th scope="row"><a href="#FRJ1"><code>FRJ1</code></a></th>
+          <td><span>Languedoc-Roussillon</span></td></tr>
+        <tr id="FRJ2"><th scope="row"><a href="#FRJ2"><code>FRJ2</code></a></th>
+          <td><span>Midi-Pyrénées</span></td></tr>
+        <tr id="FRK1"><th scope="row"><a href="#FRK1"><code>FRK1</code></a></th>
+          <td><span>Auvergne</span></td></tr>
+        <tr id="FRK2"><th scope="row"><a href="#FRK2"><code>FRK2</code></a></th>
+          <td><span>Rhône-Alpes</span></td></tr>
+        <tr id="FRL0"><th scope="row"><a href="#FRL0"><code>FRL0</code></a></th>
+          <td><span>Provence-Alpes-Côte d’Azur</span></td></tr>
+        <tr id="FRM0"><th scope="row"><a href="#FRM0"><code>FRM0</code></a></th>
+          <td><span>Corse</span></td></tr>
+        <tr id="FRY1"><th scope="row"><a href="#FRY1"><code>FRY1</code></a></th>
+          <td><span>Guadeloupe</span></td></tr>
+        <tr id="FRY2"><th scope="row"><a href="#FRY2"><code>FRY2</code></a></th>
+          <td><span>Martinique</span></td></tr>
+        <tr id="FRY3"><th scope="row"><a href="#FRY3"><code>FRY3</code></a></th>
+          <td><span>Guyane</span></td></tr>
+        <tr id="FRY4"><th scope="row"><a href="#FRY4"><code>FRY4</code></a></th>
+          <td><span>La Réunion</span></td></tr>
+        <tr id="FRY5"><th scope="row"><a href="#FRY5"><code>FRY5</code></a></th>
+          <td><span>Mayotte</span></td></tr>
+        <tr id="FRZZ"><th scope="row"><a href="#FRZZ"><code>FRZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="HR02"><th scope="row"><a href="#HR02"><code>HR02</code></a></th>
+          <td><span>Panonska Hrvatska</span></td></tr>
+        <tr id="HR03"><th scope="row"><a href="#HR03"><code>HR03</code></a></th>
+          <td><span>Jadranska Hrvatska</span></td></tr>
+        <tr id="HR05"><th scope="row"><a href="#HR05"><code>HR05</code></a></th>
+          <td><span>Grad Zagreb</span></td></tr>
+        <tr id="HR06"><th scope="row"><a href="#HR06"><code>HR06</code></a></th>
+          <td><span>Sjeverna Hrvatska</span></td></tr>
+        <tr id="HRZZ"><th scope="row"><a href="#HRZZ"><code>HRZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="HU11"><th scope="row"><a href="#HU11"><code>HU11</code></a></th>
+          <td><span>Budapest</span></td></tr>
+        <tr id="HU12"><th scope="row"><a href="#HU12"><code>HU12</code></a></th>
+          <td><span>Pest</span></td></tr>
+        <tr id="HU21"><th scope="row"><a href="#HU21"><code>HU21</code></a></th>
+          <td><span>Közép-Dunántúl</span></td></tr>
+        <tr id="HU22"><th scope="row"><a href="#HU22"><code>HU22</code></a></th>
+          <td><span>Nyugat-Dunántúl</span></td></tr>
+        <tr id="HU23"><th scope="row"><a href="#HU23"><code>HU23</code></a></th>
+          <td><span>Dél-Dunántúl</span></td></tr>
+        <tr id="HU31"><th scope="row"><a href="#HU31"><code>HU31</code></a></th>
+          <td><span>Észak-Magyarország</span></td></tr>
+        <tr id="HU32"><th scope="row"><a href="#HU32"><code>HU32</code></a></th>
+          <td><span>Észak-Alföld</span></td></tr>
+        <tr id="HU33"><th scope="row"><a href="#HU33"><code>HU33</code></a></th>
+          <td><span>Dél-Alföld</span></td></tr>
+        <tr id="HUZZ"><th scope="row"><a href="#HUZZ"><code>HUZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="IE04"><th scope="row"><a href="#IE04"><code>IE04</code></a></th>
+          <td><span>Northern and Western</span></td></tr>
+        <tr id="IE05"><th scope="row"><a href="#IE05"><code>IE05</code></a></th>
+          <td><span>Southern</span></td></tr>
+        <tr id="IE06"><th scope="row"><a href="#IE06"><code>IE06</code></a></th>
+          <td><span>Eastern and Midland</span></td></tr>
+        <tr id="IEZZ"><th scope="row"><a href="#IEZZ"><code>IEZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="ITC1"><th scope="row"><a href="#ITC1"><code>ITC1</code></a></th>
+          <td><span>Piemonte</span></td></tr>
+        <tr id="ITC2"><th scope="row"><a href="#ITC2"><code>ITC2</code></a></th>
+          <td><span>Valle d’Aosta/Vallée d’Aoste</span></td></tr>
+        <tr id="ITC3"><th scope="row"><a href="#ITC3"><code>ITC3</code></a></th>
+          <td><span>Liguria</span></td></tr>
+        <tr id="ITC4"><th scope="row"><a href="#ITC4"><code>ITC4</code></a></th>
+          <td><span>Lombardia</span></td></tr>
+        <tr id="ITF1"><th scope="row"><a href="#ITF1"><code>ITF1</code></a></th>
+          <td><span>Abruzzo</span></td></tr>
+        <tr id="ITF2"><th scope="row"><a href="#ITF2"><code>ITF2</code></a></th>
+          <td><span>Molise</span></td></tr>
+        <tr id="ITF3"><th scope="row"><a href="#ITF3"><code>ITF3</code></a></th>
+          <td><span>Campania</span></td></tr>
+        <tr id="ITF4"><th scope="row"><a href="#ITF4"><code>ITF4</code></a></th>
+          <td><span>Puglia</span></td></tr>
+        <tr id="ITF5"><th scope="row"><a href="#ITF5"><code>ITF5</code></a></th>
+          <td><span>Basilicata</span></td></tr>
+        <tr id="ITF6"><th scope="row"><a href="#ITF6"><code>ITF6</code></a></th>
+          <td><span>Calabria</span></td></tr>
+        <tr id="ITG1"><th scope="row"><a href="#ITG1"><code>ITG1</code></a></th>
+          <td><span>Sicilia</span></td></tr>
+        <tr id="ITG2"><th scope="row"><a href="#ITG2"><code>ITG2</code></a></th>
+          <td><span>Sardegna</span></td></tr>
+        <tr id="ITH1"><th scope="row"><a href="#ITH1"><code>ITH1</code></a></th>
+          <td><span>Provincia Autonoma di Bolzano/Bozen</span></td></tr>
+        <tr id="ITH2"><th scope="row"><a href="#ITH2"><code>ITH2</code></a></th>
+          <td><span>Provincia Autonoma di Trento</span></td></tr>
+        <tr id="ITH3"><th scope="row"><a href="#ITH3"><code>ITH3</code></a></th>
+          <td><span>Veneto</span></td></tr>
+        <tr id="ITH4"><th scope="row"><a href="#ITH4"><code>ITH4</code></a></th>
+          <td><span>Friuli-Venezia Giulia</span></td></tr>
+        <tr id="ITH5"><th scope="row"><a href="#ITH5"><code>ITH5</code></a></th>
+          <td><span>Emilia-Romagna</span></td></tr>
+        <tr id="ITI1"><th scope="row"><a href="#ITI1"><code>ITI1</code></a></th>
+          <td><span>Toscana</span></td></tr>
+        <tr id="ITI2"><th scope="row"><a href="#ITI2"><code>ITI2</code></a></th>
+          <td><span>Umbria</span></td></tr>
+        <tr id="ITI3"><th scope="row"><a href="#ITI3"><code>ITI3</code></a></th>
+          <td><span>Marche</span></td></tr>
+        <tr id="ITI4"><th scope="row"><a href="#ITI4"><code>ITI4</code></a></th>
+          <td><span>Lazio</span></td></tr>
+        <tr id="ITZZ"><th scope="row"><a href="#ITZZ"><code>ITZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="LT01"><th scope="row"><a href="#LT01"><code>LT01</code></a></th>
+          <td><span>Sostinės regionas</span></td></tr>
+        <tr id="LT02"><th scope="row"><a href="#LT02"><code>LT02</code></a></th>
+          <td><span>Vidurio ir vakarų Lietuvos regionas</span></td></tr>
+        <tr id="LTZZ"><th scope="row"><a href="#LTZZ"><code>LTZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="LU00"><th scope="row"><a href="#LU00"><code>LU00</code></a></th>
+          <td><span>Luxembourg</span></td></tr>
+        <tr id="LUZZ"><th scope="row"><a href="#LUZZ"><code>LUZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="LV00"><th scope="row"><a href="#LV00"><code>LV00</code></a></th>
+          <td><span>Latvija</span></td></tr>
+        <tr id="LVZZ"><th scope="row"><a href="#LVZZ"><code>LVZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="MT00"><th scope="row"><a href="#MT00"><code>MT00</code></a></th>
+          <td><span>Malta</span></td></tr>
+        <tr id="MTZZ"><th scope="row"><a href="#MTZZ"><code>MTZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="NL11"><th scope="row"><a href="#NL11"><code>NL11</code></a></th>
+          <td><span>Groningen</span></td></tr>
+        <tr id="NL12"><th scope="row"><a href="#NL12"><code>NL12</code></a></th>
+          <td><span>Friesland (NL)</span></td></tr>
+        <tr id="NL13"><th scope="row"><a href="#NL13"><code>NL13</code></a></th>
+          <td><span>Drenthe</span></td></tr>
+        <tr id="NL21"><th scope="row"><a href="#NL21"><code>NL21</code></a></th>
+          <td><span>Overijssel</span></td></tr>
+        <tr id="NL22"><th scope="row"><a href="#NL22"><code>NL22</code></a></th>
+          <td><span>Gelderland</span></td></tr>
+        <tr id="NL23"><th scope="row"><a href="#NL23"><code>NL23</code></a></th>
+          <td><span>Flevoland</span></td></tr>
+        <tr id="NL32"><th scope="row"><a href="#NL32"><code>NL32</code></a></th>
+          <td><span>Noord-Holland</span></td></tr>
+        <tr id="NL34"><th scope="row"><a href="#NL34"><code>NL34</code></a></th>
+          <td><span>Zeeland</span></td></tr>
+        <tr id="NL35"><th scope="row"><a href="#NL35"><code>NL35</code></a></th>
+          <td><span>Utrecht</span></td></tr>
+        <tr id="NL36"><th scope="row"><a href="#NL36"><code>NL36</code></a></th>
+          <td><span>Zuid-Holland</span></td></tr>
+        <tr id="NL41"><th scope="row"><a href="#NL41"><code>NL41</code></a></th>
+          <td><span>Noord-Brabant</span></td></tr>
+        <tr id="NL42"><th scope="row"><a href="#NL42"><code>NL42</code></a></th>
+          <td><span>Limburg (NL)</span></td></tr>
+        <tr id="NLZZ"><th scope="row"><a href="#NLZZ"><code>NLZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="PL21"><th scope="row"><a href="#PL21"><code>PL21</code></a></th>
+          <td><span>Małopolskie</span></td></tr>
+        <tr id="PL22"><th scope="row"><a href="#PL22"><code>PL22</code></a></th>
+          <td><span>Śląskie</span></td></tr>
+        <tr id="PL41"><th scope="row"><a href="#PL41"><code>PL41</code></a></th>
+          <td><span>Wielkopolskie</span></td></tr>
+        <tr id="PL42"><th scope="row"><a href="#PL42"><code>PL42</code></a></th>
+          <td><span>Zachodniopomorskie</span></td></tr>
+        <tr id="PL43"><th scope="row"><a href="#PL43"><code>PL43</code></a></th>
+          <td><span>Lubuskie</span></td></tr>
+        <tr id="PL51"><th scope="row"><a href="#PL51"><code>PL51</code></a></th>
+          <td><span>Dolnośląskie</span></td></tr>
+        <tr id="PL52"><th scope="row"><a href="#PL52"><code>PL52</code></a></th>
+          <td><span>Opolskie</span></td></tr>
+        <tr id="PL61"><th scope="row"><a href="#PL61"><code>PL61</code></a></th>
+          <td><span>Kujawsko-pomorskie</span></td></tr>
+        <tr id="PL62"><th scope="row"><a href="#PL62"><code>PL62</code></a></th>
+          <td><span>Warmińsko-mazurskie</span></td></tr>
+        <tr id="PL63"><th scope="row"><a href="#PL63"><code>PL63</code></a></th>
+          <td><span>Pomorskie</span></td></tr>
+        <tr id="PL71"><th scope="row"><a href="#PL71"><code>PL71</code></a></th>
+          <td><span>Łódzkie</span></td></tr>
+        <tr id="PL72"><th scope="row"><a href="#PL72"><code>PL72</code></a></th>
+          <td><span>Świętokrzyskie</span></td></tr>
+        <tr id="PL81"><th scope="row"><a href="#PL81"><code>PL81</code></a></th>
+          <td><span>Lubelskie</span></td></tr>
+        <tr id="PL82"><th scope="row"><a href="#PL82"><code>PL82</code></a></th>
+          <td><span>Podkarpackie</span></td></tr>
+        <tr id="PL84"><th scope="row"><a href="#PL84"><code>PL84</code></a></th>
+          <td><span>Podlaskie</span></td></tr>
+        <tr id="PL91"><th scope="row"><a href="#PL91"><code>PL91</code></a></th>
+          <td><span>Warszawski stołeczny</span></td></tr>
+        <tr id="PL92"><th scope="row"><a href="#PL92"><code>PL92</code></a></th>
+          <td><span>Mazowiecki regionalny</span></td></tr>
+        <tr id="PLZZ"><th scope="row"><a href="#PLZZ"><code>PLZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="PT11"><th scope="row"><a href="#PT11"><code>PT11</code></a></th>
+          <td><span>Norte</span></td></tr>
+        <tr id="PT15"><th scope="row"><a href="#PT15"><code>PT15</code></a></th>
+          <td><span>Algarve</span></td></tr>
+        <tr id="PT19"><th scope="row"><a href="#PT19"><code>PT19</code></a></th>
+          <td><span>Centro (PT)</span></td></tr>
+        <tr id="PT1A"><th scope="row"><a href="#PT1A"><code>PT1A</code></a></th>
+          <td><span>Grande Lisboa</span></td></tr>
+        <tr id="PT1B"><th scope="row"><a href="#PT1B"><code>PT1B</code></a></th>
+          <td><span>Península de Setúbal</span></td></tr>
+        <tr id="PT1C"><th scope="row"><a href="#PT1C"><code>PT1C</code></a></th>
+          <td><span>Alentejo</span></td></tr>
+        <tr id="PT1D"><th scope="row"><a href="#PT1D"><code>PT1D</code></a></th>
+          <td><span>Oeste e Vale do Tejo</span></td></tr>
+        <tr id="PT20"><th scope="row"><a href="#PT20"><code>PT20</code></a></th>
+          <td><span>Região Autónoma dos Açores</span></td></tr>
+        <tr id="PT30"><th scope="row"><a href="#PT30"><code>PT30</code></a></th>
+          <td><span>Região Autónoma da Madeira</span></td></tr>
+        <tr id="PTZZ"><th scope="row"><a href="#PTZZ"><code>PTZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="RO11"><th scope="row"><a href="#RO11"><code>RO11</code></a></th>
+          <td><span>Nord-Vest</span></td></tr>
+        <tr id="RO12"><th scope="row"><a href="#RO12"><code>RO12</code></a></th>
+          <td><span>Centru</span></td></tr>
+        <tr id="RO21"><th scope="row"><a href="#RO21"><code>RO21</code></a></th>
+          <td><span>Nord-Est</span></td></tr>
+        <tr id="RO22"><th scope="row"><a href="#RO22"><code>RO22</code></a></th>
+          <td><span>Sud-Est</span></td></tr>
+        <tr id="RO31"><th scope="row"><a href="#RO31"><code>RO31</code></a></th>
+          <td><span>Sud-Muntenia</span></td></tr>
+        <tr id="RO32"><th scope="row"><a href="#RO32"><code>RO32</code></a></th>
+          <td><span>Bucureşti-Ilfov</span></td></tr>
+        <tr id="RO41"><th scope="row"><a href="#RO41"><code>RO41</code></a></th>
+          <td><span>Sud-Vest Oltenia</span></td></tr>
+        <tr id="RO42"><th scope="row"><a href="#RO42"><code>RO42</code></a></th>
+          <td><span>Vest</span></td></tr>
+        <tr id="ROZZ"><th scope="row"><a href="#ROZZ"><code>ROZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="SE11"><th scope="row"><a href="#SE11"><code>SE11</code></a></th>
+          <td><span>Stockholm</span></td></tr>
+        <tr id="SE12"><th scope="row"><a href="#SE12"><code>SE12</code></a></th>
+          <td><span>Östra Mellansverige</span></td></tr>
+        <tr id="SE21"><th scope="row"><a href="#SE21"><code>SE21</code></a></th>
+          <td><span>Småland med öarna</span></td></tr>
+        <tr id="SE22"><th scope="row"><a href="#SE22"><code>SE22</code></a></th>
+          <td><span>Sydsverige</span></td></tr>
+        <tr id="SE23"><th scope="row"><a href="#SE23"><code>SE23</code></a></th>
+          <td><span>Västsverige</span></td></tr>
+        <tr id="SE31"><th scope="row"><a href="#SE31"><code>SE31</code></a></th>
+          <td><span>Norra Mellansverige</span></td></tr>
+        <tr id="SE32"><th scope="row"><a href="#SE32"><code>SE32</code></a></th>
+          <td><span>Mellersta Norrland</span></td></tr>
+        <tr id="SE33"><th scope="row"><a href="#SE33"><code>SE33</code></a></th>
+          <td><span>Övre Norrland</span></td></tr>
+        <tr id="SEZZ"><th scope="row"><a href="#SEZZ"><code>SEZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="SI03"><th scope="row"><a href="#SI03"><code>SI03</code></a></th>
+          <td><span>Vzhodna Slovenija</span></td></tr>
+        <tr id="SI04"><th scope="row"><a href="#SI04"><code>SI04</code></a></th>
+          <td><span>Zahodna Slovenija</span></td></tr>
+        <tr id="SIZZ"><th scope="row"><a href="#SIZZ"><code>SIZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+        <tr id="SK01"><th scope="row"><a href="#SK01"><code>SK01</code></a></th>
+          <td><span>Bratislavský kraj</span></td></tr>
+        <tr id="SK02"><th scope="row"><a href="#SK02"><code>SK02</code></a></th>
+          <td><span>Západné Slovensko</span></td></tr>
+        <tr id="SK03"><th scope="row"><a href="#SK03"><code>SK03</code></a></th>
+          <td><span>Stredné Slovensko</span></td></tr>
+        <tr id="SK04"><th scope="row"><a href="#SK04"><code>SK04</code></a></th>
+          <td><span>Východné Slovensko</span></td></tr>
+        <tr id="SKZZ"><th scope="row"><a href="#SKZZ"><code>SKZZ</code></a></th>
+          <td><span>Extra-Regio NUTS 2</span></td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

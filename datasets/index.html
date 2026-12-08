@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse Construct-X Core reference datasets, find their shared terms and download the Turtle files.">
+  <title>Core reference datasets · Construct-X</title>
+  <link rel="stylesheet" href="../site.css">
+  <style>
+    .topics { padding-block: 1.05rem; border-bottom: 1px solid var(--line); gap: .35rem 1.3rem; }
+    .topics a { color: var(--brand-dark); }
+    .subject { margin-top: 1.7rem; }
+    .subject h2 { font-size: clamp(1.45rem, 3vw, 1.88rem); letter-spacing: -.025em; color: var(--brand-dark); scroll-margin-top: 1rem; }
+    .subject .catalog { padding-block: .8rem 0; }
+    .module-card .namespace { display: grid; justify-items: start; gap: .15rem; }
+    .namespace code { max-width: 100%; }
+    .objects { padding: .8rem 0 2.45rem; }
+    .objects p { margin-block: .45rem .8rem; color: var(--muted); }
+    .object-links { display: flex; flex-wrap: wrap; gap: .45rem 1.5rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html" aria-label="Construct-X home">Construct-X</a>
+      <nav aria-label="Project links">
+        <a href="../index.html">Core modules</a>
+        <a href="index.html" aria-current="page">Reference datasets</a>
+        <a href="https://github.com/project-construct-x/constructx-ontologies">All modules on GitHub</a>
+      </nav>
+    </div>
+    <div class="wrap intro">
+      <h1>Core reference datasets</h1>
+      <p>Shared codes and terms for places, people, documents and project roles.</p>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <nav class="topics" aria-label="Dataset topics">
+      <a href="#geography">Geography &amp; addresses</a>
+      <a href="#contact">Contact</a>
+      <a href="#people">People, roles &amp; identifiers</a>
+      <a href="#documents">Documents &amp; contracts</a>
+      <a href="#status">Status</a>
+      <a href="#objects">Reference objects</a>
+    </nav>
+      <section class="subject" aria-labelledby="geography">
+        <h2 id="geography">Geography &amp; addresses</h2>
+        <div class="catalog">
+          <article class="module-card" aria-labelledby="dataset-country">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-country">Countries</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Identify a country using its ISO 3166-1 name and two-letter, three-letter or numeric code.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>country#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/country/index.html">Explore countries</a>
+              <div class="downloads"><a href="published/country/data.ttl" download aria-label="Countries in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-administrative-area-iso-3166-2-de">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-administrative-area-iso-3166-2-de">German states</h3>
+                <p class="version">Draft 0.3.0</p>
+              </div>
+              <p class="description">Match a German federal state to its ISO 3166-2 code and country.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>administrative-area/<wbr>iso-3166-2-de#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/administrative-area/iso-3166-2-de/index.html">Explore German states</a>
+              <div class="downloads"><a href="published/administrative-area/iso-3166-2-de/data.ttl" download aria-label="German states in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-administrative-area-nuts-2">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-administrative-area-nuts-2">NUTS 2 regions</h3>
+                <p class="version">Draft 0.3.0</p>
+              </div>
+              <p class="description">Identify European statistical regions using the NUTS 2 codes supplied by Gaia-X.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>administrative-area/<wbr>nuts-2#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/administrative-area/nuts-2/index.html">Explore NUTS 2 regions</a>
+              <div class="downloads"><a href="published/administrative-area/nuts-2/data.ttl" download aria-label="NUTS 2 regions in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-address-role">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-address-role">Address roles</h3>
+                <p class="version">Draft 0.4.0</p>
+              </div>
+              <p class="description">Describe what an address is used for, such as a construction site entrance or a billing address.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>address-role#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/address-role/index.html">Explore address roles</a>
+              <div class="downloads"><a href="published/address-role/data.ttl" download aria-label="Address roles in Turtle">Turtle</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="subject" aria-labelledby="contact">
+        <h2 id="contact">Contact</h2>
+        <div class="catalog">
+          <article class="module-card" aria-labelledby="dataset-contact-channel">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-contact-channel">Contact channels</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Specify how to reach someone by email, phone, postal address or another channel.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>contact-channel#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/contact-channel/index.html">Explore contact channels</a>
+              <div class="downloads"><a href="published/contact-channel/data.ttl" download aria-label="Contact channels in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-contact-platform">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-contact-platform">Contact platforms</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Name the service behind a contact point, such as Signal or Microsoft Teams.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>contact-platform#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/contact-platform/index.html">Explore contact platforms</a>
+              <div class="downloads"><a href="published/contact-platform/data.ttl" download aria-label="Contact platforms in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-contact-purpose">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-contact-purpose">Contact purposes</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">State what to contact someone about, from deliveries and billing to emergencies.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>contact-purpose#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/contact-purpose/index.html">Explore contact purposes</a>
+              <div class="downloads"><a href="published/contact-purpose/data.ttl" download aria-label="Contact purposes in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-contact-usage">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-contact-usage">Contact usage</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Distinguish between business, private and official contact details.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>contact-usage#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/contact-usage/index.html">Explore contact usage</a>
+              <div class="downloads"><a href="published/contact-usage/data.ttl" download aria-label="Contact usage in Turtle">Turtle</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="subject" aria-labelledby="people">
+        <h2 id="people">People, roles &amp; identifiers</h2>
+        <div class="catalog">
+          <article class="module-card" aria-labelledby="dataset-participation-role">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-participation-role">Participation roles</h3>
+                <p class="version">Draft 0.3.0</p>
+              </div>
+              <p class="description">Describe the role a person or organization takes in a project or contract.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>participation-role#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/participation-role/index.html">Explore participation roles</a>
+              <div class="downloads"><a href="published/participation-role/data.ttl" download aria-label="Participation roles in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-identifier-scheme">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-identifier-scheme">Identifier schemes</h3>
+                <p class="version">Draft 0.3.0</p>
+              </div>
+              <p class="description">Record which coding scheme a country, subdivision or regional identifier uses.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>identifier-scheme#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/identifier-scheme/index.html">Explore identifier schemes</a>
+              <div class="downloads"><a href="published/identifier-scheme/data.ttl" download aria-label="Identifier schemes in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-gender">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-gender">Gender</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Use shared terms for gender, including a value for information a person has chosen not to disclose.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>gender#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/gender/index.html">Explore gender</a>
+              <div class="downloads"><a href="published/gender/data.ttl" download aria-label="Gender in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-human-sex">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-human-sex">Human sex codes</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Exchange coded values for human sex using ISO/IEC 5218.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>human-sex#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/human-sex/index.html">Explore human sex codes</a>
+              <div class="downloads"><a href="published/human-sex/data.ttl" download aria-label="Human sex codes in Turtle">Turtle</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="subject" aria-labelledby="documents">
+        <h2 id="documents">Documents &amp; contracts</h2>
+        <div class="catalog">
+          <article class="module-card" aria-labelledby="dataset-document-type">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-document-type">Document types</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Classify a document as an invoice, delivery note, certificate or another document type.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>document-type#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/document-type/index.html">Explore document types</a>
+              <div class="downloads"><a href="published/document-type/data.ttl" download aria-label="Document types in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-document-status">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-document-status">Document statuses</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Describe where a document stands in its lifecycle, from draft to archived.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>document-status#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/document-status/index.html">Explore document statuses</a>
+              <div class="downloads"><a href="published/document-status/data.ttl" download aria-label="Document statuses in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-contract-type">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-contract-type">Contract types</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Distinguish construction, design, supply and other kinds of contract.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>contract-type#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/contract-type/index.html">Explore contract types</a>
+              <div class="downloads"><a href="published/contract-type/data.ttl" download aria-label="Contract types in Turtle">Turtle</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="subject" aria-labelledby="status">
+        <h2 id="status">Status</h2>
+        <div class="catalog">
+          <article class="module-card" aria-labelledby="dataset-status-kind">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-status-kind">Status kinds</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Identify what a status describes, such as a quantity inspection or transport.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>status-kind#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/status-kind/index.html">Explore status kinds</a>
+              <div class="downloads"><a href="published/status-kind/data.ttl" download aria-label="Status kinds in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-status-value">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-status-value">Status values</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Record an outcome or state, such as passed, in progress or delivered.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>status-value#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/status-value/index.html">Explore status values</a>
+              <div class="downloads"><a href="published/status-value/data.ttl" download aria-label="Status values in Turtle">Turtle</a></div>
+            </div>
+          </article>
+          <article class="module-card" aria-labelledby="dataset-status-reason">
+            <div class="module-info">
+              <div class="card-heading">
+                <h3 id="dataset-status-reason">Status reasons</h3>
+                <p class="version">Draft 0.2.0</p>
+              </div>
+              <p class="description">Explain a status with a shared reason, such as blocked access or a quantity mismatch.</p>
+              <p class="namespace">Namespace<code>https://w3id.org/<wbr>constructx/<wbr>vocab/<wbr>status-reason#</code></p>
+            </div>
+            <div class="card-actions">
+              <a class="button" href="published/status-reason/index.html">Explore status reasons</a>
+              <div class="downloads"><a href="published/status-reason/data.ttl" download aria-label="Status reasons in Turtle">Turtle</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    <section class="subject objects" aria-labelledby="objects">
+      <h2 id="objects">Reference objects</h2>
+      <p>Current Turtle descriptions of the Core publisher and the two property definitions used in the VSO examples.</p>
+      <div class="object-links">
+        <a href="reference/objects/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/current.ttl">Construct-X publisher</a>
+        <a href="reference/objects/property/550e8400-e29b-41d4-a716-446655440000/current.ttl">Wall height</a>
+        <a href="reference/objects/property/67c8f11c-8804-4ab5-843d-c365f36f6c68/current.ttl">Fire resistance</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <p>Namespace contact · <a href="mailto:sven.zentgraf@rub.de">Sven Zentgraf</a></p>
+    <a href="https://github.com/project-construct-x/constructx-ontologies/blob/main/NOTICE.md">Licenses and attribution</a>
+  </footer>
+</body>
+</html>

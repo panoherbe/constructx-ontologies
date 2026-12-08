@@ -1,0 +1,68 @@
+@prefix contract-type: <https://w3id.org/constructx/vocab/contract-type#> .
+@prefix c: <https://w3id.org/constructx/contract#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/constructx/vocab/contract-type> a owl:Ontology, skos:ConceptScheme ;
+    dcterms:title "Construct-X Contract Types"@en, "Construct-X Vertragsarten"@de ;
+    dcterms:created "2026-11-24"^^xsd:date ;
+    dcterms:modified "2026-12-08"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:publisher <https://w3id.org/constructx/id/organization/ecbe8336-94ab-5c11-8220-94f260963eb2/revision/1> ;
+    vann:preferredNamespacePrefix "contract-type" ;
+    vann:preferredNamespaceUri "https://w3id.org/constructx/vocab/contract-type#" ;
+    owl:versionIRI <https://w3id.org/constructx/vocab/contract-type/0.2.0> ;
+    owl:versionInfo "0.2.0" ;
+    skos:hasTopConcept contract-type:works, contract-type:construction, contract-type:design, contract-type:service, contract-type:supply, contract-type:rental, contract-type:framework .
+
+contract-type:works a c:ContractType, skos:Concept ;
+    skos:inScheme <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:notation "works" ;
+    skos:prefLabel "Works contract"@en, "Werkvertrag"@de ;
+    skos:definition "Agreement to deliver a specified result."@en, "Vereinbarung über die Herstellung eines vereinbarten Werks."@de .
+
+contract-type:construction a c:ContractType, skos:Concept ;
+    skos:inScheme <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:notation "construction" ;
+    skos:prefLabel "Construction contract"@en, "Bauvertrag"@de ;
+    skos:definition "Agreement to carry out construction work."@en, "Vereinbarung über die Ausführung von Bauleistungen."@de .
+
+contract-type:design a c:ContractType, skos:Concept ;
+    skos:inScheme <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:notation "design" ;
+    skos:prefLabel "Design contract"@en, "Planungsvertrag"@de ;
+    skos:definition "Agreement to provide design or engineering work."@en, "Vereinbarung über die Erbringung von Planungsleistungen."@de .
+
+contract-type:service a c:ContractType, skos:Concept ;
+    skos:inScheme <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:notation "service" ;
+    skos:prefLabel "Service contract"@en, "Dienstleistungsvertrag"@de ;
+    skos:definition "Agreement to perform agreed services."@en, "Vereinbarung über die Erbringung vereinbarter Dienste."@de .
+
+contract-type:supply a c:ContractType, skos:Concept ;
+    skos:inScheme <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:notation "supply" ;
+    skos:prefLabel "Supply contract"@en, "Liefervertrag"@de ;
+    skos:definition "Agreement to supply goods or materials."@en, "Vereinbarung über die Lieferung von Waren oder Materialien."@de .
+
+contract-type:rental a c:ContractType, skos:Concept ;
+    skos:inScheme <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:notation "rental" ;
+    skos:prefLabel "Rental contract"@en, "Mietvertrag"@de ;
+    skos:definition "Agreement granting use of an asset for a period in exchange for rent."@en, "Vereinbarung über die zeitweise Überlassung einer Sache gegen Miete."@de .
+
+contract-type:framework a c:ContractType, skos:Concept ;
+    skos:inScheme <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:topConceptOf <https://w3id.org/constructx/vocab/contract-type> ;
+    skos:notation "framework" ;
+    skos:prefLabel "Framework agreement"@en, "Rahmenvertrag"@de ;
+    skos:definition "Agreement setting terms for future orders."@en, "Vereinbarung über Bedingungen für künftige Einzelaufträge."@de .

@@ -1,44 +1,40 @@
 # Construct-X Core Ontologies
 # Project: https://github.com/project-construct-x/constructx-ontologies
 # Maintainer: Sven Zentgraf <sven.zentgraf@rub.de> (GitHub: TC131425)
-# Local publication targets live in the public repository on GitHub Pages.
 
 RewriteEngine On
 RewriteRule ^$ https://project-construct-x.github.io/constructx-ontologies/ [R=302,L]
 
-# Current vocabularies and immutable editions under the w3id authority.
-RewriteRule ^vocab/address-role/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/vocabularies/address-roles/address-roles.ttl [R=303,L]
-RewriteRule ^vocab/address-role/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/vocabularies/address-roles/versions/w3id/$1.ttl [R=303,L]
-RewriteRule ^vocab/country/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/administrative-territories/iso-3166-1-countries/data/countries.ttl [R=303,L]
-RewriteRule ^vocab/country/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/administrative-territories/iso-3166-1-countries/versions/w3id/$1.ttl [R=303,L]
-RewriteRule ^vocab/administrative-area/iso-3166-2-de/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/administrative-territories/iso-3166-2-de/data/administrative-areas.ttl [R=303,L]
-RewriteRule ^vocab/administrative-area/iso-3166-2-de/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/administrative-territories/iso-3166-2-de/versions/w3id/$1.ttl [R=303,L]
-RewriteRule ^vocab/administrative-area/nuts-2/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/administrative-territories/nuts-2/data/nuts-2-regions.ttl [R=303,L]
-RewriteRule ^vocab/administrative-area/nuts-2/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/administrative-territories/nuts-2/versions/w3id/$1.ttl [R=303,L]
-# Remaining vocabulary IDs match their directory and Turtle filename.
-RewriteRule ^vocab/(?!address-roles(?:/|$))([a-z][a-z0-9-]*)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/vocabularies/$1/$1.ttl [R=303,L]
-RewriteRule ^vocab/(?!address-roles(?:/|$))([a-z][a-z0-9-]*)/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/vocabularies/$1/versions/w3id/$2.ttl [R=303,L]
+# Exact vocabulary editions always serve Turtle.
+RewriteRule ^vocab/((?:[a-z][a-z0-9-]*/)*[a-z][a-z0-9-]*)/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/published/$1/versions/$2.ttl [R=303,L]
 
-# Each object has a current description and independent revision files.
-RewriteRule ^id/(organization|property)/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/objects/$1/$2/current.ttl [R=303,L]
-RewriteRule ^id/(organization|property)/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/revision/([1-9][0-9]*)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/objects/$1/$2/revision/$3.ttl [R=303,L]
+# Current ontologies and vocabularies have HTML and Turtle representations.
+RewriteRule ^(?:[a-z][a-z0-9-]*|vocab/(?:[a-z][a-z0-9-]*/)*[a-z][a-z0-9-]*)/?$ - [E=CONSTRUCTX_NEGOTIATE:1]
+<IfModule mod_headers.c>
+    Header always merge Vary Accept env=CONSTRUCTX_NEGOTIATE
+</IfModule>
+RewriteCond %{ENV:CONSTRUCTX_NEGOTIATE} =1
+RewriteCond %{HTTP_ACCEPT} "(^|,)\s*text/turtle\s*(;[^,]*)?(,|$)" [NC]
+RewriteCond %{HTTP_ACCEPT} "!(^|,)\s*text/turtle\s*;[^,]*\bq=0(?:\.0*)?\s*(;|,|$)" [NC]
+RewriteRule ^ - [E=CONSTRUCTX_TURTLE:1]
+
+RewriteCond %{ENV:CONSTRUCTX_TURTLE} =1
+RewriteRule ^vocab/((?:[a-z][a-z0-9-]*/)*[a-z][a-z0-9-]*)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/published/$1/data.ttl [R=303,L]
+RewriteRule ^vocab/((?:[a-z][a-z0-9-]*/)*[a-z][a-z0-9-]*)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/published/$1/index.html [R=303,L]
+
+# Any object type with a GUID and numbered revision follows the same storage layout.
+RewriteRule ^id/([a-z][a-z0-9-]*)/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/objects/$1/$2/current.ttl [R=303,L]
+RewriteRule ^id/([a-z][a-z0-9-]*)/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/revision/([1-9][0-9]*)/?$ https://project-construct-x.github.io/constructx-ontologies/datasets/reference/objects/$1/$2/revision/$3.ttl [R=303,L]
 
 # Reserve resource families before applying ontology and named shape rules.
 RewriteRule ^(?:alignment|catalog|docs|id|vocab)(?:/|$) - [L]
 RewriteRule ^shapes/(?:alignment|catalog|docs|id|shapes|vocab)(?:/|$) - [L]
 
-# Named shape sets and versioned ontology graphs.
 RewriteRule ^shapes/([a-z][a-z0-9-]*)/([a-z][a-z0-9-]*)/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/modules/core/$1/versions/$3/shapes/$2.ttl [R=303,L]
 RewriteRule ^shapes/([a-z][a-z0-9-]*)/([a-z][a-z0-9-]*)/?$ https://project-construct-x.github.io/constructx-ontologies/modules/core/$1/shapes/$2.ttl [R=303,L]
 RewriteRule ^shapes(?:/|$) - [L]
 RewriteRule ^([a-z][a-z0-9-]*)/([0-9]+\.[0-9]+\.[0-9]+)/?$ https://project-construct-x.github.io/constructx-ontologies/modules/core/$1/versions/$2/ontology.ttl [R=303,L]
 
-RewriteRule ^[a-z][a-z0-9-]*/?$ - [E=CONSTRUCTX_MODULE:1]
-<IfModule mod_headers.c>
-    Header always merge Vary Accept env=CONSTRUCTX_MODULE
-</IfModule>
-
-RewriteCond %{HTTP_ACCEPT} "(^|,)\s*text/turtle\s*(;[^,]*)?(,|$)" [NC]
-RewriteCond %{HTTP_ACCEPT} "!(^|,)\s*text/turtle\s*;[^,]*\bq=0(?:\.0*)?\s*(;|,|$)" [NC]
+RewriteCond %{ENV:CONSTRUCTX_TURTLE} =1
 RewriteRule ^([a-z][a-z0-9-]*)/?$ https://project-construct-x.github.io/constructx-ontologies/modules/core/$1/ontology/ontology.ttl [R=303,L]
 RewriteRule ^([a-z][a-z0-9-]*)/?$ https://project-construct-x.github.io/constructx-ontologies/modules/core/$1/docs/$1.html [R=303,L]

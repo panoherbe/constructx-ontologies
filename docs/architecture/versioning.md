@@ -88,7 +88,9 @@ Vocabulary version: https://w3id.org/constructx/vocab/wall-type/1.2.0
 Term:               https://w3id.org/constructx/vocab/wall-type#ExternalWall
 ```
 
-Current Core datasets serve Turtle from the artifact declared in `dataset.yaml`. A w3id version resolves to the corresponding `versions/w3id/{semver}.ttl`. Earlier editions under the former authority are archived separately in `versions/{semver}.ttl`. Term IRIs are stable across releases under the same authority.
+The stable vocabulary IRI has two representations. A browser opens the HTML term list. A client requesting `text/turtle` receives the current graph. A fragment such as `country#DEU` identifies the same term in both. Version IRIs always select an immutable Turtle edition.
+
+The publication command derives the path after `/vocab/` from `dataset.yaml`, including nested paths. Under `datasets/published/{path}/` it prepares `index.html`, `data.ttl`, and `versions/{semver}.ttl`. The Turtle files reproduce the canonical data and the w3id editions in the source dataset’s `versions/w3id/` directory. Earlier editions under the former authority stay in its `versions/` directory. New vocabulary paths and versions follow the same redirect rules.
 
 Run `uv run python -m scripts.prepare_w3id_redirects` after updating the version in the manifest and in the RDF. Include the new snapshot in `artifacts.release_files` to ship it with the release package. The same command with `--check` verifies that the current data and its published edition match.
 

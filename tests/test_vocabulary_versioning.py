@@ -3,6 +3,7 @@ from shutil import copytree
 
 import pytest
 import yaml
+from bs4 import BeautifulSoup
 from rdflib import Graph, Literal, RDF, RDFS, URIRef
 from rdflib.namespace import OWL
 
@@ -92,3 +93,48 @@ def test_vocabulary_publication_keeps_each_w3id_edition_immutable(tmp_path: Path
     with pytest.raises(ValueError, match="bump the graph version"):
         prepare_vocabulary_versions(tmp_path)
     assert snapshot.read_bytes() == original
+
+
+def test_pages_follow_a_nested_vocabulary_iri_across_editions(tmp_path: Path) -> None:
+    dataset = tmp_path / "datasets/reference/misc/independent-directory"
+    dataset.mkdir(parents=True)
+    graph_file = dataset / "different-name.ttl"
+    (dataset / "guide.md").write_text("# Test vocabulary", encoding="utf-8")
+    iri = "https://w3id.org/constructx/vocab/materials/wood/grades"
+    public = tmp_path / "datasets/published/materials/wood/grades"
+    for version in ("1.0.0", "1.1.0"):
+        metadata = {
+            "title": "Wood grades", "version": version, "vocabulary_iri": iri,
+            "version_iri": f"{iri}/{version}", "namespace": iri + "#",
+            "artifacts": {"data": graph_file.name, "documentation": "guide.md"},
+        }
+        (dataset / "dataset.yaml").write_text(yaml.safe_dump(metadata), encoding="utf-8")
+        graph_file.write_text(
+            '@prefix owl: <http://www.w3.org/2002/07/owl#> .\n'
+            '@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n'
+            '@prefix schema: <https://schema.org/> .\n'
+            f'<{iri}> a owl:Ontology ; owl:versionIRI <{iri}/{version}> ; '
+            f'owl:versionInfo "{version}" ; schema:version "{version}" .\n'
+            f'<{iri}#C24> skos:prefLabel "Structural & graded"@en, "Bauholz"@de .\n',
+            encoding="utf-8",
+        )
+        pending = prepare_vocabulary_versions(tmp_path, check=True, include_pages=True)
+        assert public / "index.html" in pending
+        assert not (public / "versions" / f"{version}.ttl").exists()
+        assert prepare_vocabulary_versions(tmp_path, include_pages=True) == pending
+        assert (public / "data.ttl").read_bytes() == graph_file.read_bytes()
+        assert (public / "versions" / f"{version}.ttl").read_bytes() == graph_file.read_bytes()
+
+    original = dataset / "versions/w3id/1.0.0.ttl"
+    (public / "versions/1.0.0.ttl").unlink()
+    assert prepare_vocabulary_versions(tmp_path, include_pages=True) == [public / "versions/1.0.0.ttl"]
+    assert (public / "versions/1.0.0.ttl").read_bytes() == original.read_bytes()
+    page = BeautifulSoup((public / "index.html").read_bytes(), "html.parser")
+    assert page.select_one("#C24 [lang=de]").text == "Bauholz"
+    assert page.select_one("#C24 [lang=en]").text == "Structural & graded"
+    assert page.select_one('link[type="text/turtle"]')["href"] == "data.ttl"
+    assert prepare_vocabulary_versions(tmp_path, check=True, include_pages=True) == []
+
+    (public / "versions/1.0.0.ttl").write_bytes(b"modified")
+    with pytest.raises(ValueError, match="bump the graph version"):
+        prepare_vocabulary_versions(tmp_path, include_pages=True)

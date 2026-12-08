@@ -33,3 +33,4 @@ Construct-X represents them as RDF resources with typed identifiers and country 
 The [dataset documentation](datasets/reference/administrative-territories/nuts-2/README.md#license-and-attribution)
 identifies the exact source and accompanies the data in the release alongside the
 [full EPL-2.0 license text](datasets/reference/administrative-territories/nuts-2/LICENSE-EPL-2.0.txt).
+The [published term list and Turtle editions](datasets/published/administrative-area/nuts-2/index.html) carry the same dataset attribution.

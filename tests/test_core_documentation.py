@@ -44,3 +44,17 @@ def test_landing_page_links_to_migrated_core_modules() -> None:
         if manifest["ontology_iri"].startswith(f"{NAMESPACE}/"):
             reference = module / manifest["artifacts"]["html_documentation"]
             assert reference.as_uri() in links, f"Missing landing page link to {module.name}"
+
+
+def test_overview_headers_link_to_the_same_pages_without_fragments() -> None:
+    pages = [ROOT / "index.html", ROOT / "datasets/index.html"]
+    menus = []
+    for page in pages:
+        links = rendered_document(page).select("header nav a[href]")
+        menus.append([(link.get_text(strip=True), urljoin(page.as_uri(), link["href"])) for link in links])
+
+    assert menus[0] == menus[1]
+    targets = {target for _, target in menus[0]}
+    assert {page.as_uri() for page in pages} <= targets
+    assert "https://github.com/project-construct-x/constructx-ontologies" in targets
+    assert all(not urldefrag(target).fragment for target in targets)

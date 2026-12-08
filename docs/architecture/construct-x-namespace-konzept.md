@@ -460,7 +460,7 @@ the additional routes for all Core modules.
 GET https://w3id.org/constructx/vocab/wall-type
 ```
 
-This IRI may return the current recommended vocabulary publication.
+The proposed redirect serves the current HTML term list to browsers and current RDF to clients requesting `text/turtle`. The Pages targets are `datasets/published/wall-type/index.html` and `datasets/published/wall-type/data.ttl`. A fragment identifies a term in either representation. The same mapping accepts nested vocabulary paths.
 
 ```text
 GET https://w3id.org/constructx/vocab/wall-type/1.2.0
@@ -664,7 +664,7 @@ Technical adjustments:
 
 ### Publication status
 
-- The [Construct-X namespace](https://w3id.org/constructx/) is registered. The current module and Core shape IRIs are covered by the [original registration](https://github.com/perma-id/w3id.org/pull/7361). The [follow-up proposal](../../publication/w3id/PULL_REQUEST.md) adds Turtle redirects for exact graph versions, named shape sets, reference vocabularies and revisioned objects. The [reference data](../../datasets/README.md) includes the Core vocabularies, the publisher and the property examples under the project namespace.
+- The [Construct-X namespace](https://w3id.org/constructx/) is registered. The current module and Core shape IRIs are covered by the [original registration](https://github.com/perma-id/w3id.org/pull/7361). The [follow-up proposal](../../publication/w3id/PULL_REQUEST.md) adds HTML and Turtle for current reference vocabularies, and Turtle for exact graph versions, named shape sets and revisioned objects. The [reference data](../../datasets/README.md) includes the Core vocabularies, the publisher and the property examples under the project namespace.
 
 <a id="13-verbindliche-empfehlung"></a>
 
